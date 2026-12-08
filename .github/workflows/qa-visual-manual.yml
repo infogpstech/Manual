@@ -259,10 +259,14 @@ jobs:
 
   m7-source-media-extract:
     name: M7 · extraer medios fuente Parte VII
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: redesign/manual-ux-2026-11-30
       - name: Localizar fuente Word de las figuras M7 y extraer sus medios
         run: |
           python3 - <<'PY'
@@ -319,6 +323,81 @@ jobs:
               crop.save(output, format='PNG', optimize=True)
               print(f'VOLVO_P63_CROP: {output} {crop.size}')
           PY
+      - name: Incorporar figuras fuente y completar brechas M7
+        run: |
+          set -euo pipefail
+          BRANCH='redesign/manual-ux-2026-11-30'
+          test "$(git branch --show-current)" = "$BRANCH"
+          cp m7-source-media/Manual_Borrador_parte_V__image6.png assets/images/m7_volvo_fusilera_leyenda.png
+          cp m7-source-media/Manual_Borrador_parte_V__image17.png assets/images/m7_fusilera_reles_foto_fuente.png
+          cp m7-source-media/Manual_Borrador_parte_VI__image1.png assets/images/m7_italika_z125_bobina_alta.png
+          cp m7-source-media/m7_volvo_distribucion_fusibles_reles_p63.png assets/images/m7_volvo_distribucion_fusibles_reles.png
+          python3 - <<'PY'
+          from pathlib import Path
+          module_path = Path('modulos/modulo7.html')
+          module = module_path.read_text(encoding='utf-8')
+          kia = 'm7_bomba_fusible_diagrama.png'
+          kia_pos = module.index(kia)
+          kia_end = module.index('</figure>', kia_pos) + len('</figure>')
+          volvo = '''
+          <h5>Ejemplo Volvo</h5>
+          <figure class="img-container m7-source-figure"><img src="../assets/images/m7_volvo_fusilera_leyenda.png" alt="Caja de fusibles y relés Volvo junto a la leyenda de componentes y referencias señaladas." loading="lazy" decoding="async"><figcaption>Volvo: leyenda de fusibles y vista de la caja de relés. Confirme la correspondencia con la documentación de la unidad atendida.</figcaption></figure>
+          <figure class="img-container m7-source-figure"><img src="../assets/images/m7_volvo_distribucion_fusibles_reles.png" alt="Tabla de distribución de fusibles y relés Volvo con referencias y ubicación de componentes." loading="lazy" decoding="async"><figcaption>Distribución de fusibles y relés Volvo: consulte la referencia y la posición de cada componente antes de identificar el circuito.</figcaption></figure>
+          '''
+          if 'm7_volvo_fusilera_leyenda.png' not in module:
+              module = module[:kia_end] + '\\n' + volvo + module[kia_end:]
+          relay_anchor = '<h4>Consideraciones sobre la bobina del relé de ignición</h4>'
+          relay_pos = module.index(relay_anchor)
+          relay_figure = '''
+          <figure class="img-container m7-source-figure"><img src="../assets/images/m7_fusilera_reles_foto_fuente.png" alt="Fusilera vertical con varios relés y fusibles señalados mediante flechas." loading="lazy" decoding="async"><figcaption>Fusilera con varios relés y fusibles señalados. Identifique cada componente mediante el diagrama OEM del vehículo exacto.</figcaption></figure>
+          '''
+          if 'm7_fusilera_reles_foto_fuente.png' not in module:
+              module = module[:relay_pos] + relay_figure + module[relay_pos:]
+          z125_marker = '<li><strong>Sistema EFI:</strong>'
+          z125_pos = module.index(z125_marker)
+          z125 = '''
+          <li><strong>Corte a la alimentación de la bobina de alta (Italika Z125):</strong> este método se utiliza principalmente en motocicletas de muy baja cilindrada y consiste en interrumpir la señal que el CDI envía a la bobina de alta para generar la chispa en la bujía. Algunas motocicletas utilizan corriente alterna (AC) en este circuito; la señal es pulsante y su frecuencia varía con las revoluciones del motor. No debe tratarse como una alimentación DC constante. La configuración del relé debe mantener la alimentación de su bobina (pines 85 y 86) independiente del circuito intervenido. El punto de intervención debe identificarse en el conductor que conecta el CDI con la bobina de alta, conforme al diagrama y al procedimiento del modelo exacto.
+          <figure class="img-container m7-source-figure"><img src="../assets/images/m7_italika_z125_bobina_alta.png" alt="Composición Italika Z125 que muestra la ubicación de la bobina de alta, el conductor CDI–bobina y el detalle del cableado." loading="lazy" decoding="async"><figcaption>Italika Z125: ubicación de la bobina de alta y detalle del conductor que la conecta con el CDI.</figcaption></figure>
+          <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/><div><p><strong>Nota importante:</strong> las motocicletas de dos tiempos para motocross no cuentan, por lo general, con un sistema eléctrico de corriente directa compatible con este tipo de instalación. No se recomienda aplicar este método en esos modelos; evalúe el servicio de GPS Móvil.</p></div></div>
+          </li>
+          '''
+          if 'm7_italika_z125_bobina_alta.png' not in module:
+              module = module[:z125_pos] + z125 + module[z125_pos:]
+          module_path.write_text(module, encoding='utf-8')
+          PY
+          cat >> documentos/gestion/checkpoint.md <<'EOF'
+
+          
+          ## Recuperación de figuras fuente y brechas de contenido M7 — 2026-12-08
+          
+          - Se incorporaron cuatro recursos recuperados de las fuentes: fotografía/leyenda Volvo (Parte V `image6.png`), distribución Volvo recortada de la página fuente 63, fotografía de fusilera con relés (Parte V `image17.png`) y composición de bobina de alta Italika Z125 (Parte VI `image1.png`).
+          - M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
+          - Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
+          - El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
+          EOF
+          cat >> documentos/gestion/CHANGESLOGS.md <<'EOF'
+
+          
+          ## 2026-12-08 — recuperación de figuras fuente y contenido M7
+          - Se recuperaron y añadieron las figuras Volvo, la fotografía de fusilera con relés y la composición Italika Z125 desde las fuentes Word/PDF.
+          - Se incorporó el ejemplo Volvo al bloque de identificación de fusibles/relés, la fotografía de fusilera al apartado «Relé frente a fusible» y la subsección independiente de corte a la bobina de alta Z125, separada del método de ahogador (Shock).
+          - Se mantuvieron los recursos originales sin sustituirlos por imágenes de otros modelos; la inspección renderizada posterior sigue siendo obligatoria.
+          EOF
+          cat >> documentos/gestion/Auditoria_imagenes_M7_MAN-IMG-M7-001.md <<'EOF'
+
+          
+          ## Implementación de brechas de fuente M7 — 2026-12-08
+          - **M7-IMG-006:** se añadieron `m7_volvo_fusilera_leyenda.png` (927×550 px) y `m7_volvo_distribucion_fusibles_reles.png` (recorte de `manual063.png`) dentro de «Cómo localizar el fusible o relé de la bomba», agrupadas bajo el título breve «Ejemplo Volvo».
+          - **M7-IMG-007:** se añadió `m7_fusilera_reles_foto_fuente.png` (755×947 px) después de la comparación «Relé frente a fusible» y antes de las consideraciones sobre la bobina.
+          - **M7-IMG-008:** se añadió `m7_italika_z125_bobina_alta.png` (999×1072 px) y se recuperó el método como subsección independiente, separada del apartado de ahogador (Shock). Se incluyó la nota de compatibilidad para motocross de dos tiempos.
+          - **Estado de implementación:** cambios incorporados en HTML y recursos. La verificación visual renderizada y las medidas reales en 390×844 y 1440×1000 siguen pendientes; no se declara cierre de QA visual hasta revisar el artefacto focalizado.
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/images/m7_volvo_fusilera_leyenda.png assets/images/m7_volvo_distribucion_fusibles_reles.png assets/images/m7_fusilera_reles_foto_fuente.png assets/images/m7_italika_z125_bobina_alta.png modulos/modulo7.html documentos/gestion/checkpoint.md documentos/gestion/CHANGESLOGS.md documentos/gestion/Auditoria_imagenes_M7_MAN-IMG-M7-001.md
+          if git diff --cached --quiet; then echo 'No hay cambios M7 nuevos para commit'; exit 0; fi
+          git commit -m '[parity-only] fix(m7): recuperar figuras fuente y procedimiento Z125'
+          git push origin HEAD:refs/heads/redesign/manual-ux-2026-11-30
       - name: Publicar medios fuente extraídos
         uses: actions/upload-artifact@v4
         with:
