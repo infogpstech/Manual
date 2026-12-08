@@ -1731,3 +1731,12 @@
 - Se conserva el texto, pinout, advertencia, formulario, recursos originales, alt y pies. No se modifican reglas generales ni otros módulos.
 - Revisión estática: eliminada única referencia a `.m11-source-image-pair`; cada figura fuente tiene una referencia única; clases nuevas limitadas a M11.
 - Pendiente: render Chromium comparativo PDF/Word/web en 390/768/1366 px, inspección manual, HTML5/CSS conformance y Code Review. No declarar fidelidad visual hasta revisar capturas.
+
+
+## Checkpoint MAN-M10-TRACE-002 — respaldo previo a corregir mapeo QA (2026-12-08)
+
+- HEAD base: `3cab5b367a92985460f99b087b23beefb4b2b382`; rama `redesign/manual-ux-2026-11-30`.
+- Fuente revisada: artefacto `fuentes-texto-trazabilidad` ID `16214746499`, generado por extracción exitosa run `48157394134`.
+- Respaldo exacto de `scripts/qa/visual-m10.cjs`: `documentos/gestion/respaldo/2026-12-08_MAN-M10-TRACE-002/visual-m10.cjs`, blob SHA `380142f291ce6ad4ceaff384ce7a3cdd2ad14ab4`; original `380142f291ce6ad4ceaff384ce7a3cdd2ad14ab4`.
+- Se inspeccionó el script completo y se confirmó que SOURCE_PAGES=[66–73,94–98] mezclaba páginas de M7/M3 con contenido sin relación directa a M10.
+- Próximo paso: ajustar el conjunto a las páginas contextuales pertinentes 66 y 75, dejando explícito que no son una fuente exclusiva del módulo M10; re-renderizar y verificar.
