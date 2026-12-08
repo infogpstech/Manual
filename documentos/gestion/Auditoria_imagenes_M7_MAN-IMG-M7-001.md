@@ -471,3 +471,13 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - Estas expresiones describen la procedencia o la función editorial de las imágenes en vez del elemento técnico mostrado. Algunas advertencias y limitaciones técnicas que acompañan las figuras sí son útiles y deben conservarse.
 - Recomendación: sustituir captions/metatexto por descripciones directas del componente, posición, conexión o condición visible; eliminar etiquetas genéricas «referencia visual» y menciones a la fuente/manual, sin eliminar advertencias de compatibilidad ni restricciones técnicas.
 - Estado: ABIERTO para fase de corrección autorizada. No se modificó el módulo.
+
+## Implementación MAN-M7-VISUAL-011 / MAN-M7-EDIT-001 — 2026-12-08
+
+- Estado: IMPLEMENTADO.
+- Se reordenó la secuencia GV58LAU conforme a la página 45: conjunto → vista lateral → vista inferior.
+- Las tres figuras ahora comparten una secuencia accesible con `role=region`, etiqueta descriptiva y comportamiento responsive existente.
+- Se actualizaron alts/captions para describir las vistas sin metatexto de procedencia; se conservaron las advertencias técnicas de compatibilidad.
+- Inventario: 59 imágenes antes/después.
+- Verificación manual: índices HTML confirman el orden fuente y la secuencia tiene un solo contenedor.
+- Commit: `20c3d95ef7651d9a2c0868ee0277187040d26b6f`.
