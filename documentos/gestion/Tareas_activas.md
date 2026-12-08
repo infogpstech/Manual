@@ -2,13 +2,13 @@
 
 ## MAN-M3-VISUAL-001 — Auditoría visual y corrección de M3
 - Fase: implementación posterior a auditoría registrada.
-- Estado: hallazgos implementables 001–004 aplicados; pendiente VIS-005 por diferencia de composición confirmada en PDF p.23 y VIS-009 por decisión técnica del probador. La comparación no depende de Word Parte III: el PDF es la fuente equivalente indicada por el usuario.
+- Estado: VIS-005 implementado usando dos recortes SVG de las fotografías originales de PDF p.23; pendiente QA renderizado responsive. VIS-009 continúa abierto por decisión técnica del probador de línea.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: comparar el módulo con `documentos/fuentes/manual/manual.html` y sus páginas PNG; mantener correspondencia de contenido, figuras, textos dentro de imágenes, tamaño, proporción, alineación, orden y contexto; convertir QR a reproductores YouTube en el módulo donde existan; conservar el glosario al final.
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.
 - Auditoría: `Auditoria_MAN-M3-VISUAL-001.md`.
 - Plan: `Plan_MAN-M3-VISUAL-001.md`.
-- Implementado: MAN-M3-VIS-001 a 004. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
+- Implementado: MAN-M3-VIS-001 a 005. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
 
 ## MAN-M3-VOLTAGE-CONFLICT-001 — discrepancia de probador de línea
 - Fase: consulta técnica pendiente.
@@ -145,7 +145,7 @@
 
 ## MAN-M10-SOURCE-001 — conciliar contenido de M10 con la fuente
 - Estado: PARCIAL — glosario duplicado retirado de M10 y centralizado en M1; sigue abierta la trazabilidad de los apartados de fabricantes.
-- Hallazgo: glosario web de 19 entradas frente a 14 en p.8; falta «Pruebas de Plataforma» como entrada independiente; existen ampliaciones y definiciones reescritas. Los apartados de fabricantes no se localizaron con esos títulos en el HTML fuente consultado.
+- Hallazgo: el glosario web de 19 entradas duplicaba el glosario de M1; los 14 términos originales, incluida «Pruebas de Plataforma», están en M1. El bloque duplicado 10.4 ya se retiró de M10. La trazabilidad de los apartados de fabricantes continúa abierta. Los apartados de fabricantes no se localizaron con esos títulos en el HTML fuente consultado.
 - Acción propuesta: conciliar el glosario y documentar qué apartados de fabricantes son ampliaciones aprobadas de la versión web.
 - Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-SOURCE-001.
 
@@ -177,13 +177,13 @@
 
 ## MAN-M12-IMG-001 — alt genéricos y no descriptivos
 - Estado: COMPLETADO — 18 descripciones alternativas actualizadas tras inspeccionar los recursos originales; se eliminaron los alt genéricos.
-- Hallazgo: 10 imágenes utilizan alt genérico («Ilustración relacionada…», «4.3 Diagrama» o una instrucción en vez de describir la imagen).
+- Hallazgo: 18 descripciones alternativas fueron corregidas tras inspeccionar los recursos: se sustituyeron alt genéricos, títulos de sección e instrucciones extensas por descripciones visuales.
 - Acción propuesta: describir el contenido visual real de cada imagen.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
 
 ## MAN-M12-IMG-002 — alt duplicados y logotipo
 - Estado: COMPLETADO — se individualizaron alt repetidos de los pasos 5 y 7 y se conservó el alt descriptivo del logotipo.
-- Hallazgo: alt repetidos entre imágenes distintas en pasos 5 y 7; el logotipo Tracklink tiene un alt que reproduce el texto de Consideraciones finales.
+- Hallazgo: los alt repetidos de los pasos 5 y 7 se individualizaron; el logotipo Tracklink conserva una descripción breve y propia.
 - Acción propuesta: individualizar los alt y describir el logotipo o marcarlo decorativo si corresponde.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
 
