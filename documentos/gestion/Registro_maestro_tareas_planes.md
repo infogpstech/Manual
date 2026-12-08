@@ -1252,3 +1252,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Hallazgo abierto: cinco iconos en M5 y uno en M6 se renderizan cuadrados 34×34 aunque los PNG originales son 1798×1963; registrar y corregir en fase posterior, no durante la auditoría.
 - Auditorías ampliadas: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md` y `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.
 - Siguiente módulo: M7, incluyendo verificación individual de QR/YouTube y comparación de cada embed con los códigos fuente.
+
+
+## MAN-IMG-M7-001 — inicio de verificación de imágenes y QR M7 (2026-12-08)
+- Inventario: 52 elementos img; 0 rutas inexistentes; iconos Lock/Unlock identificados.
+- Cuatro QR fuente en páginas 65 (dos), 66 (uno) y 72 (uno). Seis embeds actuales, cuatro IDs únicos; dos IDs se reutilizan en dos contextos. Falta decodificación individual y verificación destino↔embed.
+- Estado PARCIAL; no se modificó código. Auditoría: `documentos/gestion/Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.

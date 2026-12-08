@@ -11462,3 +11462,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M6: seis imágenes cargadas, sin roturas, alt ausentes ni overflow en ocho anchos; secuencia cotejada con páginas visuales 38–39.
 - Hallazgo dimensional abierto: cinco iconos M5 y uno M6 están en 34×34 px pese a la proporción original 1798×1963; no se corrigieron durante la auditoría.
 - Evidencia: artefacto 16167643432 del run 48062029944. Auditorías M5/M6 ampliadas y checkpoint actualizado.
+
+
+## 2026-12-08 — inicio de auditoría de imágenes M7
+- Inventario estático: 52 elementos img; 0 rutas inexistentes; identificados Lock/Unlock y recursos de indicadores.
+- Fuentes visuales: cuatro QR en páginas 65 (dos), 66 (uno) y 72 (uno). M7 contiene seis iframes con cuatro IDs únicos; dos IDs repetidos en contextos distintos. Decodificación individual pendiente.
+- Auditoría en curso; sin cambios de código. Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
