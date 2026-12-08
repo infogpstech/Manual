@@ -440,3 +440,16 @@
 - Commit de auditoría: `bd81251b12bd790f6f808dd89ccac024536174a5`.
 - Respaldo por blobs inmutables: main.js `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`; navigation.js `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`; style.css `b8187d691c058d5a66ed10a11e4c361c6622385e`.
 - Siguiente paso: corregir únicamente la expresión de M3, comparar contra respaldo y actualizar changelog/checkpoint. No modificar `main`.
+
+
+## MAN-NAV-001 — corrección del índice lateral M3 (2026-12-08)
+
+- **Rama:** `redesign/manual-ux-2026-11-30`; no se modificó `main`.
+- **Auditoría/plan:** `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
+- **Causa:** `assets/js/main.js:3` contenía una expresión regular con doble escape del punto; no reconocía `/modulos/modulo3.html` y omitía la inicialización de los acordeones dinámicos de M3.
+- **Corrección:** se cambió únicamente la expresión regular a `/modulo3\.html$/i`. No se modificaron CSS, `navigation.js`, HTML ni rutas.
+- **Respaldo:** blob original de `main.js` `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`. Comparación contra ese blob: una sola línea modificada, exactamente la expresión regular.
+- **Verificación:** patrón corregido coincide con `/modulos/modulo3.html`; patrón defectuoso no coincide (Node.js: PASS). Se confirmó que M3 contiene el panel raíz y 12 IDs de encabezados M3. No se ejecutó Chromium ni QA responsive.
+- **Commits de esta tarea:** auditoría `bd81251b12bd790f6f808dd89ccac024536174a5`; checkpoint de auditoría `bff72bf4034503495deab7ee3e51245fcf97892b`; corrección `f7a99d12f9acfcc17750a9250148826635189456`; changelog `23ba0bb2ee9aad9933e0a293a52290621050cfc3`; registro maestro `c11b9ca19abf946edb40a36c86c8b121a4b484ec`.
+- **Limitación de validación:** se intentó descargar el archivo para `node --check`, pero el entorno no resolvió `raw.githubusercontent.com`; no se declara comprobación de sintaxis completa ni prueba de navegador. La verificación de la expresión regular sí se ejecutó localmente.
+- **Siguiente trabajo del plan general:** retomar las brechas de cobertura de accesorios/periféricos M2 sujetas a documentación OEM verificable; mantener M7 y su cotejo visual según el checkpoint, sin declarar cerrada la auditoría visual global.
