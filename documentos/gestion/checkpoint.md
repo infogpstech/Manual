@@ -1200,3 +1200,9 @@
 
 - Añadidas `MAN-M10-SOURCE-001` (conciliación de glosario y ampliaciones de fabricantes) y `MAN-M10-EDIT-001` (historial documental dentro del manual).
 - Commit de tareas: `34fcf44b1b430b2f9d977a557068e98c13c91ba3`.
+
+## Registro changelog M10 (2026-12-08)
+
+- Auditoría M10 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `48332ba1c029c07d2d66bc9ce636f33074183775`.
+- Sin cambios productivos ni modificaciones a `main`.
