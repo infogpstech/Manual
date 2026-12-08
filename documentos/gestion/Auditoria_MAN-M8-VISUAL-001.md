@@ -48,3 +48,10 @@ Cotejo visual de las páginas fuente 109–115 (`manual109.png` a `manual115.png
 - El job «Chromium · auditoría visual M8» y el job general `chromium-responsive` terminaron en success.
 - La evidencia focalizada válida sigue siendo `qa-m8-visual-436`, ID `16201048154`: cuatro acordeones expandidos, tres iconos visibles a 34×37.11 px, proporción natural preservada, cero imágenes rotas, cero alt ausentes y cero overflow en siete viewports.
 - MAN-M8-VISUAL-001 queda completada para el alcance de figuras/advertencias y responsive. MAN-M8-EDIT-001 permanece abierta como observación editorial separada.
+
+## Implementación editorial M8 — 2026-12-08
+
+- En `modulos/modulo8.html` §8.4.2 se eliminó la frase «La fuente documenta…» y se redactó como medición registrada de una unidad GV310LAU.
+- Se conserva el valor 0,58 mA y la aclaración de que es un ejemplo puntual, no especificación universal.
+- No se movieron tablas ni imágenes.
+- Commit: `0e8131e23dc947ebc54bcccb323e4a87427f019d`.
