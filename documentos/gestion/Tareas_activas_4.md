@@ -54,3 +54,13 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ### M12 — privacidad de orden de trabajo
 - Estado: PARCIAL — la presentación web está enmascarada, pero el recurso original permanece accesible en assets.
 - El SVG oculta identidad, contacto, vehículo, seriales y SIM/IMEI; conserva etiquetas y campos. Para cerrar privacidad se necesita reemplazar/retirar la copia pública del original mediante una vía binaria segura o confirmar que los datos son ficticios.
+
+
+## MAN-QA-EXPECTATIONS-001 — sincronización de pruebas con estructura vigente (2026-12-08)
+
+- M7: cuatro secuencias reales con 4/3/2/4 figuras; la prueba esperaba tres grupos 4/2/4 y una figura .m7-relay-fuse-photo ya retirada. Se ajustó la expectativa y se añadió verificación de una imagen Honda correcta y cero WEBP Ford mal asignado.
+- M6: inventario real de ocho imágenes (seis recursos formativos y dos iconos triangulares); la prueba esperaba siete. El resto de las comprobaciones pasó en siete viewports.
+- M12: el único alt vacío pertenece al icono decorativo warning-icon dentro de .warning-box con texto Precaución. Se permite alt vacío únicamente en ese caso; no se relaja el criterio para imágenes informativas.
+- M10: quedan tres acordeones formativos después de retirar control documental y glosario duplicado; la prueba esperaba cinco. El test de runtime informó tres IDs únicos y cero incidencias.
+- Cambios en scripts/workflow: .github/workflows/qa-visual-manual.yml, scripts/qa/m6-visual-layout.cjs, scripts/qa/m12-structure-visual.cjs y scripts/qa/navigation-manual.cjs.
+- Estado: correcciones de expectativas implementadas; re-ejecución automática pendiente. No declarar PASS hasta obtener el nuevo resultado.

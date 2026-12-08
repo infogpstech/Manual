@@ -1563,3 +1563,16 @@
 - M7 PNG Ford: el conector entregó base64 completo, pero el visor rechazó el payload por límite de transporte; descarga local falló por DNS. Comparación completa no resuelta.
 - No se modificaron documentos fuente, recursos binarios ni main.
 - Próximo paso: QA visual renderizado M3; re-test M7 del bloque modificado; continuar con pendientes independientes M10–M12.
+
+
+## Checkpoint MAN-IMPL-M1-M12-005C — corrección de expectativas QA — 2026-12-08
+
+- Rama: redesign/manual-ux-2026-11-30. HEAD de inicio: fa37a1b4f85a15054970b528235b3716a1b9fb08. main permanece protegida.
+- QA run 48151828862 (commit b9258d5): M7/M6/M12 y navegación fallaron por expectativas desactualizadas, no por carga de imágenes ni desbordamiento; detalles registrados en Beta y auditorías.
+- M7: cuatro secuencias reales 4/3/2/4; figura duplicada .m7-relay-fuse-photo ya retirada; prueba ajustada a 4 secuencias y a cero referencias al WEBP Ford mal asignado, una Honda correcta.
+- M6: ocho imágenes reales, seis recursos únicos esperados y dos iconos triangulares; prueba ajustada de 7 a 8. Cero rotas, overflow o errores JS en siete viewports.
+- M12: alt vacío permitido únicamente para warning-icon decorativo dentro de .warning-box con texto; las 28 imágenes restantes cargan, sin overflow ni errores JS en tres viewports.
+- M10 navegación: módulo tiene tres acordeones tras retirar dos bloques editoriales; test ajustado de cinco a tres. Runtime informa 3 IDs únicos y cero incidencias; resto de navegación 232/233.
+- Scripts ajustados; re-ejecución automática pendiente. No declarar QA PASS hasta nuevo resultado.
+- M12 privacidad: formulario web enmascarado mediante SVG, pero el original permanece accesible en el repositorio público; riesgo residual abierto.
+- No se modificó código productivo, documentos fuente ni main en esta actividad.

@@ -282,7 +282,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     }
     return {count:buttons.length,uniqueIds:ids.size,issues};
    });
-   const expectedCount=moduleNumber===6?7:5;
+   const expectedCount=moduleNumber===6?7:3;
    record('M'+moduleNumber+' relaciones ARIA y toggle runtime',response?.status()===200&&ariaResult.count===expectedCount&&ariaResult.uniqueIds===expectedCount&&ariaResult.issues.length===0,JSON.stringify({status:response?.status(),expectedCount,...ariaResult}));
   }
   await ariaPage.close();

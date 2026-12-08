@@ -29,3 +29,9 @@
 - M3: se inspeccionó manual023.png y se confirmó el orden de dos fotografías independientes; se registró posible numeración duplicada 3.1.3 y quedó pendiente QA renderizado de SVG.
 - M12: se registró riesgo de privacidad por campos rellenados en la orden de trabajo; autenticidad no confirmada, sin modificar el recurso.
 - BLK-017 actualizado con el intento de recuperación base64 del PNG Ford y la limitación de renderizado SVG M3.
+
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-001
+- Se sincronizaron expectativas de QA con la estructura actual de M6, M7, M10 y M12: inventarios de imágenes/secuencias, figura duplicada retirada, acordeones actuales y alt vacío de icono decorativo.
+- La prueba M12 permite alt vacío solo para warning-icon dentro de .warning-box con texto; no relaja alt de imágenes informativas.
+- Re-ejecución pendiente; los resultados previos no se declaran PASS.

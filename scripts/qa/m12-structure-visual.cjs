@@ -66,7 +66,7 @@ const results = [];
             deviceCount:deviceImgs.length,phoneNaturalWidth:phone?.naturalWidth||0,phoneRenderedWidth:Math.round(phoneWidth),
             cellularColumns:cellCols,badOcr,imageCount:imgs.length,
             brokenImages:imgs.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
-            missingAlt:imgs.filter(x=>!x.hasAttribute('alt')||!x.getAttribute('alt').trim()).map(x=>x.getAttribute('src')),
+            missingAlt:imgs.filter(x=>!x.hasAttribute('alt')||(!x.getAttribute('alt').trim()&&!(x.classList.contains('warning-icon')&&x.closest('.warning-box')?.querySelector('strong')))).map(x=>x.getAttribute('src')),
             documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth};
         });
         if(!metrics.orderOk)failures.push(`${width}px: encabezados 01–06 fuera de secuencia ${JSON.stringify(metrics.idx)}`);
