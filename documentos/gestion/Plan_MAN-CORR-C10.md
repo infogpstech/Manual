@@ -27,3 +27,9 @@ Completar la etiqueta visual del pin 87a con información fuente, retirar el lit
 
 ## Hallazgo externo al alcance C10
 El render M11 detectó solapamiento del h1 con el botón sticky; queda asignado a MAN-CORR-C09. La corrección de pin 87a y literal `\n` se mantiene separada.
+
+
+## Cierre parcial verificable — 2026-12-08
+- Alt/caption, literal `\n` y responsive M11: PASS; cuatro viewports, tres imágenes, cero overflow/errores.
+- El color azul de pin87a coincide con PDF p.1.
+- No se confirma ni cambia la condición «No se utiliza» de pin87a; BLK-006 sigue abierta hasta aprobación técnica. C10 se cierra solo en su parte descriptiva/HTML, no en la decisión eléctrica.

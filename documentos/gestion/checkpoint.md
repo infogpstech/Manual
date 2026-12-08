@@ -537,3 +537,14 @@
 - **C10:** caption y alt pin87a azul y literal \n corregidos; QA sticky artifact 16132883584 confirmó caption, fila Azul y sin literal. BLK-006 mantiene pendiente uso/no uso del pin 87a.
 - **C09 QA ampliado:** pendiente; no cerrar por los 284 encabezados anteriores porque no incluían h1.
 - **Siguiente paso:** ejecutar Chromium M1–M12 y render M11; cerrar C09 solo si todos los h1–h4 quedan sin solapamiento.
+
+
+## MAN-CP-MAN-CORR-C09-C10-QA-163 (2026-12-08)
+- **HEAD anterior:** 64cd6d28bbbc76bd7eaafd655637cfb83f13d810. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C09 COMPLETADA:** run 47983841176/job 147199318625 PASS, 24 páginas M1–M12 a 390/768, 448 encabezados h1–h4, 0 incidencias/avisos, gap mínimo 31 px. Artifact 16133677196.
+- **M11 render PASS:** run 47983841371/job 147199319559, artifact 16134895107; focus.overlap=false en 360/390/768/1366; 3 imágenes cargadas, cero rotas/alt ausentes, overflow o errores JS/consola.
+- **C10 descriptiva/HTML COMPLETADA:** pin 87a cable azul en alt/figcaption conforme PDF p.1; literal `\n` eliminado; QA sticky verifica fila Azul y ausencia del literal. BLK-006 sigue abierta para confirmar si pin87a no se utiliza.
+- **HTML5:** run 47983841175 SUCCESS. **CSS:** run 47983841147 SUCCESS. **Navegación:** 230/230 PASS. **M2 focalizado:** PASS.
+- **C07:** bloque estándar sigue intacto, pendiente aprobación técnica.
+- **QA global:** job chromium-responsive del run 47983841176 aún en curso; no atribuir sus resultados globales a C09/C10 sin desglose.
+- **Siguiente paso:** continuar tareas P2 no bloqueadas (auditoría M12 y diferencias visuales pendientes); no alterar pin87a hasta aprobación.

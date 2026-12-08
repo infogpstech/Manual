@@ -2820,3 +2820,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se amplió scroll-margin-top a h1 de encabezado y main, además de h2/h3/h4.
 - La prueba sticky ahora recorre M1–M12 en 390/768 px y mide todos los encabezados.
 - QA visual M11 ahora trata la superposición del h1 como fallo y se dispara también por cambios en CSS. Resultado pendiente.
+
+
+## 2026-12-08 — cierre MAN-CORR-C09 y C10 descriptivo
+- C09: offset sticky común para h1–h4; QA M1–M12 PASS en 24 páginas y 448 encabezados, gap mínimo 31 px.
+- M11 render PASS en 360/390/768/1366, focus.overlap=false; tres imágenes cargadas y cero errores.
+- C10: alt/caption del pin 87a y literal `\n` corregidos; estado de uso del pin 87a queda pendiente de validación técnica (BLK-006).

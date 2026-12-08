@@ -96,3 +96,12 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### MAN-CORR-C09 — títulos h1
 - M11 visual run detectó h1 superpuesto; la corrección compartida incluye h1 del header/main y test M1–M12.
 - Cierre pendiente de Chromium y revisión visual.
+
+
+### Estado C09 — completado
+- Offset sticky cubre h1–h4; QA M1–M12 en 390/768: 448 encabezados, gap mínimo 31 px, cero incidencias.
+- Render M11 confirma h1 sin solapamiento en 360/390/768/1366.
+
+### Estado C10 — parcial
+- Corrección de etiqueta pin87a y literal HTML completada con QA PASS.
+- Afirmación de no uso del pin87a bloqueada por BLK-006.

@@ -40,3 +40,11 @@ La corrección descriptiva y de marcado se autoriza por respaldo directo de fuen
 
 ## 5. Hallazgo relacionado, asignado a MAN-CORR-C09
 La inspección visual renderizada de M11 (run 47983357341) detectó además solapamiento entre el botón sticky y el h1 del título del módulo en 360/390/768 px. No es un problema del pinout ni del alt/caption; se asignó a MAN-CORR-C09 para ampliar el offset de navegación a h1. El workflow visual M11 anterior registró `focus.overlap=true` aunque no lo trató como fallo; el test se corrige para que sea bloqueante.
+
+
+## 6. Resultado QA M11 — 2026-12-08
+- Run visual M11 `47983841371`, job `147199319559`: PASS, cuatro viewports (360/390/768/1366), artifact `16134895107`.
+- Tres imágenes cargadas, cero rotas, cero alt ausentes/vacíos, cero overflow, cero errores JS/consola.
+- El pie de figura incluye «Pin 87a: cable azul» y el alt refleja el color; sticky overlap=false en todos los viewports.
+- QA sticky integrado run `47983841176`, job `147199318625`: PASS; comprobación de pin87aColor=Azul y hasLiteralSlashN=false a 390/768.
+- Corrección descriptiva y de marcado C10 completada. BLK-006 permanece abierta para validar el estado de uso del pin 87a.

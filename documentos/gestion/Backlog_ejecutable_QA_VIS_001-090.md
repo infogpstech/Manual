@@ -461,3 +461,13 @@ Un paquete se cierra solo cuando:
 ### C09 — cobertura h1
 - Render M11 confirmó solapamiento del h1 con el botón sticky; se amplía causa común a títulos principales y encabezados internos.
 - QA M1–M12 en 390/768 px pendiente.
+
+
+### Cierre MAN-CORR-C09
+- Offset sticky h1–h4 implementado globalmente en móvil/tablet.
+- QA M1–M12: 24 páginas, 448 encabezados, gap mínimo 31 px, cero incidencias. Hallazgos sticky cerrados en su alcance.
+- Diferencias de tarjetas, orden y espaciado quedan separadas y no se consideran resueltas por C09.
+
+### Cierre parcial MAN-CORR-C10
+- Diagrama M11 identifica pin 87a azul en alt/caption; literal `\n` eliminado; QA visual PASS.
+- Uso/no uso de pin87a pendiente de ficha OEM/aprobación (BLK-006).

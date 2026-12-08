@@ -111,7 +111,7 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Fecha: 2026-12-08.
 - Fase: 3 — responsive/navegación M1–M12.
 - Prioridad: media.
-- Estado: SELECTOR AMPLIADO A h1–h4; QA Chromium M1–M12 pendiente. Primer recorrido h2–h4: 284/284 PASS, gap mínimo 31 px; M11 render detectó además h1 solapado.
+- Estado: COMPLETADA. QA Chromium PASS: M1–M12, 24 páginas, 448 encabezados h1–h4, gap mínimo 31 px, cero incidencias.
 - Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11). M2 se resolvió en C08.
 - Auditoría: Auditoria_MAN-CORR-C09.md.
 - Plan: Plan_MAN-CORR-C09.md.
@@ -136,7 +136,7 @@ Implementar el selector compartido, añadir scripts/qa/sticky-heading-offset.cjs
 - Fecha: 2026-12-08.
 - Fase: 3 — M11.
 - Prioridad: media.
-- Estado: CORRECCIÓN DESCRIPTIVA IMPLEMENTADA; QA PENDIENTE; USO DE PIN 87a BLOQUEADO POR VALIDACIÓN TÉCNICA.
+- Estado: CORRECCIÓN DESCRIPTIVA/HTML COMPLETADA; QA M11 PASS 4/4; uso de pin 87a sigue BLOQUEADO por validación técnica (BLK-006).
 - Auditoría: Auditoria_MAN-CORR-C10.md.
 - Plan: Plan_MAN-CORR-C10.md.
 - Respaldo: modulos/modulo11.html blob 102de920e77de9aaf2f8d8b8c334008a4b89b14d.
@@ -153,6 +153,12 @@ Obtener ficha OEM o aprobación escrita del responsable técnico antes de confir
 ### MAN-CORR-C09 — ampliación de cobertura h1
 - El render M11 encontró h1 con top 16 px frente al botón sticky bottom 56 px; overlap true en 360/390/768.
 - CSS incluye h1 del header y main con scroll-margin-top 4.5rem.
-- El test recorre M1–M12, h1/h2/h3/h4, en 390/768 px.
-- El test visual M11 ahora falla si focus.overlap es true; workflow activado por cambios CSS.
-- QA posterior a este commit pendiente.
+- El test recorre M1–M12, h1/h2/h3/h4, en 390/768 px. Run 47983841176/job 147199318625 PASS, 448 encabezados, gap mínimo 31 px, artifact 16133677196.
+- El test visual M11 falla si focus.overlap es true; run 47983841371/job 147199319559 PASS, focus.overlap=false en 360/390/768/1366, artifact 16134895107.
+- C09 COMPLETADA.
+
+
+### Cierre C10 — parte descriptiva/HTML
+- QA M11 360/390/768/1366 PASS; 3 imágenes cargadas, cero rotas/alt ausentes, cero overflow y errores.
+- QA sticky integrado verifica pin87aColor=Azul y hasLiteralSlashN=false a 390/768.
+- BLK-006: la fuente no confirma que pin87a no se utilice; conservar tabla/advertencia sin cambio hasta recibir ficha OEM/aprobación.

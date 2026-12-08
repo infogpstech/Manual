@@ -41,3 +41,7 @@ El primer recorrido midió 284 encabezados con gap mínimo de 31 px; las dos inc
 - El selector responsive incluye ahora h1 de header y main, además de h2/h3/h4.
 - El test se amplía a los 12 módulos en 390/768 px y recorre todos los encabezados.
 - `visual-m11.cjs` falla si el h1 se superpone al botón; el workflow M11 se dispara también por cambios en style.css.
+
+
+## Cierre — 2026-12-08
+Selector común h1–h4 y QA Chromium M1–M12 completados. 24 páginas, 448 encabezados, gap mínimo 31 px, cero incidencias. Render M11 confirma focus.overlap=false en cuatro viewports. MAN-CORR-C09 COMPLETADA.

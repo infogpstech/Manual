@@ -64,3 +64,11 @@ La evidencia de M11 (run 47983357341, artifact 16134086355) detectó que el cont
 - Ampliación: incluir `.manual-layout .container>header h1` y `.manual-layout main h1` en el selector móvil.
 - El test se amplía a M1–M12, 390/768 px, incluyendo títulos h1 y todos los h2/h3/h4.
 - El workflow M11 ahora convierte `focus.overlap=true` en fallo, y se activa también cuando cambia el CSS.
+
+
+## 10. Resultado final de QA — 2026-12-08
+- Run `47983841176`, job `147199318625`: **PASS**, 24 páginas (M1–M12 en 390/768 px), 448 encabezados h1/h2/h3/h4 recorridos, 0 incidencias, 0 avisos externos. Artifact `16133677196`.
+- Gap mínimo por módulo/viewport: 31 px; todos los encabezados quedaron al menos 8 px debajo del botón sticky.
+- Run M11 `47983841371`, job `147199319559`: PASS, artifact `16134895107`; focus.overlap=false en 360/390/768/1366 px. M11: tres imágenes cargadas, cero rotas/alt ausentes, cero overflow y cero errores JS/consola.
+- HTML5 run `47983841175` SUCCESS; CSS conformance run `47983841147` SUCCESS; navegación 230/230 PASS; QA M2 focalizado PASS.
+- C09 COMPLETADA. Los hallazgos sticky QA-VIS-070/071/073/076/077/078/080 quedan corregidos en el alcance de solapamiento; diferencias de tarjetas/orden/espaciado no relacionadas permanecen en sus tareas originales.

@@ -1778,3 +1778,18 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Ampliar prueba a M1–M12 y encabezados h1/h2/h3/h4 en 390/768 px.
 - [x] Hacer que QA visual M11 falle ante focus.overlap=true y activar workflow ante cambios CSS.
 - [ ] Ejecutar QA ampliado; todos los títulos deben quedar ≥8 px debajo del botón.
+
+
+## MAN-CORR-C09 — cierre de offset sticky h1–h4 (2026-12-08)
+- [x] QA Chromium M1–M12 en 390/768 px: 24 páginas, 448 encabezados, 0 incidencias, 0 avisos externos.
+- [x] Gap mínimo 31 px en todos los encabezados h1/h2/h3/h4 frente al botón sticky.
+- [x] Render M11: focus.overlap=false en 360/390/768/1366; tres imágenes cargadas, cero rotas/alt ausentes, cero overflow y errores.
+- [x] HTML5 PASS; CSS conformance PASS; navegación 230/230 PASS; QA M2 focalizado PASS.
+- **Evidencia sticky:** artifact 16133677196. **Evidencia M11:** artifact 16134895107.
+
+## MAN-CORR-C10 — cierre descriptivo/HTML ST-907
+- [x] Alt y figcaption identifican pin 87a como cable azul conforme a GPS Tracker ST.pdf p.1.
+- [x] Literal `\n` eliminado.
+- [x] QA M11 4/4 viewports PASS; tres imágenes cargadas, cero rotas, cero alt ausentes, cero overflow, cero errores JS/consola.
+- [x] QA sticky verifica fila 87a Azul y ausencia del literal.
+- [ ] BLK-006: confirmar técnicamente si pin87a debe permanecer sin uso. No cambiar la advertencia hasta aprobación.
