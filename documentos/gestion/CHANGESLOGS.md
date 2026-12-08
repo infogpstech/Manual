@@ -11614,3 +11614,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadió una nota documental no funcional a `scripts/extraer_texto_fuentes.py` para disparar el workflow de extracción en modo `[parity-only]`.
 - Objetivo: extraer texto/tablas/medios de Partes I–VII para cotejar el checklist 8.8 y los recursos pendientes de M6.
 - Sin cambios en HTML productivo ni en fuentes originales; checkpoint incluido.
+
+
+## 2026-12-08 — Corrección de CI y jerarquía semántica M6
+- Se corrigió el destino obsoleto Tareas_activas_36.md del integrador ST-907: cuando falta el archivo histórico, la anotación se incorpora al registro maestro consolidado. El workflow ahora incluye ese registro en el commit automático.
+- M6: el encabezado de reinstalación pasa a h2 para corregir el salto de jerarquía h1→h3 detectado por Nu HTML Checker.
+- La ejecución previa también detectó y motivó la corrección de sintaxis en navigation.js.

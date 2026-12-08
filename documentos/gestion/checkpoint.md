@@ -315,3 +315,11 @@
 - Objetivo: obtener `fuentes-texto-trazabilidad` y `docx-media-verified` para cotejar el checklist fuente 8.8 de Parte VII, validar el conteo exacto de puntos y recuperar la figura de localización M6 sin usar sustitutos.
 - M4 §20 sigue siendo una brecha confirmada por `Matriz_requisitos_instalacion_UX035.md`: actualmente no contiene el checklist 8.8 completo; la nota de cierre histórica en `Consolidacion_prioridades_UX.md` no coincide con el HTML vigente.
 - No se modifican fuentes DOCX/PDF ni contenido productivo en este commit.
+
+
+## Correcciones de automatización y semántica M6 — 2026-12-08
+
+- CI confirmó que el error JavaScript de navigation.js fue corregido; la nueva ejecución de HTML5 está en curso.
+- El flujo de extracción ST-907 fallaba porque su integrador intentaba modificar Tareas_activas_36.md, archivo histórico que ya no existe tras la consolidación. Se ajustó el integrador para registrar esa anotación en Registro_maestro_tareas_planes.md y se actualizó el git add del workflow.
+- Se corrigió el primer encabezado h3 de M6 a h2 para no saltar del h1 de página a nivel 3 en la jerarquía semántica.
+- Estos cambios corrigen fallos de automatización/semántica detectados; no constituyen auditoría visual.

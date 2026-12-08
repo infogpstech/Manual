@@ -47,7 +47,10 @@ css=CSS.read_text(encoding="utf-8");marker="/* MAN-SOURCE-MIGRATION-NO-PDF-003 �
 if marker not in css:
  css+="\n\n"+marker+"\n.source-image-figure{margin:16px auto;max-width:100%;text-align:center}.source-image-figure img{display:block;width:100%;max-width:760px;height:auto;max-height:75vh;margin:0 auto;object-fit:contain}.source-image-figure figcaption{margin-top:8px;color:var(--muted);font-size:.85rem;line-height:1.4}\n";CSS.write_text(css,encoding="utf-8")
 def append_once(name,addition):
- p=Path("documentos/gestion")/name;c=p.read_text(encoding="utf-8")
+ p=Path("documentos/gestion")/name
+ if not p.is_file() and name=="Tareas_activas_36.md":
+  p=Path("documentos/gestion/Registro_maestro_tareas_planes.md")
+ c=p.read_text(encoding="utf-8")
  if addition.strip() not in c:p.write_text(c+addition,encoding="utf-8")
 append_once("checkpoint.md","\n\n## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes\n- Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.\n")
 append_once("CHANGESLOGS.md","\n\n| 2026-12-03 | scripts/integrar_st907_sin_pdf.py, modulos/modulo11.html, assets/images/st907_referencia_arnes.webp, assets/images/st907_orden_trabajo.webp, checkpoint.md | MAN-SOURCE-MIGRATION-NO-PDF-003 | Se reemplazan figuras de página completa por medios DOCX independientes y se conserva el texto operativo en HTML. QA pendiente. |\n")

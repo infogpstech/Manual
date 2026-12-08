@@ -1296,3 +1296,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - M7-IMG-007: posible omisión de fotografía de fusilera con relés de p.68; las fotos de relés web localizadas no tienen la misma composición.
 - M7-IMG-008: posible omisión de fotografía de bobina de alta Italika Z125 de p.74; la imagen web de Italika DM150 corresponde a otro modelo y función, no es equivalente.
 - Los tres candidatos requieren cotejo del DOCX Parte V y decisión documentada antes de cualquier incorporación. Sin cambios productivos.
+
+
+## Registro de ejecución técnica — 2026-12-08
+- CI: navigation.js tenía saltos de línea escapados como texto; corregido en el commit 64e9f0c.
+- CI: el flujo ST-907 apuntaba a Tareas_activas_36.md, ausente del árbol consolidado; se actualizó a Registro_maestro_tareas_planes.md como destino alternativo.
+- CI: M6 presentaba h3 inmediatamente después de h1; corregido a h2.
