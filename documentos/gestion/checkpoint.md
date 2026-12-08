@@ -1186,3 +1186,12 @@
 - Auditoría M9 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `b01509fcf3b8d9646d668f6b862ddd043fa3cb0c`.
 - Sin cambios productivos ni modificaciones a `main`.
+
+## Continuidad — M10 (2026-12-08)
+
+- M10 HTML actual: cinco acordeones, cero elementos `img`. QA visual técnico previo PASS en 360/390/768/1366 px, cero imágenes rotas/overflow/errores JS y sin solapamiento de navegación.
+- Cotejo de fuente: p.8 contiene glosario de 14 entradas; M10 presenta 19 y omite como entrada independiente «Pruebas de Plataforma». M10 añade definiciones y desarrolla otras; requiere conciliación de contenido.
+- Las páginas 66–73 y 94–98 usadas por la prueba M10 son contextuales y pertenecen a material de M7/M4/M6; p.75–76 corresponde a M9. No son una fuente visual exclusiva de M10.
+- Los apartados VAG, Toyota/Lexus y BMW/Mini no se encontraron con esos nombres en la fuente HTML consultada; registrar como ampliación web por validar, no como figura faltante.
+- Nuevo hallazgo `MAN-M10-EDIT-001`: 10.5 «Control documental y versiones» es metacontenido editorial del propio manual; revisar traslado al registro de gestión.
+- Commit de auditoría M10: `05ec60a34903c92e6e2063cd969426cac7da2fb4`.
