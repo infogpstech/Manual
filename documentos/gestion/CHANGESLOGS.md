@@ -2523,3 +2523,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se reconciliaron planes previos: UX013/lector de pantalla, revisión manual de grupos de imágenes, privacidad de image11, estado de MAN-UX-EDT-141 y recursos OEM M10 pendientes.
 - Se confirmó como cerrada la corrección MAN-UX-SAFETY-011 mediante MAN-UX-IGN-SAFE-012 y la migración segura MAN-ELECTRICAL-CONTENT-102; no reabrir tareas completadas.
 - No se modificó producción.
+
+## 2026-12-07 — MAN-QA-CORRECTIVO-002: backlog ejecutable y plan por fases
+- Se creó `Backlog_ejecutable_QA_VIS_001-090.md` con paquetes de tareas atómicas, acciones, archivos, dependencias y criterios de aceptación.
+- Se creó `Plan_MAN-QA-CORRECTIVO-002.md` con fases 0–7, orden de ejecución, gates y próxima tarea.
+- Se creó `Tareas_activas_52.md` y se actualizó el registro maestro para apuntar a la nueva tarea vigente.
+- Se distinguieron hallazgos accionables de registros de evidencia/cierre; se conservaron alias históricos de QA-VIS-016/023/024/031.
+- No se modificaron archivos productivos ni fuentes Word/PDF. Próxima tarea: MAN-CORR-A02, corrección sticky/encabezados tras inspección y respaldo.

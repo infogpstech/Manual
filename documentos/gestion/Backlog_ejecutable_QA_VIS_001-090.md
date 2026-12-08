@@ -1,0 +1,361 @@
+# Backlog ejecutable — auditoría visual QA-VIS-001–090
+
+- **Fecha de elaboración:** 2026-12-07.
+- **Tarea:** MAN-QA-CORRECTIVO-002.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Fuente primaria:** `Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+- **Documentos de apoyo:** `Matriz_backlog_correctivo_M1-M12.md`, `Lista_cambios_atomicos_MAN-QA-CORRECTIVO-001.md`, `Pruebas_Beta_Manual.md`.
+- **Estado:** descomposición y planificación; no se modifican archivos productivos en esta tarea.
+
+## 1. Reglas para ejecutar el backlog
+
+1. Mantener intactos los documentos Word/PDF originales y usar su contenido como fuente de verdad.
+2. No resumir ni sustituir procedimientos, pasos, imágenes, pines, colores, términos o restricciones fuente.
+3. Toda discrepancia técnica queda bloqueada hasta obtener decisión escrita del responsable técnico o ficha OEM vigente y específica de la revisión del equipo.
+4. Cada tarea de contenido se ejecuta con respaldo exacto, comparación fuente→web, diff acotado, revisión de código y comprobación visual focalizada.
+5. No mezclar cambios de contenido con cambios globales CSS/JS; commits separados por lote.
+6. Los elementos sin fuente directa no se eliminan ni se presentan como especificación confirmada: quedan pendientes de aprobación o trazabilidad.
+7. Las pruebas Beta manuales no se marcan PASS por resultados CI.
+8. Los IDs QA-VIS repetidos conservan sus alias: `QA-VIS-016-M4`, `QA-VIS-016-M5`; `QA-VIS-023-HALLAZGO/EXTRACCION/MATRIZ`; `QA-VIS-024-CONTENIDO/OBSERVACIONES`; `QA-VIS-031-CAPTURAS/METODOS`. No renumerar el histórico.
+
+## 2. Tareas ejecutables por paquete
+
+Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de aceptación son obligatorios; «corregido» no equivale a «validado».
+
+### Paquete A — Navegación, estructura y presentación compartida
+
+**MAN-CORR-A01 — Sincronizar navegación activa con scroll**
+- QA: 001.
+- Archivo: `assets/js/navigation.js`.
+- Acción: implementar seguimiento de la sección visible mediante mecanismo compatible con la navegación existente; conservar hash, popstate, enlaces profundos y estado `aria-current`.
+- Aceptación: el enlace activo corresponde a la sección visible al desplazarse manualmente; cambiar hash/atrás/adelante sigue funcionando; no hay parpadeo ni selección incorrecta cuando dos secciones coinciden.
+
+**MAN-CORR-A02 — Corregir sticky «Contenido» y offsets de encabezados**
+- QA: 070, 071–080 y 087; hallazgos específicos de solapamiento registrados en auditoría y checkpoints M2–M12.
+- Archivos: `assets/css/style.css`, `assets/js/navigation.js` solo si la causa confirmada lo exige; encabezados de módulos afectados únicamente si es imprescindible.
+- Acción: identificar causa compartida real (posición, altura, z-index, scroll-margin/offset o breakpoint) y corregir sin crear reglas duplicadas por módulo.
+- Aceptación: ningún encabezado queda tapado en 360, 390 y 768 px; escritorio 1366 px conserva el comportamiento; navegación por ancla y teclado no queda oculta.
+
+**MAN-CORR-A03 — Recuperar legibilidad de tabla eléctrica M1**
+- QA: 033, 054.
+- Archivos: `modulos/modulo1.html`, `assets/css/style.css`.
+- Acción: corregir ancho mínimo, contenedor de scroll y aviso de desplazamiento para que el desplazamiento exista cuando se indique; evitar compresión de columnas.
+- Aceptación: encabezados y celdas legibles; scroll horizontal interno real en móvil; aviso visible solo cuando corresponda; sin overflow de página.
+
+**MAN-CORR-A04 — Corregir alineación del propósito y economía editorial M1**
+- QA: 029, 034.
+- Archivo: `modulos/modulo1.html`.
+- Acción: justificar/alinear el bloque según la norma editorial y acortar títulos/metatexto sin retirar información didáctica ni cambiar conceptos.
+- Aceptación: jerarquía coherente, títulos breves, sin metatexto de elaboración y sin pérdida de contenido técnico.
+
+**MAN-CORR-A05 — Clasificar iconos de avisos por consecuencia**
+- QA: 032, 041, 044, 063; criterio normativo de QA-VIS-035.
+- Archivos: `modulos/modulo1.html`, `modulos/modulo2.html`, `assets/css/style.css` y recursos existentes solo si el cotejo lo exige.
+- Acción: revisar cada aviso individualmente; amarillo para nota importante cuya omisión no daña por sí misma el sistema eléctrico; rojo para advertencia cuyo incumplimiento puede dañarlo. No aplicar color global indiscriminadamente.
+- Aceptación: semántica validada por bloque; recurso correcto, tamaño/alineación legibles y consistente con fuente y norma.
+
+**MAN-CORR-A06 — Revisar presentación de galerías y video M7**
+- QA: 022, 076.
+- Archivo: `modulos/modulo7.html` y CSS compartido solo si la causa es común.
+- Acción: verificar si la repetición Lock/Unlock duplica una misma lámina compuesta o si representa funciones distintas; corregir solo la duplicación confirmada. Ajustar espaciado vertical de galerías y validar reproducción de videos con interacción real.
+- Aceptación: Lock y Unlock son iconos independientes correctos; figuras no redundantes; galería compacta y responsive; reproducción comprobada o limitación documentada.
+
+### Paquete B — M1: fidelidad de contenido y fundamentos
+
+**MAN-CORR-B01 — Restituir competencias de instalación**
+- QA: 002.
+- Archivo: `modulos/modulo1.html`, bloque de conocimientos para instalación.
+- Acción: restituir los detalles fuente de fundamentos eléctricos, operación de vehículos manuales/automáticos, herramientas, puntos B+/ACC/ignición y detección/resolución de fallas.
+- Aceptación: todos los atributos fuente quedan representados sin convertirlos en requisitos nuevos ni cambiar el sentido.
+
+**MAN-CORR-B02 — Restituir glosario y terminología fuente**
+- QA: 003.
+- Archivo: `modulos/modulo1.html`, tabla de términos.
+- Acción: completar definiciones de instalación nueva, reinstalación, revisión preventiva, bloqueo de motor, botón de pánico, pruebas, orden de trabajo y datos de instalación; restituir «Ubicación (Pooling)» salvo decisión técnica/editorial expresa.
+- Aceptación: términos y atributos fuente preservados; tabla legible y navegable en móvil.
+
+**MAN-CORR-B03 — Resolver terminología GNSS**
+- QA: 004, 049.
+- Archivo: `modulos/modulo1.html`.
+- Acción: solicitar decisión técnica entre el término fuente «Triangulación» y el texto web «Trilateración»; conservar mención de latitud, longitud y altitud según aprobación.
+- Aceptación: decisión documentada y terminología uniforme; no cambiar por criterio unilateral.
+
+**MAN-CORR-B04 — Cotejar y aprobar contenido eléctrico añadido**
+- QA: 023-HALLAZGO, 023-EXTRACCION, 023-MATRIZ, 024-CONTENIDO, 024-OBSERVACIONES, 026, 040, 050, 054.
+- Archivo: `modulos/modulo1.html`, panel 1.2 y sus diez subsecciones.
+- Acción: usar matriz individual de trazabilidad ya levantada; marcar cada concepto como fuente directa, ampliación aprobada, o contenido pendiente. Resolver las afirmaciones de 0–12 V, PWM, alternador y tipos modernos de encendido sin introducir reglas universales.
+- Aceptación: cada concepto tiene fuente o aprobación; no se presenta una ampliación como si estuviera en la fuente; no se retira contenido útil sin decisión.
+
+**MAN-CORR-B05 — Resolver prevalencia PDF/DOCX de alternador**
+- QA: 025, 043.
+- Archivo: `modulos/modulo1.html`.
+- Acción: documentar cuál versión prevalece o si ambas deben conservarse con alcance diferenciado.
+- Aceptación: contenido del sistema de carga refleja la decisión y conserva los detalles pertinentes de ambas fuentes cuando corresponda.
+
+### Paquete C — M2: modelos, pinout, periféricos e imágenes
+
+**MAN-CORR-C01 — GV58LAU: versiones y precauciones**
+- QA: 005, 009, 058, 062.
+- Archivo: `modulos/modulo2.html`.
+- Acción: con validación por revisión, restituir ausencia de fusible aéreo, diferencia entre versiones con/sin conector y secuencia específica de conexión.
+- Aceptación: la instrucción identifica variante exacta y no generaliza color/secuencia a todos los modelos.
+
+**MAN-CORR-C02 — GV75W: método de conexión y especificaciones**
+- QA: 006, 007, 062.
+- Archivo: `modulos/modulo2.html`.
+- Acción: resolver contradicción entre empalme directo descrito en fuente y prohibición web; verificar IP67 y uso en maquinaria pesada con ficha oficial de la variante.
+- Aceptación: método y especificaciones aprobados por responsable/OEM; ninguna afirmación sin respaldo.
+
+**MAN-CORR-C03 — GV300: pines, tierra y colores**
+- QA: 008, 061, 062.
+- Archivo: `modulos/modulo2.html`.
+- Acción: conservar punto de conexión a chasis/borne negativo; validar color de pin 10 y omisión del pin 6 contra la tabla/diagrama exacto.
+- Aceptación: pines, colores y puntos físicos coinciden con la fuente/revisión; ninguna inferencia.
+
+**MAN-CORR-C04 — Reordenar y jerarquizar tablas/figuras de modelos**
+- QA: 059, 068.
+- Archivo: `modulos/modulo2.html`.
+- Acción: restituir orden CalAmp/GMT100; revisar representación de tablas de pines frente a listas/diagramas y jerarquía 2.1–2.2.
+- Aceptación: orden fuente conservado; cada dato tabular es localizable, legible y completo en móvil/escritorio.
+
+**MAN-CORR-C05 — Botón de pánico y figuras de periféricos**
+- QA: 057, 060, 061, 066, 067.
+- Archivo: `modulos/modulo2.html`, recursos originales de `assets/images/`.
+- Acción: cotejar orden de imágenes de botón de pánico; restituir las figuras originales de ubicación del parlante, buzzer, conjunto de temperatura y sensor de nivel; mantener los detalles de conductores y compatibilidad fuente.
+- Aceptación: cada figura original aparece junto al texto que explica, sin sustitución por iconos ni recreación; pinout y colores conservados.
+
+**MAN-CORR-C06 — Antena, micrófono, parlante y sensores**
+- QA: 060, 065, 066, 067.
+- Archivo: `modulos/modulo2.html`.
+- Acción: completar detalles fuente de antena, micrófono MICP/AGND, aislamiento, preparación/alimentación del parlante y condiciones del módulo de temperatura; revisar CAN/BCM añadido sin trazabilidad directa.
+- Aceptación: contenido fiel; cualquier añadido CAN/BCM tiene fuente/aprobación o queda fuera de la publicación hasta decisión.
+
+**MAN-CORR-C07 — Bloque de configuración estándar sin fuente localizada**
+- QA: 064, 069.
+- Archivo: `modulos/modulo2.html`.
+- Acción: localizar aprobación/fuente del bloque «Configuración de instalación estándar»; no eliminar ni reescribir antes de esa decisión.
+- Aceptación: cada instrucción tiene fuente/aprobación documentada; si no aparece, queda retenida para decisión editorial explícita.
+
+### Paquete D — M3–M5: recepción, medición, herramientas y cableado
+
+**MAN-CORR-D01 — Ordenar recepción e identidad del vehículo**
+- QA: 010.
+- Archivo: `modulos/modulo3.html`.
+- Acción: eliminar la duplicación del saludo solo si la revisión confirma que es repetición; ordenar identidad del vehículo antes de inspección conforme a la secuencia aprobada.
+- Aceptación: un único acercamiento inicial y secuencia de recepción coherente; no se pierde ningún control fuente.
+
+**MAN-CORR-D02 — Smart Key por fabricante**
+- QA: 011.
+- Archivo: `modulos/modulo3.html`.
+- Acción: mantener instrucción dependiente del fabricante; resolver la contradicción interna de la fuente mediante responsable técnico/OEM antes de fijar número de pulsaciones.
+- Aceptación: no existe número universal inventado; se explicita consulta de procedimiento del fabricante si esa es la decisión autorizada.
+
+**MAN-CORR-D03 — Método de comprobación de voltaje**
+- QA: 012, 017.
+- Archivos: `modulos/modulo3.html`, `modulos/modulo5.html`.
+- Acción: obtener una única decisión técnica sobre alcance del probador de línea y multímetro; armonizar M3/M5 y verificar las imágenes fuente 18/19 de Parte III.
+- Aceptación: no hay instrucciones contradictorias entre módulos; método y limitaciones se aprueban técnicamente antes de publicar.
+
+**MAN-CORR-D04 — Fotografía fuente de baterías**
+- QA: 013, 042.
+- Archivo: `modulos/modulo3.html`, recurso original de baterías.
+- Acción: decidir destino de la fotografía de baterías instaladas en serie/paralelo y su relación con los diagramas existentes; conservar la imagen fuente si se determina que aporta un ejemplo distinto.
+- Aceptación: fotografía y esquemas tienen función diferenciada y ubicación junto al texto correspondiente; no declarar duplicado sin justificar.
+
+**MAN-CORR-D05 — Herramientas y medidas no acreditadas**
+- QA: 016-M5.
+- Archivo: `modulos/modulo5.html`.
+- Acción: rastrear Torx/hexagonales, cubos 5.5/7/10 mm y Ford Escape 2008–2012 a fuente técnica; confirmar o retirar del contenido publicado según decisión.
+- Aceptación: cada medida/modelo publicado tiene referencia verificable; conservar la regla fuente de variación por marca/modelo/año.
+
+**MAN-CORR-D06 — Asignación de imágenes M3/M4/M5**
+- QA: 012, 016-M5, 042, 072–074.
+- Archivos: `modulos/modulo3.html`, `modulos/modulo4.html`, `modulos/modulo5.html`, `assets/images/`.
+- Acción: identificar destino correcto de imágenes de probador, herramientas, relé, coaxial/fibra y batería; conservar el contexto original y no duplicar figuras compartidas sin justificación.
+- Aceptación: cada imagen tiene módulo, sección, pie/alt descriptivo y fuente identificados; proporción y orden se mantienen.
+
+**MAN-CORR-D07 — Empalmes y referencias normativas**
+- QA: 014, 016-M4.
+- Archivo: `modulos/modulo4.html`.
+- Acción: resolver la contradicción de soldadura del servicio de micrófono y la atribución «Norma Técnica» a Western Union; no añadir una norma no identificada.
+- Aceptación: método de micrófono y técnicas de empalme coinciden con decisión técnica; cualquier norma citada incluye referencia comprobable.
+
+### Paquete E — M4–M10: periféricos, desmontaje y casos especiales
+
+**MAN-CORR-E01 — Completar micrófono**
+- QA: 015, 065.
+- Archivos: `modulos/modulo4.html` y/o `modulos/modulo2.html` según ubicación editorial aprobada.
+- Acción: incorporar asignación rojo→MICP pin 1 y dorado→AGND pin 2, aislamiento y ejemplos fuente de ubicación discreta; respetar la norma de comunicación del servicio con titular/contratante.
+- Aceptación: pinout y alcance de confidencialidad fieles; no añadir requisitos legales ni ampliar destinatarios.
+
+**MAN-CORR-E02 — Revisar contenido repetido M4/M5/M6**
+- QA: 018.
+- Archivos: `modulos/modulo4.html`, `modulos/modulo5.html`, `modulos/modulo6.html`.
+- Acción: clasificar cada bloque como repetición literal, referencia cruzada o contenido complementario. No retirar procedimientos completos solo por compartir tema.
+- Aceptación: una fuente canónica para contenido realmente repetido; detalles exclusivos conservados; enlaces internos claros.
+
+**MAN-CORR-E03 — Método de localización por botón de pánico**
+- QA: 019, 078.
+- Archivos: `modulos/modulo6.html`, `modulos/modulo9.html`, recursos fuente.
+- Acción: restituir el método de seguir el cable desde el botón de pánico hasta el arnés GPS y su figura en la sección canónica; conservar detalles específicos de M9.
+- Aceptación: pasos y figura coinciden con fuente; M6/M9 no se duplican ni pierden matices.
+
+**MAN-CORR-E04 — Reactivación, plazo y unidad REC**
+- QA: 020.
+- Archivo: `modulos/modulo6.html`.
+- Acción: restituir el umbral de un mes y las condiciones de reprogramación/reemplazo REC conforme a la fuente exacta.
+- Aceptación: umbral y condición REC aparecen sin ambigüedad y coinciden con el procedimiento original.
+
+**MAN-CORR-E05 — Trazabilidad de desmontaje adicional**
+- QA: 021.
+- Archivo: `modulos/modulo6.html`.
+- Acción: identificar origen y aprobación del contenido adicional; cotejarlo con procedimientos de fabricante sin asumir que su ausencia en una fuente equivale a error.
+- Aceptación: cada procedimiento adicional está aprobado y no contradice al fabricante; de lo contrario, queda pendiente, no se elimina automáticamente.
+
+**MAN-CORR-E06 — M9 §9.2 sin desarrollo localizado**
+- QA: 078.
+- Archivo: `modulos/modulo9.html`.
+- Acción: buscar fuente directa de parabrisas térmicos/malla metálica; si no existe, solicitar instrucción editorial/técnica sobre conservar el encabezado o completar el contenido.
+- Aceptación: no se inventa procedimiento; sección tiene fuente o decisión explícita documentada.
+
+**MAN-CORR-E07 — M10: fabricantes, glosario y control documental**
+- QA: 079.
+- Archivo: `modulos/modulo10.html`.
+- Acción: mantener alcance limitado hasta localizar fuente directa o recibir aprobación del contenido complementario.
+- Aceptación: no atribuir contenido M7 u otra fuente contextual a M10; cada añadido queda identificado como aprobado.
+
+### Paquete F — M11 y M12: diagramas, imágenes y orden
+
+**MAN-CORR-F01 — Diagrama ST-907**
+- QA: 080.
+- Archivo: `modulos/modulo11.html` y recurso gráfico correspondiente.
+- Acción: completar la etiqueta del pin 87a azul según diagrama fuente y retirar la secuencia literal `\\n` que aparece antes de la primera figura.
+- Aceptación: etiqueta visible y correcta; no queda texto de escape literal; diagrama conserva pinout fuente.
+
+**MAN-CORR-F02 — M12: jerarquía y tabla de operación**
+- QA: 081.
+- Archivo: `modulos/modulo12.html`.
+- Acción: reubicar la tabla de operación en el apartado correcto, manteniendo la relación con accesorios y descripción funcional según la fuente.
+- Aceptación: orden de secciones coincide con la fuente; no se pierde ni duplica contenido de tabla.
+
+**MAN-CORR-F03 — M12: indicadores LED**
+- QA: 082.
+- Archivo: `modulos/modulo12.html`.
+- Acción: corregir los colores/estados de LED para reflejar cada estado fuente, no representar todos en rojo.
+- Aceptación: cada estado y color coinciden con la tabla fuente y son distinguibles en móvil.
+
+**MAN-CORR-F04 — M12: numeración de instalación**
+- QA: 083.
+- Archivo: `modulos/modulo12.html`.
+- Acción: corregir numeración duplicada en pasos 1–3 conservando el orden y la correspondencia de figuras.
+- Aceptación: numeración secuencial, sin saltos ni duplicados.
+
+**MAN-CORR-F05 — M12: composición de fotografías**
+- QA: 084.
+- Archivo: `modulos/modulo12.html`, CSS de galería solo si procede.
+- Acción: restituir pares horizontales de imágenes en escritorio/tablet y adaptar a móvil sin recorte, deformación ni pérdida de contexto.
+- Aceptación: proporción, orden, escala relativa y alineación fuente preservadas; móvil legible.
+
+**MAN-CORR-F06 — M12: figura de comunicación celular**
+- QA: 085.
+- Archivo: `modulos/modulo12.html` y recurso original.
+- Acción: resolver duplicación, pixelación/ampliación y pérdida de contexto; identificar si las figuras son partes diferentes de una composición antes de retirar cualquiera.
+- Aceptación: composición fuente íntegra, nítida y no duplicada; alt descriptivo específico.
+
+**MAN-CORR-F07 — M12: secuencia del encabezado 4.7**
+- QA: 086.
+- Archivo: `modulos/modulo12.html`.
+- Acción: reubicar encabezado 4.7 según el orden fuente sin cambiar el contenido de sus pasos.
+- Aceptación: jerarquía y secuencia coinciden con PDF/Word.
+
+**MAN-CORR-F08 — M12: ubicación final de montaje JC371**
+- QA: 090.
+- Archivo: `modulos/modulo12.html`.
+- Acción: resolver por escrito «parte inferior central» frente a «parte superior central detrás del retrovisor» mediante responsable técnico/OEM; solo después armonizar texto/figuras.
+- Aceptación: una ubicación final respaldada por decisión; visibilidad de cámara 2 y ausencia de obstrucción verificadas en vehículo autorizado.
+
+### Paquete G — Trazabilidad, recursos y pruebas
+
+**MAN-CORR-G01 — Resolver privacidad del formulario image11**
+- Referencia: `Plan_MAN-UX-RECEPTION-IMG-009-CIERRE-002.md`.
+- Acción: verificar si los datos son ficticios o disponer de versión anonimizada aprobada; no redistribuir original con datos potencialmente identificables.
+- Aceptación: decisión y recurso autorizado documentados antes de incorporar/publicar.
+
+**MAN-CORR-G02 — Reconciliar grupos de imágenes**
+- Referencia: `Plan_MAN-IMG-GROUPS-AUDIT-003.md`, QA-VIS-035–042, 057–070 y 081–085.
+- Acción: marcar por grupo si ya existe cotejo visual completo; identificar únicamente los grupos que carecen de evidencia o conservan defectos. No repetir inventarios o renders completos sin necesidad.
+- Aceptación: matriz de grupos con fuente, archivo, dimensiones, posición, ajuste de texto, viewport y estado; faltantes concretos asignados a paquetes B–F.
+
+**MAN-CORR-G03 — Reconciliar UX013 y accesibilidad**
+- Referencias: `Plan_MAN-UX-TEST-086.md`, `Plan_MAN-UX-TEST-087.md`, `Plan_MAN-UX-A11Y-105.md`, QA-VIS-045/047.
+- Acción: separar PASS automatizado de pruebas manuales pendientes: teclado, lector de pantalla, nodos axe incomplete y navegación real.
+- Aceptación: cada prueba tiene entorno, pasos, resultado y evidencia; no se infiere aceptación manual desde Nu HTML Checker o CI.
+
+**MAN-CORR-G04 — Recursos OEM pendientes M10 y MAN-UX-EDT-141**
+- Referencias: `IMAGENES_FALTANTES_MODULOS.md`, `IMAGENES_PENDIENTES_EXTRAER.md`, tarea MAN-UX-EDT-141.
+- Acción: verificar existencia, procedencia, licencia/permiso y módulo destino; no inventar ni recrear imágenes OEM.
+- Aceptación: recurso original trazable y autorizado o pendiente explícito con causa.
+
+**MAN-CORR-G05 — Mantener pruebas Beta por módulo**
+- Referencia: `Pruebas_Beta_Manual.md`.
+- Acción: completar pruebas de ampliación manual, teclado, lector de pantalla, video, navegación real y aceptación física donde aplique.
+- Aceptación: registro por dispositivo/navegador/viewport, pasos, resultado, evidencia y responsable; limitaciones declaradas.
+
+## 3. Trazabilidad completa de QA-VIS-001–090
+
+| IDs de auditoría | Tratamiento ejecutable |
+|---|---|
+| 001 | A01 |
+| 002–004 | B01–B03 |
+| 005–009 | C01–C03 |
+| 010–013 | D01–D04 |
+| 014–016-M4 | D07; E01 |
+| 016-M5–018 | D05–D07; E02 |
+| 019–021 | E03–E05 |
+| 022 | A06 |
+| 023-HALLAZGO/EXTRACCION/MATRIZ, 024-CONTENIDO/OBSERVACIONES, 025–026 | B04–B05 |
+| 027–028 | Registros de cotejo M1; usar su evidencia y no crear correcciones adicionales sin hallazgo individual |
+| 029 | A04 |
+| 030–031-CAPTURAS/METODOS | Evidencia de comparación; conservar como trazabilidad, no como defectos de producto |
+| 032–034 | A05, A03, A04 |
+| 035–037 | Criterios editoriales/iconográficos y procedimiento de auditoría; aplicar en A05/A06 y futuros cotejos |
+| 038–040 | Procedimiento/evidencia de render y cotejo; alimentan B04, no son por sí solos defectos productivos |
+| 041–044 | A05, D04, B05 |
+| 045–047 | G03/G05; PASS automatizado no cierra revisión manual |
+| 048–055 | Evidencia/cierres de auditoría M1; incidencias individuales continúan en A/B según QA asociado |
+| 056–070 | Evidencia/cotejo M2; defectos reales se asignan a C01–C07 y A02/A05 |
+| 071–072 | Evidencia/cierre observacional M3; acciones D01–D06 |
+| 073–075 | Cierre observacional M4–M6; acciones D07/E01–E05 |
+| 076 | A02/A06; G05 para reproducción de video |
+| 077 | Verificación de regresión/estructura M8; sin corrección de contenido mientras no haya hallazgo específico |
+| 078 | E03/E06 y A02 |
+| 079 | E07 y G04 |
+| 080 | F01 y A02 |
+| 081–086 | F02–F07 |
+| 087 | A02 |
+| 088 | Cierre observacional M12; no es tarea correctiva |
+| 089 | Regla de trazabilidad/alias; no renumerar |
+| 090 | F08 |
+
+## 4. Exclusiones explícitas y estados que no deben confundirse
+
+- QA-VIS-013 queda como discrepancia de destino/decisión editorial según la evidencia de la foto compuesta y su cierre posterior; no declarar una imagen ausente si ya se confirmó su presencia en composición. La acción D04 conserva la decisión editorial pendiente.
+- QA-VIS-021 es contenido adicional sin fuente localizada, no omisión confirmada.
+- QA-VIS-023/024 tienen múltiples encabezados históricos; aplicar alias y conservar todas las entradas.
+- QA-VIS-027–028, 030–031, 035–040, 045–055 y 056–088 contienen procedimientos, evidencia o cierres de auditoría. No crear defectos de código artificiales a partir de registros de proceso.
+- QA-VIS-064/069 y QA-VIS-078 permanecen condicionados por ausencia de fuente directa.
+- QA-VIS-077/079 tienen limitaciones de trazabilidad; no completar contenido sin fuente/aprobación.
+- MAN-UX-SAFETY-011, MAN-UX-IGN-SAFE-012, MAN-ELECTRICAL-CONTENT-102, MAN-UX-EDITORIAL-MOCKUPS-001, MAN-UX-GLOBAL-IMG-009, MAN-IMG-GROUP-ORDER-004 y MAN-UX-IMG-FLOW-003 se consideran cerradas según sus registros; no reabrir ni repetir su trabajo.
+
+## 5. Criterio general de cierre
+
+Un paquete se cierra solo cuando:
+- todos sus hallazgos están corregidos, aprobados o explícitamente bloqueados por dependencia;
+- cada archivo modificado tiene respaldo exacto y diff revisado;
+- el contenido coincide con fuente o decisión aprobada;
+- Code Review no presenta bloqueos;
+- la inspección visual focalizada confirma móvil y escritorio;
+- las pruebas manuales requeridas tienen evidencia;
+- changelog y checkpoint identifican la tarea terminada y la siguiente.
+

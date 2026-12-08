@@ -26,26 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-FOCO-081 (2026-12-07)
-- Tercera ejecución Chromium: run 47935162914; artefacto 16112795168, SHA-256 462d0ee03b3f77c736a452f97a3373ef8f75aff7c49370b560ad41ae555d5bd4.
-- La captura focalizada de M2 §2.3.6 confirmó solapamiento del control sticky «Contenido» con el encabezado en móvil 390 px y tablet 768 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64 en móvil y x=49–719/y=16–40 en tablet. En escritorio 1366 px el control no se muestra y no hay solapamiento. Hallazgo visual nuevo para registrar en QA-VIS-070; no corregir durante auditoría.
-- El render anterior cubría páginas fuente HTML 9–13 y 84–90, pero faltaba la fuente impresa pp.55–57 correspondiente al botón de pánico (QA-VIS-061). Se amplía el script auxiliar para renderizar también los índices HTML 55–57 antes de consolidar el cierre visual.
-- Las capturas M2 siguen sin overflow horizontal, con 21 imágenes cargadas y 0 errores de render/JavaScript. M2 permanece abierto hasta completar las fuentes de botón de pánico y registrar la evidencia.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-082 (2026-12-07)
 - La comparación visual renderizada PDF/HTML y M2 web ya está completa con 15 páginas fuente y tres viewports. Para respetar la secuencia mínima de la norma, se añade un render complementario del DOCX Parte I, párrafos 199–395, que el plan identifica como fuente textual de M2 2.2.
 - Se utilizará LibreOffice headless para convertir el DOCX original a PDF y PyMuPDF para seleccionar las páginas que contienen esos párrafos; el mapa de párrafos y las capturas se publicarán como artefacto separado. No se altera el DOCX fuente ni el manual web.
@@ -374,4 +354,13 @@
 - Se reconciliaron planes heredados: MAN-UX-TEST-086/UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10 pendientes. MAN-UX-SAFETY-011 y MAN-ELECTRICAL-CONTENT-102 están cerradas; no reabrir.
 - No se modificó producción. La fase sigue en análisis/planificación, pendiente de validación técnica y autorización expresa.
 - HEAD anterior: 0c1c5dded1995725b0557fd6e10047a0c55217cc; main permanece sin cambios.
+
+## MAN-CP-MAN-QA-CORRECTIVO-002-PLAN-112 (2026-12-07)
+- **Tarea realizada:** MAN-QA-CORRECTIVO-002. Se convirtió la auditoría QA-VIS-001–090 en tareas ejecutables, agrupadas por paquetes A–G, con archivos, acciones, dependencias y criterios de aceptación.
+- **Plan creado:** `Plan_MAN-QA-CORRECTIVO-002.md`, fases 0–7: decisiones técnicas; UX transversal; M1; M2; M3–M5; M6–M10; M11–M12; Beta/accesibilidad.
+- **Backlog:** `Backlog_ejecutable_QA_VIS_001-090.md`. Los registros de proceso/evidencia/cierre no se convirtieron artificialmente en defectos; alias QA-VIS-016/023/024/031 conservados.
+- **Archivos de gestión actualizados:** `Tareas_activas_52.md`, `Tareas_activas.md`, `CHANGESLOGS.md`. Sin cambios productivos ni modificaciones a Word/PDF fuente.
+- **Siguiente tarea:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento del control sticky «Contenido» con encabezados en móvil/tablet. Antes de editar: auditar selectores y módulos afectados, crear respaldos exactos, preparar checkpoint de inicio y aislar el cambio.
+- **Estado:** planificación completada; implementación aún no iniciada. Las decisiones técnicas de conexiones/medición/soldadura/Smart Key/alternador/JC371 siguen bloqueadas individualmente hasta validación autorizada.
+- **HEAD anterior:** a0caa44815a63a8c3c9d6837f5ffabff2297c0d8. `main` debe permanecer en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
 

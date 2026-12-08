@@ -63,3 +63,13 @@
 - [ ] Resolver privacidad del formulario/imagen image11 de Parte II según `Plan_MAN-UX-RECEPTION-IMG-009-CIERRE-002.md`; no redistribuir el original sin confirmación de datos ficticios o versión anonimizada autorizada.
 - [ ] Verificar el estado actual de MAN-UX-EDT-141 y de los recursos OEM pendientes M10 en `IMAGENES_FALTANTES_MODULOS.md`; mantener bloqueados los elementos sin fuente/licencia/validación.
 - **Tareas previas ya cerradas y no reabrir:** MAN-UX-SAFETY-011 / MAN-UX-IGN-SAFE-012 (corrección M7 §7.2.3), MAN-ELECTRICAL-CONTENT-102 (migración general segura), MAN-UX-EDITORIAL-MOCKUPS-001, MAN-UX-GLOBAL-IMG-009, MAN-IMG-GROUP-ORDER-004 y MAN-UX-IMG-FLOW-003.
+
+
+## Cierre de MAN-QA-CORRECTIVO-001 — 2026-12-07
+- [x] Matriz de hallazgos M1–M12 creada.
+- [x] Lista de cambios atómicos por archivo creada.
+- [x] Propuesta inicial de lotes creada.
+- [x] Reconciliación de QA-VIS-090 y pendientes UX/Beta heredados registrada.
+- **Estado:** fase de consolidación inicial cerrada como entregable de planificación. No hubo cambios productivos.
+- **Continuación vigente:** MAN-QA-CORRECTIVO-002 en `Tareas_activas_52.md`, que convierte QA-VIS-001–090 en tareas ejecutables y establece fases 0–7.
+- **Siguiente tarea operativa:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento sticky/encabezados en móvil/tablet, con respaldo y checkpoint de inicio antes de editar.
