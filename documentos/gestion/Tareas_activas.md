@@ -8,7 +8,7 @@
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.
 - Auditoría: `Auditoria_MAN-M3-VISUAL-001.md`.
 - Plan: `Plan_MAN-M3-VISUAL-001.md`.
-- Implementado: MAN-M3-VIS-001 a 005 y MAN-M3-VIS-009. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
+- Implementado: MAN-M3-VIS-001 a 005 y MAN-M3-VIS-009. El QA anterior corresponde a la versión previa; queda pendiente repetir render y revisar los cuatro recortes SVG nuevos en 390/768/1366. No declarar PASS hasta esa revisión.
 
 ## MAN-M3-VOLTAGE-CONFLICT-001 — discrepancia de probador de línea
 - Fase: implementación.
@@ -84,7 +84,7 @@
 - Auditoría: `Auditoria_MAN-M10-VISUAL-001.md`; plan: `Plan_MAN-M10-VISUAL-001.md`.
 - Próximo paso: revisar artifact `qa-visual-render-m10` tras el push y mapear páginas a secciones.
 ## MAN-M11-VISUAL-001 — clasificar figuras ST-907
-- Estado: completado. Artifact `qa-visual-render-m11-st907-24` (`16202350469`); PASS en cuatro viewports, tres imágenes cargadas, dos figuras hardware diferenciadas del formulario, tabla de pines y R2/«solo la ubicación» validados.
+- Estado: PARCIAL. El QA anterior corresponde a una versión previa y queda invalidado por la corrección del pinout y el retiro del diagrama web. Repetir revisión visual del HTML actualizado. La fotografía frontal/posterior presente en el Word fuente todavía no está integrada.
 
 ## MAN-M4-EDIT-001 — auditoría de metatexto en M4
 - Fase: auditoría visual/editorial; corrección reservada para fase posterior autorizada.
@@ -200,17 +200,16 @@
 - Verificación: revisión manual focalizada de código y recursos, comparación con respaldo exacto, diff y Code Review manual. Evitar suites largas y no depender de Actions para avanzar.
 
 ### M2 — MAN-M2-PERIF-QA-001 / ubicación del micrófono
-- Estado: BLOQUEADO PARA UBICACIÓN ESPECÍFICA; revisión de fuente completada.
-- Las dos imágenes de ubicación están presentes; no se modifica su posición ni se convierten en instrucciones universales sin confirmar las zonas de despliegue de airbags por modelo/variante.
-- Se revisó `Manual Borrador_parte VI.docx`: documenta el cableado del micrófono (rojo +12 V, negro GND y blanco audio), pero no establece una ubicación de montaje. No se encontró un criterio OEM de ubicación en esa fuente.
-- La advertencia web vigente mantiene las ubicaciones como referencias y exige validación OEM del punto y recorrido frente a airbags.
-- Para cerrar el pendiente se requiere una guía OEM aplicable al vehículo/variante y criterio aprobado sobre ubicación del micrófono y tratamiento del audio/aviso de privacidad.
-- No se detectó otra omisión de imágenes ni defecto actual de orden en las siete galerías/18 figuras.
+- Estado: COMPLETADO — cotejo con Word Part VI y Part VII.
+- Parte VI confirma compatibilidad y cableado; Parte VII especifica las dos ubicaciones recomendadas: esquina superior izquierda del parabrisas y panel central de la luz de cabina.
+- Las dos imágenes web coinciden con las imágenes originales de Part VII y mantienen su orden. El texto web recoge los criterios de captación, ocultamiento, fijación, solicitud del cliente y confidencialidad.
+- Se conserva la advertencia de que son ubicaciones de referencia: verificar la marca/modelo/año y las zonas de despliegue de airbags antes de instalar.
+- No se requieren cambios adicionales en las siete galerías/18 figuras.
 ### M3 — MAN-M3-VIS-005 / recepción
-- Estado: BLOQUEADO HASTA CONTRASTAR WORD PARTE III.
-- La página 23 del PDF presenta dos fotografías independientes y la web usa una infografía vertical. No sustituir ni eliminar elementos hasta verificar si Word Parte III amplía o conserva esa composición.
-- MAN-M3-VIS-009 permanece BLOQUEADO por contradicción técnica del probador de línea con M5. No insertar las dos fotografías ni cambiar el criterio hasta decisión técnica aprobada.
-- Los hallazgos visuales principales MAN-M3-VIS-001–004 ya están implementados y documentados; no repetir cambios ni alterar la secuencia ya corregida.
+- Estado: IMPLEMENTACIÓN APLICADA; QA renderizado pendiente.
+- PDF p.23 y Word Parte III confirman dos fotografías independientes; se recuperaron mediante recortes SVG y se alineó el texto a los dos pasos fuente.
+- MAN-M3-VIS-009 quedó resuelto con PDF p.34 y Word Parte III: el brillo del probador es una referencia aproximada; se recuperaron las dos fotos comparativas y se eliminó la prohibición absoluta.
+- La auditoría visual estática no equivale a aprobación del render; repetir QA en escritorio y móvil para validar los cuatro recortes SVG y el flujo responsive.
 
 
 ## Implementación productiva MAN-IMPL-M2-M3-001 — 2026-12-08
