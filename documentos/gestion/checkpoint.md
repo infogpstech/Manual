@@ -896,3 +896,9 @@
 - El job mide siete anchos (320, 360, 390, 430, 768, 1024 y 1440 px), comprueba apilado de materiales, altura máxima, ancho y separación de figuras 14–15, tamaño inline EPC, carga de imágenes, atributos alt y overflow horizontal.
 - Publica capturas completas por viewport e informe JSON.
 - Estado: prueba agregada; ejecución en Actions pendiente de resultados. No cerrar la tarea hasta revisar el reporte y las capturas.
+
+## MAN-M2-M3-IMG-001 — corrección detectada por QA (2026-12-08)
+
+- El primer QA focalizado ejecutó Chromium en siete anchos y detectó que los cinco atributos `class` de los contenedores de materiales/funciones tenían una comilla de cierre ausente.
+- El informe también confirmó: cero overflow horizontal en los siete anchos; EPC cargado inline, dentro del párrafo, sin wrapper y con altura 16 px frente a línea de 26.4 px.
+- Corregidas las comillas en los cinco contenedores. El job focalizado se repetirá sobre el nuevo commit antes de aceptar la tarea.

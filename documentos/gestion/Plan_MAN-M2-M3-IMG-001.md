@@ -34,3 +34,9 @@
 
 - Aplicadas las fases 1–3: imágenes 1–3 con altura máxima 140 px y ancho automático; imágenes 14–15 en filas independientes a ancho completo; EPC inline con altura de 1em.
 - Revisión estructural completada. Comparación final del diff y captura Chromium responsive pendientes.
+
+
+## Corrección QA — 2026-12-08
+
+- Corregidas comillas de cierre en cinco atributos `class` detectados por Chromium.
+- Repetir job focalizado y confirmar todas las aserciones antes de cerrar.

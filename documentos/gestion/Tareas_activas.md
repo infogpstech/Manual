@@ -40,4 +40,4 @@
 - Plan: `Plan_MAN-M2-M3-IMG-001.md`.
 - Respaldos Git: módulo3 blob `987c66e9287149325077c7cd6f786e280efae248`; CSS blob `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
 - Estado de M2: inventario previo de 36 imágenes/33 rutas y siete galerías/18 figuras conservado; sin nueva causa de overflow confirmada en esta inspección.
-- Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. Próximo paso: ejecutar Chromium focalizado en siete anchos, revisar capturas e informe antes de cerrar.
+- Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó un error de comillas en las clases HTML de los cinco contenedores (corregido en este commit). Repetir el job focalizado y revisar capturas antes de cerrar.

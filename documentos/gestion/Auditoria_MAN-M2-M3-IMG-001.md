@@ -68,3 +68,10 @@
 - Aserciones: 3 materiales en filas independientes y ≤140 px; imágenes 14–15 a ancho de contenedor en filas separadas; EPC dentro del párrafo, sin wrapper y no más alto que la línea; cero overflow horizontal, imágenes rotas, alt ausente o errores JS/consola.
 - Artefactos: capturas por viewport e informe JSON.
 - Estado: prueba agregada, ejecución pendiente.
+
+
+## Hallazgo adicional de QA y corrección
+
+- Primera ejecución Chromium: FAIL por atributos `class` mal cerrados en los cinco contenedores nuevos. No se detectó overflow horizontal en ninguno de los siete viewports.
+- EPC: cargó en los siete viewports; 16 px de alto frente a 26.4 px de line-height; dentro del párrafo y sin `.img-container`.
+- Se corrigieron las comillas de cierre de los atributos. Repetición de QA pendiente.

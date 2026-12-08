@@ -11877,3 +11877,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `assets/css/style.css`: reglas específicas para reducir altura de materiales, presentar las figuras 14–15 a ancho completo en filas independientes y limitar EPC a la altura de la línea.
 - Se retiró la cuadrícula independiente de EPC. M2 y las reglas globales de imagen permanecen sin cambios.
 - Revisión estructural completada; captura visual Chromium responsive pendiente.
+
+## 2026-12-08 — corrección de markup detectada por QA MAN-M2-M3-IMG-001
+
+- El primer Chromium focalizado detectó comillas de cierre ausentes en los atributos `class` de los cinco contenedores M3 añadidos para las imágenes 1–3 y 14–15.
+- Corregidos los cinco atributos. El reporte también confirmó cero overflow horizontal en siete viewports y el icono EPC correctamente inline, cargado y más bajo que la altura de línea.
+- Pendiente re-ejecutar el job tras la corrección.
