@@ -1692,3 +1692,12 @@
 - M10 mantiene tres acordeones y sin imágenes/tablas; fuente exacta de VAG/Toyota-Lexus/BMW-Mini pendiente. No añadir contenido no sustentado.
 - M11 paridad visual y sticky aprobados; privacidad del formulario sigue abierta.
 - M12 visualmente enmascarado; recurso original público, privacidad abierta.
+
+
+## Checkpoint MAN-IMPL-M1-M12-007D — disposición visual M11 — 2026-12-08
+
+- HEAD de inicio: 0ee6fabb520c3aa14aac3c0e4aa140f8038e62eb. Rama redesign/manual-ux-2026-11-30; main protegida.
+- Auditoría comparativa: Word/PDF p.1 presentan dispositivo y arnés lado a lado antes del texto. Web los tenía en acordeones distintos y apilados en escritorio; presencia no equivalía a fidelidad de disposición.
+- Se movieron las dos figuras al inicio del contenido y se creó `.m11-source-image-pair`: dos columnas en escritorio (máximo 760 px), una columna en móvil (≤850 px), sin carrusel ni scroll horizontal.
+- Respaldo exacto pre-cambio (Git blob): modulos/modulo11.html 338f212bd92b5e031b5f70875fcf37906c723f0e; assets/css/style.css e36c07dd86da5860873a6a9b305d6328a3c9453b. Copias temporales no versionadas, conforme a Normas_repositorio.md.
+- La modificación se limita a la posición de las figuras y CSS específico M11. Inspección visual post-cambio pendiente; no cerrar paridad hasta comparar 390/1366 px.

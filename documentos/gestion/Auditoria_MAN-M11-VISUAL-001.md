@@ -92,3 +92,12 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - Cuatro imágenes presentes y cargadas; cero rotas, cero overflow horizontal y cero errores de página/consola. El arnés se renderiza a 278×187, 308×207, 670×451 y 760×511 px, respectivamente, sin deformación.
 - Sticky offset run 48155733631, job 147794435433: PASS. Verifica caption del arnés, pin85 GND, pin30 no utilizado, pin87a azul y discrepancia PDF/Word, además de ausencia de saltos de línea literales.
 - M11 queda con paridad visual de imágenes aprobada. Privacidad del formulario st907_orden_trabajo.webp permanece pendiente por identificadores de vehículo/dispositivo en recurso público.
+
+
+## MAN-M11-LAYOUT-004 — corregir disposición de las dos figuras fuente (2026-12-08)
+
+- Comparación directa de Word p.1/PDF p.1: la vista del ST-907 y el diagrama del arnés aparecen juntos, lado a lado, antes del contenido explicativo.
+- En la versión web anterior, la foto del equipo estaba en el acordeón 11.1 y el arnés en 11.2, apilados incluso en escritorio. Aunque ambos recursos estaban presentes y cargaban, su disposición no reproducía la fuente.
+- Implementación: mover ambas figuras a un contenedor común antes del texto introductorio/11.1, con dos columnas en escritorio (ancho máximo 760 px) y una columna en móvil (≤850 px). Las figuras siguen siendo independientes, con alt y pies propios; no se usa carrusel ni scroll horizontal.
+- Respaldo exacto pre-cambio: modulos/modulo11.html blob 338f212bd92b5e031b5f70875fcf37906c723f0e; assets/css/style.css blob e36c07dd86da5860873a6a9b305d6328a3c9453b.
+- Estado: implementación aplicada; cotejo visual post-cambio pendiente. No marcar fidelidad de disposición como aprobada hasta revisar escritorio y móvil.

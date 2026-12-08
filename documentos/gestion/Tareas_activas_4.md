@@ -83,7 +83,7 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 
 ## MAN-IMPL-M11-SOURCE-003 — cierre de paridad visual y pinout (2026-12-08)
 
-- Estado: paridad visual de imágenes COMPLETA; QA render PASS en cuatro viewports (run 48154587113).
+- Estado: presencia de imágenes completa; fidelidad de disposición pendiente. El cotejo detectó que la fuente muestra dispositivo y arnés lado a lado, mientras la web los apilaba en escritorio.
 - La fuente Word/PDF contiene una vista del dispositivo, una imagen del arnés y el formulario; no existe foto frontal/posterior adicional. Se cierra el pendiente anterior como no aplicable.
 - Pinout corregido: pin85 negro GND; pin86 rojo +12 V; pin30 verde no se utiliza. PDF presenta pin87a azul junto a «No se utiliza»; Word no incluye esa línea. Discrepancia registrada.
 - Privacidad de st907_orden_trabajo.webp abierta: formulario rellenado con datos de vehículo e identificadores; autenticidad no confirmada y archivo original público. Confirmar datos ficticios o anonimizar y resolver acceso al original.
@@ -102,3 +102,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Se confirmó que el conjunto de páginas 66–73 pertenece a M7 y 94–98 a M3; no utilizarlo como fuente M10.
 - Se amplió el extractor para crear source_index.json/md con hashes, páginas PDF, métodos OCR, párrafos/tablas DOCX y medios.
 - Próximo paso: ejecutar extracción [parity-only], buscar VAG/Audi/VW/Seat, Toyota/Lexus y BMW/Mini en todos los textos y registrar página exacta. No añadir recursos por inferencia.
+
+
+## MAN-M11-LAYOUT-004 — disposición de figuras fuente ST-907 (2026-12-08)
+
+- Estado: IMPLEMENTADO; inspección visual post-cambio pendiente.
+- Las figuras del dispositivo y arnés se agruparon en una disposición de dos columnas antes del texto, como en Word/PDF p.1; en móvil se apilan sin scroll horizontal.
+- Verificar visualmente tamaño relativo, proporción, orden y alineación en 390 y 1366 px antes de cerrar.
