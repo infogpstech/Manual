@@ -26,12 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-CORRECTIVO-001-LOTES-109 (2026-12-07)
-- Se completó la propuesta de lotes 0–4 en `Plan_MAN-QA-CORRECTIVO-001.md`: decisiones técnicas, modelos/conexiones, contenido/medios, UX compartida y Beta.
-- `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
-- Estado de salida de esta fase: backlog desambiguado y planificado; implementación bloqueada hasta autorización expresa y resolución de decisiones P1.
-- HEAD anterior: ab57b03c0431fdbc7944dcb71bf306278e28fe9c; main sin cambios.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-001-RECONCILIACION-110 (2026-12-07)
 - QA-VIS-090 registra una contradicción de fuente y web sobre ubicación de montaje JC371: «inferior central» en PDF p.7/Word p.8 frente a «superior central detrás del retrovisor» en diagrama y paso 6 PDF p.9/Word p.10.
 - Se añadió la decisión P1 a la matriz, lista atómica, plan y pruebas Beta. No seleccionar una ubicación por inferencia.
@@ -362,4 +356,12 @@
 - **Tarea realizada:** selección/mapeo de medios y preparación del integrador; aún no se incorporan imágenes productivas en este commit.
 - **Siguiente paso:** ejecutar el workflow dedicado, revisar el commit generado y ejecutar QA visual responsive de M2.
 - **HEAD anterior:** 1c08ec79e6f2672f7d9e3369815da06c6c510540. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-INTEGRADOR-141 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — ajuste final del integrador de figuras originales.
+- **Cambio:** se corrigió el selector de cierre de bloques para usar la indentación real de modulo2.html; así las galerías se insertan antes del cierre del apartado correcto.
+- **Verificación previa:** variables CSS --border, --surface y --muted existen; py_compile del integrador está incluido en el workflow.
+- **Tarea realizada:** revisión del script y corrección del punto de inserción; no se modifican imágenes fuente ni documentos.
+- **Siguiente paso:** revisar ejecución del workflow [m2-peripherals-media-only], el commit generado y QA visual.
+- **HEAD anterior:** 8009243d480a8c3a1868f08961ec9f82e330f18b. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

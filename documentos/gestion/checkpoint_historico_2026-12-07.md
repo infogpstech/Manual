@@ -647,3 +647,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - La matriz M1–M12 y la lista atómica se consideran entregables de análisis completados; la matriz sigue siendo provisional hasta revisar decisiones técnicas y dependencias con el responsable.
 - Pendiente: validar decisiones técnicas P1, construir lotes finales y solicitar autorización antes de modificar producción. No hubo cambios productivos.
 - HEAD anterior: f5d262c2246222784636eca25cfcf2cb296f0d07; main continúa sin cambios.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-LOTES-109 (2026-12-07)
+- Se completó la propuesta de lotes 0–4 en `Plan_MAN-QA-CORRECTIVO-001.md`: decisiones técnicas, modelos/conexiones, contenido/medios, UX compartida y Beta.
+- `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
+- Estado de salida de esta fase: backlog desambiguado y planificado; implementación bloqueada hasta autorización expresa y resolución de decisiones P1.
+- HEAD anterior: ab57b03c0431fdbc7944dcb71bf306278e28fe9c; main sin cambios.

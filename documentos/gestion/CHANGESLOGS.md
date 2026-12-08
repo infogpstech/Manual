@@ -2718,3 +2718,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Parte VI image24 es duplicado exacto de Parte I image8; se reutiliza una sola copia. Parte VII image6 no aparece como medio único verificado y se mantiene fuera hasta validar su diferencia.
 - Se preparó scripts/integrar_perifericos_m2.py para validar hash Git de fuentes, SHA-256, dimensiones y formato, incorporar medios y actualizar registros en un commit.
 - Workflow ahora valida e invoca el integrador con marcador dedicado y [parity-only].
+
+## 2026-12-08 — MAN-CORR-C05: corrección del integrador de medios M2
+- Se ajustó el localizador del cierre de los bloques HTML 2.3.2–2.3.6 a la indentación real, evitando inserciones fuera de sección.
+- Se verificó que las variables CSS utilizadas existen y que el workflow ejecuta py_compile antes de la integración.
+- Próximo: ejecutar/revisar workflow dedicado y QA visual responsive.

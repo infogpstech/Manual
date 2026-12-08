@@ -140,7 +140,7 @@ def integrate_html():
     ]
     for heading, markup in groups:
         start = html.index(f"<h3>{heading}</h3>")
-        close = html.index("\n      </div>", start)
+        close = html.index("\n     </div>", start)
         html = html[:close] + "\n" + markup + html[close:]
     temp_heading = "<h4>Sensor de temperatura</h4>"
     fuel_heading = "<h4>Sensor de nivel de combustible</h4>"
@@ -148,7 +148,7 @@ def integrate_html():
     fuel_start = html.index(fuel_heading, temp_start)
     html = html[:fuel_start] + gallery("Figura fuente del sensor de temperatura", FIGURES["temperature"]) + "\n       " + html[fuel_start:]
     fuel_start = html.index(fuel_heading, temp_start)
-    close = html.index("\n      </div>", fuel_start)
+    close = html.index("\n     </div>", fuel_start)
     html = html[:close] + "\n" + gallery("Figura fuente del sensor de nivel de combustible", FIGURES["fuel"]) + html[close:]
     path.write_text(html, encoding="utf-8")
 

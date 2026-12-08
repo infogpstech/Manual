@@ -63,3 +63,9 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - El medio image24 de Parte VI es duplicado del image8 de Parte I; se incorporará una sola copia. El recurso image6 de Parte VII no aparece entre medios únicos verificados y no se duplicará sin evidencia de diferencia.
 - **Método:** script scripts/integrar_perifericos_m2.py verifica hash Git de los DOCX, SHA-256 de cada medio, dimensiones y formato; integra HTML/CSS y actualiza checkpoint/manifiesto en el mismo commit.
 - El workflow ejecuta este integrador solo con el marcador [m2-peripherals-media-only] y mantiene [parity-only] para omitir los demás integradores productivos.
+
+
+### Revisión previa de integrador
+- Se contrastó el cierre de cada bloque 2.3.2–2.3.6 con la indentación real del HTML y se ajustó el localizador de inserción para no invadir el siguiente apartado.
+- La hoja de estilos confirma que existen las variables --border, --surface y --muted utilizadas por la galería.
+- El workflow compila el integrador con py_compile antes de ejecutarlo. La primera ejecución con el localizador anterior puede fallar; el commit de corrección vuelve a disparar el workflow con el script corregido.
