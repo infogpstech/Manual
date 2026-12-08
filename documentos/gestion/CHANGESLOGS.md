@@ -2826,3 +2826,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - C09: offset sticky común para h1–h4; QA M1–M12 PASS en 24 páginas y 448 encabezados, gap mínimo 31 px.
 - M11 render PASS en 360/390/768/1366, focus.overlap=false; tres imágenes cargadas y cero errores.
 - C10: alt/caption del pin 87a y literal `\n` corregidos; estado de uso del pin 87a queda pendiente de validación técnica (BLK-006).
+
+
+## 2026-12-08 — MAN-CORR-C11: estructura y figuras M12
+- Reordenados encabezados 01–06 y tabla de parámetros bajo sección 03.
+- Tabla LED reconstruida con patrones de color por grupo; numeración duplicada de pasos 1–3 retirada.
+- Pares de imágenes de pasos 1 y 3 en grid responsive; figura celular agrupada con una sola captura sin ampliación y texto OCR retirado.
+- Encabezado 4.7 colocado después de 4.6. QA Chromium pendiente.

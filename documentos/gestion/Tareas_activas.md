@@ -14,3 +14,6 @@ El registro vigente de tareas es [Tareas_activas_66.md](Tareas_activas_66.md).
 - Tareas_activas_57.md conserva MAN-CORR-A05; Tareas_activas_56.md conserva MAN-CORR-A04.
 - Rama de trabajo: redesign/manual-ux-2026-11-30.
 - Rama base: main — NO MODIFICAR.
+
+
+- MAN-CORR-C11 — M12 Dashcam JC371: QA-VIS-081–086 implementadas; QA Chromium 390/768/1366 pendiente.

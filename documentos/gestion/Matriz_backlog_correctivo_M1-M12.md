@@ -105,3 +105,9 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### Estado C10 — parcial
 - Corrección de etiqueta pin87a y literal HTML completada con QA PASS.
 - Afirmación de no uso del pin87a bloqueada por BLK-006.
+
+
+### MAN-CORR-C11 — P2 M12
+- QA-VIS-081–086 implementadas; QA Chromium 390/768/1366 pendiente.
+- QA-VIS-087 sticky ya resuelto por C09.
+- QA-VIS-090 permanece bloqueada por validación técnica independiente.

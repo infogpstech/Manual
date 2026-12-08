@@ -1793,3 +1793,13 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] QA M11 4/4 viewports PASS; tres imágenes cargadas, cero rotas, cero alt ausentes, cero overflow, cero errores JS/consola.
 - [x] QA sticky verifica fila 87a Azul y ausencia del literal.
 - [ ] BLK-006: confirmar técnicamente si pin87a debe permanecer sin uso. No cambiar la advertencia hasta aprobación.
+
+
+## M12 — MAN-CORR-C11, correcciones estructurales y visuales
+- [x] Reubicar encabezados 01–06 junto a sus secciones y colocar tabla de parámetros bajo 03 / Información de operación.
+- [x] Diferenciar patrones LED rojo, verde, azul y blanco según PDF p.3.
+- [x] Retirar duplicación de marcadores en pasos 1–3; conservar numeración de fotografías.
+- [x] Agrupar fotos de pasos 1 y 3 en pares horizontales en tablet/escritorio y verticales en móvil.
+- [x] Eliminar captura celular duplicada y texto OCR; reagrupar equipo + captura con marco y alt/captions; limitar captura a 340 px.
+- [x] Reubicar encabezado 4.7 después de 4.6.
+- [ ] Ejecutar QA Chromium 390/768/1366 y revisar capturas.

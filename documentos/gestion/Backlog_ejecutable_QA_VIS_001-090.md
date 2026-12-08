@@ -471,3 +471,9 @@ Un paquete se cierra solo cuando:
 ### Cierre parcial MAN-CORR-C10
 - Diagrama M11 identifica pin 87a azul en alt/caption; literal `\n` eliminado; QA visual PASS.
 - Uso/no uso de pin87a pendiente de ficha OEM/aprobación (BLK-006).
+
+
+## MAN-CORR-C11 — M12 QA-VIS-081–086
+- Estructura 01–06 y tabla parámetros corregidas.
+- LED por color, numeración de pasos, pares de imágenes, figura celular duplicada y encabezado 4.7 corregidos.
+- QA 390/768/1366 pendiente; QA-VIS-090 (contradicción de ubicación) y BLK-006 no se modifican.
