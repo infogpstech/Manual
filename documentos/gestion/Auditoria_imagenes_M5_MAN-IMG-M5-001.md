@@ -99,3 +99,14 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Esto reemplaza el estado de fallo global registrado para el run `48130173808`. La comprobación responsive general más reciente del sitio está aprobada.
 - No se ejecutó un job de geometría de imágenes específico para M5 en el run nuevo. Por tanto, M5 queda con QA responsive global PASS, pero el cotejo visual específico de las 29 imágenes y sus posiciones sigue abierto.
 - Se conserva MAN-M5-CONT-001 y MAN-M5-EDIT-001 como pendientes de contenido/editorial.
+
+## Implementación MAN-M5-CONT-001 / MAN-M5-EDIT-001 — 2026-12-08
+
+- Estado: IMPLEMENTADO EN M5; el desarrollo procedimental queda concentrado en M6.
+- Se retiró de M5 el bloque duplicado «Técnicas para desarmar plásticos» de páginas 38–39, dado que M6 ya contiene la adaptación del procedimiento y las figuras correspondientes.
+- M5 conserva las imágenes de herramientas plásticas `m2_prevencion_de_corto_circuito_11.png` y `m2_prevencion_de_corto_circuito_14.png`, en el orden previo, con texto descriptivo limitado a identificación/función de herramientas.
+- Se eliminó el párrafo duplicado sobre desconexión general de batería; permanece una sola advertencia directa, sin «Este manual no recomienda».
+- Se retiró el microtexto editorial «El lector debe prestar especial atención…».
+- Verificación manual: 29 imágenes antes/después; rutas de herramientas conservadas en el orden original; no queda el bloque de procedimiento ni la autorreferencia indicada.
+- Commit M5: `f9006f5ce216500c87890d5e06c8efa640162d10`.
+- Registro global: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
