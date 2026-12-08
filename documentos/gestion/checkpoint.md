@@ -26,12 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-MAESTRO-105 (2026-12-07)
-- Se actualizó `Tareas_activas.md` para apuntar a `Tareas_activas_50.md`, que es el registro vigente tras el cierre M12. El maestro anterior apuntaba incorrectamente a Tareas_activas_39.md y conservaba M2 como tarea actual.
-- Auditoría visual M1–M12 cerrada observacionalmente; QA-VIS-081–088 quedan en la auditoría única. Incidencias correctivas y aceptación Beta física siguen abiertas.
-- Próxima actividad sin alterar producción: consolidar y priorizar el backlog correctivo. La implementación requiere autorización expresa del responsable.
-- Commit anterior de cierre M12: cea02980951467808e233d77b80f34329c767a60. Rama main verificada en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9; no modificada.
-
 ## MAN-CP-MAN-QA-CORRECTIVO-001-INICIO-106 (2026-12-07)
 - Cierre M12 revalidado: run 47948110709 SUCCESS; 4 capturas M12, 0 fallos; artifact 16116703377, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
 - El script auxiliar cambió solo dos literales m11→m12; respaldo temporal exacto y diff revisado, node --check PASS. Sin cambios productivos.
@@ -346,4 +340,16 @@
 - **Limitación:** render integrado del sitio completo pendiente por limitación de red.
 - **Siguiente tarea:** MAN-CORR-C05 — botón de pánico y figuras de periféricos M2.
 - **HEAD anterior:** 80257408f08e53dae58398bc9cafc9ac31781089. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-INICIO-136 (2026-12-07)
+- **Tarea:** MAN-CORR-C05 — ordenar imágenes del botón de pánico y restituir figuras fuente de periféricos M2.
+- **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgos:** QA-VIS-057, 060, 061, 066 y 067.
+- **Fuentes verificadas:** manual.html páginas impresas 9–15 (manual084.png–manual090.png) y páginas 55–56 (manual055.png–manual056.png); cotejos visuales/textuales QA-VIS-057/060/061/066/067.
+- **Botón de pánico 2.3.1:** los cuatro sujetos existen como recursos m2_boton_de_panico_1–4. La secuencia fuente es pulsador redondo → rectangular → empalme → ubicación instalada. El DOM actual es rectangular (_1) → empalme (_3) → redondo (_2) → instalado (_4). Se corregirá solo el orden DOM, manteniendo los cuatro archivos y textos.
+- **Periféricos 2.3.2–2.3.6:** la fuente contiene figuras de antena, micrófono/cable y pines MICP/AGND, dos ubicaciones de micrófono, parlante, esquema de cableado y ubicación, buzzer, conjunto de sensor de temperatura y sensor de nivel. No hay recursos individuales correspondientes en assets/images ni etiquetas de imagen en esos bloques; solo están los PNG completos de páginas fuente manual084–manual090. No recortar/redibujar ni usar páginas completas como sustituto de figuras individuales sin un método de extracción verificable.
+- **Criterio:** incorporar únicamente figuras originales extraídas fielmente del DOCX/PDF, en el bloque y secuencia correspondientes; conservar dimensiones/proporción y pies descriptivos. No recrear iconos, diagramas ni pinouts.
+- **Tarea realizada en este commit:** auditoría focalizada y checkpoint; no se modifica HTML/CSS ni recursos productivos.
+- **Siguiente paso inmediato:** crear respaldo exacto de modulo2.html; reordenar los cuatro recursos del botón de pánico y dejar registrado el bloqueo de extracción de figuras individuales. Buscar método verificable de extracción sin modificar los documentos fuente.
+- **HEAD anterior:** 6d4a297845c1adc455a90d29afee19899385c63d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

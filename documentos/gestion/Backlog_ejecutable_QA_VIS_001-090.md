@@ -122,8 +122,8 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 **MAN-CORR-C05 — Botón de pánico y figuras de periféricos**
 - QA: 057, 060, 061, 066, 067.
 - Archivo: `modulos/modulo2.html`, recursos originales de `assets/images/`.
-- Acción: cotejar orden de imágenes de botón de pánico; restituir las figuras originales de ubicación del parlante, buzzer, conjunto de temperatura y sensor de nivel; mantener los detalles de conductores y compatibilidad fuente.
-- Aceptación: cada figura original aparece junto al texto que explica, sin sustitución por iconos ni recreación; pinout y colores conservados.
+- Acción: ordenar botón de pánico como fuente (redondo, rectangular, empalme, instalado). Restituir figuras originales de antena, micrófono, parlante, buzzer, temperatura y nivel. Auditoría confirma que no existen archivos individuales equivalentes en assets/images; los PNG disponibles son páginas completas manual084–090. Extraer desde DOCX/PDF originales, verificar visualmente y hash antes de incorporar; no recrear ni sustituir por páginas completas.
+- Aceptación: orden fuente restaurado; cada figura original junto a su texto, sin sustitución por iconos ni recreación; pinout y colores conservados; C05 no cierra mientras la extracción siga bloqueada.
 
 **MAN-CORR-C06 — Antena, micrófono, parlante y sensores**
 - QA: 060, 065, 066, 067.

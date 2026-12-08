@@ -2693,3 +2693,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se conservaron listas/diagramas de pinout completos: 16 pines GV300, 6 GV58LAU y 4 GV75W.
 - Mockup Playwright/Chromium 390/768/1366 PASS; sin overflow de página y con scroll interno de galerías.
 - Próxima tarea: MAN-CORR-C05 — botón de pánico y figuras de periféricos M2.
+
+## 2026-12-07 — Inicio MAN-CORR-C05: botón de pánico y periféricos M2
+- Se cotejaron QA-VIS-057/060/061/066/067 y páginas fuente manual055–056 y manual084–090.
+- Botón de pánico: los cuatro recursos existen; orden DOM actual difiere de fuente. Se autoriza reordenar a redondo, rectangular, empalme e instalado.
+- Antena, micrófono, parlante, buzzer y sensores: figuras fuente confirmadas ausentes en M2; no hay recursos individuales equivalentes en assets/images. Los PNG disponibles son páginas completas, por lo que la extracción fiel debe resolverse antes de publicar.
+- Se crearon Auditoria_MAN-CORR-C05.md, Plan_MAN-CORR-C05.md y Tareas_activas_65.md; maestro y backlog actualizados.
+- No se modificó código ni recursos productivos en este commit. Próximo: respaldo exacto y corrección acotada del orden del botón de pánico.

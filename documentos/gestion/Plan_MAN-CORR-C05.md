@@ -1,0 +1,33 @@
+# Plan de implementación — MAN-CORR-C05
+
+- **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes.
+- **Fecha:** 2026-12-07.
+- **Checkpoint:** MAN-CP-MAN-CORR-C05-INICIO-136.
+
+## Objetivo
+Restituir la secuencia fuente del botón de pánico e incorporar las figuras originales faltantes de antena, micrófono, parlante, buzzer y sensores, sin recrear recursos ni modificar instrucciones técnicas.
+
+## Fase inmediata
+1. Crear respaldo exacto de modulos/modulo2.html.
+2. Reordenar los cuatro contenedores de botón de pánico a: m2_boton_de_panico_2.png (redondo), _1.png (rectangular), _3.png (empalme), _4.png (instalado).
+3. Verificar que cada alt y recurso sigan asociados al sujeto correcto.
+4. Comparar el diff para confirmar que no cambió texto, pinout, colores ni otras secciones.
+
+## Fase de extracción pendiente
+1. Obtener los DOCX originales Parte I y Parte VI o los objetos de imagen originales del PDF.
+2. Extraer cada imagen sin recomponer, redibujar ni alterar su contenido; conservar una copia fuente y calcular hash.
+3. Comparar visualmente cada extracción con la página fuente y registrar dimensiones, proporción y ubicación.
+4. Incorporar recursos individuales en assets/images con nombres descriptivos y referencias en el bloque 2.3 correspondiente.
+5. Añadir alt text descriptivo y pies solo cuando aporten identificación técnica.
+6. Previsualizar 390/768/1366 px y confirmar que no se recorten ni deformen.
+7. Mantener cualquier diferencia de contenido/pinout bajo sus tareas QA correspondientes; no mezclar cambios.
+
+## Criterios de aceptación
+- Secuencia del botón de pánico igual a la fuente.
+- Figuras individuales de antena, micrófono, parlante, buzzer, temperatura y nivel restituidas desde la fuente original.
+- Cada figura queda junto al texto que la explica, con proporción intacta.
+- Sin cambios a instrucciones técnicas, pinouts o documentos fuente.
+- Respaldo, Code Review, responsive y trazabilidad de hashes registrados.
+
+## Limitación actual
+El repositorio expone PNG de páginas completas, no los objetos gráficos individuales. No se improvisará un recorte ni se publicará una página completa como sustituto de las figuras. C05 permanece abierta hasta resolver la extracción fiel.

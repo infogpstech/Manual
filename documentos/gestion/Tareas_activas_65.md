@@ -1,0 +1,50 @@
+# Registro de tareas activas — continuación 65
+
+## MAN-CORR-C05 — botón de pánico y figuras de periféricos M2
+
+- **Fecha:** 2026-12-07.
+- **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes.
+- **Prioridad:** media.
+- **Rama:** redesign/manual-ux-2026-11-30.
+- **Base protegida:** main — NO MODIFICAR.
+- **Estado:** AUDITORÍA COMPLETADA; orden del botón de pánico listo para implementación. Incorporación de figuras individuales bloqueada por extracción de fuente.
+- **Checkpoint de inicio:** MAN-CP-MAN-CORR-C05-INICIO-136.
+
+### Hallazgos y acciones
+
+**QA-VIS-057 / QA-VIS-061 — botón de pánico 2.3.1**
+- La fuente muestra cuatro imágenes en orden: pulsador redondo, pulsador rectangular, empalme/cableado, ubicación instalada.
+- La web dispone de los cuatro recursos: m2_boton_de_panico_1.png (rectangular), _2.png (redondo), _3.png (empalme), _4.png (instalado).
+- El DOM actual está en orden _1, _3, _2, _4. Acción segura: reordenar a _2, _1, _3, _4, sin cambiar textos, rutas ni recursos.
+- La asignación «Naranja en la mayoría de modelos» y la sección «Configuración de instalación estándar» siguen sujetas a las decisiones registradas en QA-VIS-061/064/069; esta tarea no modifica esos textos.
+
+**QA-VIS-057 / 060 — antena y micrófono 2.3.2–2.3.3**
+- Fuente p.9: figura del conector tipo F/antena y fotografía del conjunto de antena.
+- Fuente pp.9–11: micrófono/cable, detalle rojo/dorado y pines MICP/AGND, arnés y dos ubicaciones.
+- M2 no tiene referencias de imagen en esos bloques. No hay archivos individuales con esos sujetos en assets/images.
+
+**QA-VIS-057 / 060 / 066 / 067 — parlante, buzzer y sensores 2.3.4–2.3.6**
+- Fuente p.12: parlante; p.13: cableado y pines; p.14: ubicación del parlante y buzzer; p.15: conjunto sensor de temperatura y sensor de nivel.
+- M2 no tiene referencias de imagen en esos bloques. No hay archivos individuales de estas figuras en assets/images.
+- Se conservan las asignaciones/pinouts y las cautelas existentes; no se añaden instrucciones de instalación ni se alteran detalles técnicos en esta tarea.
+
+### Bloqueo de extracción de figuras
+- El repositorio contiene las páginas completas manual084.png–manual090.png y el HTML convertido; no se encontraron imágenes individuales equivalentes en assets/images.
+- No insertar las páginas completas como figuras de contenido ni fabricar/recrear las imágenes.
+- Buscar y documentar un método reproducible para extraer los objetos gráficos originales del DOCX/PDF conservando su integridad. Hasta entonces, registrar cada figura pendiente y no declarar C05 cerrado.
+
+### Alcance de implementación inmediata
+- modulos/modulo2.html: respaldar y reordenar únicamente los cuatro img-container del botón de pánico a _2, _1, _3, _4.
+- No modificar CSS, JavaScript, textos, pinouts ni otros módulos.
+- La restitución de figuras individuales se ejecutará en una continuación de C05 cuando exista extracción verificable.
+
+### Criterios de aceptación
+1. Orden visual del botón de pánico coincide con fuente: redondo, rectangular, empalme, instalado.
+2. Los cuatro recursos se conservan sin edición y con alt correcto.
+3. Se inventarían todas las figuras ausentes de 2.3.2–2.3.6.
+4. No se inventan imágenes ni se sustituyen por capturas completas de páginas.
+5. No se modifica contenido técnico ni se altera la fuente DOCX/PDF.
+6. Diff acotado, respaldo exacto, Code Review y verificación de referencias.
+
+### Siguiente tarea
+Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individuales y completar su incorporación. No saltar a C06 mientras C05 siga parcialmente bloqueada.
