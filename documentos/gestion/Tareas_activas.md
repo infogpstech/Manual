@@ -103,3 +103,16 @@
 - Acción propuesta para la fase autorizada: trasladar el bloque textual 1.1–1.6 a M6 junto con las figuras, o documentar una separación editorial deliberada. Evitar duplicación.
 - Restricción actual: no modificar HTML/CSS/JS/assets durante la etapa de auditoría visual.
 - QA: el workflow general `48130173808` falló en `chromium-responsive` (149 ejecuciones, 84 incidencias); se requiere diagnóstico y ejecución focalizada posterior para M5/M6.
+
+## MAN-M6-VISUAL-002 — composición de figuras e icono amarillo
+- Estado: ABIERTO — revisión visual/editorial.
+- Hallazgos: distribución web centrada/apilada distinta de la composición escalonada de páginas fuente 38–39; falta triángulo amarillo junto a la nota de daños accidentales en M6 §6.5.
+- Evidencia: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`, sección MAN-M6-VISUAL-002.
+- Acción propuesta: decidir si se aproxima la composición de la fuente; añadir el recurso amarillo `warning_icon.png` junto a la nota de §6.5, conservando el rojo de §6.6 para el riesgo eléctrico.
+- Restricción: no implementar durante la auditoría actual.
+- QA técnico anterior MAN-M6-VISUAL-001: PASS responsive en siete viewports; no cierra la equivalencia de composición.
+
+## Aclaración MAN-M5-CONT-001
+- M6 sí contiene la versión reorganizada del contenido conceptual de desmontaje en 6.1 y 6.2. El hallazgo es la duplicación porque M5 conserva el bloque original 1.1–1.6.
+- Acción propuesta: mantener la versión organizada de M6 y retirar la repetición de M5 en fase autorizada.
+- Se añadió metatexto en M5 línea 266 («Este manual no recomienda…») para reformulación directa, conservando la advertencia técnica.
