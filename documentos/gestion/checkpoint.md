@@ -1837,3 +1837,15 @@
 - M2 §2.3.3: se registra MAN-M2-EDIT-001 por la mención metatextual «La Parte VI menciona…»; conservar compatibilidad GV300W/GV310LAU y retirar referencia documental en fase de corrección.
 - MAN-M3-EDIT-001 sigue ABIERTO: la numeración 3.1.3 debe cotejarse con Word Parte III antes de corregir.
 - El job general `chromium-responsive` seguía en ejecución; no se declara PASS global. No se realizaron cambios productivos al manual.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — reinicio desde M1 (2026-12-08)
+
+- HEAD documental de inicio: `dde92ee4d01ae29d85fc6ab1c8ef68060324a8c1`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Se reinicia el recorrido de auditoría visual desde M1 hasta M12. Las auditorías anteriores se conservan como antecedentes, pero no sustituyen la nueva comparación módulo por módulo.
+- Normas completas revisadas: `NORMAS_DESARROLLO.md` y `Normas_repositorio.md`. La auditoría actual es solo observación/cotejo/registro; no se modifican archivos productivos hasta completar el recorrido y contar con autorización de implementación.
+- M1 iniciado: fuente HTML `manual.html` páginas 5–8 identificadas; equivalencias preliminares: p.6 introducción/presaberes GPS, p.7 habilidades del técnico, p.8 términos y conceptos clave. Falta render y comparación visual con PDF/Word y navegador.
+- M1 web: tres iconos de aviso localizados (dos amarillos y uno rojo). El inventario de código no demuestra todavía fidelidad visual, ubicación exacta ni ausencia de overflow; quedan pendientes capturas a 390 px y escritorio.
+- Requisito editorial nuevo: retirar el glosario de M1 y ubicarlo al final del manual web, después de M12. Añadir ACC, accesorios, ignición, START (normalización de «STAR» si se refiere a la posición de arranque) y SHOCK (apagado mediante halar un cable designado, limitado al término operativo y al procedimiento autorizado). Implementación reservada para la fase posterior.
+- Registro detallado: `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`.
+- Próximo paso inmediato: completar render y cotejo visual de M1; revisar todas sus figuras, iconos, tablas, títulos y contenido; registrar discrepancias antes de continuar a M2.

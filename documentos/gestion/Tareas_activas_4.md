@@ -174,3 +174,14 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 
 - Estado: ABIERTO para fase de corrección autorizada.
 - M2 §2.3.3 contiene «La Parte VI menciona como compatibles…». Conservar los modelos y la condición de compatibilidad, pero eliminar la referencia metatextual al documento fuente en una fase posterior.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — reinicio de auditoría visual completa desde M1
+- Estado: EN CURSO; M1 iniciado.
+- Alcance: volver a comparar cada módulo del 1 al 12 con PDF/Word y HTML fuente; revisar imágenes fuera de contexto, orden, posición respecto del texto, tamaño, proporción, alineación, recortes, iconos, tablas, títulos, navegación y scroll horizontal en móvil/escritorio.
+- Los resultados de auditorías anteriores se conservan como antecedentes, pero no se consideran aprobación de este recorrido nuevo.
+- Restricción de fase: solo observación, comparación visual y registro; no editar contenido, HTML, CSS, JS ni medios productivos durante la auditoría.
+- Requisito de implementación posterior: trasladar el glosario desde M1 al final del manual web, después de M12, manteniendo navegación y anclas.
+- Términos nuevos: ACC, accesorios, ignición (IGN), START (aclarar que «STAR» se normaliza si el responsable se refiere a START) y SHOCK (apagado mediante halar un cable designado; no generalizar el método ni inventar un mecanismo).
+- M1: fuentes HTML p.5–8 localizadas; tres iconos de advertencia inventariados; pendiente render comparativo y revisión visual real. Auditoría: `Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`.
+- Criterios de avance: completar un módulo, registrar hallazgos y tareas, luego pasar al siguiente. No declarar módulo aprobado sin evidencia visual comparativa.

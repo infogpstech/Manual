@@ -156,3 +156,10 @@
 - M2 periféricos PASS en ocho viewports; 37 imágenes, cinco imágenes de micrófono visibles y cero overflow/errores.
 - M4, M6, M8, M9, M12, M3 baterías, M7 focalizado, navegación/teclado y sticky offset: jobs PASS.
 - QA global responsive aún en ejecución al registrar esta entrada; no se declara resultado global.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001
+- Se reinicia la auditoría visual comparativa desde M1 y en orden hasta M12; los registros previos permanecen como antecedentes.
+- Se crea `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md` con alcance, criterios, hallazgos preliminares de M1 y requisitos de revisión de imágenes fuera de contexto y scroll horizontal.
+- Se registra la futura reubicación del glosario al final del manual web y la incorporación de ACC, accesorios, ignición, START y SHOCK.
+- Sin cambios en contenido ni código productivo; fase actual de auditoría y registro.

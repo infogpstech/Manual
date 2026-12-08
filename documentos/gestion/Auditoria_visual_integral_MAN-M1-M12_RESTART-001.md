@@ -1,0 +1,69 @@
+# Auditoría visual integral reiniciada — MAN-AUDIT-M1-M12-RESTART-001
+
+- Fecha: 2026-12-08.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de inicio del reinicio: `874cb002467a888bd4c657b230cde52a1930f0dc`; HEAD documental actualizado antes de este registro: `dde92ee4d01ae29d85fc6ab1c8ef68060324a8c1`.
+- Alcance: recorrido completo y secuencial desde M1 hasta M12.
+- Estado: EN CURSO; M1 iniciado, no aprobado.
+- Fase: exclusivamente auditoría visual comparativa y registro. No modificar HTML/CSS/JS, imágenes ni contenido productivo durante esta fase.
+- Fuentes principales: `documentos/fuentes/Manual Borrador.pdf`, Word Partes I–VII y `documentos/fuentes/manual/manual.html` con sus páginas PNG.
+- Prioridad: cotejo visual renderizado, no solo análisis de código. Revisar posición/contexto de cada imagen, proporción, dimensiones, alineación, orden, recorte, ajuste respecto del texto, iconos, tablas, navegación, títulos y desbordamiento en móvil/escritorio.
+
+## Reglas de reinicio
+
+1. Se reinicia la revisión desde M1 aunque existan auditorías previas. Los registros anteriores se conservan como antecedentes, no como aprobación vigente de este nuevo recorrido.
+2. Avanzar módulo por módulo y apartado por apartado. No saltar al módulo siguiente hasta dejar registrados los hallazgos y las limitaciones verificables del actual.
+3. Registrar por cada imagen: nombre/identificador, contenido, sección y párrafo asociado, ubicación real y ubicación esperada, orden, dimensiones fuente/web disponibles, relación de aspecto, alineación, márgenes, recorte, ajuste de texto, viewport y si provoca overflow.
+4. Distinguir scroll horizontal interno expresamente diseñado de desbordamiento no deseado de la página. No aceptar filas horizontales de imágenes que sustituyan el flujo vertical de la fuente.
+5. No declarar equivalencia visual sin comparar renders de la fuente y del sitio web a tamaños equivalentes.
+6. No borrar ni reemplazar recursos fuente; toda discrepancia queda registrada para una fase de implementación posterior.
+
+## M1 — primer recorrido
+
+### Archivos y fuentes examinados
+
+- Web: `modulos/modulo1.html`, 243 líneas, blob `25412ed5d6e3799b389b86010d7d0de4832dbdc4`.
+- Estilos: `assets/css/style.css`; reglas globales de imágenes y contenedores requieren inspección visual efectiva en cada módulo.
+- Navegación: `assets/js/navigation.js`; construye el índice y añade paginación para los doce módulos.
+- Fuente HTML: `documentos/fuentes/manual/manual.html`; páginas 5–8 contienen introducción, presaberes y términos/conceptos clave.
+- Páginas fuente identificadas en el HTML: página 5 `manual005.png`, página 6 `manual006.png`, página 7 `manual007.png`, página 8 `manual008.png`.
+- Correspondencia inicial: la página 6 comienza el bloque «I - PRESABERES» y presenta 1.1 Sistema de Rastreo GPS, fundamentos y componentes; página 7 contiene conocimientos/habilidades básicas; página 8 inicia términos y conceptos clave.
+
+### Inventario visual preliminar del M1 web
+
+- Tres iconos de advertencia identificados:
+  - `warning_icon.png`, línea 60: triángulo amarillo junto a la advertencia sobre intervención de red CAN.
+  - `warning_icon.png`, línea 71: triángulo amarillo junto a la advertencia sobre secuencias de encendido.
+  - `warning_icon1.png`, línea 149: triángulo rojo junto a advertencia sobre intervención del sistema eléctrico.
+- El código coloca los tres iconos dentro de sus respectivos bloques de aviso. Esto confirma contexto estructural, pero no sustituye comprobar su posición, tamaño, alineación y proximidad en el render móvil/escritorio.
+- No se confirma todavía el comportamiento visual real ni la ausencia de desbordamiento en M1. Requiere captura del navegador.
+- La auditoría anterior describió páginas fuente 5–8 como marcadores de baja calidad en algunas páginas. Este reinicio exige revisar las imágenes originales `manual005.png`–`manual008.png` y los Word correspondientes antes de mantener esa conclusión.
+- Hallazgo de contenido/estructura: el glosario operativo está actualmente dentro de M1, acordeón «1.4. Glosario de términos operativos», panel `m1-glosario-terminos`, líneas 178–220 y siguientes. Requisito nuevo: trasladar el glosario al final del manual web, después de M12. No ejecutar durante esta fase de auditoría.
+- El índice lateral actual obtiene apartados de los módulos mediante `navigation.js`; la futura ubicación global del glosario debe conservar navegación, anclas y accesibilidad sin presentarlo como apartado del M1.
+
+### Requisitos nuevos para el glosario final
+
+Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consistentes:
+- **ACC:** posición/señal de accesorios del sistema de encendido; alimenta determinados circuitos de accesorios según el diseño del vehículo. No asumir que todos los vehículos la implementan igual.
+- **Accesorios:** equipos o funciones auxiliares instalados o alimentados en el vehículo; el alcance depende del modelo y del servicio.
+- **Ignición (IGN):** posición o señal eléctrica de encendido definida por el fabricante. No implica necesariamente que el motor esté funcionando.
+- **START (arranque):** posición o comando que solicita accionar el motor de arranque. «STAR» se normaliza como «START» si se refiere a esta posición.
+- **SHOCK:** término operativo solicitado para identificar el apagado mediante la acción de halar un cable designado. La definición debe limitarse a esa descripción y remitir al procedimiento autorizado; no generalizarlo como método aplicable a todos los vehículos ni inferir un mecanismo eléctrico no documentado.
+
+### Hallazgos pendientes de completar en M1
+
+- Renderizar y comparar páginas fuente 5–8 con las secciones web equivalentes, tanto PDF como Word cuando existan.
+- Inspeccionar visualmente las tres advertencias en 390 px y escritorio; medir dimensiones renderizadas y confirmar que los iconos no quedan separados del texto, no deforman el bloque y no producen overflow.
+- Revisar todas las imágenes y tablas del M1, no solo los tres iconos ya localizados.
+- Comparar íntegramente títulos, secuencia, contenido, tabla de glosario y navegación.
+- Registrar discrepancias exactas con página/figura y captura. Estado M1: ABIERTO.
+
+## Criterios de cierre por módulo
+
+- Fuente y web comparadas visualmente por sección.
+- Todas las imágenes identificadas y vinculadas al párrafo/tema correcto.
+- Sin imágenes fuera de contexto, ausentes, duplicadas, deformadas o recortadas sin justificación.
+- Sin scroll horizontal no deseado en la página; figuras responsivas y conservando proporción.
+- Iconos, tablas, títulos, navegación y jerarquía revisados.
+- Hallazgos, limitaciones, tareas de corrección y evidencia registrados.
+- Módulo siguiente solo después de completar el registro del actual.
