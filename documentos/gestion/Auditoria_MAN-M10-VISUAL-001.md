@@ -75,3 +75,12 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - Se conservaron los tres apartados de fabricantes. Su trazabilidad sigue abierta porque el HTML fuente contiene ejemplos de fabricantes en otros módulos, pero no se localizaron los tres encabezados con esos nombres.
 - M10 queda con tres acordeones; 9 div abiertos y 9 cerrados.
 - Commit: `7fa73d98fc333d155f296b3704acb4fa1fe92aae`.
+
+
+## Trazabilidad con Word Parts V–VI — 2026-12-08
+
+- Parte V menciona Audi, Volkswagen, Mercedes-Benz y BMW en el apartado de bombas de combustible con alimentación temporizada.
+- Parte VI menciona BMW, Mercedes-Benz y Porsche en la recomendación de no intervenir sistemas de bloqueo cuando no exista un método seguro y comprobado.
+- No se localizaron menciones de Toyota, Lexus ni Mini en el texto extraído de las partes I–VII.
+- Los tres apartados actuales de M10 son advertencias generales y no contienen pinouts ni instrucciones específicas de conexión. Se conservaron sin atribuirles respaldo documental no localizado.
+- Estado: trazabilidad parcial; confirmar si Toyota/Lexus y Mini son ampliaciones aprobadas o si deben retirarse en una etapa autorizada.
