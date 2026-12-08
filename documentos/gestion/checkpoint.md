@@ -1275,3 +1275,10 @@
 - M3: se verificó que los hallazgos principales MAN-M3-VIS-001–004 ya están implementados. MAN-M3-VIS-005 requiere contraste de Word Parte III para resolver la composición de recepción; MAN-M3-VIS-009 requiere decisión técnica por contradicción del probador. No se altera contenido técnico por inferencia.
 - Resultado de esta sesión: arranque documental y revisión manual realizados; sin cambios productivos M2/M3 porque los pendientes prioritarios carecen de fuente/decisión suficiente. Próximo paso: desbloquear M2/M3 y continuar secuencialmente con M4–M12.
 - Commits de arranque: plan `78d94555f845935d306442428a724e32e0dbd5b4`; tareas `d693cf4785a4ae0fdcaa260b502ecc8dd59f767a`.
+
+
+## Cierre de registro de arranque — 2026-12-08
+
+- Changelog de inicio de implementación: commit `a26a47e24c2bcd6f899cdfca81ccb305d888bf49`.
+- Estado de implementación productiva: aún sin cambios M2/M3; pendientes técnicos bloqueados por evidencia OEM/Word/decisión técnica, no por falta de ejecución.
+- Se mantiene la prioridad M2→M3; no avanzar a M4 antes de resolver o documentar formalmente la disposición de los bloqueos M2/M3.
