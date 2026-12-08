@@ -156,3 +156,5 @@
 - M7 incluye ahora el ejemplo Volvo en la localización de fusibles/relés de bomba, la fotografía de fusilera en «Relé frente a fusible» y una subsección independiente «Corte a la alimentación de la bobina de alta (Italika Z125)», con la advertencia de compatibilidad para motocross 2T.
 - Los recursos se extraen del DOCX con validación CRC omitida por corrupción parcial del paquete; las imágenes seleccionadas se decodifican y se revisan visualmente antes de su incorporación. La figura de distribución Volvo se recorta de `manual063.png` conservando la composición original.
 - El cambio productivo queda pendiente de captura renderizada focalizada y comprobación responsive en móvil/escritorio. No declarar M7 cerrado hasta completar esas pruebas.
+
+- **Corrección de formato tras la incorporación automática:** se eliminó la secuencia literal `\\n` que quedó entre la figura Kia y el título «Ejemplo Volvo»; ahora existe un salto de línea HTML normal. Commit: `6b4daa6a042aae6a95ebc4f5f0a21b9cfc16ebec`.
