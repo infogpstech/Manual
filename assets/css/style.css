@@ -573,10 +573,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m3-voltage-visuals img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto}
 .m3-voltage-dashboard,.m3-voltage-visuals .m3-tester-photo-pair{grid-column:1/-1}
 @media(max-width:850px){
- .manual-layout .m3-battery-diagram-pair{grid-template-columns:minmax(0,1fr)}
  .m3-interior-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .m3-voltage-visuals{grid-template-columns:minmax(0,1fr);gap:12px}
- .m3-voltage-dashboard,.m3-voltage-visuals .m3-tester-photo-pair{grid-column:auto}
+ .m3-voltage-visuals{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .m3-voltage-dashboard,.m3-voltage-visuals .m3-tester-photo-pair{grid-column:1/-1}
+ .m3-tester-photo-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 }
 
 
@@ -659,7 +659,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m3-tester-photo{min-width:0;margin:0}
 .m3-tester-photo svg{display:block;width:100%;height:auto}
 @media(max-width:850px){
- .m3-tester-photo-pair{grid-template-columns:1fr}
+ .m3-tester-photo-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 }
 
 /* MAN-M12-PRIVACY-001 — formulario de orden de trabajo con valores anonimizados */
