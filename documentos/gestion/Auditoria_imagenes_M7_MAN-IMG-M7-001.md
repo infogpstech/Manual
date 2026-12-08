@@ -368,3 +368,10 @@ Hallazgos visuales confirmados: M7-IMG-001 (galerías horizontales/filas desalin
 - **M7-IMG-007:** se añadió `m7_fusilera_reles_foto_fuente.png` (755×947 px) después de la comparación «Relé frente a fusible» y antes de las consideraciones sobre la bobina.
 - **M7-IMG-008:** se añadió `m7_italika_z125_bobina_alta.png` (999×1072 px) y se recuperó el método como subsección independiente, separada del apartado de ahogador (Shock). Se incluyó la nota de compatibilidad para motocross de dos tiempos.
 - **Estado de implementación:** cambios incorporados en HTML y recursos. La verificación visual renderizada y las medidas reales en 390×844 y 1440×1000 siguen pendientes; no se declara cierre de QA visual hasta revisar el artefacto focalizado.
+
+
+## Implementación de brechas de fuente M7 — 2026-12-08
+- **M7-IMG-006:** se añadieron `m7_volvo_fusilera_leyenda.png` (927×550 px) y `m7_volvo_distribucion_fusibles_reles.png` (recorte de `manual063.png`) dentro de «Cómo localizar el fusible o relé de la bomba», agrupadas bajo el título breve «Ejemplo Volvo».
+- **M7-IMG-007:** se añadió `m7_fusilera_reles_foto_fuente.png` (755×947 px) después de la comparación «Relé frente a fusible» y antes de las consideraciones sobre la bobina.
+- **M7-IMG-008:** se añadió `m7_italika_z125_bobina_alta.png` (999×1072 px) y se recuperó el método como subsección independiente, separada del apartado de ahogador (Shock). Se incluyó la nota de compatibilidad para motocross de dos tiempos.
+- **Estado de implementación:** cambios incorporados en HTML y recursos. La verificación visual renderizada y las medidas reales en 390×844 y 1440×1000 siguen pendientes; no se declara cierre de QA visual hasta revisar el artefacto focalizado.
