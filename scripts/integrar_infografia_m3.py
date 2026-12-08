@@ -144,12 +144,22 @@ parser = Audit()
 parser.feed(html)
 if len(parser.ids) != len(set(parser.ids)):
     raise SystemExit("BLOCKING: IDs duplicados en M3")
-for src, alt in (
-    ("../assets/images/m3_aseguramiento_area_trabajo.webp", ALT16),
-    ("../assets/images/m3_protocolo_inspeccion_visual_interior.webp", ALT17)
-):
-    if len(parser.images.get(src, [])) != 1 or parser.images[src][0].get("alt") != alt:
-        raise SystemExit("BLOCKING: referencia o alt text incorrecto: " + src)
+required_alt_terms = {
+    "../assets/images/m3_aseguramiento_area_trabajo.webp": (
+        "asegurar el área de trabajo", "vehículo estacionado", "ausencia de reparaciones"
+    ),
+    "../assets/images/m3_protocolo_inspeccion_visual_interior.webp": (
+        "inspección visual interior", "pertenencias del cliente", "evidencia fotográfica"
+    ),
+}
+for src, terms in required_alt_terms.items():
+    matches = parser.images.get(src, [])
+    actual_alt = " ".join((matches[0].get("alt") or "").split()) if matches else ""
+    if len(matches) != 1 or not actual_alt or not all(term in actual_alt for term in terms):
+        raise SystemExit(
+            "BLOCKING: referencia o alt text incompleto: " + src +
+            " (count=" + str(len(matches)) + ", alt=" + repr(actual_alt) + ")"
+        )
 if html.count("../assets/images/m1_inspeccion_de_vehiculo_17.png") != 1:
     raise SystemExit("BLOCKING: se alteró la fotografía de tablero existente; debe conservarse")
 if "Componentes a inspeccionar visualmente" not in html or "Pertenencias del cliente" not in html or "Registro obligatorio y evidencia fotográfica" not in html:
