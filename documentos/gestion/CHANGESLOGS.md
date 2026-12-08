@@ -12199,3 +12199,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-M2-SOURCE-VIS-004
 - Se retiraron dos fotografías suplementarias del arnés GV58LAU y un párrafo asociado que no aparecen en la estructura de la fuente PDF/HTML de M2. Se conservó la imagen compuesta _8 y la advertencia quedó debajo de ella, como en la fuente.
 - HTML: `c36df390910c19597d04a1cf4c27bedffd921fd0`. QA focalizado pendiente de repetir tras el retiro.
+
+
+## 2026-12-08 — Cierre visual M2
+- M2 aprobado tras cotejo de páginas fuente 9–13 y QA Chromium PASS en ocho anchos. Se corrigió la secuencia de modelos obsoletos, los grupos actuales se mantuvieron en una fila, se ajustaron las posiciones de advertencias y se retiraron dos figuras suplementarias ausentes de la fuente.
+- Resultado QA: 34/34 imágenes cargadas, cero overflow, 7 galerías y 18 figuras; artifact `qa-m2-peripherals-503`, run `48189679494`.
+- Auditoría: `d3064b17cde7d875392f231a2ed4ea34fe6fd219`; tareas: `659d1c5b55c945dc888326a8e7a4f445f8bba9d0`.
+- Siguiente etapa: M3.
