@@ -1157,3 +1157,8 @@
 - Run global `48134449441`: job visual M8 y `chromium-responsive` success. Esto reemplaza como evidencia vigente el run anterior que falló.
 - Nuevo hallazgo `MAN-M8-EDIT-001`: referencias editoriales «En la configuración descrita en este manual» (línea 169 aprox.) y «La fuente documenta» (línea 258 aprox.). Mantener las condiciones técnicas, retirar el metatexto en fase autorizada.
 - Commit de auditoría M8: `06a82a70c17bf0f8aef46bb9762212080e72b674`.
+
+## Registro de tarea M8 (2026-12-08)
+
+- Se añadió `MAN-M8-EDIT-001` a tareas activas para corregir dos referencias editoriales sin alterar el contenido técnico.
+- Commit de tarea: `55284ad6d057d6015e94716d2ca1e3b0e580ae37`.
