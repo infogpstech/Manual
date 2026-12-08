@@ -127,3 +127,10 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Se añadió carga diferida/decodificación asíncrona a las seis figuras interiores/exteriores (_16–_19, _21/_22) en HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
 - Extractor corregido para permitir tres capas CSS y para validar el alt descriptivo que ya existe en image17: commits `512203920cf30989f407cbc295bfc3b500a42d7e` y `2260f82018fbce2219a2ac61facd39e2859b4400`.
 - Workflow de extracción nuevo: run `48190983497`; QA responsive nuevo: run `48190983531`. Pendientes resultados.
+
+
+## MAN-M3-VIS-011 — corrección de expectativas QA y relé
+- QA imágenes M3 PASS en run `48190983531`; QA baterías FAIL por expectativas obsoletas que exigían diagramas en una columna y duplicación de la foto _8. No se aceptó el fallo como defecto de código.
+- Test actualizado en `08bae8a9f5649037e8b2d9a4a4b725374ac988a0` para verificar la composición real de la fuente: diagramas juntos, foto compuesta una vez, interior 2×2, exterior vertical y orden de voltaje.
+- Se etiquetó accesiblemente la foto compuesta (HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9`) y se corrigió el alt del relé para no asignar 24 V a ambos componentes (HTML `5a4c958809926e00476c360d0ad75d3c04771be7`).
+- Extractor M3: validación semántica de alt en vez de igualdad literal, commit `a116844a166a14973a5fad72e90e921b6a5f4e78`. Nuevos workflows pendientes.
