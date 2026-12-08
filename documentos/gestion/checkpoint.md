@@ -1039,3 +1039,10 @@
 - Se detectó una brecha potencial, pero no se confirmó que las 13 páginas pertenezcan todas a M10; algunas pueden corresponder a M6/M7.
 - Se añadió el documento de auditoría/plan y se amplió el trigger de `qa-visual-m10.yml` para ejecutar el renderizado al registrar esta tarea.
 - Estado: auditoría estática; renderizado comparativo pendiente.
+
+## MAN-M11-VISUAL-001 — corrección semántica de figuras (2026-12-08)
+
+- La prueba general contaba tres figuras como hardware ST-907 porque el formulario compartía `.source-image-figure`.
+- No faltaban imágenes: dos figuras son del equipo/arnés y una es el formulario.
+- Se separó la clase del formulario a `.img-container.img-formulario-orden.m11-order-form-figure`; se conservaron los tres recursos y sus descripciones.
+- QA general pendiente de re-ejecución.

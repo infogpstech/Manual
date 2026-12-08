@@ -1615,3 +1615,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - M10 web contiene cuatro acordeones y cero imágenes; las páginas fuente usadas por la prueba contienen QR, fusilera, relés y arneses.
 - La pertenencia de las figuras a M10 no está confirmada; no se insertan recursos hasta mapearlos a una sección y fabricante.
 - Workflow `qa-visual-m10.yml` activado por el registro de auditoría; renderizado pendiente.
+
+
+### MAN-M11-VISUAL-001 — corrección de selector de figuras (2026-12-08)
+
+- El reporte general marcaba ocho fallos por contar la imagen del formulario como una tercera figura hardware. Se separó su clase, conservando los tres recursos.
+- Re-test general pendiente.

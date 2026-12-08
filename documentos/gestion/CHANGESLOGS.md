@@ -11980,3 +11980,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Iniciada auditoría de M10 frente a las páginas fuente 66–73 y 94–98.
 - Documentada la brecha entre el HTML sin imágenes y las páginas fuente con figuras; la correspondencia de varias imágenes con M10/M6/M7 sigue por confirmar.
 - El workflow de renderizado M10 ahora se activa al actualizar la auditoría/plan.
+
+## 2026-12-08 — MAN-M11-VISUAL-001
+
+- Corregida la clasificación semántica de la captura de orden de trabajo ST-907 para que no se cuente como una tercera figura del equipo.
+- Se conservaron las dos imágenes hardware y la imagen del formulario; QA general pendiente.

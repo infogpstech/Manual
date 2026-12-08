@@ -90,3 +90,9 @@
 - La pertenencia de esas figuras a M10 no está confirmada; varias pueden corresponder a M6/M7. No insertar ni duplicar hasta verificar el contexto.
 - Auditoría: `Auditoria_MAN-M10-VISUAL-001.md`; plan: `Plan_MAN-M10-VISUAL-001.md`.
 - Próximo paso: revisar artifact `qa-visual-render-m10` tras el push y mapear páginas a secciones.
+## MAN-M11-VISUAL-001 — clasificar figuras ST-907
+- Estado: corrección aplicada; QA general pendiente.
+- Diagnóstico: no faltaban imágenes. La prueba contaba la captura del formulario como tercera imagen de hardware por compartir `.source-image-figure`.
+- Se conservan las tres imágenes y se separa el formulario con `.img-formulario-orden.m11-order-form-figure`; las dos figuras de hardware siguen con `.source-image-figure`.
+- Auditoría: `Auditoria_MAN-M11-VISUAL-001.md`; plan: `Plan_MAN-M11-VISUAL-001.md`.
+- Próximo paso: confirmar QA general en ocho anchos.
