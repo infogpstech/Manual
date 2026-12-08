@@ -12206,3 +12206,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Resultado QA: 34/34 imágenes cargadas, cero overflow, 7 galerías y 18 figuras; artifact `qa-m2-peripherals-503`, run `48189679494`.
 - Auditoría: `d3064b17cde7d875392f231a2ed4ea34fe6fd219`; tareas: `659d1c5b55c945dc888326a8e7a4f445f8bba9d0`.
 - Siguiente etapa: M3.
+
+
+## 2026-12-08 — MAN-M3-VIS-010
+- p.30: cuatro imágenes de inspección interior agrupadas en 2×2; p.31: vistas exteriores en orden vertical; p.33: diagramas de batería juntos y foto compuesta _8 sin duplicar; p.34: tablero → adaptador → toma → probador.
+- M3 HTML/CSS commits `0d851abdcddc71ebb08cbee1dd1a6c14b3aee9c2` y `556a2391b9d6652488d362dd29d193aed8c45874`.
+- Se corrige extractor M3 para aceptar tres capas CSS legítimas, commit `512203920cf30989f407cbc295bfc3b500a42d7e`.
+- QA responsive y extracción de medios originales pendientes.
