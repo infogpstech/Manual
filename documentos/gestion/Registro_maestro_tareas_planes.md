@@ -794,3 +794,105 @@ Los planes de extracción deben preservar la identificación de la fuente DOCX/P
 
 ### Conservación de contexto y restricciones editoriales
 Los planes históricos pueden registrar decisiones de no modificar contenido, no insertar recursos duplicados, no ampliar afirmaciones sin fuente o mantener una imagen fuera de publicación por procedencia/derechos. Esas restricciones son requisitos editoriales y deben trasladarse a la ficha de dominio correspondiente aunque el cambio productivo asociado no se realice. No se deben convertir notas de ejecución, hashes de respaldos ni resultados de CI en requisitos de contenido; se conservarán únicamente cuando aporten trazabilidad necesaria para identificar una fuente o una decisión.
+
+
+## Requisitos específicos consolidados desde los registros de tareas 2–66
+
+### M1 — competencias, glosario, fundamentos eléctricos y terminología
+- Mantener la portada como pieza independiente; la introducción resumida/enlazada puede figurar en el panel lateral y desarrollarse al inicio de M1 después de la portada. La tabla de contenido fuente se sustituye por la navegación lateral propia. El glosario se ubica al final del módulo.
+- Restituir las siete competencias de instalación en el orden y alcance de la fuente, conservando las aclaraciones web únicamente como complementos y sin introducir pasos, valores o especificaciones nuevas.
+- El glosario debe conservar las 14 entradas fuente, sus atributos completos y el término «Ubicación (Pooling)»; las entradas complementarias se separan después de las entradas originales y no sustituyen las definiciones fuente.
+- La terminología GNSS requiere decisión explícita: la fuente usa «Triangulación» y menciona latitud, longitud y altitud; el texto web utiliza «Trilateración». No resolver la diferencia sin aprobación; la formulación debe conservar las tres coordenadas.
+- El apartado M1 §1.2 contiene afirmaciones de carácter didáctico que deben clasificarse individualmente: ley de Ohm, P=V×I, señales analógicas 0–12 V, señales digitales ON/OFF o 0/1, PWM, Add-a-Fuse, flujo convencional/electrones, química de batería, alternador/rectificación, relés y ubicaciones orientativas. Distinguir respaldo directo, parcial y ampliación sin fuente. No convertir ejemplos en reglas universales ni agregar valores o ubicaciones sin fuente.
+- La cobertura del alternador presenta una diferencia de alcance: el PDF consolidado no contiene el desarrollo localizado en DOCX Parte VII ¶1266–1291 sobre alternador, regulador, correa, terminales, carga inteligente y diagnóstico. Registrar consulta de prevalencia entre PDF consolidado y DOCX por partes; no asumir jerarquía.
+- Las competencias y glosario deben conservar sus detalles de origen, y las tablas eléctricas deben mantener lectura móvil mediante scroll interno real cuando sea necesario, sin overflow del documento.
+
+### M2 — modelos GPS, periféricos, pinouts e imágenes
+- Antena: distinguir GV310LAU y la recomendación condicionada de GV300W en baja cobertura GNSS/redes limitadas como 2G; documentar conector tipo F roscado, ajuste sin fuerza, no doblar excesivamente ni cortar/modificar/extender el cable, y no ocultar antena y GPS juntos.
+- Micrófono: cuando la fuente del modelo lo establece, conservar rojo→pin 1 MICP y dorado→pin 2 AGND (cable gris con línea negra); conductores esmaltados con puntas estañadas; soldadura recomendada, aislamiento individual con termorretráctil/cinta y cola de rata como alternativa si no se puede soldar. No convertir estas asignaciones en pinout universal.
+- Privacidad del micrófono: mantener el alcance documentado para el titular del contrato, conversación privada y sin terceros; no introducir representantes, obligaciones legales ni interpretaciones adicionales que no estén en la fuente autorizada.
+- Parlante: rojo positivo, negro GND, blanco→pin 9 morado y azul→pin 10 morado/línea negra en el equipo/arnés correspondiente; documentar alimentación preferente desde el arnés GPS, preparación/soldadura de señales de audio y fijación en soporte metálico fijo solo cuando corresponda a la fuente exacta.
+- Buzzer y sensor de nivel de combustible: mantener el contenido conforme a fuente; no añadir pinout ni calibración que no esté documentada.
+- Sensor de temperatura: la fuente exige módulo adicional y configuración/asociación del módulo/sensor con el GPS; no inventar una conexión de arnés que la fuente no define.
+- CAN/LIN/BCM y cualquier afirmación añadida al bloque de combustible deben conservarse separadas de las instrucciones de periféricos; requieren fuente técnica/aprobación y no deben presentarse como contenido fuente validado.
+- Botón de pánico: preservar las cuatro figuras y su orden fuente (pulsador redondo, pulsador rectangular, empalme/cableado, ubicación instalada); no añadir «Naranja en la mayoría de modelos» sin fuente y no cambiar el texto de configuración estándar sin aprobación.
+- Los modelos y diagramas GV300/GV58 deben mantener el contexto correcto. Un arnés mostrado en una fuente de ensamble no debe colocarse como si fuera una imagen del apartado de modelos sin aclarar su contexto. La imagen de portafusible 5A y el aviso de ausencia de fusible aéreo requieren cotejo específico; no inferir su función.
+- Las tablas de pines deben distinguir modelo, revisión de hardware/arnés y variante; una diferencia de pin 10 GV300, GV58LAU o GV75W no se resuelve extrapolando otro modelo.
+- La figura del conector debe cotejarse con la infografía exacta de la unidad antes de energizar, condicionada a la etiqueta/ficha técnica de la variante/revisión exacta.
+- Las figuras fuente de antena, micrófono, cableado, parlante, buzzer y sensores deben tener relación individual con su apartado, orden y texto alternativo descriptivo; no insertar páginas completas ni reconstrucciones.
+- La configuración de instalación estándar contiene tres instrucciones sin respaldo literal localizado: medir ubicación oculta antes de cortar cables; cortar en diagonal conductores no usados; dejar longitud de reserva para futuras expansiones. La fuente sí exige identificar funciones y aislar correctamente conductores no utilizados, calcular longitud suficiente según ubicación/recorrido y considerar longitud adicional según puntos/funciones. Mantener la redacción existente hasta recibir decisión por cada instrucción; no generalizar el caso del botón de pánico a ubicación del GPS.
+
+### M3 — recepción, inspección, preinstalación, batería y figuras
+- La recepción debe distinguir identidad del vehículo (marca, modelo, color, año, placa, VIN), comparar documentos con vehículo físico y detener/registrar/reportar discrepancias antes de intervenir.
+- Mantener la secuencia de inspección interior/exterior, herramientas/llanta de repuesto, registro de anomalías, informe al cliente, contacto/firma y condición de inicio de instalación.
+- En el procedimiento de encendido, conservar las verificaciones de freno de estacionamiento, selector P/neutral, llave mecánica START y condiciones de Smart Key según fabricante; embrague/freno cuando corresponda y registro de testigos persistentes. No adoptar secuencias fijas de pulsaciones de presentaciones derivadas ni conducir para apagar testigos.
+- No recomendar desconexión de batería como paso general. Cualquier advertencia de testigos, SRS o restauración depende del modelo y debe remitir a procedimiento OEM/soporte autorizado; no sugerir desconectar/reconectar ni conducir para apagar testigos.
+- Diferenciar conexiones de baterías en serie/paralelo y su orden visual: diagramas serie y paralelo antes de fotografías compuestas, con orden consistente y pies/alt descriptivos.
+- No sustituir una imagen por otra por similitud numérica. La infografía de inspección interior no es equivalente a una fotografía panorámica de tablero. Los recursos de identificación, formulario, seguridad/encendido y áreas de trabajo deben validarse por hash, dimensiones y contenido visible.
+- Mantener la legibilidad del formulario de orden de trabajo en móvil mediante enlace a ampliación del recurso original cuando corresponda; no editar/redibujar el formulario ni redistribuir información personal sin confirmar que está anonimizada o autorizada.
+- Conservar las figuras WMF/EMF y otros medios vectoriales mediante extracción verificable; la conversión a raster es copia de inspección/publicación, no sustitución del original fuente.
+
+### M4–M6 — arnés, terminales, herramientas, medición y desmontaje
+- El arnés debe conservar correspondencia de funciones, calibre, colores, puntos de alimentación/tierra/ignición, recorrido y protección según fuente/modelo. No generalizar colores, calibres, puntos ni topologías.
+- Mantener criterios de empalme, preparación, soldadura, terminales, aislamiento, alivio de tensión y protección; no duplicar recomendaciones ya explicadas en otro módulo.
+- Distinguir el propósito editorial de coaxial/fibra óptica en instalación y desmontaje; evitar duplicar contenido complementario como si fuera una omisión.
+- Documentar multímetro, probador de línea, escalas y precauciones sin publicar mediciones invasivas ni valores universales no respaldados.
+- Resolver la contradicción entre el brillo del probador usado como referencia aproximada en M5 y la advertencia de M3 de no usarlo para determinar voltaje. No elegir una interpretación sin decisión técnica.
+- Medidas Torx/hex, sockets y ejemplos de modelos de vehículo solo se conservan si la fuente exacta los respalda.
+- Las herramientas plásticas, clips, tornillos, conectores, almacenamiento y reporte de daños deben mantener la secuencia fuente. Los lubricantes/aerosoles para clips requieren compatibilidad OEM; no recomendar productos genéricos.
+- El desmontaje y reinstalación deben limitar verificaciones a funciones realmente afectadas por la intervención; no añadir pruebas eléctricas genéricas, desconexión de batería ni conducción.
+
+### M7 — ignición, bloqueo, Sleep Mode, galerías y recursos audiovisuales
+- Separar instalación GPS de bloqueo remoto; la elección de método depende de arquitectura, modelo, año, variante y documentación OEM. No cortar motor en movimiento.
+- Sleep Mode y cierre remoto deben condicionarse a OEM; no retirar/desconectar sensores, forzar pestillos ni aplicar tiempos universales. Conservar tiempos específicos de equipo/relé solo con fuente exacta.
+- La ubicación del GPS siguiendo el cable del botón de pánico y su figura requieren fuente; no inferir rutas o ubicaciones.
+- Mantener Lock/Unlock como recursos individuales cuando el contexto lo requiera; retirar solo duplicados compuestos confirmados y conservar orden de galerías/figuras.
+- Las galerías Ford Territory/BCM pueden apilarse en móvil/tablet con imágenes completas y proporciones originales, manteniendo composición horizontal de escritorio cuando aplique. No recortar ni deformar.
+- Videos externos requieren fallback/enlace alternativo; una captura negra o ausencia de error de consola no demuestra reproducción. La reproducción real debe verificarse con conexión externa y registrarse como prueba separada.
+- No convertir diagramas de motocicleta, BCM, F29/RY02, bomba, fusilera o variantes Ford Territory en reglas universales. Confirmar orden fuente y contexto OEM antes de decidir.
+
+### M8 — diagnóstico y atención de fallas
+- El triage debe ser inicial, no invasivo y basado en síntomas; no atribuir automáticamente una falla al GPS.
+- Incluir causas externas y derivación cuando la falla exceda el alcance del técnico GPS: energía eléctrica, combustible, aire, chispa, compresión y sincronización; batería descargada/dañada, terminales defectuosas y persistencia de la falla ante carga.
+- Diagnóstico de no arranque tras bloqueo: identificar circuito intervenido, consultar manual/leyenda/fuente confiable para localizar fusible, medir solo en el estado eléctrico apropiado y nunca medir continuidad con circuito energizado. Reemplazar únicamente por tipo y amperaje especificados; no puentear ni sobredimensionar. Si vuelve a abrirse, detenerse y escalar.
+- La prueba temporal de alimentación por ignición es opcional y requiere autorización y compatibilidad exacta de modelo/firmware; advertir pérdida de funciones de estacionamiento/alertas, coordinar con Monitoreo, no convertirla en configuración permanente y restaurar/verificar funciones.
+- Las solicitudes de bloqueo activo pueden proceder de otro usuario/tercero autorizado según el contrato; confirmar con Monitoreo, sin explicar cómo eludir/desactivar bloqueo ni tocar relés/fusibles durante triage.
+- La prueba de corriente parasitaria, ±0,60 mA, la alimentación temporal y las pruebas de batería no deben convertirse en umbrales/procedimientos universales. No recomendar desconexión de batería como prueba general.
+- La limpieza del área exterior de estacionamiento después de retirar restos de cable debe distinguirse de la limpieza interior del vehículo.
+- La puesta en marcha debe conservar la espera por inicio/comunicación del GPS antes de continuar pruebas, condicionada al modelo; no copiar secuencias LED como universales.
+- Los formatos físicos de fusibles (Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade, PAL) pueden identificarse, pero no generalizar colores/amperajes o sistemas protegidos a partir de una imagen.
+
+### M9–M12 — vehículos especiales, fabricantes y Dashcam
+- La factibilidad de instalación debe evaluarse antes de intervenir motocicletas, vehículos pesados/refrigerados, híbridos/eléctricos, Push Start/Smart Key y vehículos de alta gama. Separar aptitud para ubicación GPS de aptitud para bloqueo; no intervenir sistemas HV/propulsión.
+- No generalizar restricciones de un año/versión a toda una marca o línea. Si falta información técnica, detenerse y escalar; no inventar métodos, pinouts, voltajes ni modelos restringidos.
+- M10: no atribuir afirmaciones a una fuente que no las contiene; identificar fuentes directas de fabricantes y mantener explícitas las ausencias.
+- M11 ST-907: módulo autónomo para el contexto CrediQ, separado de la unidad principal; no duplicar procedimientos comunes. La exigencia de separación física y alimentación constante/segura debe conservar el alcance expresado por la fuente/responsable. La figura local del arnés, tabla de pines, IMEI/SIM, orden de trabajo y coordinación de pruebas con Monitoreo deben corresponder al contenido vigente. No inventar distancia, voltaje, pines o procedimiento.
+- ST-907 pin 87a: el color azul está documentado, pero la fuente revisada no confirma que el terminal no se utilice. Mantener tabla/advertencia sin afirmar uso/no uso hasta ficha OEM o aprobación.
+- M12 JC371: incluir solo especificaciones, conexiones, ubicaciones, pasos, advertencias y figuras respaldadas por su manual. Mantener estructura de encabezados, tabla de parámetros/LED, numeración, pares fotográficos y figura celular con proporción y escala correctas. No inventar funciones, compatibilidades o especificaciones eléctricas.
+- La ubicación de montaje JC371 presenta discrepancia (inferior central frente a superior central detrás del retrovisor); requiere decisión técnica/OEM antes de cambiarla.
+- Diferenciar contenido generado por IA de imágenes originales; evitar duplicados, usar alt descriptivo y no atribuir IA/audio bidireccional u otras capacidades no confirmadas.
+
+### Requisitos de QA, pruebas Beta y mantenimiento
+- Separar auditoría observacional, corrección, QA automatizada y aceptación Beta física. El cierre de un cotejo no significa que sus hallazgos estén corregidos; un PASS de CI no sustituye inspección visual o reproducción real.
+- Registrar por módulo/elemento/viewport: fuente, página/párrafo, recurso/hash, destino, hallazgo y evidencia. Los conteos automáticos no prueban paridad.
+- Revisar viewports 320/360/390/430/768/850/1024/1440 cuando se use la matriz productiva vigente; distinguirla de resultados históricos de matrices anteriores.
+- Verificar encabezados y control sticky, overflow, scroll interno de tablas, hint condicionado a overflow real, acordeones, anclas, teclado, foco, ARIA, headings semánticos, contraste, alt, imágenes rotas, errores JS y páginas externas.
+- Para navegación lateral, el elemento activo debe seguir el scroll manual y el hash; no modificar hash/history al desplazar manualmente. Excluir destinos inexistentes y enlaces de otros módulos; mantener un único aria-current.
+- Para offset sticky, probar encabezados reales h1–h4 en los módulos afectados y no modificar contenido.
+- Los avisos de tabla deben aparecer solo cuando exista overflow real; no mostrar hint en tablas que caben.
+- La inspección de lectores de pantalla, Beta en dispositivos físicos y reproducción de videos deben registrarse como pruebas separadas y nunca inferirse desde CI.
+- No cerrar fallos axe incomplete como PASS sin análisis; distinguir contenido cross-origin de violaciones reales y conservar el detalle de hallazgos.
+- En mantenimiento editorial, no modificar fuentes Word/PDF; conservar hashes, relación de medios, backups técnicos y decisiones únicamente donde aporten trazabilidad, sin convertir logs/commits/CI en requisitos de contenido.
+
+### Consultas de decisión ampliadas derivadas de tareas históricas
+- **CONS-006 — GNSS:** aprobar la redacción que reconcilia «Triangulación» fuente con «Trilateración» técnica y conserva latitud, longitud y altitud.
+- **CONS-007 — M1 §1.2:** aprobar función de síntesis complementaria y revisar individualmente fórmulas, señales, PWM, Add-a-Fuse, batería, alternador, relés y ubicaciones sin fuente directa.
+- **CONS-008 — alternador:** determinar prevalencia/alcance del DOCX Parte VII frente al PDF consolidado, que no contiene el desarrollo técnico.
+- **CONS-009 — probador de línea:** resolver la contradicción sobre el uso del brillo como referencia de voltaje entre M3 y M5.
+- **CONS-010 — micrófono:** confirmar texto operativo de privacidad/confidencialidad limitado al titular del contrato y alcance fuente.
+- **CONS-011 — relé/terminales:** resolver por ficha OEM la función del pin 87a ST-907, los puentes/terminales de relé por variante y los casos GV300/GV58/L200.
+- **CONS-012 — fusibles/Add-a-Fuse:** decidir alcance de recomendaciones y tablas de tipos sin generalizar amperajes ni sistemas protegidos.
+- **CONS-013 — montaje JC371:** decidir ubicación de montaje según fuente OEM.
+- **CONS-014 — procedencia de imágenes:** determinar publicación de recursos con marca de agua o derechos no aclarados; no publicar mientras no haya autorización/alternativa.
+- **CONS-015 — formulario de recepción:** confirmar anonimización/autorización antes de redistribuir imágenes que puedan contener datos personales.
+- **CONS-016 — CAN/LIN/BCM:** proporcionar fuente técnica/aprobación para afirmaciones específicas añadidas fuera del contexto fuente de M2.
