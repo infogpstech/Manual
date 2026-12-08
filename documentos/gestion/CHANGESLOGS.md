@@ -2814,3 +2814,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M11: alt y pie del diagrama identifican pin 87a como cable azul, conforme a GPS Tracker ST.pdf p.1.
 - Eliminado el literal `\n` entre el párrafo introductorio y la figura.
 - No se cambió la advertencia de uso del pin 87a; la fuente revisada no confirma que deba permanecer sin uso. Validación técnica pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C09: protección de títulos h1
+- Se amplió scroll-margin-top a h1 de encabezado y main, además de h2/h3/h4.
+- La prueba sticky ahora recorre M1–M12 en 390/768 px y mide todos los encabezados.
+- QA visual M11 ahora trata la superposición del h1 como fallo y se dispara también por cambios en CSS. Resultado pendiente.

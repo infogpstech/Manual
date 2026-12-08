@@ -528,3 +528,12 @@
 - **BLK-006:** el uso/no uso de pin 87a no está confirmado por la fuente; tabla/advertencia se conservan hasta ficha OEM o aprobación técnica.
 - **QA:** se añadió verificación M11 al script sticky-heading-offset; comprobar caption, fila 87a azul y ausencia de literal. QA/HTML5 posterior pendiente.
 - **C09:** primer recorrido 284 encabezados con gap ≥31 px; dos avisos YouTube en M7, script clasifica aviso exacto solo con frame YouTube. Repetición pendiente por workflow run anterior.
+
+
+## MAN-CP-MAN-CORR-C09-H1-162 (2026-12-08)
+- **HEAD anterior:** 13ef3a3a716101570b00661636682ca2a5440c8e. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **Evidencia M11:** run 47983357341, artifact 16134086355. Cero imágenes rotas/alt ausentes/overflow/errores JS; sin embargo focus.overlap=true en h1 a 360/390/768. El workflow no marcó el solapamiento como fallo.
+- **Corrección:** selector CSS ahora cubre h1 del header/main y h2/h3/h4; test sticky recorre M1–M12 en 390/768; visual-m11.cjs falla si focus.overlap.
+- **C10:** caption y alt pin87a azul y literal \n corregidos; QA sticky artifact 16132883584 confirmó caption, fila Azul y sin literal. BLK-006 mantiene pendiente uso/no uso del pin 87a.
+- **C09 QA ampliado:** pendiente; no cerrar por los 284 encabezados anteriores porque no incluían h1.
+- **Siguiente paso:** ejecutar Chromium M1–M12 y render M11; cerrar C09 solo si todos los h1–h4 quedan sin solapamiento.

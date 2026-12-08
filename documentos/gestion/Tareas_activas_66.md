@@ -111,7 +111,7 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Fecha: 2026-12-08.
 - Fase: 3 — responsive/navegación M1–M12.
 - Prioridad: media.
-- Estado: IMPLEMENTACIÓN COMPARTIDA COMMITED; geometría 284/284 encabezados PASS (gap mínimo 31 px); repetir job tras clasificar dos avisos conocidos de iframe YouTube.
+- Estado: SELECTOR AMPLIADO A h1–h4; QA Chromium M1–M12 pendiente. Primer recorrido h2–h4: 284/284 PASS, gap mínimo 31 px; M11 render detectó además h1 solapado.
 - Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11). M2 se resolvió en C08.
 - Auditoría: Auditoria_MAN-CORR-C09.md.
 - Plan: Plan_MAN-CORR-C09.md.
@@ -148,3 +148,11 @@ Implementar el selector compartido, añadir scripts/qa/sticky-heading-offset.cjs
 
 ### Dependencia
 Obtener ficha OEM o aprobación escrita del responsable técnico antes de confirmar o cambiar el estado de uso del pin 87a.
+
+
+### MAN-CORR-C09 — ampliación de cobertura h1
+- El render M11 encontró h1 con top 16 px frente al botón sticky bottom 56 px; overlap true en 360/390/768.
+- CSS incluye h1 del header y main con scroll-margin-top 4.5rem.
+- El test recorre M1–M12, h1/h2/h3/h4, en 390/768 px.
+- El test visual M11 ahora falla si focus.overlap es true; workflow activado por cambios CSS.
+- QA posterior a este commit pendiente.

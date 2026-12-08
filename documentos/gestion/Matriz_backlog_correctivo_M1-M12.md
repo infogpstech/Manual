@@ -91,3 +91,8 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### MAN-CORR-C10 — M11 ST-907
 - Corrección descriptiva del pin 87a y literal `\n` implementadas.
 - Estado de uso de pin 87a bloqueado por BLK-006 hasta validación técnica.
+
+
+### MAN-CORR-C09 — títulos h1
+- M11 visual run detectó h1 superpuesto; la corrección compartida incluye h1 del header/main y test M1–M12.
+- Cierre pendiente de Chromium y revisión visual.

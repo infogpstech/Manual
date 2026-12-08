@@ -155,7 +155,7 @@ jobs:
           retention-days: 14
 
   sticky-heading-offset:
-    name: Chromium · offset sticky M3/M4/M7/M8/M9/M11
+    name: Chromium · offset sticky M1–M12
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

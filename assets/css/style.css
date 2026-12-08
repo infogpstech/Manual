@@ -21,7 +21,7 @@
  .manual-layout.nav-open:after{content:"";position:fixed;inset:0;background:#0006;z-index:35}
  .manual-layout>.container{padding:16px}
  /* MAN-CORR-C09: sticky control offset also covers headings without IDs. */
-.manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion,.manual-layout main h2,.manual-layout main h3,.manual-layout main h4{scroll-margin-top:4.5rem}
+.manual-layout .container>header[id],.manual-layout .container>header h1,.manual-layout main [id],.manual-layout main .accordion,.manual-layout main h1,.manual-layout main h2,.manual-layout main h3,.manual-layout main h4{scroll-margin-top:4.5rem}
 }
 @media(min-width:851px){.manual-nav-toggle{display:none}}
 

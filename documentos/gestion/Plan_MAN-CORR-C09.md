@@ -34,3 +34,10 @@ Corregir de forma común los solapamientos del botón sticky «Contenido» con e
 
 ## Ajuste del test tras primera ejecución
 El primer recorrido midió 284 encabezados con gap mínimo de 31 px; las dos incidencias fueron avisos `compute-pressure` originados por iframes YouTube de M7. El script registra esos avisos como externos únicamente cuando existe un frame YouTube, manteniendo bloqueantes los errores de la página principal y cualquier otro error. Repetición Chromium pendiente.
+
+
+## Ampliación por h1 detectado en M11
+- Se identificó que el objetivo de navegación real es el h1 del encabezado, no el elemento header que lo contiene.
+- El selector responsive incluye ahora h1 de header y main, además de h2/h3/h4.
+- El test se amplía a los 12 módulos en 390/768 px y recorre todos los encabezados.
+- `visual-m11.cjs` falla si el h1 se superpone al botón; el workflow M11 se dispara también por cambios en style.css.

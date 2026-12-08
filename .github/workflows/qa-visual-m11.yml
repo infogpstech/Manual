@@ -7,6 +7,7 @@ on:
       - '.github/workflows/qa-visual-m11.yml'
       - 'scripts/qa/visual-m11.cjs'
       - 'modulos/modulo11.html'
+      - 'assets/css/style.css'
       - 'documentos/fuentes/GPS Tracker ST.docx'
       - 'documentos/fuentes/GPS Tracker ST.pdf'
   workflow_dispatch:

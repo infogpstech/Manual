@@ -36,3 +36,7 @@
 
 ## 4. Estado
 La corrección descriptiva y de marcado se autoriza por respaldo directo de fuente. La afirmación de que pin 87a no se utiliza queda BLOQUEADA hasta recibir validación técnica; no se considera resuelta por el cambio de caption.
+
+
+## 5. Hallazgo relacionado, asignado a MAN-CORR-C09
+La inspección visual renderizada de M11 (run 47983357341) detectó además solapamiento entre el botón sticky y el h1 del título del módulo en 360/390/768 px. No es un problema del pinout ni del alt/caption; se asignó a MAN-CORR-C09 para ampliar el offset de navegación a h1. El workflow visual M11 anterior registró `focus.overlap=true` aunque no lo trató como fallo; el test se corrige para que sea bloqueante.

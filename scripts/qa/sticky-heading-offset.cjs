@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
 
-const MODULES = [3, 4, 7, 8, 9, 11];
+const MODULES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 const WIDTHS = [390, 768];
 const OUTPUT = path.join(process.cwd(), 'resultados-qa-sticky');
 const failures = [];
@@ -67,7 +67,7 @@ const results = [];
             }
           }
 
-          const headings = page.locator('main h2, main h3, main h4');
+          const headings = page.locator('.manual-layout .container>header h1, main h1, main h2, main h3, main h4');
           const headingCount = await headings.count();
           if (!headingCount) failures.push(`M${moduleNumber}/${width}px: no hay encabezados h2/h3/h4 en main`);
           const headingResults = [];

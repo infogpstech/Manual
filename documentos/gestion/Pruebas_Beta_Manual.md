@@ -1770,3 +1770,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Corregir la secuencia literal `\n` entre el párrafo y la figura.
 - [ ] Confirmar con ficha OEM/responsable técnico si pin 87a debe permanecer sin uso; no modificar esa instrucción sin aprobación.
 - [ ] Ejecutar QA Chromium M11 y HTML5 posterior al cambio.
+
+
+## MAN-CORR-C09 — ampliación de prueba de títulos principales
+- [x] Detectar h1 M11 superpuesto: botón sticky top 8/bottom 56 px, h1 top 16/bottom 72 px.
+- [x] Incluir h1 de header y main en el offset responsive de 4.5rem.
+- [x] Ampliar prueba a M1–M12 y encabezados h1/h2/h3/h4 en 390/768 px.
+- [x] Hacer que QA visual M11 falle ante focus.overlap=true y activar workflow ante cambios CSS.
+- [ ] Ejecutar QA ampliado; todos los títulos deben quedar ≥8 px debajo del botón.

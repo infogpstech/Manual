@@ -456,3 +456,8 @@ Un paquete se cierra solo cuando:
 - QA-VIS-080: completar rótulo de pin 87a como cable azul (PDF fuente p.1) y corregir literal `\n`.
 - La afirmación de «no se utiliza» para pin 87a no está respaldada por la fuente revisada; requiere ficha OEM/aprobación.
 - QA Chromium/HTML5 posterior pendiente.
+
+
+### C09 — cobertura h1
+- Render M11 confirmó solapamiento del h1 con el botón sticky; se amplía causa común a títulos principales y encabezados internos.
+- QA M1–M12 en 390/768 px pendiente.

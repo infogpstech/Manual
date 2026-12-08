@@ -23,3 +23,7 @@ Completar la etiqueta visual del pin 87a con información fuente, retirar el lit
 - No existe secuencia literal barra inversa+n entre el párrafo y la figura.
 - La fila 87a conserva color azul; no se altera su estado de uso sin respaldo técnico.
 - QA M11 sin errores nuevos, cero overflow y recursos accesibles.
+
+
+## Hallazgo externo al alcance C10
+El render M11 detectó solapamiento del h1 con el botón sticky; queda asignado a MAN-CORR-C09. La corrección de pin 87a y literal `\n` se mantiene separada.

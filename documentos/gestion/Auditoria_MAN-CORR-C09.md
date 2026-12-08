@@ -56,3 +56,11 @@ Auditoría completada; implementación pendiente. El cambio global se autoriza s
 - El job quedó FAIL únicamente por dos avisos de consola `Permissions policy violation: compute-pressure is not allowed in this document` en M7, que contiene reproductores externos `youtube-nocookie.com`. No hubo encabezados solapados ni errores del código de navegación.
 - Se ajustó el test para clasificar ese mensaje solo cuando el origen corresponde a un iframe YouTube presente; cualquier otro error de consola o JS sigue siendo bloqueante. Los avisos externos se conservan en el informe y no se ocultan.
 - Se corrigió además la normalización de espacios en las etiquetas del reporte. QA focalizado de repetición pendiente.
+
+
+## 9. Hallazgo adicional de título principal — 2026-12-08
+La evidencia de M11 (run 47983357341, artifact 16134086355) detectó que el control sticky también se superpone al h1 del encabezado del módulo al navegar hacia él: botón top 8/bottom 56 px y h1 top 16/bottom 72 px en 360/390/768. El test anterior recorría h2/h3/h4 de main y no incluía h1; por eso no detectó esta superposición.
+- Causa: `.container>header[id]` tiene scroll-margin, pero el objetivo real de `scrollIntoView` es `header h1`, que no heredaba el margen.
+- Ampliación: incluir `.manual-layout .container>header h1` y `.manual-layout main h1` en el selector móvil.
+- El test se amplía a M1–M12, 390/768 px, incluyendo títulos h1 y todos los h2/h3/h4.
+- El workflow M11 ahora convierte `focus.overlap=true` en fallo, y se activa también cuando cambia el CSS.
