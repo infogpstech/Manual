@@ -1849,3 +1849,12 @@
 - Requisito editorial nuevo: retirar el glosario de M1 y ubicarlo al final del manual web, después de M12. Añadir ACC, accesorios, ignición, START (normalización de «STAR» si se refiere a la posición de arranque) y SHOCK (apagado mediante halar un cable designado, limitado al término operativo y al procedimiento autorizado). Implementación reservada para la fase posterior.
 - Registro detallado: `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`.
 - Próximo paso inmediato: completar render y cotejo visual de M1; revisar todas sus figuras, iconos, tablas, títulos y contenido; registrar discrepancias antes de continuar a M2.
+
+
+## Checkpoint MAN-M5-SRC-001 — verificación de páginas 35–36 (2026-12-08)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD previo: `50a96d13e36f488696deb46f93a8635d96e91304`.
+- Se renderizaron e inspeccionaron `manual035.png` y `manual036.png` mediante `fetch_file(encoding="base64")` y visor de imágenes; se extrajo el texto posicionado de `#page35-div` para confirmar el encabezado «3. Selección del Relé Adecuado» y «4. Tipos de Cables…».
+- Se corrigió la referencia errónea de página del diagrama coaxial/fibra: pertenece a p.35. M5 contiene la foto de arnés y el diagrama; el relé ProLink se representa en M7. Las figuras de conectores amarillos y cables entrelazados de p.36 están en M5 como `_9` y `_10`.
+- Hallazgo MAN-M5-EDIT-002: frase «Aunque este tema se detallará más adelante» y segunda persona «puedes observar» en M5; queda para revisión editorial. No se modifica HTML/CSS productivo.
+- La captura web M5 actual no se ha inspeccionado aún; el cotejo de esta etapa queda PARCIAL y no se declara cierre visual.

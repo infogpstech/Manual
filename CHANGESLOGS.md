@@ -163,3 +163,9 @@
 - Se crea `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md` con alcance, criterios, hallazgos preliminares de M1 y requisitos de revisión de imágenes fuera de contexto y scroll horizontal.
 - Se registra la futura reubicación del glosario al final del manual web y la incorporación de ACC, accesorios, ignición, START y SHOCK.
 - Sin cambios en contenido ni código productivo; fase actual de auditoría y registro.
+
+
+## 2026-12-08 — MAN-M5-SRC-001 / cotejo de páginas 35–36
+- Se inspeccionaron los renders fuente `manual035.png` y `manual036.png`. Se corrigió la trazabilidad del diagrama coaxial/fibra óptica a p.35; las imágenes de conectores amarillos y cables entrelazados de p.36 corresponden a los recursos `_9` y `_10` de M5.
+- Se registró la figura del relé ProLink de p.35 como contenido relacionado con M7 y el metatexto «Aunque este tema se detallará más adelante» en M5.
+- Captura web M5 pendiente; sin cambios productivos.

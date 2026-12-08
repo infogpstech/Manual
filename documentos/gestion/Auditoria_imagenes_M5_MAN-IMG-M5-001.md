@@ -110,3 +110,14 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Verificación manual: 29 imágenes antes/después; rutas de herramientas conservadas en el orden original; no queda el bloque de procedimiento ni la autorreferencia indicada.
 - Commit M5: `f9006f5ce216500c87890d5e06c8efa640162d10`.
 - Registro global: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
+
+
+## MAN-M5-SRC-001 — ubicación precisa de figuras en páginas 35–36 y metatexto (2026-12-08)
+
+- Fuentes renderizadas directamente desde `documentos/fuentes/manual/manual.html`: `manual035.png` (blob `b3ccbe372afbf45bf192cb8de4d2e9d008d3294b`) y `manual036.png` (blob `d5feacaa8f92d8feb3805b5ff0ba822d53027756`). Se verificó también el contenido posicionado de `#page35-div`.
+- Corrección de trazabilidad: el diagrama «CABLE COAXIAL vs FIBRA ÓPTICA» aparece en la página 35, no en la 36 como se indicó en la descripción inicial de esta auditoría. La página 35 contiene la foto del arnés (`m2_prevencion_de_corto_circuito_7.png`) y el diagrama; el contenido del relé ProLink de la misma página se desarrolla en M7, donde está `m7_reles_prolink_12v_24v.png`.
+- Página 36: las dos imágenes de conectores amarillos y cables entrelazados corresponden a `m2_prevencion_de_corto_circuito_9.png` y `m2_prevencion_de_corto_circuito_10.png`; ambas están referenciadas en M5, junto con el triángulo de advertencia. La identidad de los recursos coincide con las figuras fuente.
+- Páginas 38–39: la fuente muestra herramientas plásticas y secuencias de desmontaje; las figuras de procedimiento permanecen en M6. M5 conserva los recursos de identificación de herramientas `_11` y `_14` en su bloque de herramientas.
+- Hallazgo editorial `MAN-M5-EDIT-002`: en `modulos/modulo5.html`, sección «Identificación de Cables», aparece «Aunque este tema se detallará más adelante», una referencia a la secuencia interna del documento; además se usa «puedes observar». Registrar para revisión editorial, preservando la advertencia técnica y sin asumir que la frase puede retirarse hasta resolver su relación con la fuente.
+- La figura `m5_cable_coaxial_fibra_optica.webp` sí corresponde a la ilustración fuente de la página 35; la auditoría corrige la página citada, no la referencia productiva ni el recurso.
+- QA render web actual de M5: pendiente de inspección de captura específica en esta sesión. No se declara paridad visual integral solo con la inspección de fuente y DOM.

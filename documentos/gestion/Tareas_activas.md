@@ -244,3 +244,11 @@
 - M12: alt del logotipo corregido y metatexto final reformulado; 28 imágenes preservadas. Commit final `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
 - Verificación manual estática de orden, conteos, atributos y estructura. Sin suites largas ni PASS automatizado nuevo.
 - Pendientes residuales: validación OEM de contenido JC371; cotejos integrales de figuras/orden que sigan abiertos en auditorías.
+
+
+## MAN-M5-SRC-001 / MAN-M5-EDIT-002 — precisión de cotejo de imágenes y metatexto (2026-12-08)
+
+- Fuente HTML `manual.html` renderizada: páginas 35 y 36. Se corrige la trazabilidad del diagrama coaxial/fibra óptica a p.35 (no p.36). La foto del arnés p.35 está en M5; la figura del relé ProLink se corresponde con M7.
+- Página 36: conectores amarillos y cables entrelazados coinciden con `m2_prevencion_de_corto_circuito_9.png` y `_10.png` en M5.
+- M5 §Identificación de Cables contiene «Aunque este tema se detallará más adelante» y «puedes observar»; se registra como revisión editorial, sin cambiar el contenido durante la auditoría.
+- Estado: ABIERTO hasta completar comparación con captura web de M5 en escritorio/móvil y decidir el tratamiento editorial conforme a la fuente.
