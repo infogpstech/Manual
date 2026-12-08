@@ -1576,3 +1576,46 @@
 - Scripts ajustados; re-ejecución automática pendiente. No declarar QA PASS hasta nuevo resultado.
 - M12 privacidad: formulario web enmascarado mediante SVG, pero el original permanece accesible en el repositorio público; riesgo residual abierto.
 - No se modificó código productivo, documentos fuente ni main en esta actividad.
+
+
+## Checkpoint MAN-IMPL-M1-M12-006 — privacidad M12 y actualización de bloqueos — 2026-12-08
+
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`.
+- Rama protegida `main`: intacta; no merge/rebase.
+- Comparación con main: `diverged`, 3,669 commits ahead y 4 behind.
+- Head antes de este checkpoint: `2d8992a8d14682a3bfd4fc315b07adc67d5c8681`.
+
+### M12 — mitigación de privacidad aplicada, riesgo residual abierto
+- El formulario de orden de trabajo se presenta mediante SVG con máscaras sobre identidad, teléfonos, dirección, ciudad, datos de vehículo, seriales, orden y números SIM/IMEI. Los campos Dash muestran valores genéricos; etiquetas y recuadros se conservan.
+- Se eliminó el párrafo duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo al acordeón final.
+- El WebP original permanece intacto en `assets/images` y sigue accesible por ruta directa. La página del manual está enmascarada, pero el riesgo no queda totalmente cerrado hasta reemplazar/retirar el archivo público mediante una vía binaria segura o confirmar que los datos son ficticios.
+- Commits HTML: `de3077661876f0669c2fef7c8e2c2376a5bc22d4`, `92ff112ceea10c1243088cf091c48d1282003ca4`, `4b520ab8eebd7dcd86f6e335ed64881fc39021dd`. CSS: `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
+- Inventario actual: 28 `img` con 28 alt + 1 SVG accesible con `aria-label`; 29 recursos visuales; cero alt duplicados no vacíos.
+- Estado MAN-M12-PRIVACY-001: PARCIAL. Registros actualizados.
+
+### M12 — fuente OEM y figuras
+- JC371 cotejado contra PDF/DOCX: imagen 20 de limpiaparabrisas confirmada y correctamente ubicada; imagen 8 rotulada JC450 también pertenece a la guía JC371.
+- La advertencia JC450 exige verificar arnés/variante y no conectar únicamente por color.
+- La fuente contiene dos indicaciones distintas sobre la ubicación de la unidad; la web conserva la advertencia sin elegir por suposición.
+- MAN-M12-SOURCE-001 y MAN-M12-VISUAL-002 cerrados; la privacidad del recurso original permanece parcial.
+
+### M11 — ST-907
+- Fuente OEM recuperada y cotejada; pinout corregido: 86 rojo +12 V constante; 85 negro GND no utilizado; 30 verde y 87a azul sin función especificada en el texto fuente.
+- Diagrama web incorrecto retirado del HTML y conservado en assets; advertencia roja añadida.
+- La fotografía frontal/posterior del Word fuente no está integrada; MAN-M11-VISUAL-001 sigue parcial y el QA anterior queda invalidado. La vía GitHub disponible no permite escribir el JPEG binario de forma segura.
+- Commit de trazabilidad HTML: `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+
+### M7 — Ford PNG/WEBP
+- El PNG completo se recuperó en base64: 5,483,623 caracteres, 1068×1658. El visor rechaza el data URI completo por límite RPC y no hay materialización local.
+- El WebP mide 755×947; las proporciones difieren. No se pudo hacer cotejo visual; ambos recursos permanecen intactos.
+- Auditoría y BLK-017 actualizados; no reemplazar ni modificar sin inspección completa.
+
+### Otros estados
+- M2: Partes VI/VII verificadas; ubicaciones e imágenes coinciden; cerrado.
+- M3: VIS-005 y VIS-009 implementados; QA renderizado de cuatro recortes SVG en escritorio/móvil pendiente.
+- M6: disposición implementada; QA renderizado pendiente.
+- M10: trazabilidad parcial. Parte V: Audi/VW/Mercedes/BMW; Parte VI: BMW/Mercedes/Porsche. Toyota/Lexus y Mini no aparecen en texto de Partes I–VII; mantener advertencias generales hasta confirmar aprobación.
+- M8/M9: correcciones previas completadas.
+- BLK-018 documenta el límite de sustitución binaria M11/M12; BLK-017 documenta el límite de render del PNG M7.
+- No se ejecutaron suites automatizadas nuevas; las verificaciones estáticas no equivalen a PASS visual.
+- Archivos de continuidad: `Tareas_activas.md`, `Tareas_activas_2.md`, `Tareas_activas_3.md`, `Tareas_activas_4.md`, auditorías M2/M3/M7/M10/M11/M12, `Registro_bloqueos_y_metodos_resolucion.md`, implementación y changelog.
