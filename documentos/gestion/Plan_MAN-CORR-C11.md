@@ -14,3 +14,7 @@
 
 ## Aceptación
 Encabezados y tabla en secuencia; LED rojo/verde/azul/blanco; cero marcadores duplicados; pares horizontales en tablet/escritorio y verticales en móvil; una captura celular sin OCR ni upscale; 4.7 tras 4.6; cero overflow, imágenes rotas, alt ausentes o errores.
+
+
+## Ajuste de QA tras primera ejecución
+El primer recorrido pasó todos los criterios de orden, responsive, duplicación, figura celular, imágenes/alt y overflow. Falló solo la consulta del test que buscaba aria-label en el elemento table, aunque está correctamente en el div contenedor. Selector corregido; repetir Chromium.

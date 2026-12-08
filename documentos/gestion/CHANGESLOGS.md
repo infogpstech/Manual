@@ -2833,3 +2833,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Tabla LED reconstruida con patrones de color por grupo; numeración duplicada de pasos 1–3 retirada.
 - Pares de imágenes de pasos 1 y 3 en grid responsive; figura celular agrupada con una sola captura sin ampliación y texto OCR retirado.
 - Encabezado 4.7 colocado después de 4.6. QA Chromium pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C11: ajuste de selector QA
+- La primera ejecución validó estructura, orden, responsive, figuras, imágenes y overflow en los tres viewports.
+- Se corrigió el selector de test para leer los grupos LED desde el contenedor accesible; repetición pendiente.

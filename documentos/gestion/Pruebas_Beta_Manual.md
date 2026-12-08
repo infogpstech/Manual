@@ -1803,3 +1803,9 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Eliminar captura celular duplicada y texto OCR; reagrupar equipo + captura con marco y alt/captions; limitar captura a 340 px.
 - [x] Reubicar encabezado 4.7 después de 4.6.
 - [ ] Ejecutar QA Chromium 390/768/1366 y revisar capturas.
+
+
+## MAN-CORR-C11 — diagnóstico de primera ejecución
+- [x] Orden de secciones/tabla, secuencia 4.6/4.7, duplicados, pares, figura celular, límite 340 px, imágenes/alt y overflow PASS en 390/768/1366.
+- [x] Identificar error del selector QA: aria-label en el div contenedor, no en table; corregido el selector sin modificar contenido.
+- [ ] Repetir Chromium y confirmar tabla LED Rojo/Verde/Azul/Blanco.

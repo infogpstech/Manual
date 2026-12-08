@@ -17,3 +17,10 @@ Encabezados 01–06 y tabla reubicados; LED semánticos y cromáticos; marcadore
 
 ## QA
 Script `scripts/qa/m12-structure-visual.cjs` y job Chromium para 390/768/1366 px verifican orden, tabla, colores, numeración, composición, captura, imágenes/alt, overflow y errores JS/consola. Resultado pendiente.
+
+
+## 4. Diagnóstico de primera ejecución QA — 2026-12-08
+- Run `47985431778`, job `147204603772`, artifact `16135135034`: orden 01–06, tabla bajo 03, secuencia 4.6/4.7, numeración, pares fotográficos, figura celular, límite de 340 px, imágenes/alt y overflow PASS en 390/768/1366.
+- Única incidencia: el test consultaba `table[aria-label]`, pero el `aria-label` pertenece al contenedor `div.table-scroll`. El HTML muestra 13 patrones LED distribuidos en rojo/verde/azul/blanco; el selector del test no encontraba los cuatro `th scope=rowgroup`.
+- Corrección: apuntar a `div[aria-label*="Estados de los indicadores LED"] table tbody th[scope="rowgroup"]`. No se modifica la tabla ni sus datos.
+- Repetición Chromium pendiente.
