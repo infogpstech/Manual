@@ -174,3 +174,17 @@
 - Los párrafos de cuerpo se validan como hijos directos del bloque y con longitud suficiente, excluyendo etiquetas y microtextos de componentes que deliberadamente usan alineación distinta.
 - Las tres figuras añadidas a M4 y las figuras de M3/M4 con reglas de tamaño específicas quedan registradas como excepciones explícitas y siguen cubiertas por sus pruebas focalizadas.
 - Incidencias restantes del reporte: ocho repeticiones M11 por ausencia de dos imágenes estáticas ST-907; se registran como tarea separada para la auditoría de M11, no se ocultan.
+
+
+
+## Implementación MAN-M3-VIS-005 — cotejo con PDF p.23 y recuperación de fotografías — 2026-12-08
+
+- Se utilizó `documentos/fuentes/manual/manual.html` y su página renderizada `manual023.png`, fuente equivalente al Word según la instrucción de continuidad.
+- La página 23 presenta dos fotografías independientes: saludo/presentación y entrega de llaves. La versión web anterior usaba una sola infografía de cuatro pasos, con pasos adicionales no presentes en esa página.
+- Se sustituyó la referencia a esa infografía por dos recortes SVG separados del recurso original `manual023.png`; cada SVG usa un `viewBox` específico para mostrar únicamente la fotografía correspondiente. El archivo de página fuente no se muestra completo ni se elimina.
+- Los recortes quedan asociados a los dos pasos fuente y usan flujo flotante en escritorio y apilado móvil hasta 850 px.
+- Se retiraron del apartado «Explicación del Proceso», «Solicitud de Acompañamiento» y la solicitud documental duplicada; la confirmación documental permanece en 3.1.4.
+- Commits: HTML `93201e0b078f20527d7f69f38d84ac078b19ef91`; CSS `c4cd2a860d40a3814eef9276d5ba5083796aa22e`.
+- Verificación estática: dos SVG, dos referencias al PNG fuente, 54 elementos li y 64 div balanceados.
+- QA visual renderizado pendiente: revisar los límites exactos de recorte y el flujo en 390 px/escritorio. No se declara PASS visual.
+- El pendiente técnico del probador de línea continúa separado (MAN-M3-VIS-009).
