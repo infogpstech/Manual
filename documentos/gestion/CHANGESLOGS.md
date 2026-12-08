@@ -11953,3 +11953,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - 59 imágenes, cero rotas/alt ausentes/overflow; warning icon proporcional.
 - Artifact `qa-rendered-m7-432`, ID `16198883476`, run `48132452293`.
 - Queda abierta la comparación visual de fotografías Ford PNG/WEBP y el cotejo integral de la fuente.
+
+## 2026-12-08 — cierre MAN-M7-VISUAL-001
+
+- Validada la geometría de cuatro secuencias de imágenes de M7 en móvil y escritorio.
+- 59 imágenes cargadas, cero rotas/alt ausentes/overflow; grupos accesibles.
+- Se conserva la variante PNG/WebP de Ford por falta de evidencia de equivalencia.

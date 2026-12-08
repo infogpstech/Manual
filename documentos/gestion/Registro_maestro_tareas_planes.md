@@ -1590,3 +1590,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - 59 imágenes, cero rotas/alt ausentes/overflow; icono de advertencia proporcional.
 - Artifact `16198883476`, run `48132452293`.
 - Auditoría visual integral M7 y comparación de archivos Ford PNG/WEBP continúan pendientes.
+
+
+### MAN-M7-VISUAL-001 — cierre de auditoría responsive (2026-12-08)
+
+- Artifact `16198999085`: 59 imágenes, cero rotas/alt ausentes/overflow; cuatro secuencias accesibles con geometría correcta en móvil/escritorio.
+- Observación no bloqueante: no retirar variantes PNG/WebP de Ford hasta confirmar equivalencia. Próximo módulo M8.

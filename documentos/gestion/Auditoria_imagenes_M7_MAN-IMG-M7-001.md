@@ -438,3 +438,19 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - En todos los viewports: 59 imágenes, cero rotas, cero alt ausentes, cero overflow horizontal; icono de advertencia 34×37 px con error de proporción 0.00027.
 - Se confirma M7-IMG-001 (agrupación y orientación responsive) corregido y verificado. EPC inline, recursos Volvo/Z125, composición Ford y advertencias mantienen los controles de integridad previos.
 - Pendiente de la auditoría visual integral: cotejar el resto de las figuras contra páginas fuente y comparar visualmente los archivos PNG (1068×1658) y WEBP (755×947) de la fotografía física Ford antes de decidir si son recursos distintos o duplicación. No eliminar ninguno sin evidencia.
+
+
+## QA visual y geometría responsive — PASS (2026-12-08)
+
+- Commit de M7 revisado: `bbec1dd14b71df3ab49025508f8add45483c4ebd`; el HTML de M7 no cambió durante las correcciones M4/M6.
+- Artifact: `qa-rendered-m7-429`, ID `16198999085`; 59 imágenes, cero rotas, cero alt ausentes y cero overflow horizontal.
+- QA visual general `qa-visual-manual-429`: M7 sin incidencias en los ocho anchos.
+- Geometría observada:
+  - Grupo «identificación y componentes de relés»: cuatro imágenes; se apilan en móvil y se disponen en secuencia horizontal en escritorio.
+  - Grupo de tres vistas del relé GV58LAU: secuencia horizontal con desplazamiento interno en móvil y escritorio.
+  - Grupo Mitsubishi L200: dos imágenes apiladas en móvil y horizontales en escritorio.
+  - Grupo Kill Switch y empalmes de motocicleta: cuatro imágenes apiladas en móvil y horizontales en escritorio.
+- Los cuatro grupos mantienen `role=region`, etiqueta accesible y `tabindex=0`; el desplazamiento es interno y no produce overflow del documento.
+- La captura móvil 390 px revisada confirma el apilado vertical de los grupos editoriales; la captura escritorio 1440 px confirma la composición horizontal.
+- No se elimina ninguna de las variantes PNG/WebP de la fusilera Ford: no se ha demostrado que sean duplicados byte a byte ni que representen exactamente el mismo recorte. Mantener ambas hasta una comparación concluyente.
+- Estado: revisión visual responsive completada; equivalencia de variantes Ford queda como observación no bloqueante.

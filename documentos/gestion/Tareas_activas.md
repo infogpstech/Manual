@@ -66,3 +66,9 @@
 - Estado: pendiente de auditoría e implementación.
 - Evidencia: reporte `qa-visual-manual-429`, artifact `16199791582`; ocho resoluciones registran que faltan dos imágenes estáticas accesibles del ST-907.
 - Siguiente paso: comparar el HTML M11 con las fuentes Parte XI y localizar las dos imágenes correctas antes de insertarlas; no usar sustitutos aproximados.
+
+## MAN-M7-VISUAL-001 — auditoría visual de relés, fusibles y Kill Switch
+- Estado: revisión responsive completada.
+- Evidencia: `qa-rendered-m7-429`, artifact `16198999085`; 59 imágenes, cero rotas/alt ausentes/overflow; M7 sin incidencias en QA visual general.
+- Cuatro secuencias accesibles; apilado móvil y horizontal en escritorio. No se elimina variante PNG/WebP Ford sin prueba de equivalencia.
+- Próximo paso: M8, conservando la observación Ford como no bloqueante.

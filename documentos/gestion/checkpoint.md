@@ -1004,3 +1004,11 @@
 - 59 imágenes; cero rotas, alt ausentes u overflow. Warning icon 34×37 px con proporción natural.
 - M7-IMG-001 cerrado. Auditoría M7 sigue abierta para cotejo integral de imágenes fuente y comparación de dos fotografías Ford PNG/WEBP antes de resolver posible duplicación.
 - Commit con cambios de workflow: `efdc3f59b7523eb8cbe72325b11d99fb4f57a0d7`; HEAD documental actual se registra tras este checkpoint.
+
+## MAN-M7-VISUAL-001 — cierre de auditoría responsive (2026-12-08)
+
+- Artifact `qa-rendered-m7-429`, ID `16198999085`: 59 imágenes, cero rotas/alt ausentes/overflow.
+- Cuatro secuencias con roles/etiquetas accesibles y comportamiento responsive correcto; grupos editoriales apilados en móvil, horizontales en escritorio; scroll interno en el grupo GV58LAU.
+- Capturas 390 px y 1440 px revisadas.
+- No se eliminan las variantes PNG/WebP de fusilera Ford sin demostrar equivalencia.
+- MAN-M7-VISUAL-001 completada; M8 es el siguiente módulo.
