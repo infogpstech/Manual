@@ -11776,3 +11776,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Integrada en M3 la infografía del protocolo de inspección visual interior que estaba disponible en assets pero no se mostraba en el módulo.
 - Se conserva la infografía de aseguramiento del área ya integrada; ambas quedan en su contexto y con alt descriptivo.
 - QA Chromium pendiente.
+
+
+## 2026-12-08 — MAN-NAV-003, refinamiento
+
+- Se mantiene el buscador como primer foco del drawer; el enlace contextual se restaura destacado y visible, sin exigir que el usuario vuelva a buscarlo.

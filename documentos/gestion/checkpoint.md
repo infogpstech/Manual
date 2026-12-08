@@ -739,3 +739,11 @@
 - Se integró `m3_protocolo_inspeccion_visual_interior.webp` antes de `m3-inicio-procedimiento-instalacion`, en el contexto de inspección visual interior. La infografía de aseguramiento del área ya estaba integrada.
 - Ambas infografías quedan con una referencia única, alt descriptivo y estilos específicos existentes.
 - Producción: integración registrada en el commit de esta tarea; QA Chromium pendiente.
+
+
+## MAN-NAV-003 — refinamiento de foco y contexto (2026-12-08)
+
+- El primer foco del drawer se mantiene en el buscador, conforme al criterio de accesibilidad ya validado por MAN-NAV-002.
+- El enlace del tema recordado se destaca con `aria-current`, se desplaza a la zona visible del panel y no exige que el usuario lo vuelva a localizar; el foco inicial permanece en el buscador.
+- Se ajustó la prueba de reapertura para comprobar visibilidad/selección del tema y foco inicial en el buscador.
+- QA Chromium de navegación pendiente de nueva ejecución.

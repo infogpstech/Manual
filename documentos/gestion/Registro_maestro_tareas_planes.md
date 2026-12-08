@@ -1453,3 +1453,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se insertó una vez antes del inicio del procedimiento de instalación, junto al contexto de inspección visual interior, con alt descriptivo.
 - QA Chromium pendiente.
 - Auditoría/plan: `Auditoria_Plan_MAN-M3-IMG-016-017.md`.
+
+
+**MAN-NAV-003 — refinamiento de accesibilidad:** al reabrir el drawer, el tema contextual se restaura y destaca en el panel, pero el foco inicial permanece en el buscador para conservar el criterio previo de teclado/accesibilidad. QA pendiente.
