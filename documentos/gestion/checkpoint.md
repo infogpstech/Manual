@@ -118,3 +118,5 @@
 - M7 permanece abierto hasta completar la cobertura de fuente, correcciones aprobadas y verificación renderizada focalizada.
 
 - Ajuste posterior: se corrigió la expresión `${{ github.run_number }}` del nombre de artefacto para evitar que quedara escapada como texto literal. Commit: `9b169f767804f80dd1ac3d8f335727477fbb2053`. El siguiente paso es comprobar que el push generó el job y descargar únicamente el artefacto `m7-source-media-*`.
+
+- **BLK-012 — extracción DOCX con CRC defectuoso (PARCIAL):** el job `m7-source-media-extract` falló al leer `word/media/image3.png` con `BadZipFile: Bad CRC-32`. Se ajustó el extractor para omitir la verificación CRC de `ZipExtFile`, registrar el CRC esperado y SHA-256 de cada archivo, aislar errores por medio y exigir validación independiente de imagen. Commit del ajuste: `9555b4e3335aafe6398f19c76826708f02828a2c`. No se considerará válido ningún medio solo por haberse extraído.
