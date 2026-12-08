@@ -2288,3 +2288,5 @@
 - QA responsive M3 pendiente después de estos cambios; M3 no está cerrado. Las dos fotografías de recepción p.23 y el par de probador p.34 siguen usando recortes SVG de páginas fuente hasta recuperar/confirmar medios originales.
 
 - Registro de tareas M3 y changelog actualizados en commits `d220a508a6bd059a5ae4d73df995155aede55791` y `1078027863052ad2d6b233670646f2267b57d961`.
+
+- Auditoría visual M3 creada en `documentos/gestion/Auditoria_MAN-M3-VIS-010.md`, commit `1d178d84b08ecde4a0a129142ff41de17f86d8fc`.
