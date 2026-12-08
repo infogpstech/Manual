@@ -2250,3 +2250,5 @@
 - Auditoría refinada y changelog actualizados en commits `9884728dc7957a0dd72a7a885a0a9f704b84149f` y `4615544bdde43a6fa02390b61a45a3fb701f5363`; checkpoint conserva los commits de implementación anteriores.
 
 - QA Chromium de orden de modelos aprobado y capturas móvil/escritorio inspeccionadas; auditoría `1775ac47d322c5c851e4cc8b7452b5dc40649bb1`, tareas `4686e19d9047dd88c1031e3dc1f3f62f7bc7368a`. Sigue pendiente el render de advertencias reposicionadas.
+
+- QA final focalizado de M2 tras reubicación de advertencias: PASS en 8 viewports; auditoría `0785c8de8ab1f1ae3329f99fced9c20bafbcffdd`, tareas `2d96b1ea6dee8c188fe94af6969fec1a547f38e0`. M2 mantiene pendiente solo la comprobación de los medios complementarios de arnés contra Word Parte II y la revisión visual integral final.
