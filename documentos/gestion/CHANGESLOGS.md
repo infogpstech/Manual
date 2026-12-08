@@ -12048,3 +12048,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Glosario web de 19 entradas frente a 14 en p.8; falta entrada independiente «Pruebas de Plataforma» y existen ampliaciones pendientes de validar.
 - Registrado metacontenido 10.5 «Control documental y versiones» para revisión editorial.
 - Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
+
+## 2026-12-08 — auditoría M11
+
+- QA visual MAN-M11-VISUAL-001 PASS en cuatro viewports; tres recursos cargados, cero rotas/alt ausentes/overflow/errores JS; tabla de pines, R2 y alcance «solo la ubicación» validados.
+- La fuente HTML base no contiene referencias ST-907/CrediQ/R2; se registró la trazabilidad documental pendiente.
+- Registrado metatexto estructural y referencia a la fuente en el contenido ST-907.
+- Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
