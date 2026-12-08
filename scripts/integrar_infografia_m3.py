@@ -34,7 +34,7 @@ INSERT17 = (
     '       <img src="../assets/images/m3_protocolo_inspeccion_visual_interior.webp" alt="' + ALT17 + '"/>\n'
     '      </div>\n'
 )
-ANCHOR17 = '      </div>\n      <h2  id="m3-procedimiento-estandar-inspeccion"'
+ANCHOR17 = '      <h2 id="m3-inicio-procedimiento-instalacion"'
 RULE17 = (
     '\n\n/* MAN-UX-IMG-MATRIX-004D — infografía del protocolo de inspección visual interior M3 */\n'
     '.img-container.img-protocolo-inspeccion-visual img{display:block;width:100%;max-width:680px;'

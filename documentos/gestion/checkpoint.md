@@ -637,3 +637,11 @@
 - El run `48106914239`, job `147621042796`, detectó un cierre prematuro del callback `page.evaluate` en `scripts/qa/visual-manual.cjs` (SyntaxError: Missing catch or finally after try).
 - Se retiró el cierre extra después de las métricas M7; el `return` queda dentro del callback y el bloque `try/catch` exterior conserva su estructura.
 - El próximo run debe validar sintaxis, tres grupos M7 y métricas de Ford/iconografía antes de aceptar la implementación.
+
+
+## MAN-M3-IMG-016-017 — desbloqueo de integración de infografías (2026-12-08)
+
+- Run extracción `48102552759`, job `147605480921`: medios DOCX image16/image17 extraídos y SHA verificados; integración detenida porque `ANCHOR17` apuntaba al ID antiguo `m3-procedimiento-estandar-inspeccion`.
+- El HTML actual utiliza `m3-inicio-procedimiento-instalacion` una vez; no hay referencias a `infografia_m3_16.png` ni `infografia_m3_17.png`.
+- Se actualizó `scripts/integrar_infografia_m3.py` para usar el ancla actual. Auditoría/plan: `Auditoria_Plan_MAN-M3-IMG-016-017.md`.
+- Siguiente paso: workflow de integración automática, validar las dos figuras y registrar el commit generado. No modificar el texto M3 ni la rama `main`.
