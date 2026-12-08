@@ -11985,3 +11985,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Corregida la clasificación semántica de la captura de orden de trabajo ST-907 para que no se cuente como una tercera figura del equipo.
 - Se conservaron las dos imágenes hardware y la imagen del formulario; QA general pendiente.
+
+## 2026-12-08 — continuidad de auditoría M2/M3/M4
+
+- Verificado el estado actual de M2 y M3 en la rama de trabajo: M2 conserva QA responsive PASS (36 imágenes/33 rutas; ocho anchos) y mantiene pendiente la validación OEM de las ubicaciones del micrófono; M3 conserva QA Chromium PASS en 390/768/1366 px y mantiene abiertos VIS-005 (contraste Word Parte III) y VIS-009 (decisión técnica del probador de línea).
+- Revalidado M4: 27 imágenes, correspondencia de figuras de página 40 y QA Chromium PASS en siete viewports; las capturas 390/1440 px ya están revisadas y el HTML/CSS del módulo no cambió después del commit probado.
+- Registrado MAN-M4-EDIT-001 por metatexto sobre el documento/fuente en `modulos/modulo4.html` líneas 81, 138, 495, 542, 548 y 591. No se modificó HTML/CSS/JS/assets; la corrección queda para una fase autorizada.
+- Actualizados `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`, `Tareas_activas.md` y `checkpoint.md`.
