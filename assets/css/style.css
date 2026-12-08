@@ -557,13 +557,27 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 
 /* MAN-CORR-C12: orden y composición de figuras de baterías en M3 */
-.manual-layout .m3-battery-diagram-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:start;margin:1rem 0}
+.manual-layout .m3-battery-diagram-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start;margin:1rem 0}
 .manual-layout .m3-battery-diagram-pair .img-container{width:100%;max-width:100%;margin:0}
 .manual-layout .m3-battery-diagram-pair img{display:block;width:100%;height:auto;object-fit:contain}
-.manual-layout .m3-battery-photo-crop{width:100%;max-width:760px;aspect-ratio:1.15/1;margin:1.25rem auto;overflow:hidden}
-.manual-layout .m3-battery-photo-crop img{display:block;width:100%;height:100%;object-fit:cover}
-.manual-layout .m3-battery-photo-crop--series img{object-position:left center}
-.manual-layout .m3-battery-photo-crop--parallel img{object-position:right center}
+.manual-layout .m3-battery-photo-composite{width:100%;max-width:900px;margin:1.25rem auto}
+.manual-layout .m3-battery-photo-composite img{display:block;width:100%;height:auto;object-fit:contain}
+.m3-interior-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start;width:100%;max-width:900px;margin:18px auto}
+.m3-interior-gallery .img-container{width:100%;max-width:100%;margin:0}
+.m3-interior-gallery img{display:block;width:100%;height:auto;object-fit:contain}
+.inspection-image-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;width:100%;max-width:900px;margin:18px auto}
+.inspection-image-stack .img-container{width:100%;max-width:100%;margin:0}
+.inspection-image-stack img{display:block;width:100%;height:auto;object-fit:contain}
+.m3-voltage-visuals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start;margin:18px auto;width:100%;max-width:900px}
+.m3-voltage-visuals .img-container{width:100%;max-width:100%;margin:0}
+.m3-voltage-visuals img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto}
+.m3-voltage-dashboard,.m3-voltage-visuals .m3-tester-photo-pair{grid-column:1/-1}
+@media(max-width:850px){
+ .manual-layout .m3-battery-diagram-pair{grid-template-columns:minmax(0,1fr)}
+ .m3-interior-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .m3-voltage-visuals{grid-template-columns:minmax(0,1fr);gap:12px}
+ .m3-voltage-dashboard,.m3-voltage-visuals .m3-tester-photo-pair{grid-column:auto}
+}
 
 
 /* Ajustes específicos de iconografía inline y advertencias M7 */
