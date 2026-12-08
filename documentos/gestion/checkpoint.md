@@ -26,20 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-CIERRE-089 (2026-12-07)
-- M3 queda CERRADO en auditoría visual mediante QA-VIS-072. Evidencia: PDF/HTML pp.20–35, Word Parte II párrs.155–259, web 360/390/768/1366 px.
-- QA-VIS-013 se cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotos reales de baterías. QA-VIS-042 permanece por el orden de fotos/diagramas.
-- Verificación cruzada: herramientas de ratchet/llaves/palanca y cable coaxial/fibra óptica aparecen en M5; relé general 12/24 V no localizado en M3/M4/M5.
-- Diferencias Smart Key, voltaje y secuencia quedan registradas, sin corrección durante auditoría. main permanece intacta.
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-INICIO-090 (2026-12-07)
 - Siguiente etapa iniciada: M4, arnés y conexiones. Tarea activa: Tareas_activas_42.md.
 - Fuentes previstas para render: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138.
@@ -317,4 +303,16 @@
 - **Tarea realizada en este commit:** auditoría focalizada y checkpoint de inicio; aún no se modifica código.
 - **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html, style.css y main.js; aplicar el cambio mínimo y verificar mockup en 320/390/575/576/768/1366 px.
 - **HEAD anterior:** ddb48bc205be79341c567549ab4289f0d8267eec. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A03-IMPLEMENTACION-120 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A03 — tabla eléctrica M1 convertida en tabla ancha con desplazamiento interno; los hints ahora se muestran solo cuando hay overflow real.
+- **Archivos:** modulos/modulo1.html, assets/css/style.css, assets/js/main.js.
+- **Respaldos exactos:** modulo1.html SHA `3bc55e4f56c87630307653dba927d1b0a593c3c5`; style.css SHA `c43d771820e375175d7332d7499e9215747cc9bc`; main.js SHA `e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55`.
+- **Cambios:** se añadió .table-scroll--wide al wrapper M1 §1.2.10; CSS muestra hint mediante .is-visible; main.js mide `scrollWidth > clientWidth` con ResizeObserver y fallback MutationObserver, y actualiza en resize/hash/popstate/accordion.
+- **Code Review estático:** PASS. Texto y celdas de tablas intactos; glosario sin ancho mínimo; regiones focusables conservadas; no hay reglas duplicadas.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96. Viewports 320/390/575/576/700/768/851/915/1366: hint eléctrico visible solo con overflow real (320/390/575/851); oculto sin overflow (576/700/768/915/1366). Glosario sin overflow/hint en todos. documentElement.scrollWidth igual al viewport.
+- **Fallback:** MutationObserver sin ResizeObserver detecta apertura del panel y redimensionado; hint se activa a 390, se oculta a 576 y vuelve a activarse a 390.
+- **Limitación:** mockup focalizado PASS; sitio completo no pudo cargarse por falta de red en navegador local. No se declara integración visual total.
+- **Siguiente tarea:** MAN-CORR-A04 — corregir alineación del propósito y economía editorial de títulos/metatexto M1, con auditoría y checkpoint propios.
+- **HEAD anterior:** 49fdcbf65efe4edbae7a50caf50e9a0b8af82df6. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

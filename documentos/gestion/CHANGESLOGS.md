@@ -2577,3 +2577,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se inspeccionaron los hints de M8, M10 y M11 y se confirmó que los doce módulos cargan main.js; el helper común debe medir el overflow real.
 - Se crearon Auditoria_MAN-CORR-A03.md, Plan_MAN-CORR-A03.md, Tareas_activas_55.md; se actualizó el backlog y maestro.
 - No se modificó código productivo en este commit. Próximo: respaldos exactos y corrección acotada.
+
+## 2026-12-07 — MAN-CORR-A03: tabla eléctrica M1 y hints por overflow
+- modulos/modulo1.html: agregado table-scroll--wide al wrapper de §1.2.10; no se alteró el contenido.
+- assets/css/style.css: el hint queda oculto por defecto y se muestra mediante .is-visible.
+- assets/js/main.js: medición scrollWidth > clientWidth con ResizeObserver, fallback MutationObserver, resize y eventos de apertura/hash.
+- Respaldos exactos: modulo1.html 3bc55e4f56c87630307653dba927d1b0a593c3c5; style.css c43d771820e375175d7332d7499e9215747cc9bc; main.js e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55.
+- Mockup Playwright/Chromium PASS en 320/390/575/576/700/768/851/915/1366: hint visible solo con overflow real; glosario sin hint; página sin overflow. Fallback MutationObserver PASS.
+- Validación integrada del sitio completo pendiente por falta de red en navegador local.
+- Próxima tarea: MAN-CORR-A04.

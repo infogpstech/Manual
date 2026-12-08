@@ -480,3 +480,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - QA-VIS-013 se revalida y cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotografías reales de baterías; QA-VIS-042 permanece por orden de fotos/diagramas. QA-VIS-011/012 y asignación de herramientas/relé siguen pendientes.
 - Evidencia web: artefacto 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5. Evidencia Word: artefacto 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
 - M3 permanece EN CURSO. No se modificó el manual web ni los documentos fuente.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-CIERRE-089 (2026-12-07)
+- M3 queda CERRADO en auditoría visual mediante QA-VIS-072. Evidencia: PDF/HTML pp.20–35, Word Parte II párrs.155–259, web 360/390/768/1366 px.
+- QA-VIS-013 se cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotos reales de baterías. QA-VIS-042 permanece por el orden de fotos/diagramas.
+- Verificación cruzada: herramientas de ratchet/llaves/palanca y cable coaxial/fibra óptica aparecen en M5; relé general 12/24 V no localizado en M3/M4/M5.
+- Diferencias Smart Key, voltaje y secuencia quedan registradas, sin corrección durante auditoría. main permanece intacta.

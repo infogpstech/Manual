@@ -40,7 +40,7 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 **MAN-CORR-A03 — Recuperar legibilidad de tabla eléctrica M1 y condicionar hints al overflow real**
 - QA: 033, 054.
 - Archivos: `modulos/modulo1.html`, `assets/css/style.css`, `assets/js/main.js`.
-- Acción: aplicar `table-scroll--wide` a la tabla de tres columnas; mostrar cada `.table-scroll-hint` solo si su wrapper anterior tiene `scrollWidth > clientWidth + 1`; actualizar al cargar, redimensionar y abrir paneles. Reutilizar la regla existente de min-width 520 px; no imponerla al glosario.
+- Acción: aplicar `table-scroll--wide` a la tabla de tres columnas; mostrar cada `.table-scroll-hint` solo si su wrapper anterior tiene `scrollWidth > clientWidth`; actualizar al cargar, redimensionar y abrir paneles. Reutilizar la regla existente de min-width 520 px; no imponerla al glosario.
 - Aceptación: tabla eléctrica legible y desplazable en móvil; hint eléctrico aparece solo con overflow; hint del glosario oculto cuando no desborda; hints M8/M10/M11 condicionados al overflow real; sin overflow de página.
 
 **MAN-CORR-A04 — Corregir alineación del propósito y economía editorial M1**

@@ -6,6 +6,38 @@ document.addEventListener("DOMContentLoaded", () => {
   let touchStartY = null;
   let scrollCheckPending = false;
 
+  const tableScrollHints = Array.from(document.querySelectorAll(".table-scroll-hint"));
+  const updateTableScrollHint = (hint) => {
+    const container = hint.previousElementSibling;
+    if (!container?.classList.contains("table-scroll")) {
+      hint.classList.remove("is-visible");
+      return;
+    }
+    hint.classList.toggle("is-visible", container.scrollWidth > container.clientWidth);
+  };
+  const updateTableScrollHints = () => tableScrollHints.forEach(updateTableScrollHint);
+  updateTableScrollHints();
+
+  if (typeof ResizeObserver === "function") {
+    const tableScrollObserver = new ResizeObserver((entries) => {
+      entries.forEach(({ target }) => {
+        const hint = target.nextElementSibling;
+        if (hint?.classList.contains("table-scroll-hint")) updateTableScrollHint(hint);
+      });
+    });
+    document.querySelectorAll(".table-scroll").forEach(container => tableScrollObserver.observe(container));
+  } else if (typeof MutationObserver === "function") {
+    const panelObserver = new MutationObserver(updateTableScrollHints);
+    document.querySelectorAll(".panel").forEach(panel => {
+      panelObserver.observe(panel, { attributes: true, attributeFilter: ["style"] });
+    });
+  }
+
+  window.addEventListener("resize", updateTableScrollHints, { passive: true });
+  window.addEventListener("hashchange", () => window.requestAnimationFrame(updateTableScrollHints));
+  window.addEventListener("popstate", () => window.requestAnimationFrame(updateTableScrollHints));
+  window.addEventListener("manual:accordion-opened", () => window.requestAnimationFrame(updateTableScrollHints));
+
   const getPanel = (button) => {
     const panel = button?.nextElementSibling;
     return panel?.classList.contains("panel") ? panel : null;
@@ -19,6 +51,7 @@ document.addEventListener("DOMContentLoaded", () => {
     button.setAttribute("aria-expanded", String(open));
     if (panel.id) button.setAttribute("aria-controls", panel.id);
     panel.style.display = open ? "block" : "none";
+    window.requestAnimationFrame(updateTableScrollHints);
     return true;
   };
 
@@ -111,6 +144,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     activeAccordion = accordionForTarget(document.getElementById(id));
     scrollIntentAt = Number.NEGATIVE_INFINITY;
+    window.requestAnimationFrame(updateTableScrollHints);
   });
 
   window.addEventListener("hashchange", activateFromHash);
