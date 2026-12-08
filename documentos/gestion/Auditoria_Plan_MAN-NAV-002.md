@@ -34,3 +34,24 @@ El filtro limita la recopilación a encabezados hijos directos del panel raíz, 
 
 ### Exclusiones
 No alterar el HTML M3, la estructura de acordeones ni el CSS del sidebar.
+
+
+## Addendum — QA Chromium 396 y ampliación de hallazgos (2026-12-08)
+
+Run `48102910679`, job `147606748956`: 223/230 checks PASS, 7 FAIL.
+
+1. **Cobertura de sub-TOC M3:** el test esperaba 12 enlaces. La composición correcta es 10 encabezados con `data-toc-label` (h2/h3/h4) más 2 acordeones secundarios. La implementación actual incluía 2 acordeones y 9 h2, omitiendo el h3 `m3-formulario-tracklink`. Además, el texto de enlaces de encabezado debe usar `data-toc-label`, no `textContent`.
+2. **Comparación del test:** `m3SubData` mezcla enlaces de encabezados y acordeones; el test los compara directamente contra los 10 encabezados fuente. Debe filtrar por IDs fuente para comparar las 10 etiquetas y comprobar por separado los 2 enlaces de acordeón.
+3. **Primer foco del buscador:** `loadTOC()` marca `aria-busy=false` antes de habilitar `searchInput`. El usuario/test puede abrir el drawer en esa ventana y recibir foco en el primer enlace. Habilitar el buscador antes de anunciar el TOC como listo.
+4. **Foco al cerrar por backdrop:** el handler restaura foco al toggle solo si el foco previo estaba dentro del sidebar. En la interacción verificada el foco estaba en el toggle/área de contenido y terminó en BODY. Un clic en backdrop no interactivo debe cerrar y devolver foco al toggle; un clic en control externo debe enfocar ese control.
+
+No se registraron errores de ejecución JS en las pruebas de M3; el job de baterías M3 PASS. La captura de índice muestra sidebar general visible en escritorio y botón Contenido en móvil.
+
+
+## Ajustes adicionales confirmados por QA
+
+- Incluir los 10 encabezados h2/h3/h4 con ID `m3-*` y atributo `data-toc-label`, usando ese atributo como etiqueta visible; mantener los dos enlaces a acordeones secundarios. Total esperado: 12.
+- Actualizar la aserción del test para comparar solo los 10 enlaces de encabezado con la fuente y comprobar aparte los 2 enlaces de acordeón.
+- En `loadTOC()`, habilitar `searchInput` antes de establecer `aria-busy=false`.
+- Al cerrar por clic en backdrop, restaurar foco al toggle cuando el destino del clic no sea un control; si es un control, enfocar ese control.
+- Repetir el job de navegación y teclado y exigir 230/230 PASS.

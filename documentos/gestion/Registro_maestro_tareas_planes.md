@@ -1412,3 +1412,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M2-PRIVACY-001 — cierre:** redacción de privacidad alineada con fuente HTML p.87. QA posterior PASS en run `48102552764`, job `147605480651`, artefacto `16187710990` (8/8 viewports, cero incidencias). Subtarea cerrada; permanecen pendientes las dependencias OEM de antena y ubicaciones de micrófono de la tarea general M2.
+
+
+**MAN-NAV-002 — ampliación tras QA:** el run 48102910679 registró 223/230 PASS. Se amplía el alcance a incluir h2/h3/h4 con `data-toc-label` (10 headings) y dos acordeones secundarios (12 enlaces); corregir orden de estado busy/buscador y restauración de foco al cerrar backdrop. Implementación y revalidación pendientes.

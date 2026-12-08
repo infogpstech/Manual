@@ -572,3 +572,13 @@
 - Se alineó el texto de confidencialidad de M2 §2.3.3 con la fuente HTML p.87: la restricción se limita a información sobre la instalación del micrófono frente a terceros/personas ajenas al servicio; se conserva la comunicación exclusiva con el titular del contrato, privada y sin terceros.
 - Revalidación posterior al cambio: run `48102552764`, job `147605480651`, artefacto `16187710990`; PASS en ocho viewports. 3 acordeones expandidos, 7 galerías, 18 figuras cargadas con alt, cero overflow, caption correcto, sticky gap 31–32 px en 320–850 px y cero errores JS/consola.
 - MAN-M2-PRIVACY-001 cerrada. MAN-M2-PERIF-QA-001 cerrada. MAN-M2-PERIFÉRICOS-001 permanece parcialmente abierta por datos OEM de antena y validación de ubicaciones de micrófono.
+
+
+## MAN-NAV-002 — ampliación tras QA Chromium 396 (2026-12-08)
+
+- Run `48102910679`, job `147606748956`: 223/230 PASS, 7 fallos.
+- El subíndice M3 debe incluir 10 encabezados h2/h3/h4 con `data-toc-label` y dos acordeones secundarios (12 enlaces). La implementación actual aún omite el h3 `m3-formulario-tracklink` y usa texto visible en lugar de `data-toc-label`.
+- El test debe comparar encabezados por separado de los dos enlaces de acordeón.
+- Se detectaron dos problemas de foco: `aria-busy=false` se publica antes de habilitar el buscador, y el cierre por backdrop no siempre devuelve foco al toggle.
+- Auditoría/plan actualizados: `Auditoria_Plan_MAN-NAV-002.md`.
+- Próximo paso: implementar los tres ajustes (encabezados/etiquetas, estado listo del buscador, foco del backdrop) y repetir Chromium. No modificar HTML ni CSS.
