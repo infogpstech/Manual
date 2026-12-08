@@ -1249,3 +1249,9 @@
 - El workflow más reciente `48134449441` terminó con `chromium-responsive` success. Reemplaza el resultado global fallido del run `48130173808`.
 - M5: responsive general del sitio PASS; no hubo un job focalizado nuevo para geometría de sus 29 imágenes, por lo que el cotejo visual específico permanece abierto. Hallazgos de duplicación y metatexto continúan abiertos.
 - Commit de actualización M5: `e1cfd6592d4ed7ef15b5f33dfe03d7f16d2eebd2`.
+
+## Rectificación M1 (2026-12-08)
+
+- M1 tiene actualmente tres iconos, no dos: dos amarillos en líneas 60/71 (red CAN y secuencias de encendido) y uno rojo en línea 149 (riesgo de intervención eléctrica). Todos están acompañados por texto y tienen alt vacío decorativo.
+- QA responsive global `48134449441` PASS; pendiente de decisión técnica/editorial la afirmación «Use siempre Add-a-Fuse».
+- Commit de rectificación M1: `dcbb8bffe2c34069d2095a440e23e45be0eac1ea`.
