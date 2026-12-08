@@ -41,3 +41,17 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - No se eliminaron archivos de assets ni se modificó CSS.
 - Verificación estática: 1 referencia Honda correcta, 0 referencias al WEBP Ford incorrecto, 1 referencia PNG Ford y texto «Relé frente a fusible» conservado.
 - Pendiente independiente: comparación del PNG Ford (4,045,294 bytes) con el WEBP (119,906 bytes); el payload PNG no pudo visualizarse por el límite de transporte.
+
+
+## MAN-IMPL-M1-M12-005B — continuidad M3/M12 (2026-12-08)
+
+### M3 — auditoría visual y editorial
+- Estado: PARCIAL.
+- Página 23 inspeccionada: dos fotos separadas (saludo y entrega de llaves); HTML conserva dos SVG separados en el mismo orden.
+- Pendiente: captura real del módulo en escritorio/móvil para revisar límites de recorte, escala y flujo responsive. No declarar PASS sin render.
+- MAN-M3-EDIT-001: dos encabezados principales comparten numeración 3.1.3. Confirmar numeración exacta en Parte III antes de modificar.
+
+### M12 — privacidad de orden de trabajo
+- Estado: ABIERTO.
+- La inspección visual confirma campos rellenados de identidad/contacto/dirección y datos de vehículo/dispositivo; no se ha confirmado que sean ficticios.
+- Confirmar documentalmente que los datos son de prueba o preparar una copia anonimizada. No alterar el documento OEM ni divulgar valores.

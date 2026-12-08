@@ -76,3 +76,13 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - La guía OEM presenta dos indicaciones distintas sobre la posición de la unidad (zona inferior central y zona superior detrás del retrovisor). La web conserva la advertencia y no escoge una posición por suposición.
 - La imagen de orden de trabajo procede de la fuente, pero contiene campos rellenados; sigue abierta la revisión para confirmar datos de prueba o anonimizar.
 - Resultado: trazabilidad OEM principal completada; quedan abiertos únicamente privacidad del formulario y revisión final de render.
+
+
+## MAN-M12-PRIVACY-001 — inspección visual de orden de trabajo (2026-12-08)
+
+- Recurso: assets/images/dashcam_82ecc4246868fd65.webp, utilizado en la figura de orden de trabajo de modulos/modulo12.html.
+- Inspección visual directa: la imagen contiene campos rellenados de identificación personal y contacto, dirección, además de identificadores del vehículo y del dispositivo. No se reproducen los valores en este registro.
+- No existe evidencia suficiente en el repositorio para determinar si los datos son ficticios o corresponden a una persona/vehículo real.
+- Riesgo: exposición de datos personales y de identificación vehicular en un recurso publicado.
+- Recomendación: confirmar documentalmente que todos los datos son ficticios o sustituir la imagen web por una copia anonimizada que conserve el formato y las indicaciones visuales. No modificar el documento OEM fuente ni alterar el recurso original sin respaldo.
+- Estado: ABIERTO — requiere confirmación o versión anonimizada antes de cerrar la revisión de privacidad. No se modificó la imagen en esta actividad.

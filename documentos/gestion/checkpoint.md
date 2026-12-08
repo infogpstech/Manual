@@ -1550,3 +1550,16 @@
 - Verificación estática: 1 referencia Honda correcta, 0 referencias Ford WEBP, 1 referencia Ford PNG; ningún recurso binario eliminado. QA de navegador posterior pendiente.
 - Pendiente: cotejo PNG Ford completo, QA visual M7, recortes SVG M3, figura ST-907 M11 y privacidad M12.
 - No se modificaron documentos fuente ni main.
+
+
+## Checkpoint MAN-IMPL-M1-M12-005B — continuidad M3/M12 — 2026-12-08
+
+- Rama: redesign/manual-ux-2026-11-30; HEAD previo: b9258d5db1170103306ba5a331df4a70949662f0. main permanece protegida.
+- M3: página fuente 23 inspeccionada; dos fotos independientes (saludo y entrega de llaves) coinciden en orden con dos SVG del HTML. Los límites exactos y el flujo responsive no están aprobados porque falta captura de navegador. Se registra posible numeración duplicada 3.1.3; no renumerar sin confirmar Word Parte III.
+- M7: commit anterior b9258d5db1170103306ba5a331df4a70949662f0 retiró párrafo Honda repetido y figura Ford mal asignada; conserva imagen Honda correcta, PNG Ford y texto relé frente a fusible. QA focalizado pendiente.
+- M12: inspección visual del formulario confirma campos personales y vehiculares rellenados; autenticidad desconocida. Pendiente confirmar datos ficticios o publicar copia anonimizada.
+- M10: trazabilidad de Toyota/Lexus/Mini no localizada en Partes I–VII; mantener advertencias generales sin pinouts.
+- M11: fotografía frontal/posterior ST-907 del Word no está representada en web; no usar sustituto.
+- M7 PNG Ford: el conector entregó base64 completo, pero el visor rechazó el payload por límite de transporte; descarga local falló por DNS. Comparación completa no resuelta.
+- No se modificaron documentos fuente, recursos binarios ni main.
+- Próximo paso: QA visual renderizado M3; re-test M7 del bloque modificado; continuar con pendientes independientes M10–M12.

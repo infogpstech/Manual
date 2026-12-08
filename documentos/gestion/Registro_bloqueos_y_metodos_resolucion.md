@@ -160,3 +160,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Los rangos base64 de 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas se recuperan; la concatenación completa en una sola ejecución excede el límite RPC.
 - No se obtuvo un PNG verificable, no se modificó el archivo y no se reemplazó por el WebP. Mantener ambos recursos.
 - Próxima alternativa: descarga/materialización binaria completa o checkout local que permita comparar las imágenes completas.
+
+
+### BLK-017 — actualización de recuperación del PNG Ford y render SVG M3 (2026-12-08)
+
+- M7: fetch_file con encoding base64 devolvió el PNG Ford completo (5,393,728 caracteres; blob ba5074e8d6f514627c60b8a911ca7bbfbdc28e3b), pero el visor no aceptó el payload completo por límite de transporte. El WEBP Ford sí pudo visualizarse. La descarga directa por contenedor falló por DNS de github.com. No se logró inspección del PNG ni comparación píxel a píxel; mantener el recurso sin cambios.
+- M7: se resolvió por separado la discrepancia de contenido: el bloque posterior repetía el texto Honda y mostraba una figura Ford; se retiraron el párrafo repetido y la figura mal asignada. La imagen Honda correcta y el PNG Ford en su apartado permanecen.
+- M3: se visualizó manual023.png y se confirmó la existencia/orden de las dos fotos. El visor no admite SVG y no se obtuvo captura web actual; queda pendiente la validación de los recortes en navegador.
+- Estado: PNG Ford NO RESUELTO; recortes M3 PENDIENTES DE RENDER. No se modificaron imágenes fuente ni se usaron sustitutos.

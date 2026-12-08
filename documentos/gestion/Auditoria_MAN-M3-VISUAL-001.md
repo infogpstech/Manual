@@ -199,3 +199,18 @@
 - Commits: HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
 - Resultado: discrepancia de contenido y omisión visual resueltas. QA renderizado de recortes pendiente; no se declara PASS visual.
 - Se corrige la atribución anterior: el conflicto era entre la redacción web y la fuente p.34; M5 no contiene una indicación de brillo que requiera cambio.
+
+
+## Continuidad visual M3 — página 23 y revisión de numeración (2026-12-08)
+
+- Se inspeccionó visualmente documentos/fuentes/manual/manual023.png. La página contiene dos fotografías independientes y en orden vertical: saludo/presentación del técnico y entrega de llaves.
+- El HTML vigente conserva dos figuras separadas, cada una dentro del paso correspondiente: m3-source-photo--greeting con viewBox «34 349 430 258» y m3-source-photo--keys con viewBox «38 675 430 220», ambas sobre el PNG fuente completo. La secuencia semántica coincide con la página observada; los límites finales del recorte y el tamaño renderizado aún requieren captura de navegador.
+- La página fuente 24 (manual024.png) presenta la identificación del vehículo; se mantiene la correspondencia de la sección siguiente sin afirmar una equivalencia de numeración que no se ha podido leer en el Word.
+
+### MAN-M3-EDIT-001 — numeración duplicada en encabezados
+- Ubicación web: modulos/modulo3.html; aparecen dos encabezados de nivel principal con numeración 3.1.3: «Registro de la Orden de Trabajo» y «Aproximación inicial con el cliente».
+- Clasificación: posible duplicación de numeración / jerarquía editorial.
+- Impacto: índice, referencias y secuencia de lectura pueden resultar ambiguos.
+- Estado: ABIERTO. Las imágenes de las páginas 22–24 confirman el orden de formulario, aproximación y confirmación de identidad, pero no muestran por sí solas el texto de numeración del Word. No renumerar ni mover secciones hasta cotejar el encabezado exacto de la Parte III.
+
+- QA visual de los dos SVG: PENDIENTE. No se obtuvo una captura web del HTML actual en escritorio/móvil; por tanto, no se declara aprobado el recorte ni el flujo responsive.

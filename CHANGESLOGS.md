@@ -23,3 +23,9 @@
 ## 2026-12-08 — MAN-IMPL-M1-M12-005A
 - M7-IMG-011: se retiraron el párrafo Honda duplicado y la figura Ford WEBP mal asignada; se conservaron la imagen Honda correcta, el PNG Ford y el texto técnico sobre relé frente a fusible.
 - Verificación estática de referencias y conservación de contenido. QA de navegador posterior pendiente.
+
+
+## 2026-12-08 — MAN-IMPL-M1-M12-005B
+- M3: se inspeccionó manual023.png y se confirmó el orden de dos fotografías independientes; se registró posible numeración duplicada 3.1.3 y quedó pendiente QA renderizado de SVG.
+- M12: se registró riesgo de privacidad por campos rellenados en la orden de trabajo; autenticidad no confirmada, sin modificar el recurso.
+- BLK-017 actualizado con el intento de recuperación base64 del PNG Ford y la limitación de renderizado SVG M3.
