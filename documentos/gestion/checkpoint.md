@@ -1162,3 +1162,9 @@
 
 - Se añadió `MAN-M8-EDIT-001` a tareas activas para corregir dos referencias editoriales sin alterar el contenido técnico.
 - Commit de tarea: `55284ad6d057d6015e94716d2ca1e3b0e580ae37`.
+
+## Registro changelog M8 (2026-12-08)
+
+- Auditoría M8 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `2aba04c29f80d734db66a759b070b9a461fbe329`.
+- No se modificó HTML/CSS/JS/assets ni `main`.
