@@ -494,3 +494,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m3-concept-map__node span{font-size:.88rem;color:var(--muted);line-height:1.45}
 @media(max-width:760px){.m3-concept-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.m3-concept-map__node{padding:11px}}
 @media(max-width:420px){.m3-concept-map{grid-template-columns:1fr}}
+
+
+/* MAN-IMG-M5-M6-QA-002 — conservar la proporción original de triángulos de advertencia */
+.warning-icon--m5m6{height:auto}
