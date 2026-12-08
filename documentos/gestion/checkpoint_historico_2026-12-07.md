@@ -457,3 +457,10 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Tarea activa: Tareas_activas_41.md. Fuentes previstas: PDF pp.20–35 y DOCX Parte II; web modulos/modulo3.html; utilizar documentos/fuentes/manual/manual.html para localizar y renderizar páginas exactas.
 - Antecedentes a revalidar: QA-VIS-010–013 y QA-VIS-042. No asumir que sus conclusiones siguen vigentes sin cotejo actual.
 - Próximo paso: inspección de M3 HTML/CSS/recursos y localización de páginas fuente PDF/Word antes de generar evidencia. No modificar código ni contenido productivo.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-INICIO-086 (2026-12-07)
+- M3 inicia la inspección visual renderizada. Fuente HTML/PDF a renderizar: páginas 20–35; fuente Word: Manual Borrador_parte II.docx, párrafos 155–259; web: modulos/modulo3.html.
+- Se preparó un flujo auxiliar que captura M3 en 360, 390, 768 y 1366 px, expande el acordeón principal, registra las 38 referencias de imagen, errores, overflow y posible solapamiento sticky con el encabezado 3.1.6.1.
+- Próximo: ejecutar los dos jobs, inspeccionar visualmente los artefactos y registrar los hallazgos actuales. No modificar el manual web ni los documentos fuente.

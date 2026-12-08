@@ -26,22 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-INICIO-086 (2026-12-07)
-- M3 inicia la inspección visual renderizada. Fuente HTML/PDF a renderizar: páginas 20–35; fuente Word: Manual Borrador_parte II.docx, párrafos 155–259; web: modulos/modulo3.html.
-- Se preparó un flujo auxiliar que captura M3 en 360, 390, 768 y 1366 px, expande el acordeón principal, registra las 38 referencias de imagen, errores, overflow y posible solapamiento sticky con el encabezado 3.1.6.1.
-- Próximo: ejecutar los dos jobs, inspeccionar visualmente los artefactos y registrar los hallazgos actuales. No modificar el manual web ni los documentos fuente.
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-SELECTOR-087 (2026-12-07)
 - La revisión estática del M3 HTML confirmó que el encabezado 3.1.6.1 es h3, no h2. Se corrige el selector del render focalizado antes de aceptar evidencia; el primer run iniciado con h2 no se considerará válido si falla en esa comprobación.
 - El cambio es exclusivamente en el script auxiliar de QA. No modifica el manual web ni los recursos productivos.
@@ -329,4 +313,16 @@
 - **Estado:** regla ajustada; mockup PASS; inspección del sitio completo pendiente. No se declara aceptación integrada total.
 - **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, con auditoría y checkpoint de inicio separados.
 - HEAD anterior: 08138048eabbebd9dd800518c65d92776983ef52. main sin cambios.
+
+## MAN-CP-MAN-CORR-A01-INICIO-117 (2026-12-07)
+- **Tarea:** MAN-CORR-A01 — sincronizar el enlace activo del índice lateral con la sección visible al desplazarse manualmente.
+- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua») para ejecutar la siguiente tarea registrada.
+- **Auditoría completada:** `assets/js/navigation.js` SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`, 456 líneas; función `updateActiveLink()` líneas 175–180 solo consulta `location.hash`; invocaciones en clic/TOC, `hashchange`, `popstate` y carga de TOC. No existe listener de scroll ni `IntersectionObserver`.
+- **Estructura de TOC:** `loadTOC()` genera enlaces a acordeones con IDs dinámicos `tema-mN-X` (líneas 394–403); M3 agrega subenlaces a encabezados con `data-toc-label` (405–417). El índice contiene enlaces a los doce módulos; solo deben observarse enlaces cuyo pathname coincida con el módulo abierto.
+- **Presentación existente:** `assets/css/style.css` línea 11 ya define `a[aria-current="location"]`; no hace falta cambiar CSS para el estado activo.
+- **Riesgo identificado:** los IDs pueden repetirse entre módulos; filtrar por pathname actual evita activar el primer enlace de otro módulo. No modificar hash/history al desplazar manualmente.
+- **A02 relacionado:** `assets/css/style.css` usa offset final `scroll-margin-top:3.5rem` más `scroll-padding-top:1rem`; mockup focalizado en Chromium/Playwright mostró targets debajo del sticky en 360/390/768 y botón oculto en 1366. La inspección integrada sigue pendiente por falta de red. Auditoría A02 corregida para reflejar el valor real.
+- **Tarea realizada en este commit:** auditoría focalizada y checkpoint de inicio A01; aún no se modifica `navigation.js`.
+- **Siguiente paso inmediato:** implementar sincronización con `IntersectionObserver` (con fallback de scroll pasivo si no está disponible), limitado a destinos del módulo actual, conservar la actualización por hash y evitar crear entradas de historial al hacer scroll.
+- **HEAD anterior:** a27f40c9ad0e4caf6c048afbac77d097502175af. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

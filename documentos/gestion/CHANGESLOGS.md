@@ -2555,3 +2555,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Mockup local focalizado probado con Playwright 1.57.0/Chromium 144.0.7559.96. Targets accordion/panel/heading en 360, 390, 768 y 1366 px: cero intersecciones; capturas 390 y 768 inspeccionadas.
 - El mockup no representa el sitio completo. La validación integrada queda pendiente porque el navegador no pudo acceder a GitHub por falta de resolución de red.
 - Próxima tarea: MAN-CORR-A01.
+
+## 2026-12-07 — Inicio MAN-CORR-A01: sincronización de navegación activa
+- Auditoría de `assets/js/navigation.js`: el estado `aria-current` depende solo del hash; no hay sincronización con scroll manual.
+- Se confirmó que el índice contiene enlaces a doce módulos y subenlaces M3; la futura lógica debe filtrar pathname actual y mantener IDs dinámicos.
+- Se crearon `Auditoria_MAN-CORR-A01.md`, `Plan_MAN-CORR-A01.md`, `Tareas_activas_54.md`; maestro actualizado.
+- Se corrigió la documentación A02 para reflejar `scroll-margin-top:3.5rem` más `scroll-padding-top:1rem`; mockup PASS en cuatro viewports, validación integrada pendiente.
+- No se modificó `navigation.js` en el checkpoint de inicio. Siguiente paso: respaldo exacto e implementación del observador.

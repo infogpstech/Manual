@@ -33,7 +33,7 @@ con `scroll-margin-top:3.5rem`. Esto cubre el encabezado inicial, los encabezado
 - No hay dependencia de contenido técnico ni de fuentes OEM.
 - Riesgo bajo: el cambio solo afecta alineación vertical de destinos internos de módulos en ≤850 px.
 - Verificar que los acordeones con IDs dinámicos, los paneles directos y los encabezados con `data-toc-label` quedan visibles.
-- El margen de 4.5rem deja aproximadamente 16 px libres bajo el botón (alto observado ~48 px, top 8 px); no debe producir un salto excesivo ni afectar la portada.
+- El margen de 3.5rem deja aproximadamente 16 px libres bajo el botón (alto observado ~48 px, top 8 px); no debe producir un salto excesivo ni afectar la portada.
 
 ## Estado
 Auditoría terminada; implementación autorizada. Ningún archivo productivo se ha modificado en esta auditoría.
@@ -47,6 +47,6 @@ Auditoría terminada; implementación autorizada. Ningún archivo productivo se 
   ` .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:3.5rem} `
 - **Cobertura:** encabezado `#inicio-modulo`, encabezados/secciones/paneles con ID y botones accordion (incluidos los IDs asignados dinámicamente por `navigation.js`).
 - **Comparación con respaldo:** PASS. El archivo pasa de 376 a 377 líneas; solo se añadió la regla indicada. No hay cambios en `navigation.js`, HTML de módulos ni portada.
-- **Code Review estático:** PASS. El selector queda limitado al layout de módulos y al breakpoint móvil/tablet; 4.5rem (72 px con raíz de 16 px) reserva la franja ocupada por el botón (top 8 px, alto observado ~48 px) y una separación adicional aproximada de 16 px. No se altera la navegación hash/foco ni el comportamiento desktop.
+- **Code Review estático:** PASS. El selector queda limitado al layout de módulos y al breakpoint móvil/tablet; 3.5rem (56 px) más el scroll-padding existente de 1rem (16 px) da un offset efectivo de 72 px; la previsualización confirmó ~16 px de separación respecto del botón. No se altera la navegación hash/foco ni el comportamiento desktop.
 - **Previsualización local focalizada:** PASS en mockup de estructura y estilos relevantes. Playwright 1.57.0 con Chromium 144.0.7559.96; se inspeccionaron capturas 390×844 y 768×1024. Se probaron targets accordion, panel y encabezado en 360×800, 390×844, 768×1024 y 1366×900; cero intersecciones. La página completa del repositorio no pudo cargarse por falta de acceso de red, por lo que queda pendiente la confirmación integrada.
 - **Estado:** cambio CSS implementado y revisado estáticamente; aceptación visual final permanece pendiente.
