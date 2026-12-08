@@ -12143,7 +12143,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-08 — M7 recuperación segmentada de PNG
 
-- Se intentó recuperar `ford-territory-2025-fusilera-fisica.png` por rangos base64. Los bloques individuales se leen, pero la concatenación completa excede el límite RPC.
+- Se recuperó el PNG completo en base64 (5.48 MB, 1068×1658), pero el visor no acepta el data URI completo y no hay materialización local. El WebP mide 755×947; no se puede asumir equivalencia.
 - No se modificó el PNG ni se reemplazó por el WebP; ambos recursos se conservan.
 - Auditoría y registro de bloqueos actualizados (BLK-017). Comparación visual pendiente.
 
