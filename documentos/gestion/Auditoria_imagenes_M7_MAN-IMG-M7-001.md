@@ -509,3 +509,11 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - Verificación estática: 1 referencia a la imagen Honda correcta; 0 referencias al WEBP Ford incorrecto; 1 referencia al PNG Ford; texto técnico «Relé frente a fusible» conservado.
 - QA visual focalizado posterior: pendiente; la evidencia previa de M7 no certifica este cambio.
 - Estado: IMPLEMENTADO; QA visual pendiente.
+
+
+## Corrección del método de recuperación — 2026-12-08
+
+- Se logró recuperar el PNG completo mediante una sola lectura base64 de 90,000 líneas: 5,483,623 caracteres, firma PNG válida y dimensiones 1068×1658 (relación 0.644).
+- El intento de enviar el data URI completo al visor de imágenes falla por límite RPC; fragmentos parciales no constituyen un PNG válido. No se pudo materializar el archivo localmente con las herramientas disponibles.
+- El WebP mide 755×947 (relación 0.797); la diferencia de proporción impide asumir equivalencia o simple compresión.
+- Estado: BLOQUEADO para cotejo visual. Mantener ambos archivos sin cambios hasta disponer de materialización binaria local.
