@@ -258,3 +258,9 @@
 ## 2026-12-08 — MAN-IMG-LAYOUT-004D / QA de navegación
 - La prueba de navegación esperaba scroll horizontal en un grupo de imágenes, contrario a la norma responsive vigente. Se actualizó para exigir scroll en tablas y ausencia de scroll en secuencias.
 - Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M5-SRC-002 / orden de figuras implementado
+- Se corrigió el orden de herramientas, foto de arnés/diagrama coaxial y cables trenzados/conectores conforme a Word Parte II/III.
+- Se corrigió la atribución errónea de `manual020.png`, que pertenece a M3. El texto técnico permanece íntegro; comparación de tokens normalizados sin diferencias.
+- QA visual pendiente; sin cambios de iconografía.

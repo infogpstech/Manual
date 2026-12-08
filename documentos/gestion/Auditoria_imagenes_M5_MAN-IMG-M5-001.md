@@ -156,3 +156,15 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - En «Identificación de Cables» se conserva «Aunque este tema se detallará más adelante» y «puedes observar», ambas expresiones presentes también en el texto fuente p.35.
 - La primera remite a la estructura del documento; la segunda utiliza segunda persona. Registrar para revisión editorial sin eliminar contenido de fuente por suposición.
 - Capturas revisadas en 390 y 1440 px; la figura coaxial/fibra y la fotografía del arnés están cargadas, pero el orden visual difiere de la página 35.
+
+
+## Corrección de trazabilidad y MAN-M5-SRC-002 — implementación de orden (2026-12-08)
+
+- **Corrección de trazabilidad:** `manual020.png` es la página 20 del HTML compilado y corresponde al formulario de orden de trabajo M3, no a herramientas M5. Se retira como evidencia M5.
+- Fuentes correctas: Word Parte II/III, medios verificados en artifacts `docx-media-verified` ID `16214736516` y `parte-iii-media-selective` ID `16213456590`.
+- Word Parte II image4 (pinza de corte diagonal) precede a image5 (composición de ratchet/llaves/palanca). Web reordenada a `_6` antes de `_3`.
+- Word Parte III image21 (foto de arnés) precede a image22 (diagrama coaxial/fibra). Web reordenada a foto antes de diagrama; el diagrama se colocó después de estructura, conector y color, antes de «Rigidez y textura».
+- Word Parte III image24 (cables trenzados) precede a image25 (conectores amarillos). Web reordenada a `_10` antes de `_9`.
+- Backup exacto previo `modulos/modulo5.html`: blob `9492b14a28d55b09330251de45e49d065516e04f`. Comparación de multiconjunto de tokens del texto normalizado antes/después: idéntica; no se eliminó ni añadió texto. El caption se reubicó junto con su figura.
+- La secuencia responsive sin scroll se implementó en `342366e37891ea5d4bcc71b5cd5d2e812dddfe2d`; corrección sintáctica de JS en `64460a9fb5e29d55558a3ce82f20c7a860f8e04e`. QA posterior a este commit pendiente.
+- La diferencia iconográfica amarillo fuente/rojo web permanece abierta por clasificación de riesgo; no se cambió.

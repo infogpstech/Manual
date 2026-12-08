@@ -1985,3 +1985,12 @@
 - Backup exacto de `scripts/qa/navigation-manual.cjs`: blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`.
 - Run `48168123100`, job `147838440430`, artifact `16219959713`: navegación 232/233. Único fallo del mockup: esperaba scroll de tabla y secuencia; el nuevo layout permite scroll en tabla y elimina scroll de imágenes, como exige la norma.
 - Se cambia la aserción a tabla desplazable y secuencia sin scroll. No se modifica HTML/CSS/JS productivo.
+
+
+## Checkpoint MAN-M5-SRC-002 — orden de figuras implementado (2026-12-08)
+
+- HEAD previo: `b6a07a0bcb2afa404c22db803b94757d8d8e43df`; backup exacto `modulos/modulo5.html` blob `9492b14a28d55b09330251de45e49d065516e04f`.
+- Implementado: pinza de corte diagonal antes de composición de herramientas; fotografía de arnés antes del diagrama coaxial/fibra; diagrama después de estructura, conector y color; cables trenzados antes de conectores amarillos. Se usaron fuentes Word Parte II/III, no `manual020.png` (página de M3).
+- Texto conservado: multiconjunto de tokens normalizados idéntico; solo cambió la ubicación de figuras y el caption se movió con su diagrama.
+- CSS responsive sin scroll ya aplicado en `342366e`; JS sintaxis corregida en `64460a9`. QA global 48168123100 en curso; QA M5 posterior a este commit pendiente.
+- Icono amarillo fuente/rojo web continúa abierto; no se cambió.

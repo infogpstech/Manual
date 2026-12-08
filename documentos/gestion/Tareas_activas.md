@@ -325,3 +325,10 @@
 - M8 mantiene cuatro referencias editoriales: «En la configuración descrita en este manual», «documentación de los modelos de este manual», «lectura de referencia incluida en la fuente» y «La fuente menciona una nueva medición». Preservar los datos y las advertencias; reformular sin aludir a la estructura o procedencia del contenido.
 - M9 conserva «la fuente disponible no define un formato completo de mensaje». Reemplazar por una instrucción directa al procedimiento interno vigente, sin inventar un formato.
 - Estas frases no se localizaron en los Word de fuente Parte V–VII. Estado ABIERTO para corrección autorizada.
+
+
+## MAN-M5-SRC-002 — implementación de orden de figuras (2026-12-08)
+- Backup exacto de `modulos/modulo5.html`: blob `9492b14a28d55b09330251de45e49d065516e04f`.
+- Reordenada la pinza de corte diagonal antes de la composición de herramientas (Word Parte II image4→image5); foto de arnés antes del diagrama coaxial/fibra, y diagrama después de estructura/conector/color; cables trenzados antes de conectores amarillos (Word Parte III image21→image22 e image24→image25).
+- El texto se conserva: multiconjunto de tokens normalizados idéntico. QA visual pendiente.
+- `manual020.png` se retira como evidencia M5: es el formulario de M3. Fuentes válidas: Word Parte II/III, artifacts `16214736516` y `16213456590`.
