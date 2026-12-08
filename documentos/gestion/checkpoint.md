@@ -453,3 +453,13 @@
 - **Commits de esta tarea:** auditoría `bd81251b12bd790f6f808dd89ccac024536174a5`; checkpoint de auditoría `bff72bf4034503495deab7ee3e51245fcf97892b`; corrección `f7a99d12f9acfcc17750a9250148826635189456`; changelog `23ba0bb2ee9aad9933e0a293a52290621050cfc3`; registro maestro `c11b9ca19abf946edb40a36c86c8b121a4b484ec`.
 - **Limitación de validación:** se intentó descargar el archivo para `node --check`, pero el entorno no resolvió `raw.githubusercontent.com`; no se declara comprobación de sintaxis completa ni prueba de navegador. La verificación de la expresión regular sí se ejecutó localmente.
 - **Siguiente trabajo del plan general:** retomar las brechas de cobertura de accesorios/periféricos M2 sujetas a documentación OEM verificable; mantener M7 y su cotejo visual según el checkpoint, sin declarar cerrada la auditoría visual global.
+
+
+## MAN-M2-PERIF-QA-001 — inicio de corrección de expectativas QA (2026-12-08)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD verificado: `3ad25527de2fcbfe48c45be5d7077fe18b9445ba`; rama protegida `main` sin modificaciones.
+- Se retoma MAN-M2-PERIFÉRICOS-001 según la continuidad posterior a MAN-NAV-001.
+- Auditoría: `Auditoria_MAN-M2-PERIF-QA-001.md`; plan: `Plan_MAN-M2-PERIF-QA-001.md`.
+- Hallazgo: el test `scripts/qa/m2-peripherals.cjs` espera 14 imágenes/6 galerías, pero M2 contiene 18 figuras/7 galerías válidas. Run 48097972129/job 147589190414 falló por timeout del predicado imposible en 8/8 viewports; no registró errores JS/consola.
+- Respaldo del test: blob `ea16adabbc96cff6ee73634cfe300a743d175944`. HTML M2: `5a2b531689bbc9bcf9885d23e922de5529bf967d`. Auditoría de imágenes: `441f214842c12b800b4e1431fccd25e7ce47e8fb`.
+- Fase actual: auditoría y diseño completados; pendiente commit de implementación, reejecución Chromium y cierre con evidencia. Sin cambios productivos en esta fase.

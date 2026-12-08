@@ -1358,3 +1358,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 **Criterios de aceptación:** reconocer la URL del módulo 3; ejecutar la transformación de secciones; mostrar sus subsecciones en el panel lateral; conservar navegación de los otros once módulos; no alterar CSS ni rutas.
 
 **Trazabilidad:** auditoría y plan en `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`. La implementación corrige la expresión regular; verificación estática del patrón completada. Queda pendiente comprobación visual/interactiva en navegador y Beta.
+
+
+### MAN-M2-PERIF-QA-001 — corregir expectativas del test focalizado
+- **Dependencia:** MAN-M2-PERIFÉRICOS-001.
+- **Hallazgo:** el test focalizado conserva el conteo antiguo 14/6, mientras que el HTML vigente y la auditoría de imágenes registran 18 figuras en 7 galerías. La espera de carga nunca puede satisfacerse y produce timeout en todos los viewports.
+- **Acción:** actualizar únicamente las expectativas del test a 18 figuras/7 galerías; mantener intactas las demás comprobaciones.
+- **Respaldo:** blob de `scripts/qa/m2-peripherals.cjs` `ea16adabbc96cff6ee73634cfe300a743d175944` en HEAD `3ad25527de2fcbfe48c45be5d7077fe18b9445ba`.
+- **Aceptación:** job M2 Chromium PASS en 320/360/390/430/768/850/1024/1440; 4 acordeones expandidos, 18 figuras cargadas con alt, 7 galerías, cero overflow y errores, caption/offset correctos.
+- **Estado:** auditoría y plan registrados; implementación y nueva ejecución pendientes.
