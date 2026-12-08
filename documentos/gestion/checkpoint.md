@@ -1112,3 +1112,9 @@
 - Nuevo hallazgo de iconografía: falta el triángulo amarillo junto a la nota de daños accidentales en M6 §6.5. El icono rojo actual en §6.6 corresponde a riesgo de intervención eléctrica y debe mantenerse. Aplicar la norma de iconos amarillo/rojo del proyecto.
 - QA focalizado previo MAN-M6-VISUAL-001 sigue PASS para carga, alt, responsive y overflow en siete anchos; no acredita equivalencia visual de composición.
 - Commit de auditoría M6: `18fe621f9a093560d395549beec365d5b919f5b7`.
+
+## Aclaración de hallazgo M5/M6 (2026-12-08)
+
+- Se precisó `MAN-M5-CONT-001`: M6 sí contiene equivalentes conceptuales reorganizados en 6.1 y 6.2; el problema es la duplicación de ese contenido con el bloque 1.1–1.6 que M5 todavía conserva. Acción futura: retirar la repetición de M5 y mantener la versión organizada de M6, sujeto a autorización de implementación.
+- Se registró metatexto adicional en M5 línea 266 («Este manual no recomienda…»); conservar la advertencia técnica y eliminar la referencia al propio manual durante la corrección.
+- Commit de aclaración: `c9961ef659aa99cfe389aecc79b18dd80df6b3d2`.
