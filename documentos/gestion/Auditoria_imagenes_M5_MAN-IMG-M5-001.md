@@ -92,3 +92,10 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Acción propuesta: decidir si se elimina de M5 el bloque redundante de páginas 38–39, conservando la versión adaptada en M6; no trasladarlo nuevamente ni duplicarlo.
 - Hallazgo editorial adicional: M5 línea 266 comienza «Este manual no recomienda…». La instrucción de seguridad debe conservarse, pero la referencia al propio manual es metatexto; reformular en modo directo en la futura fase de corrección.
 - Estado: abierto para fase de corrección autorizada. Sin cambios en contenido productivo.
+
+## Actualización de QA global — run 48134449441 (2026-12-08)
+
+- El run posterior `48134449441` terminó con el job general `chromium-responsive` en success, así como los jobs focalizados de M2, M3, M4, M6, M7, M8, M9, M11 y M12.
+- Esto reemplaza el estado de fallo global registrado para el run `48130173808`. La comprobación responsive general más reciente del sitio está aprobada.
+- No se ejecutó un job de geometría de imágenes específico para M5 en el run nuevo. Por tanto, M5 queda con QA responsive global PASS, pero el cotejo visual específico de las 29 imágenes y sus posiciones sigue abierto.
+- Se conserva MAN-M5-CONT-001 y MAN-M5-EDIT-001 como pendientes de contenido/editorial.
