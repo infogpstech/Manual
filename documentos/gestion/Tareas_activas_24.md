@@ -12,7 +12,6 @@ Rama base protegida: main (NO MODIFICAR).
 - MAN-UX-TOOLS-IMG-001: QA responsive M5 completado; permanecen origen/licencia del multímetro y cotejo de relay image8 frente a M7.
 
 ## MAN-UX-TOOLS-IMG-001 — auditoría de origen y correspondencia
-- Estado: COMPLETADA. M5 QA responsive PASS; multímetro SVG original de proyecto; relay image8 transferida a M7 como candidato de Parte V.
 - Verificar archivo exacto de relay image8 en M5 y compararlo con el diagrama de relé de M7; determinar si representa el mismo circuito, una vista complementaria o un uso distinto.
 - Verificar procedencia y licencia de m5_multimetro_digital.svg; revisar comentarios/metadatos, historial Git, commits de creación y documentación de atribución.
 - Revisar pertinencia de los documentos fuente recién añadidos: Dashcam JC371 Manual v2 y GPS Tracker ST (DOCX/PDF). No asumir que respaldan el multímetro o el relé.
