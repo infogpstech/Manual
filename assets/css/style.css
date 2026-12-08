@@ -611,3 +611,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:850px){
  .m3-tester-photo-pair{grid-template-columns:1fr}
 }
+
+/* MAN-M12-PRIVACY-001 — formulario de orden de trabajo con valores anonimizados */
+.m12-workorder-figure svg{display:block;width:100%;height:auto}
+.m12-workorder-figure figcaption{margin-top:8px;color:var(--muted-text,#667085);font-size:.9rem;line-height:1.45}
