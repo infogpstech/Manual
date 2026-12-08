@@ -11806,3 +11806,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-M3-RECEPTION-SEQ-002, precisión editorial
 
 - Renombrada la sección de herramientas/llanta como revisión complementaria y corregida la referencia cruzada a §3.1.6.
+
+
+## 2026-12-08 — MAN-M3-RECEPTION-SEQ-002, accesibilidad
+
+- Ampliado el alt de la infografía interior para describir los ocho componentes y el registro de pertenencias/evidencia.

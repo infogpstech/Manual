@@ -788,3 +788,9 @@
 - Se renombró el apartado 3.1.8 a «Revisión complementaria del interior» porque ahora contiene herramientas y llanta de repuesto, no la inspección visual inicial.
 - Se corrigió la referencia cruzada a §3.1.6, donde quedó el protocolo visual y su infografía.
 - Producción: commit `c4b5313db9ecb11efa0610cf9c2bba7e3c1e37d1`; QA pendiente.
+
+
+## MAN-M3-RECEPTION-SEQ-002 — alt accesible de inspección interior (2026-12-08)
+
+- El alt de la infografía interior ahora enumera los ocho componentes visibles y el registro de pertenencias/evidencia, sin limitarse a indicar «ocho grupos».
+- Producción: commit `6d0e52feffad775eaf8053efcbca19def3240642`; QA responsive pendiente.
