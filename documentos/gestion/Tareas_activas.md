@@ -96,3 +96,12 @@
 - Se conservan las tres imágenes y se separa el formulario con `.img-formulario-orden.m11-order-form-figure`; las dos figuras de hardware siguen con `.source-image-figure`.
 - Auditoría: `Auditoria_MAN-M11-VISUAL-001.md`; plan: `Plan_MAN-M11-VISUAL-001.md`.
 - Próximo paso: confirmar QA general en ocho anchos.
+
+## MAN-M4-EDIT-001 — auditoría de metatexto en M4
+- Fase: auditoría visual/editorial; corrección reservada para fase posterior autorizada.
+- Estado: abierto. Se detectaron referencias editoriales al documento/fuente en `modulos/modulo4.html` líneas 81, 138, 495, 542, 548 y 591.
+- Alcance: presentar directamente las condiciones técnicas sin frases sobre procedencia o contenido del manual; conservar las instrucciones operativas, advertencias, restricciones de seguridad y compatibilidad.
+- Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`, sección MAN-M4-EDIT-001.
+- Dependencias: no requiere modificar ni reemplazar imágenes. Evaluar por separado la utilidad de la referencia cruzada a M2 §2.3.3.
+- Restricción: no modificar HTML/CSS/JS/assets durante la etapa actual de observación y registro.
+- Próximo paso: mantener el hallazgo en la consolidación de correcciones autorizadas; continuar el cotejo del siguiente módulo sin cerrar los pendientes independientes de M2/M3.
