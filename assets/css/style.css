@@ -598,3 +598,16 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   margin:16px auto
  }
 }
+
+/* MAN-M3-VIS-009 — comparativa fuente de brillo del probador de línea (PDF p.34) */
+.m3-tester-photo-pair{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:16px;
+ margin:18px 0
+}
+.m3-tester-photo{min-width:0;margin:0}
+.m3-tester-photo svg{display:block;width:100%;height:auto}
+@media(max-width:850px){
+ .m3-tester-photo-pair{grid-template-columns:1fr}
+}
