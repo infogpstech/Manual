@@ -1671,3 +1671,13 @@
 - M11: paridad visual cerrada. Privacidad del formulario st907_orden_trabajo.webp abierta hasta confirmar que los identificadores son ficticios o resolver la exposición del original público.
 - El run general 48155733631 continúa con navegación, M12, axe-core y responsive en progreso; no se declara suite global completa.
 - No se modificaron documentos fuente ni main.
+
+
+## Checkpoint MAN-IMPL-M1-M12-007C — corrección QA accesibilidad M10 — 2026-12-08
+
+- HEAD de inicio: 107904a57827cb9413e6062f43a12264011e0f81. Rama redesign/manual-ux-2026-11-30; main protegida.
+- Run 48155733631: axe-core 28 escaneos, cero violaciones; dos bloqueos por expectativa obsoleta de diez celdas en M10, que no tiene tablas y conserva tres acordeones.
+- Se corrigió accessibility-manual.cjs para comprobar tablas reales M8/M12 y no exigir una tabla inexistente en M10.
+- Revisión manual pendiente: incomplete color-contrast en M1/M12/M2/M3/M4/M8/maqueta editorial y frame-tested en M7. No declarar conformidad WCAG completa.
+- M11: render visual y sticky-offset aprobados; paridad de imágenes completa; privacidad del formulario sigue pendiente.
+- Re-ejecución QA pendiente.

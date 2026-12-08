@@ -62,3 +62,8 @@
 ## 2026-12-08 — MAN-IMPL-M11-SOURCE-003 QA
 - M11: render visual aprobado en 4 viewports, 4 imágenes cargadas, cero rotas/overflow/errores; sticky-offset aprobado con el pinout corregido.
 - La fuente no contiene foto frontal/posterior adicional. La privacidad del formulario rellenado permanece abierta.
+
+
+## 2026-12-08 — MAN-QA-ACCESSIBILITY-003
+- Se eliminó de la prueba de contraste M10 una expectativa obsoleta de diez celdas; el módulo no contiene tablas.
+- axe-core registró cero violaciones; incomplete color-contrast/frame-tested permanece para revisión manual.

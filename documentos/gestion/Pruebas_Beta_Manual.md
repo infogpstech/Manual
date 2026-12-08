@@ -14623,3 +14623,10 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - QA visual M11 run 48155733462: PASS en 4 viewports (360/390/768/1366 px), 4 imágenes cargadas, 0 rotas, 0 overflow y 0 errores de página/consola.
 - QA sticky-offset run 48155733631, job 147794435433: PASS con la tabla corregida: pin85 negro GND, pin86 rojo +12 V, pin30 verde no utilizado y discrepancia documentada del pin87a azul entre PDF y Word.
 - La privacidad del formulario rellenado sigue abierta; no se ha confirmado que los identificadores de vehículo/dispositivo sean ficticios y el recurso original permanece público.
+
+
+## Accesibilidad — M10 y revisión manual (2026-12-08)
+
+- Run 48155733631: 28 escaneos, cero violaciones axe-core. Dos bloqueos eran falsos positivos de la comprobación manual: el script esperaba 10 celdas en M10, pero el módulo contiene tres acordeones y ninguna tabla.
+- Se corrigió accessibility-manual.cjs para no exigir tabla en M10; la validación de contraste sigue activa para tablas reales M8/M12 y leyendas M2.
+- Reglas incomplete pendientes de revisión manual: color-contrast (M1, M12, M2, M3, M4, M8 y maqueta editorial) y frame-tested (M7). No se declara conformidad WCAG completa.

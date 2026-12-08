@@ -46,9 +46,10 @@ const scans=[],fatal=[];
       const low=imageCaptionContrastChecks.filter(c=>c.ratio<4.5||c.centerCovered);
       if(low.length)fatal.push('M2/'+width+': leyenda con contraste bajo o centro cubierto '+JSON.stringify(low));
      }
-     if(target.name==='M8'||target.name==='M10'||target.name==='M12'){
-      if(target.name==='M8'||target.name==='M10'){
-       const expected=target.name==='M8'?44:10;
+     if(target.name==='M8'||target.name==='M12'){
+      // M10 utiliza tres acordeones y no contiene tablas; no exigir celdas de tabla inexistentes.
+      if(target.name==='M8'){
+       const expected=44;
        if(tableContrastChecks.length!==expected)fatal.push(target.name+'/'+width+': celdas de tabla esperadas '+expected+', encontradas '+tableContrastChecks.length);
       }
       const low=tableContrastChecks.filter(c=>c.ratio<4.5);

@@ -87,3 +87,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - La fuente Word/PDF contiene una vista del dispositivo, una imagen del arnés y el formulario; no existe foto frontal/posterior adicional. Se cierra el pendiente anterior como no aplicable.
 - Pinout corregido: pin85 negro GND; pin86 rojo +12 V; pin30 verde no se utiliza. PDF presenta pin87a azul junto a «No se utiliza»; Word no incluye esa línea. Discrepancia registrada.
 - Privacidad de st907_orden_trabajo.webp abierta: formulario rellenado con datos de vehículo e identificadores; autenticidad no confirmada y archivo original público. Confirmar datos ficticios o anonimizar y resolver acceso al original.
+
+
+## MAN-QA-ACCESSIBILITY-003 — corregir expectativa M10 (2026-12-08)
+
+- M10 no contiene tablas; conserva tres acordeones. Se eliminó la expectativa obsoleta de diez celdas en la prueba de contraste.
+- El escaneo axe-core registró cero violaciones en 28 exploraciones. Permanecen incomplete color-contrast y frame-tested para revisión manual.
+- Estado: corrección implementada; re-ejecución pendiente.

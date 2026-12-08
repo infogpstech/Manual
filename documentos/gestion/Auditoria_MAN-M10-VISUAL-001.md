@@ -92,3 +92,10 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - Se mantienen los apartados VAG, Toyota/Lexus y BMW/Mini sin pinouts ni instrucciones de conexión. La trazabilidad de Toyota/Lexus y Mini sigue sin respaldo textual localizado en Partes I–VII.
 - Commit HTML: `35f2699a5cabd420101d40821574b56b69ce6aee`.
 - Estado: PARCIAL; la aclaración reduce el riesgo de interpretar los apartados como procedimientos OEM, pero falta confirmar si las marcas no citadas son ampliaciones aprobadas.
+
+
+## MAN-M10-QA-002 — contraste y estructura sin tabla (2026-12-08)
+
+- El módulo M10 vigente contiene tres acordeones y cero elementos <table>/<td>. La auditoría de contraste esperaba diez celdas en una tabla que ya no existe; produjo dos falsos bloqueos (390 y 1366 px).
+- Se retiró únicamente la expectativa de celdas para M10. Se mantiene la comprobación de contraste de las tablas reales M8/M12 y el escaneo axe-core de M10.
+- Run 48155733631: 28 escaneos, cero violaciones axe-core; dos bloqueos de expectativa M10 corregidos. Las reglas incomplete color-contrast y frame-tested siguen requiriendo revisión manual.
