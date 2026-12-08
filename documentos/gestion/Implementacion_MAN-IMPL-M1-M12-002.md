@@ -119,3 +119,44 @@ No se modificó `main`; no se realizaron merge ni rebase.
 - M10: trazabilidad de los apartados de fabricantes.
 - M11: fuente aprobada ST-907.
 - M12: fuente OEM JC371, compatibilidad del diagrama JC450, ubicación de figura de limpiaparabrisas y revisión de privacidad del formulario.
+
+
+## Continuación de implementación — fuentes OEM M2/M11/M12 y resolución M3 — 2026-12-08
+
+### M2 — ubicación del micrófono (fuente Part VII)
+- Se revisaron Part VI y Part VII de `Manual Borrador`.
+- Part VI confirma compatibilidad GV300W/GV310LAU y conexión: rojo a MICP, dorado a AGND.
+- Part VII confirma las ubicaciones de referencia (esquina superior izquierda del parabrisas y panel central de la luz de cabina), criterios de fijación/ocultamiento, instalación a solicitud del cliente y confidencialidad.
+- Las dos imágenes web coinciden con las imágenes originales image1/image2 de Part VII; no se requirieron cambios en el módulo.
+- Auditoría creada: `Auditoria_MAN-M2-PERIF-001.md`. Tarea cerrada.
+
+### M3 — brillo del probador de línea (VIS-009)
+- PDF p.34 y Word Part III confirman que una luz más tenue podría indicar menor voltaje y una más intensa mayor voltaje, como referencia para seleccionar el relé.
+- Se retiró la prohibición absoluta del brillo, se mantuvo la medición/verificación con multímetro y se recuperaron las dos fotografías fuente mediante SVG recortados de `manual034.png`.
+- HTML commit `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS commit `c175b59325192a674cf1c9d27d1147dd5caaa003`.
+- VIS-009 queda completado. QA renderizado de los cuatro recortes SVG (p.23 y p.34) pendiente.
+
+### M11 — pinout ST-907 corregido
+- Fuente OEM ST-907 confirma pin 86 rojo +12 V constante; pin 85 negro GND no utilizado; pines 30 verde y 87a azul identificados por color, sin función especificada en el texto.
+- La tabla web se corrigió; se retiró del HTML el diagrama que asignaba incorrectamente «no se utiliza» a 30/87a. El archivo gráfico permanece en assets.
+- Se añadió advertencia roja para no asignar funciones por suposición.
+- Commit de trazabilidad en HTML `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+- La fotografía frontal/posterior del dispositivo presente en Word no está integrada; tarea visual parcial.
+
+### M12 — cotejo OEM JC371
+- Se verificó `Dashcam_JC371_Manual_v2.pdf/.docx` y sus medios: el diagrama JC450 y la figura de limpiaparabrisas pertenecen a la propia fuente JC371. La figura de limpiaparabrisas está correctamente ubicada; se cerró MAN-M12-VISUAL-002.
+- Se precisó la advertencia del diagrama: la guía JC371 incluye una figura rotulada JC450; confirmar correspondencia del arnés/variante y no conectar solo por color.
+- La ubicación de la unidad presenta dos indicaciones en la fuente; la web mantiene la advertencia sin elegir por suposición.
+- SIM/IMEI, escenarios y prefijo Dash cotejados; privacidad de la orden de trabajo rellenada sigue pendiente.
+
+### M10 — trazabilidad parcial
+- Parte V menciona Audi, Volkswagen, Mercedes-Benz y BMW para alimentación temporizada; Parte VI menciona BMW, Mercedes-Benz y Porsche en restricciones de bloqueo.
+- Toyota/Lexus y Mini no aparecen en el texto extraído de las partes I–VII. Sus apartados M10 se mantienen como advertencias generales, sin instrucciones específicas, pendientes de confirmación.
+
+### Estado actualizado
+- M2: fuente verificada; cerrado.
+- M3: VIS-005 y VIS-009 implementados; QA render pendiente.
+- M11: pinout corregido; fuente verificada; foto frontal/posterior pendiente.
+- M12: fuente OEM cotejada; alts y advertencias completados; privacidad pendiente.
+- M7: comparación Ford PNG/WEBP pendiente.
+- M10: trazabilidad parcial de fabricantes.
