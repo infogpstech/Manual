@@ -11582,3 +11582,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La figura de localización no se sustituyó por una imagen aproximada; la correspondencia de los medios Parte VI sigue pendiente.
 - Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M6.md` y `Plan_MAN-UX-CONT-089_M6.md`.
 - Revisión estática; sin navegador ni QA visual. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — QA-VIS-016-M4/M5: precisión de empalmes y herramientas
+- M4: la recomendación Western Union dejó de presentarse como «Norma Técnica» universal; se añadió criterio de selección según aplicación y procedimiento aprobado.
+- M5: se retiraron medidas de cubos y asociación Ford Escape 2008–2012 sin respaldo localizado; se conserva la selección por fijación real.
+- Auditoría y plan: `Auditoria_QA-VIS-016_M4-M5.md`, `Plan_QA-VIS-016_M4-M5.md`.
+- Revisión estática; sin cambios de comportamiento ni QA visual. Checkpoint incluido en el commit.

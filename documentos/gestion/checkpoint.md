@@ -272,3 +272,12 @@
 - Se añadió persistencia de contexto del panel lateral mediante sessionStorage: conserva la posición de desplazamiento y el último tema seleccionado entre visitas y navegación entre módulos. Si el almacenamiento está bloqueado, la navegación sigue operativa.
 - Se conserva el comportamiento de apertura progresiva de acordeones existente en main.js.
 - Revisión estática del HTML, JavaScript y CSS; no se ejecutó navegador ni prueba responsive.
+
+
+## QA-VIS-016-M4/M5 — corrección de afirmaciones sin respaldo (2026-12-08)
+
+- M4: se retiró la etiqueta «Norma Técnica» para Western Union y se sustituyó por un criterio de selección dependiente de la aplicación y del procedimiento aprobado.
+- M5: se retiraron las medidas 5.5/7/10 mm y la asociación a Ford Escape 2008–2012 por falta de respaldo verificable en las fuentes consultadas; se conserva la selección por tamaño real de fijación y documentación del vehículo.
+- Auditoría: `Auditoria_QA-VIS-016_M4-M5.md`; plan: `Plan_QA-VIS-016_M4-M5.md`.
+- Revisión estática; sin navegador ni QA visual.
+- **Siguiente tarea independiente:** continuar con el resto de P2 del backlog y con las implementaciones seguras no bloqueadas por decisiones OEM. La auditoría visual final sigue al término del plan.
