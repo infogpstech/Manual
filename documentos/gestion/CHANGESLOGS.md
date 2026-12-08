@@ -11638,3 +11638,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Los diagramas de serie/paralelo se apilan verticalmente en todos los anchos, conservando el orden fuente y la figura fotográfica posterior.
 - Se mantienen las advertencias de seguridad de batería, SRS y no conducir el vehículo para apagar testigos.
 - Revisión estática; QA responsive pendiente de la etapa de implementación y verificación correspondiente.
+
+
+## 2026-12-08 — Ajuste de agrupación de acordeones M3
+- main.js ahora agrupa junto a cada acordeón M3 las imágenes y avisos hermanos asociados, deteniéndose ante el siguiente encabezado principal.
+- Se mantiene el acceso por anclas y los acordeones de formularios/OT.
+- Validación funcional en Chromium pendiente.

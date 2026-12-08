@@ -28,6 +28,19 @@ document.addEventListener("DOMContentLoaded", () => {
         panel.appendChild(node);
         node = next;
       }
+      const hasAnotherSectionInParent = Array.from(parent.querySelectorAll("h2[id^='m3-']"))
+        .some(candidate => candidate !== heading && candidate.closest(".panel") === m3Root);
+      if (!hasAnotherSectionInParent) {
+        let outerNode = parent.nextSibling;
+        while (outerNode) {
+          const containsNextSection = outerNode.nodeType === 1 &&
+            (outerNode.matches("h2[id^='m3-']") || outerNode.querySelector("h2[id^='m3-']"));
+          if (containsNextSection) break;
+          const next = outerNode.nextSibling;
+          panel.appendChild(outerNode);
+          outerNode = next;
+        }
+      }
     });
   }
 

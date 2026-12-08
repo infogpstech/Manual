@@ -347,3 +347,11 @@
 - Los diagramas de baterías en serie y paralelo ahora se apilan en una sola columna también en escritorio, evitando presentación horizontal y desplazamiento lateral. Se conserva el orden fuente: serie y luego paralelo, seguido de la figura fotográfica compuesta.
 - Se reestructuraron los métodos de verificación en cabina como lista y se mantuvieron las referencias a indicador de tablero, toma de corriente y multímetro.
 - Revisión estática; no se ejecutó navegador ni QA responsive.
+
+
+## Ajuste de agrupación de acordeones M3 — 2026-12-08
+
+- Se amplió la agrupación dinámica de secciones para incluir también las figuras, avisos y bloques hermanos que aparecen inmediatamente después del bloque de texto de cada encabezado, hasta el siguiente tema principal.
+- Se evita mover contenido de una sección siguiente: el agrupamiento se detiene cuando encuentra el próximo encabezado M3, tanto dentro del mismo bloque como en el siguiente contenedor.
+- Los formularios y el registro de OT conservan sus acordeones estáticos independientes.
+- Revisión estática del algoritmo; requiere prueba funcional con Chromium para confirmar la agrupación de cada sección.
