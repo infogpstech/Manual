@@ -1,11 +1,53 @@
 # Registro maestro unificado — tareas y planes de implementación del Manual
 
-- Fecha de consolidación: 2026-12-08.
-- Rama exclusiva: `redesign/manual-ux-2026-11-30`.
-- Rama base: `main` — NO MODIFICAR.
-- Alcance de esta reorganización: documentación de gestión; ningún archivo productivo del sitio fue modificado.
-- Regla de estado: por instrucción administrativa, se retiraron las marcas de «cumplido». Los resultados históricos se conservan como evidencia, pero ninguna tarea se considera administrativamente cerrada hasta su revalidación en este registro.
-- Criterio: contrastar los registros con el estado real de la rama. Cuando la evidencia disponible no permite confirmar el resultado actual, el estado queda como PENDIENTE DE VERIFICACIÓN. Las contradicciones se elevan a DECISIÓN ADMINISTRATIVA PENDIENTE.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`.
+- Rama protegida: `main` — no modificar.
+- Alcance: reestructuración documental. No comparar tareas con el código ni modificar código, HTML, CSS, JavaScript, assets o funcionalidades.
+- Este documento será la fuente operativa central. Los documentos individuales de tareas y planes se consideran fuentes de requisitos que deben converger aquí.
+- No se mostrarán estados de tarea (pendiente, completa, bloqueada, en curso ni equivalentes), porcentajes de avance ni casillas de verificación.
+- La ausencia de un estado no significa que una tarea esté realizada. Cada tarea se expresa mediante alcance, requisitos, dependencias, criterios de aceptación y decisiones que deben consultarse.
+- Las tareas equivalentes se fusionan en una sola ficha, conservando todos los requisitos no contradictorios y todas las referencias de origen.
+- Cuando dos fuentes se contradigan, no se fusionan las instrucciones incompatibles ni se elige una por antigüedad o conveniencia: se registra una consulta de decisión previa a implementación, con ambas formulaciones, sus fuentes y el impacto de cada alternativa.
+- Las auditorías se utilizarán como fuente de hallazgos y requisitos durante la consolidación; sus archivos se retirarán después de trasladar al registro maestro la información necesaria para no perder trazabilidad.
+- No se realizará una comparación con el código para decidir qué tareas sobreviven, convergen o se eliminan. La unidad de trabajo es el requisito documental.
+
+## Método de convergencia
+
+Cada ficha unificada debe contener:
+1. Identificador principal y todos los identificadores equivalentes.
+2. Objetivo y resultado documental esperado.
+3. Alcance funcional/editorial solicitado.
+4. Requisitos completos, sin duplicados.
+5. Fuentes Word/PDF, referencias, imágenes, módulos o apartados relacionados.
+6. Dependencias y condiciones previas.
+7. Criterios de aceptación verificables.
+8. Consultas de decisión cuando existan contradicciones.
+9. Referencias a los documentos de origen que se integraron.
+
+## Registro de consultas previas a implementación
+
+Una consulta se registra cuando las fuentes presentan instrucciones incompatibles, distinto alcance para el mismo elemento, criterios técnicos divergentes o una instrucción cuya aplicación depende de una aprobación externa. La ficha debe exponer las alternativas sin escoger una. La implementación solo podrá definirse después de que el responsable responda la consulta.
+
+---
+
+## Inventario y convergencia documental
+
+La rama contiene registros de tareas numerados, documentos de planes de implementación, planes temáticos y auditorías. La consolidación debe recorrerlos por familias y por requisito, no limitarse a enlazarlos ni a copiar estados históricos.
+
+### Familias de trabajo para unificar
+
+- **Paridad y migración de fuentes:** MAN-CONTENT-PARITY, MAN-PARIDAD, MAN-PDF, MAN-WORD-MIGRATION, MAN-HISTORICAL-PDF-MIGRATION y MAN-ELECTRICAL-CONTENT.
+- **Correcciones de contenido y exactitud técnica:** MAN-CORR-A/B/C, MAN-M2, MAN-M3, MAN-M4, MAN-M5, MAN-M7 y MAN-PARTE-III/IV/V/VI/VII.
+- **Experiencia de usuario, arquitectura y navegación:** MAN-UX, MAN-UX-NAV, MAN-UX-SEM, MAN-UX-EDITORIAL y planes de módulos.
+- **Diseño adaptable, estilos y rendimiento:** MAN-UX-RESP, MAN-UX-CSS, MAN-UX-PERF y planes de alineación/flujo visual.
+- **Accesibilidad y comportamiento interactivo:** MAN-UX-A11Y, acordeones, teclado, foco, navegación e índice.
+- **Imágenes, medios y recursos gráficos:** MAN-IMG, MAN-MEDIA, MAN-DOCX-MEDIA, QR, videos, agrupación, orden y validación de recursos.
+- **Calidad y pruebas:** MAN-QA, Plan_QA, pruebas visuales/funcionales, responsive, Beta y validaciones específicas por módulo.
+- **Documentación transversal y gestión:** arquitectura, checkpoints, planes generales y migración integral.
+
+La agrupación anterior es una taxonomía inicial por identificadores y nombres de archivo. Cada documento fuente debe revisarse para incorporar sus requisitos concretos a las fichas temáticas; el nombre del archivo por sí solo no sustituye esa lectura.
+
+## Fichas unificadas y consultas
 
 ## 1. Estado real de GitHub al consolidar
 
