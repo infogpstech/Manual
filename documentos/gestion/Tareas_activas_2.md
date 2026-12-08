@@ -91,3 +91,12 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Auditoría actualizada en `f01c8f708bb2554052576f47a29dfb83edd923c9`; checkpoint QA en `a34b57b330be25514a510adf933d3823f052c236`.
 - ABIERTO: diferencia de secuencia de la página 9 entre imagen compuesta web _1 + GMT100 _2 y Word Parte I image3 (GV55/GV100 → GV300 → GMT100 → CalAmp). Resolver con evidencia del recurso fuente; no duplicar/cortar la imagen sin verificar la composición exacta.
 - ABIERTO: completar cotejo de todas las imágenes de M2 con PDF/Word/HTML y QA visual integral; M2 no está cerrado.
+
+
+## MAN-M2-IMG-ORDER-001 — orden de modelos obsoletos según fuente
+- Estado: IMPLEMENTACIÓN APLICADA; QA del cambio nuevo en ejecución/pendiente.
+- Fuente inspeccionada: `documentos/fuentes/manual/manual009.png`. Orden requerido: GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp.
+- HTML commit: `ba0504098497c1ee40c0dec38cdad717aa5d2aa6`; CSS commit: `12a322402078d99cae6f0364fcafea30fa03d0ba`.
+- Se conserva el recurso original _1 y _2; _1 se muestra mediante dos ventanas CSS no destructivas y GMT100 queda entre los segmentos. Cuatro grupos en una sola fila sin scroll horizontal.
+- Checkpoint: `331a5689c09a304131e9f1ec3c04b7bf03e9f9ab`; auditoría fuente 9–13: `f5daacb69c301e2fa6bebcf3329452dd0f699628`.
+- Pendiente: inspeccionar capturas Chromium del nuevo orden en ocho viewports; verificar que el recorte no corte etiquetas, modelos ni arneses. No cerrar M2 hasta completar el cotejo de las figuras restantes.
