@@ -686,3 +686,10 @@
 - La validación de iconos de advertencia ahora compara cada icono contra su propia proporción natural: el triángulo rojo 34×37 y el amarillo 34×34 son ambos válidos.
 - El resto de las 146 incidencias del run 402 pertenece a aserciones de otros módulos y queda registrado para sus tareas respectivas; no se atribuyen a M7.
 - Repetir QA responsive y captura M7 para confirmar los ajustes.
+
+
+## MAN-M7-IMG-001 — corrección del filtro de grupos M7 (2026-12-08)
+
+- El QA reportó cuatro regiones totales: una secuencia genérica preexistente de GV58LAU y tres regiones específicas `.image-sequence--m7`.
+- El filtro M7 tenía un escape doble en `split`; se corrigió para reconocer el nombre de clase y contar únicamente las tres secuencias M7.
+- El siguiente run validará también la alineación de imágenes tras igualar padding/borde y la proporción natural de iconos.
