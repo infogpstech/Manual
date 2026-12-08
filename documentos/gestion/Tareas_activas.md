@@ -176,7 +176,7 @@
 - La figura de limpiaparabrisas es parte de la fuente OEM (imagen 20) y está colocada junto al paso de selección de ubicación; su alt ya describe el contenido real.
 - El diagrama de 4.3 también aparece en la fuente OEM (imagen 8) y está rotulado JC450. Se conserva con advertencia de verificación del arnés/variante.
 - La contradicción de ubicación (zona inferior central frente a zona superior detrás del retrovisor) existe en la propia fuente; la web la señala sin elegir por suposición.
-- Privacidad de la orden de trabajo resuelta con un SVG de redacción: se ocultan datos personales, vehiculares y seriales; el archivo original permanece intacto en assets (MAN-M12-PRIVACY-001).
+- Mitigación parcial de privacidad: la vista web oculta datos personales, vehiculares y seriales mediante SVG, pero el original sigue accesible en assets. Para cerrar MAN-M12-PRIVACY-001 se requiere reemplazo/retirada binaria segura o confirmar que los datos son ficticios.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md` y paquete `fuentes-texto-trazabilidad`/`fuentes-extraidas`.
 
 ## MAN-M12-IMG-001 — alt genéricos y no descriptivos
