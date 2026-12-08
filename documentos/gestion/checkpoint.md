@@ -2196,3 +2196,14 @@
 - Fuente Word Parte I: `word/media/image3.png` (párrafo 227) muestra cuatro modelos en una sola composición y orden GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp. La web los distribuye entre `_1.png` y `_2.png` y muestra CalAmp antes de GMT100. Esta diferencia está confirmada visualmente y permanece ABIERTA; debe integrarse la composición fuente exacta o reproducirse fielmente.
 - Fuente Word Parte I también relaciona `image4.png` y `image5.png` con el grupo de modelos actualmente en uso (párrafo 236); su orden y posición se deben contrastar con el render real de Word y PDF, no inferir solo del orden de relaciones XML.
 - M2 NO CERRADO. Falta cotejar una por una las imágenes de los apartados de GPS, arnés, pines y periféricos, verificando correspondencia con el texto inmediato.
+
+
+## Checkpoint MAN-M2-IMG-RESTART-001 — fila horizontal de modelos GPS (2026-12-08)
+- Rama: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
+- Implementación productiva: `assets/css/style.css`, commit `14ab878b743cfad5bd4774b1c981f6c18ebfa1d6`.
+- Los grupos de modelos obsoletos (_1/_2) y modelos actualmente en uso (_3/_4) se presentan en una fila de dos columnas proporcionales. Se conserva la proporción intrínseca, se limita la altura a 220 px y en viewports de hasta 600 px se reduce a 150 px y se compacta el espacio entre columnas.
+- Se elimina para el grupo actual la regla previa de una sola columna que apilaba GV75W debajo; no se introduce carrusel ni scroll horizontal.
+- Las imágenes _5/_6 permanecen en dos columnas junto a la explicación de pines; no se reemplazaron recursos.
+- Verificación realizada: inspección estática de selectores, reglas responsive y referencias DOM. No se ha ejecutado Chromium ni se declara PASS visual; falta verificar tamaños reales, legibilidad y overflow en móvil/escritorio.
+- M2 sigue ABIERTO: resolver el orden interno de página 9 con medios originales de Word Parte II y continuar cotejo visual integral de todas las figuras.
+- Siguiente acción: ejecutar QA renderizado en 320/360/390/430/600/768/850/1024/1440 px; ajustar anchos/alturas si el contenido no resulta legible; luego continuar auditoría e implementación de M2 sin detenerse en el registro de hallazgos.
