@@ -2808,3 +2808,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-CORR-C09: clasificación acotada de avisos externos
 - Primer QA recorrió 284 encabezados y midió gaps ≥31 px; falló por dos avisos compute-pressure de reproductores YouTube en M7.
 - El test registra esos avisos como externos solo si existe iframe YouTube; no se suprimen otros errores. Repetición pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C10: trazabilidad gráfica ST-907
+- M11: alt y pie del diagrama identifican pin 87a como cable azul, conforme a GPS Tracker ST.pdf p.1.
+- Eliminado el literal `\n` entre el párrafo introductorio y la figura.
+- No se cambió la advertencia de uso del pin 87a; la fuente revisada no confirma que deba permanecer sin uso. Validación técnica pendiente.

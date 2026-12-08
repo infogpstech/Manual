@@ -520,3 +520,11 @@
 - **HEAD anterior:** 42e6acf8d6126cf28eb02ebfb69299e0e791b706. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
 - El QA workflow no se volvió a disparar tras los commits que solo tocaron script/checkpoint/CSS. Se añadió un comentario HTML no funcional junto al ancla M2 para activar el patrón de cambio `modulos/**` ya usado por los jobs anteriores.
 - **C09:** geometría previa 284/284 PASS, mínimo 31 px; dos avisos externos YouTube clasificados. Script regex y path filters corregidos. Pendiente repetición CI.
+
+
+## MAN-CP-MAN-CORR-C10-INICIO-161 (2026-12-08)
+- **HEAD anterior:** 26712823dbce9cac42315c66fb96bf14f3fcb96b. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C10 M11 ST-907:** fuente PDF p.1 identifica pin 87a como cable azul; la imagen web no lo rotulaba. DOCX no aporta pinout adicional. Se complementa alt/figcaption y se elimina literal `\n` entre párrafo y figura.
+- **BLK-006:** el uso/no uso de pin 87a no está confirmado por la fuente; tabla/advertencia se conservan hasta ficha OEM o aprobación técnica.
+- **QA:** se añadió verificación M11 al script sticky-heading-offset; comprobar caption, fila 87a azul y ausencia de literal. QA/HTML5 posterior pendiente.
+- **C09:** primer recorrido 284 encabezados con gap ≥31 px; dos avisos YouTube en M7, script clasifica aviso exacto solo con frame YouTube. Repetición pendiente por workflow run anterior.

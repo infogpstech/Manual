@@ -1762,3 +1762,11 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Identificar dos avisos `compute-pressure` procedentes de reproductores YouTube en M7, ajenos a la página principal.
 - [x] Ajustar el reporte para conservarlos como avisos externos documentados; los demás errores siguen siendo bloqueantes.
 - [ ] Repetir Chromium y confirmar PASS sin incidencias de la página principal.
+
+
+## M11 — MAN-CORR-C10, ST-907
+- [x] Comparar pinout web con la capa de texto de GPS Tracker ST.pdf p.1 y extracción DOCX.
+- [x] Complementar alt y pie de figura para identificar pin 87a como cable azul; la fuente no especifica su uso en ese punto.
+- [x] Corregir la secuencia literal `\n` entre el párrafo y la figura.
+- [ ] Confirmar con ficha OEM/responsable técnico si pin 87a debe permanecer sin uso; no modificar esa instrucción sin aprobación.
+- [ ] Ejecutar QA Chromium M11 y HTML5 posterior al cambio.

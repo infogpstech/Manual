@@ -47,6 +47,26 @@ const results = [];
             });
           });
 
+          let st907Evidence = null;
+          if (moduleNumber === 11) {
+            st907Evidence = await page.evaluate(() => {
+              const image = document.querySelector('img[src*="st907_referencia_arnes2"]');
+              const figure = image?.closest('figure');
+              const caption = figure?.querySelector('figcaption')?.textContent?.trim() || '';
+              const row = Array.from(document.querySelectorAll('tr')).find(item => item.cells[0]?.textContent?.trim() === '87a');
+              return {
+                caption,
+                pin87aColor: row?.cells[1]?.textContent?.trim() || null,
+                hasLiteralSlashN: document.body.textContent.includes(String.fromCharCode(92) + 'n')
+              };
+            });
+            if (!st907Evidence.caption.toLowerCase().includes('pin 87a') ||
+                st907Evidence.pin87aColor !== 'Azul' ||
+                st907Evidence.hasLiteralSlashN) {
+              failures.push(`M11/${width}px: evidencia ST-907 incompleta (${JSON.stringify(st907Evidence)})`);
+            }
+          }
+
           const headings = page.locator('main h2, main h3, main h4');
           const headingCount = await headings.count();
           if (!headingCount) failures.push(`M${moduleNumber}/${width}px: no hay encabezados h2/h3/h4 en main`);
@@ -78,7 +98,7 @@ const results = [];
           }
           if (pageErrors.length) failures.push(`M${moduleNumber}/${width}px: errores JS ${pageErrors.join(' | ')}`);
           if (consoleErrors.length) failures.push(`M${moduleNumber}/${width}px: errores de consola ${consoleErrors.join(' | ')}`);
-          results.push({ module: moduleNumber, width, httpStatus: response?.status(), headingCount, minGap: Math.min(...headingResults.map(item => item.gap)), headings: headingResults, pageErrors, consoleErrors, externalWarnings });
+          results.push({ module: moduleNumber, width, httpStatus: response?.status(), headingCount, minGap: Math.min(...headingResults.map(item => item.gap)), headings: headingResults, st907Evidence, pageErrors, consoleErrors, externalWarnings });
         } catch (error) {
           failures.push(`M${moduleNumber}/${width}px: ${error.message}`);
           results.push({ module: moduleNumber, width, error: error.message, pageErrors, consoleErrors });

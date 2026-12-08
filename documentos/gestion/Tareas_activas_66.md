@@ -130,3 +130,21 @@ Implementar el selector compartido, añadir scripts/qa/sticky-heading-offset.cjs
 - CSS responsive extiende scroll-margin-top de 4.5rem a todos los h2/h3/h4 de main; el offset específico de M2 queda absorbido por el selector común.
 - Script scripts/qa/sticky-heading-offset.cjs recorre encabezados en M3/M4/M7/M8/M9/M11 a 390/768 px y mide gap mínimo de 8 px.
 - Job Chromium sticky-heading-offset añadido al workflow visual.
+
+
+## MAN-CORR-C10 — completar etiqueta del arnés ST-907 y corregir marcado HTML
+- Fecha: 2026-12-08.
+- Fase: 3 — M11.
+- Prioridad: media.
+- Estado: CORRECCIÓN DESCRIPTIVA IMPLEMENTADA; QA PENDIENTE; USO DE PIN 87a BLOQUEADO POR VALIDACIÓN TÉCNICA.
+- Auditoría: Auditoria_MAN-CORR-C10.md.
+- Plan: Plan_MAN-CORR-C10.md.
+- Respaldo: modulos/modulo11.html blob 102de920e77de9aaf2f8d8b8c334008a4b89b14d.
+
+### Cambios
+1. Alt y pie de figura identifican pin 87a como cable azul, conforme a GPS Tracker ST.pdf p.1.
+2. Literal `\n` eliminado entre el párrafo introductorio y la figura.
+3. Tabla y advertencia que indican que pin 87a no se utiliza permanecen intactas; fuente revisada no confirma esa condición.
+
+### Dependencia
+Obtener ficha OEM o aprobación escrita del responsable técnico antes de confirmar o cambiar el estado de uso del pin 87a.

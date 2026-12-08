@@ -450,3 +450,9 @@ Un paquete se cierra solo cuando:
 ### QA C09 — diagnóstico
 - Primera ejecución: 284/284 encabezados con separación ≥31 px; dos avisos externos compute-pressure de YouTube en M7 provocaron FAIL del job.
 - El script registra esos avisos por separado y conserva el resto de errores como bloqueantes. Repetir QA antes de cerrar los hallazgos.
+
+
+## 9. MAN-CORR-C10 — M11 ST-907
+- QA-VIS-080: completar rótulo de pin 87a como cable azul (PDF fuente p.1) y corregir literal `\n`.
+- La afirmación de «no se utiliza» para pin 87a no está respaldada por la fuente revisada; requiere ficha OEM/aprobación.
+- QA Chromium/HTML5 posterior pendiente.

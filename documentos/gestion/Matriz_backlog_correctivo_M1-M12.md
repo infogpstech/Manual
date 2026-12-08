@@ -86,3 +86,8 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### Estado MAN-CORR-C09
 - La regla CSS común ya cubre encabezados h2/h3/h4 sin ID en móvil/tablet.
 - QA geométrico por módulo/viewport pendiente para QA-VIS-071/073/076/077/078/080.
+
+
+### MAN-CORR-C10 — M11 ST-907
+- Corrección descriptiva del pin 87a y literal `\n` implementadas.
+- Estado de uso de pin 87a bloqueado por BLK-006 hasta validación técnica.

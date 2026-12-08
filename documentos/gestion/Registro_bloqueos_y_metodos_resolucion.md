@@ -58,3 +58,10 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Verificación: el directorio `documentos/gestion/` contiene `Plan_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, pero no el archivo de auditoría esperado. No se creó una auditoría ficticia ni se ejecutó la integración ST-907.
 - Alternativa inmediata: los commits posteriores que solo requieren extracción/paridad usarán `[parity-only]` para omitir integradores automáticos. La ausencia de la auditoría queda pendiente de la tarea ST-907; no afecta las pruebas focalizadas M2.
 - Estado: PARCIAL; evitar disparar integradores ajenos hasta que la tarea fuente complete la auditoría correspondiente.
+
+
+### BLK-006 — estado de uso del pin 87a ST-907 sin respaldo documental completo (ABIERTO)
+- Fecha: 2026-12-08. La capa de texto de `GPS Tracker ST.pdf` p.1 identifica «Pin 87a Cable azul», pero no confirma que no se utilice. La etiqueta «No se utiliza» se vincula visual/textualmente al pin 30 verde.
+- El HTML M11 mantiene tabla y advertencia que clasifican pin 87a como no utilizado. No se cambia sin ficha OEM o aprobación escrita del responsable técnico.
+- Acción: conservar el texto actual, solicitar validación y registrar la fuente/responsable antes de cualquier ajuste.
+- No bloquea la corrección descriptiva del diagrama ni la eliminación del literal `\n`.
