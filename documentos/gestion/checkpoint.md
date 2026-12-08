@@ -26,16 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-INICIO-098 (2026-12-07)
-- M8 iniciado; tarea activa Tareas_activas_46.md. Web modulos/modulo8.html.
-- Alcance: diagnóstico inicial, fallas comunes, GPS sin ubicación, reportes retrasados, reclamos, batería, relé, bloqueo, botón de pánico y derivación técnica.
-- Fuente Word específica no identificada; renderizar HTML/PDF índices109–115 como contexto y reutilizar evidencias M6/M7 para referencias cruzadas. No atribuir fuente inexistente.
-- No modificar código productivo durante la fase observacional.
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-CIERRE-099 (2026-12-07)
 - M8 CERRADO por QA-VIS-077. Evidencia: PDF/HTML índices109–115 (7 páginas), web 360/390/768/1366.
 - Web: 4 acordeones, 3 tablas, 3 iconos de advertencia, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola. Tabla principal con scroll horizontal y aviso visible en móvil.
@@ -317,4 +307,15 @@
 - **Limitación:** render integrado del sitio completo pendiente por falta de red; mockup focalizado PASS.
 - **Siguiente tarea:** MAN-CORR-B02 — restituir glosario y terminología fuente M1.
 - **HEAD anterior:** 71d697d25571b97ccdaa05115af40c76a8d48de6. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B02-INICIO-129 (2026-12-07)
+- **Tarea:** MAN-CORR-B02 — restituir definiciones del glosario y el término fuente «Ubicación (Pooling)» en M1.
+- **Fase:** 2 — M1: contenido y trazabilidad didáctica. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgo:** QA-VIS-003, confirmado.
+- **Fuentes:** PDF consolidado p.8; DOCX Parte I p.9, párrafos 166–182. Artefacto textual run 47842603679 / artifact 16070121595; artefacto de render run 47893102337 / artifact 16091319603. SHA PDF 2fb4f9e24421a53108803d5e1a4c140c560a8def; SHA DOCX I 49f85292df0ae2eabe6e7ec538f9025ef462ce84.
+- **Hallazgos:** tabla web mantiene 14 conceptos base y 7 complementarios, pero omite atributos operativos de nueve definiciones. «Consulta de ubicación» reemplaza el término fuente «Ubicación (Pooling)». No hay dependencia técnica ni duda editorial para restaurar.
+- **Acción:** recuperar todos los atributos fuente en las 14 entradas, conservando aclaraciones de compatibilidad/autorización/procedimiento ya existentes como complemento. Mantener los 7 conceptos GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID después de los 14 términos fuente.
+- **Tarea realizada en este commit:** cotejo directo PDF/DOCX y auditoría de la tabla web; checkpoint de inicio. No se modifica HTML todavía.
+- **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; restaurar definiciones completas y cambiar el término; comprobar scroll horizontal y legibilidad de tabla a 390/768/1366 px.
+- **HEAD anterior:** 17179b5be0debf0306a8b82be7a5ad96fe735767. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

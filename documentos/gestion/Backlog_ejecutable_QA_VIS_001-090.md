@@ -69,11 +69,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: recuperar desde PDF p.7/DOCX Parte I p.8 los siete títulos y detalles completos: V/A/Ω, flujo de energía y sobrecargas; operación de transmisiones manual/automática para pruebas; alicates/desarmadores/pelacables y multímetro; diagramas y puntos B+/ACC/Ignición; seguridad ECU/aislamiento; reporte inicial/OT/fotografías; diagnóstico y comprobación de sistemas originales. Mantener las aclaraciones web solo como complemento.
 - Aceptación: siete competencias completas y en orden, sin omitir detalles fuente ni añadir procedimientos o especificaciones nuevas.
 
-**MAN-CORR-B02 — Restituir glosario y terminología fuente**
+**MAN-CORR-B02 — Restituir glosario y terminología fuente M1**
 - QA: 003.
-- Archivo: `modulos/modulo1.html`, tabla de términos.
-- Acción: completar definiciones de instalación nueva, reinstalación, revisión preventiva, bloqueo de motor, botón de pánico, pruebas, orden de trabajo y datos de instalación; restituir «Ubicación (Pooling)» salvo decisión técnica/editorial expresa.
-- Aceptación: términos y atributos fuente preservados; tabla legible y navegable en móvil.
+- Archivo: `modulos/modulo1.html`, tabla 1.4.
+- Acción: recuperar los atributos completos de las 14 definiciones fuente (montaje/configuración, periféricos y estado original, vigencia de configuración, actualización en plataforma, diagnóstico/señal, empalmes/firmeza, relay/combustible/ignición, cierre centralizado, alerta silenciosa inmediata, coordenadas/Pooling, probador antes/después, comandos, autorización/materiales/estado final OT y datos de contacto/ubicación/horario/tipo de servicio). Mantener siete entradas técnicas complementarias al final.
+- Aceptación: 14 términos fuente completos y en orden; «Ubicación (Pooling)» exacto; complementos preservados; tabla responsive sin overflow de página.
 
 **MAN-CORR-B03 — Resolver terminología GNSS**
 - QA: 004, 049.

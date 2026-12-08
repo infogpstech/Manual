@@ -555,3 +555,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Sticky se solapa en móvil/tablet y las galerías muestran espacios verticales excesivos. La trazabilidad de relés, L200, Escape, Territory, bomba, BCM, motocicletas y señales se confirma.
 - QA-VIS-072 se cierra: M7 incluye m7_rele_carcasa_sellada.png y m7_reles_prolink_12v_24v.png, relé general 12/24 V.
 - Web artefacto 16113249254 SHA-256 4539762545b83e907d1aca0033ec9ee60aeae70c266d893e3431ecb2039fd5bb. Word artefacto 16114323798 SHA-256 4f84168603bc43dd20ec1fa77acee343b808e339b9ca1ae13db9ed110be69a17.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-INICIO-098 (2026-12-07)
+- M8 iniciado; tarea activa Tareas_activas_46.md. Web modulos/modulo8.html.
+- Alcance: diagnóstico inicial, fallas comunes, GPS sin ubicación, reportes retrasados, reclamos, batería, relé, bloqueo, botón de pánico y derivación técnica.
+- Fuente Word específica no identificada; renderizar HTML/PDF índices109–115 como contexto y reutilizar evidencias M6/M7 para referencias cruzadas. No atribuir fuente inexistente.
+- No modificar código productivo durante la fase observacional.

@@ -2646,3 +2646,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldo: 53991a019d890830a71643bf825087b4d9dbe52f; archivo actualizado: 445240b1d1557297855a0a066de01fd8778be8c5.
 - Code Review PASS; comparación fuente PASS; mockup 390/1366 PASS sin overflow.
 - Próxima tarea: MAN-CORR-B02 — glosario y terminología M1.
+
+## 2026-12-07 — Inicio MAN-CORR-B02: glosario y terminología M1
+- Se cotejaron PDF p.8 y DOCX Parte I p.9 (párrafos 166–182); se confirmaron atributos omitidos en nueve definiciones y el cambio de «Ubicación (Pooling)» a «Consulta de ubicación».
+- Se definió restaurar las 14 entradas fuente y conservar GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID como complementarias.
+- Se crearon Auditoria_MAN-CORR-B02.md, Plan_MAN-CORR-B02.md y Tareas_activas_60.md; backlog y maestro actualizados.
+- No se modificó código productivo en este commit. Próximo: respaldo exacto y edición de la tabla.
