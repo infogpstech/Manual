@@ -794,3 +794,10 @@
 
 - El alt de la infografía interior ahora enumera los ocho componentes visibles y el registro de pertenencias/evidencia, sin limitarse a indicar «ocho grupos».
 - Producción: commit `6d0e52feffad775eaf8053efcbca19def3240642`; QA responsive pendiente.
+
+
+## MAN-NAV-003 — prioridad del hash actual (2026-12-08)
+
+- Se reforzó la restauración: al abrir el panel, primero se resuelve el enlace que coincide con el hash de la página actual; después se usa href/hash guardado y, como último recurso, etiqueta.
+- Evita depender exclusivamente del estado persistido cuando el navegador restaura el hash por historial/recarga.
+- Producción: commit `83d2a556c3741742fba008e5c9143353be72f611`; QA Chromium pendiente.

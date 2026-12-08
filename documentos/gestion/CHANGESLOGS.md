@@ -11811,3 +11811,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-M3-RECEPTION-SEQ-002, accesibilidad
 
 - Ampliado el alt de la infografía interior para describir los ocho componentes y el registro de pertenencias/evidencia.
+
+
+## 2026-12-08 — MAN-NAV-003, prioridad de hash
+
+- La restauración del panel prioriza el hash actual de la página antes del href/hash guardado, para respetar historial y recargas.
+- QA pendiente.

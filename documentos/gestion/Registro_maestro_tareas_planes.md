@@ -1481,3 +1481,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M3-RECEPTION-SEQ-002 — accesibilidad:** el texto alternativo de la infografía interior enumera los ocho componentes de inspección y las evidencias de pertenencias/daños.
+
+
+**MAN-NAV-003 — prioridad del hash:** la reapertura resuelve primero el enlace del hash actual, después href/hash persistido y finalmente etiqueta. QA Chromium pendiente.
