@@ -11566,3 +11566,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se exige validar ficha del GPS y procedimiento OEM; el rango de tensión no implica compatibilidad automática. Sin pinouts ni conexiones universales.
 - Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M9.md` y `Plan_MAN-UX-CONT-089_M9.md`.
 - Revisión estática realizada; QA visual/responsive no ejecutado y permanece para la fase posterior. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — MAN-UX-CONT-089: completar causas de falla de instalación en M8
+- Fuente: `documentos/fuentes/manual/manual.html`, páginas 112–113.
+- `modulos/modulo8.html`: se incorporaron los casos de terminales de relé defectuosas y circuito expuesto/corto a tierra por aislamiento dañado o contacto con chasis.
+- La redacción conserva inspección inicial, suspensión y escalamiento; no añade procedimientos invasivos ni conexiones genéricas.
+- Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M8.md` y `Plan_MAN-UX-CONT-089_M8.md`.
+- Revisión estática; QA visual/responsive queda para la fase posterior. Checkpoint incluido en el commit.

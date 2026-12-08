@@ -195,7 +195,7 @@
 - **Estado de M7 contenido:** el HEAD actual ya contiene las inserciones de Volvo, la composición Ford Territory única, EPC y la subsección independiente Italika Z125; estas son incorporaciones de contenido/medios, no una declaración de cierre de QA visual.
 - **Siguiente bloque de contenido:** MAN-UX-CONT-089, cotejo de densidad/cobertura fuente en M6/M8/M9/M10. No ampliar por inferencia: cada inserción debe estar respaldada por una fuente concreta.
 - **Brecha fuente confirmada para M9:** páginas 75–76 de `documentos/fuentes/manual/manual.html` contienen criterios no reflejados completamente en `modulos/modulo9.html`: restricción de bloqueo cuando el sistema de accesorios supera 36 V; evaluación separada del servicio de ubicación con circuito compatible de 12–36 V; limitación de bloqueo para determinadas arquitecturas de alta gama; y advertencia de no asumir que una línea aparentemente asociada al encendido es un punto de bloqueo válido. La ficha del dispositivo y el procedimiento OEM deben prevalecer para confirmar compatibilidad.
-- **Respaldo de producción previo a la edición:** `modulos/modulo9.html`, blob SHA `7f52b43672d498732fcb455256e4c277bb566302`. No se ha modificado aún el archivo productivo en este checkpoint.
+- **Respaldo de producción previo a la edición M9:** `modulos/modulo9.html`, blob SHA `7f52b43672d498732fcb455256e4c277bb566302`; actualización aplicada en el commit `ecbddc360c92a58f671f327a2a0ecea617f49fc8`.
 - **Alcance excluido en esta fase:** capturas, QA visual comparativo, ajustes de imagen y cierre de M7. Se retomarán después de completar contenido y las tareas de implementación priorizadas.
 - **Próximo paso inmediato:** completar la cobertura textual M9 con los criterios omitidos de las páginas 75–76, registrar la auditoría de contenido, el plan y el changelog en el mismo commit de implementación; después continuar el cotejo fuente de M6/M8/M10.
 
@@ -208,4 +208,15 @@
 - Archivos: `modulos/modulo9.html`, `documentos/gestion/Auditoria_MAN-UX-CONT-089_M9.md`, `documentos/gestion/Plan_MAN-UX-CONT-089_M9.md`, `documentos/gestion/CHANGESLOGS.md`.
 - Revisión estática del contenido y del bloque HTML; sin ejecución de navegador ni QA responsive. No se realizó auditoría visual.
 - **Siguiente bloque:** cotejar cobertura de M6, M8 y M10 con sus fuentes, continuar incorporando omisiones confirmadas y posponer auditoría visual global hasta concluir contenido y las tareas de implementación priorizadas.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
+
+
+## MAN-UX-CONT-089 — implementación de contenido M8 (2026-12-08)
+
+- Se cotejaron las páginas 109–115 de `documentos/fuentes/manual/manual.html` con M8. El módulo ya contenía los principales bloques de revisión por falla; no se duplicaron.
+- Se añadieron dos causas fuente que faltaban explícitamente en el apartado de no-arranque: terminales de relé defectuosas y circuito expuesto/corto a tierra por aislamiento dañado o contacto con chasis.
+- La redacción limita la actuación a reconocer la condición, suspender la prueba y derivar a personal autorizado; no agrega puentes, pinouts ni reparaciones exploratorias.
+- Auditoría: `Auditoria_MAN-UX-CONT-089_M8.md`; plan: `Plan_MAN-UX-CONT-089_M8.md`.
+- Revisión estática realizada; sin navegador ni QA visual. La auditoría visual global continúa pospuesta.
+- **Siguiente bloque:** continuar cotejo de M6 y M10 contra las fuentes específicas disponibles; no ampliar por inferencia.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
