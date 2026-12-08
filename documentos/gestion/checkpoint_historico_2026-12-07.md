@@ -595,3 +595,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - M10: cinco acordeones, cero imágenes, cero overflow y cero errores JS/consola. Sticky se solapa en móvil/tablet; glosario 10.4 es extenso y genera paneles de 4466/4044 px en 360/390.
 - No se identificó fuente directa para 10.1–10.5; índices PDF renderizados pertenecen a contenido M7. M10 cerrado con limitación documental explícita.
 - M11 abierto con fuentes GPS Tracker ST.docx y GPS Tracker ST.pdf; comparar unidad de respaldo ST-907, pines, cableado, independencia, imágenes y pruebas.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M11-CIERRE-M12-INICIO-103 (2026-12-07)
+- M11 cerrado mediante QA-VIS-080; workflow 47945668846 completado. Artefacto 16116104021 (SHA-256 91026bdfda8f54b2bcf1bed03733af82ff76abb54b24368303391958a79edf63).
+- PDF ST-907: 2 páginas; Word: 3 páginas renderizadas, página 2 en blanco. Web M11: 3 acordeones, 3 imágenes, 4 viewports, cero imágenes rotas, overflow o errores JS/consola.
+- Coinciden alcance CrediQ, separación del GPS principal, pinout (86 rojo +12 V; 85 negro GND; 30 verde y 87a azul no utilizados), prefijo R2 y pruebas de monitoreo solo ubicación.
+- Hallazgos: diagrama web no muestra etiqueta pin 87a azul que sí aparece en PDF; «\\n» literal en HTML antes de la primera figura; sticky se solapa en 360/390/768; texto justificado se fragmenta en móvil.
+- No se modificó contenido productivo. M12 abierto para auditoría de Dashcam JC371 con PDF/Word fuente.

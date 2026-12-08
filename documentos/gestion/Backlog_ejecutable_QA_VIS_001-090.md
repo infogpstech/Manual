@@ -113,11 +113,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: conservar punto de conexión a chasis/borne negativo; validar color de pin 10 y omisión del pin 6 contra la tabla/diagrama exacto.
 - Aceptación: pines, colores y puntos físicos coinciden con la fuente/revisión; ninguna inferencia.
 
-**MAN-CORR-C04 — Reordenar y jerarquizar tablas/figuras de modelos**
+**MAN-CORR-C04 — Reordenar y jerarquizar tablas/figuras M2**
 - QA: 059, 068.
-- Archivo: `modulos/modulo2.html`.
-- Acción: restituir orden CalAmp/GMT100; revisar representación de tablas de pines frente a listas/diagramas y jerarquía 2.1–2.2.
-- Aceptación: orden fuente conservado; cada dato tabular es localizable, legible y completo en móvil/escritorio.
+- Archivos: `modulos/modulo2.html`, `assets/css/style.css`.
+- Acción: restaurar orden GV55/GV100 → GV300 → GMT100 → CalAmp mediante recortes CSS del PNG original; mover clasificación/capacidades antes de unidades descontinuadas, galería antes del protocolo y figuras de unidades actuales tras su encabezado. Conservar listas de pinout completas y diagramas como adaptación responsive; mantener acordeones web 2.1/2.2.
+- Aceptación: jerarquía interna y orden fuente restaurados, recortes sin deformación, pinouts completos y scroll interno sin overflow.
 
 **MAN-CORR-C05 — Botón de pánico y figuras de periféricos**
 - QA: 057, 060, 061, 066, 067.

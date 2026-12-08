@@ -26,13 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M11-CIERRE-M12-INICIO-103 (2026-12-07)
-- M11 cerrado mediante QA-VIS-080; workflow 47945668846 completado. Artefacto 16116104021 (SHA-256 91026bdfda8f54b2bcf1bed03733af82ff76abb54b24368303391958a79edf63).
-- PDF ST-907: 2 páginas; Word: 3 páginas renderizadas, página 2 en blanco. Web M11: 3 acordeones, 3 imágenes, 4 viewports, cero imágenes rotas, overflow o errores JS/consola.
-- Coinciden alcance CrediQ, separación del GPS principal, pinout (86 rojo +12 V; 85 negro GND; 30 verde y 87a azul no utilizados), prefijo R2 y pruebas de monitoreo solo ubicación.
-- Hallazgos: diagrama web no muestra etiqueta pin 87a azul que sí aparece en PDF; «\\n» literal en HTML antes de la primera figura; sticky se solapa en 360/390/768; texto justificado se fragmenta en móvil.
-- No se modificó contenido productivo. M12 abierto para auditoría de Dashcam JC371 con PDF/Word fuente.
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M12-CIERRE-104 (2026-12-07)
 - M12 queda CERRADO mediante QA-VIS-088 tras comparar PDF (15 páginas), Word (16 páginas convertidas) y web en 360/390/768/1366 px.
 - Se expandieron 19 acordeones; 29 referencias de imagen, 28 WebP únicos; 0 imágenes rotas, 0 alt ausentes/vacíos, 0 overflow, 0 errores JS/consola y 0 solicitudes fallidas.
@@ -334,4 +327,17 @@
 - **Estado:** BLOQUEADA por decisión editorial/técnica sobre prevalencia de fuentes. No se modifica HTML ni PDF/DOCX.
 - **Siguiente tarea ejecutable:** MAN-CORR-C04 — orden y jerarquía de tablas/figuras del M2, tarea editorial independiente.
 - **HEAD anterior:** 9d2745589148022baeeff0e87f45fb69ea564754. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C04-INICIO-134 (2026-12-07)
+- **Tarea:** MAN-CORR-C04 — orden y jerarquía de tablas/figuras del M2.
+- **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes.
+- **Hallazgos:** QA-VIS-059 y QA-VIS-068.
+- **Fuentes:** DOCX Parte I p.9–13; texto extraído en artifact 16111492718, render visual QA artifact 16112901093.
+- **Evidencia:** fuente página10 presenta la secuencia GV55/GV100 → GV300 → GMT100 → CalAmp. Web agrupa GV55/GV300/CalAmp en una imagen compuesta y coloca GMT100 después, invirtiendo el orden relativo. Fuente coloca clasificación/capacidades antes de unidades descontinuadas, imágenes obsoletas antes del protocolo y figuras de unidades actuales inmediatamente después del encabezado «Unidades actualmente en uso».
+- **Jerarquía:** se conservará el acordeón web 2.1 Introducción Técnica / 2.2 Arquitectura de Hardware como navegación digital; dentro de 2.2 se restaurará la secuencia interna 1. Clasificación y capacidades → 1.1 Unidades descontinuadas → imágenes → 1.2 Protocolo → 2. Unidades actualmente en uso → imágenes → 2.1 Funcionalidades.
+- **Pinout:** los 16 pines GV300, los seis conductores GV58LAU y los cuatro GV75W están presentes en listas acompañadas de diagramas. Se conservará la presentación en listas por legibilidad móvil; no se convierte en tabla redundante.
+- **Cambio planificado:** separar visualmente la imagen compuesta original mediante dos contenedores de recorte CSS (primeros 2/3 y último 1/3) para insertar GMT100 entre GV300 y CalAmp sin alterar el recurso fuente. Mover los bloques y ajustar encabezados sin reescribir datos técnicos.
+- **Tarea realizada en este commit:** cotejo de la fuente, inventario de pinout/figuras y diseño de orden; checkpoint de inicio. No se modifica HTML todavía.
+- **Siguiente paso inmediato:** respaldar modulos/modulo2.html y assets/css/style.css; implementar secuencia y jerarquía; mockup 390/768/1366.
+- **HEAD anterior:** 0b8b5e8f49e73e1d87c27c2c3c1f58baf3c4b15a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

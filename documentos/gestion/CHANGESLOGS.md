@@ -2678,3 +2678,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La web M1 1.2.5 es una síntesis conceptual compatible con DOCX VII; las normas no definen precedencia entre PDF y DOCX cuando difieren.
 - Se creó Decision_Alternador_B05.md y la tarea queda BLOQUEADA hasta decisión del responsable. No se modificó código ni fuentes.
 - Siguiente tarea independiente: MAN-CORR-C04 — orden y jerarquía de tablas/figuras M2.
+
+## 2026-12-07 — Inicio MAN-CORR-C04: orden y jerarquía M2
+- Se cotejó DOCX Parte I p.9–13 y artifact visual QA 16112901093.
+- Se confirmó que el PNG compuesto coloca CalAmp antes de GMT100; la fuente ordena GV55/GV100 → GV300 → GMT100 → CalAmp.
+- Se definió reutilizar el PNG original con dos recortes CSS, mover las cuatro capacidades al inicio de 2.2 y ordenar las galerías según la fuente.
+- Se verificó que los pinouts GV300 (16), GV58LAU (6) y GV75W (4) están completos en listas; se conservan por legibilidad móvil.
+- Se crearon Auditoria_MAN-CORR-C04.md y Plan_MAN-CORR-C04.md; próximo: respaldo e implementación.
