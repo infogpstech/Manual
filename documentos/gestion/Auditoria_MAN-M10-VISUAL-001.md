@@ -57,3 +57,11 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - Run `48134253218`, artefacto `qa-visual-render-m10-2`, ID `16200753919`.
 - Renderizó 13 páginas fuente y capturas web en 360/390/768/1366 px; cero imágenes rotas, cero overflow, cero errores JS/consola y sin solapamiento del encabezado con la navegación.
 - Se confirma inventario correcto de cinco acordeones y cero imágenes en el HTML. QA responsive del contenido web aprobado; la correspondencia de fuente permanece abierta.
+
+## Implementación M10 — retiro del historial editorial — 2026-12-08
+
+- Se retiró el acordeón 10.5 «Control documental y versiones» del contenido técnico.
+- La tabla de versiones se conservó en `documentos/gestion/Historial_versiones_manual.md`.
+- El módulo mantiene cuatro acordeones formativos y el glosario de 19 términos.
+- Verificación manual: no queda el encabezado 10.5; 12 div abiertos y 12 cerrados.
+- Commits: historial `f149e3a7e01555f565c3baa65a1133977ad6f651`; módulo `9fad5aca2d5ed5e15ec29ffed88ba2530cb26bad`.
