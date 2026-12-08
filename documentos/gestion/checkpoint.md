@@ -1778,3 +1778,13 @@
 - QA M12 run 48159504574 / artifact 16214002891 PASS: 390/768/1366; 28 imágenes, 0 rotas, 0 alt ausentes, 0 overflow, 0 errores JS/consola.
 - MAN-M12-VISUAL-001 cerrado para paridad gráfica. MAN-M12-PRIVACY-001 permanece parcial: el WebP original de la orden de trabajo sigue accesible por URL directa aunque se enmascara en la vista web.
 - Siguiente pendiente prioritario del plan: volver a M2 (MAN-M2-PERIF-QA-001), bloqueado por validación OEM y política aprobada de privacidad del audio del micrófono; no inventar ubicación universal.
+
+
+## Checkpoint MAN-M2-PERIF-QA-002 — respaldo previo a corregir evidencia visual (2026-12-08)
+
+- HEAD base: `63271cceadf25c1c4babbc49421ecd14b9ad1cf6`; rama `redesign/manual-ux-2026-11-30`.
+- QA previo: run 48159504574, job M2 peripherals success, artifact 16213867732.
+- Inspección del artifact: algunas figuras del micrófono y conector aparecen en blanco en las capturas fullPage, aunque el script solo espera las 18 imágenes dentro de galerías. El informe no inventaría ni verifica todas las imágenes de la página.
+- Respaldo exacto del script: `documentos/gestion/respaldo/2026-12-08_MAN-M2-PERIF-QA-002/m2-peripherals.cjs`, blob SHA `929e142d1f96e5c5f0ae62fd444b85251db944cb`; original `929e142d1f96e5c5f0ae62fd444b85251db944cb`.
+- Hallazgo: el script marca loading eager solo para imágenes de galerías y no espera `decode()` de todas las imágenes; además, la captura fullPage se genera después de desplazarse al ancla de temperatura, sin una captura enfocada de la sección de micrófono.
+- Próximo paso: forzar carga/decodificación de todas las imágenes, registrar métricas globales y capturar el servicio de micrófono en viewport móvil/escritorio. No modificar contenido productivo M2 hasta validar si el defecto está en la página o solo en la evidencia.
