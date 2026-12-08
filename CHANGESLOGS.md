@@ -116,3 +116,10 @@
 - Tres acordeones, cero imágenes/tablas, cero overflow, cero errores JS/consola y cero solapamiento del encabezado.
 - Inspección visual móvil/escritorio PASS. No se identifican figuras omitidas propias de M10; no duplicar recursos de M3/M7.
 - La trazabilidad editorial de Toyota/Lexus/Mini/Seat sigue pendiente de decisión; no se modificó el contenido productivo.
+
+
+## 2026-12-08 — MAN-M12-VISUAL-003
+- Se cotejaron 27 recursos WebP de M12 con los medios OEM extraídos de Word/PDF; las figuras principales y su orden están presentes.
+- El formulario OEM se conserva en SVG accesible con máscaras; el logotipo y los diagramas se muestran en su secuencia.
+- QA run 48159504574 artifact 16214002891 PASS en 390/768/1366; cero imágenes rotas, alt ausentes, overflow o errores.
+- Se cierra MAN-M12-VISUAL-001 para paridad gráfica. El riesgo de privacidad por el WebP original de la orden de trabajo accesible por URL directa permanece abierto.

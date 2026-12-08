@@ -96,3 +96,20 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Se eliminó el bloque de «Consideraciones finales» duplicado dentro del panel de SIM/IMEI. El logotipo Tracklink se movió al acordeón final, donde corresponde por secuencia.
 - Inventario actualizado: 28 elementos `img` con 28 alt y un SVG accesible con `aria-label`; 29 recursos visuales en total.
 - Resultado: mitigación web aplicada; MAN-M12-PRIVACY-001 sigue parcial por exposición del recurso original; QA de render pendiente.
+
+
+## MAN-M12-VISUAL-003 — cotejo visual completo con guía OEM (2026-12-08)
+
+- Fuentes: `Dashcam_JC371_Manual_v2.docx`, `Dashcam_JC371_Manual_v2.pdf`; medios extraídos y verificados en artifact `device-docx-media` ID 16213391642 y `device-pdf-unique-media` ID 16214976077. Índices de contexto y SHA en artifact `fuentes-texto-trazabilidad` ID 16214746499.
+- Se generó hoja de contacto y cotejo de los medios de Word/PDF con los 27 recursos WebP actuales. Los recursos web coinciden con los medios OEM por SHA-256/prefijo de contenido:
+  - Word `image2` a `image25`: 24 recursos visuales presentes en el HTML en el orden correspondiente (vistas del equipo, diagramas, accesorios, alimentación, preparación, fusibles, tendido, montaje y cámaras adicionales).
+  - Word `image27`: muestra de video de la aplicación; presente como `dashcam_3e069ce2677dd5c8.webp`.
+  - Word `image30`: diagrama de indicadores LED; presente como `dashcam_fae3a425bd805255.webp`.
+  - Word `image31`: orden de trabajo original; se presenta mediante SVG accesible con máscaras, conservando formato, etiquetas, campos y ubicación de registro.
+  - Word `image32`: logotipo Tracklink presente al final del módulo.
+- Medios que no se muestran como figuras del contenido: `image1` es un icono de PDF; `image26` es un marcador de 742 bytes sin contenido didáctico identificable; `image33` es un duplicado del logotipo sin referencia de párrafo en el índice. No se retiran ni alteran los originales de fuente. Los pequeños objetos del PDF p.12 asociados a los estados LED se representan en la tabla HTML mediante patrones CSS accesibles; no se identifican como imágenes didácticas omitidas.
+- Orden visual cotejado: dispositivo y vistas identificativas → tabla de identificación/LED → accesorios → diagrama JC450 con advertencia → alimentación/OBD → ubicación y pasos 1–7 → cámaras adicionales y camiones → indicadores y video → registro SIM/IMEI/orden de trabajo → consideraciones finales. No se identificó inversión de secuencia ni figura principal omitida.
+- Capturas manuales inspeccionadas: desktop 1366 px (secciones de accesorios, diagrama, instalación, cámaras, pruebas y orden de trabajo) y móvil 390 px (mismas secuencias apiladas). El flujo conserva las parejas de imágenes: una columna en 390 px y dos columnas en 768/1366 px. La tabla LED se desplaza dentro de su contenedor en móvil.
+- QA automatizado: run 48159504574, job «Chromium · estructura y figuras M12» SUCCESS; artifact `qa-m12-structure-474` ID 16214002891. PASS en 390/768/1366 px: 28 imágenes, cero rotas, cero alt ausentes, cero overflow, cero errores JS/consola; orden de secciones/figuras correcto; 2 parejas con columnas 1/2/2; tabla LED con scroll en móvil.
+- Resultado: MAN-M12-VISUAL-001 CERRADO para correspondencia, cobertura y orden visual de figuras.
+- Pendiente separado: MAN-M12-PRIVACY-001 continúa PARCIAL. El formulario original `dashcam_82ecc4246868fd65.webp` sigue presente en el repositorio y accesible por URL directa aunque la presentación web usa SVG con máscaras. No declarar eliminado el riesgo de exposición ni modificar el original sin una estrategia de privacidad aprobada.

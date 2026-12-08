@@ -147,3 +147,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - QA render actualizado PASS: run 48160079099, artifact 16214258110; páginas contextuales 66/75 renderizadas; M10 en 360/390/768/1366 px, tres acordeones, sin imágenes/tablas, cero overflow/roturas/errores.
 - No se identifican figuras fuente omitidas de M10; las páginas anteriores 66–73/94–98 mezclaban contenido de M7/M3.
 - Trazabilidad editorial parcial: Toyota/Lexus/Mini/Seat sin mención fuente localizada; VAG y BMW aparecen en otros módulos. No retirar contenido sin decisión.
+
+
+### MAN-M12-VISUAL-001 / MAN-M12-VISUAL-003 — cierre de cotejo gráfico
+- Estado: CERRADO para correspondencia, cobertura, orden y presentación de figuras.
+- Medios Word image2–25, image27, image30, image32 presentes; image31 se muestra en SVG accesible con máscaras. image1 es icono PDF, image26 marcador diminuto, image33 logo duplicado sin referencia de párrafo.
+- QA run 48159504574 artifact 16214002891 PASS en 390/768/1366: 28 imágenes, cero rotas/alt ausentes/overflow/errores; parejas responsive 1/2/2 columnas y tabla LED desplazable.
+- Pendiente independiente: MAN-M12-PRIVACY-001 PARCIAL, porque el original de orden de trabajo sigue accesible en assets por URL directa aunque esté enmascarado en la página.

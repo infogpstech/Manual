@@ -1768,3 +1768,13 @@
 - No se identifican imágenes omitidas que pertenezcan a M10. No duplicar recursos de M7/M3.
 - Trazabilidad de fabricantes PARCIAL: VAG/Audi/VW/BMW aparecen en fuentes de otros módulos; Toyota/Lexus/Mini/Seat no localizados en Partes I–VII/PDF. Pendiente decisión editorial; no se modifica contenido productivo.
 - Evidencia de extracción completa: run 48157394134, artifact 16214746499.
+
+
+## Checkpoint MAN-M12-VISUAL-003 — cotejo visual OEM completado (2026-12-08)
+
+- Se cotejaron medios de `Dashcam_JC371_Manual_v2.docx` y PDF con los 27 WebP de M12, usando artifacts 16213391642, 16214976077 y el índice de medios 16214746499.
+- Correspondencia confirmada: Word image2–25, image27, image30, image32 presentes; image31 (orden de trabajo) se representa en SVG accesible con máscaras. image1 (icono PDF), image26 (marcador diminuto) y image33 (logo duplicado sin referencia de párrafo) no constituyen omisiones didácticas.
+- Inspección manual desktop 1366 y móvil 390: orden y ubicación de figuras conservados; parejas se apilan en móvil y usan dos columnas en tablet/escritorio; tabla LED con scroll interno.
+- QA M12 run 48159504574 / artifact 16214002891 PASS: 390/768/1366; 28 imágenes, 0 rotas, 0 alt ausentes, 0 overflow, 0 errores JS/consola.
+- MAN-M12-VISUAL-001 cerrado para paridad gráfica. MAN-M12-PRIVACY-001 permanece parcial: el WebP original de la orden de trabajo sigue accesible por URL directa aunque se enmascara en la vista web.
+- Siguiente pendiente prioritario del plan: volver a M2 (MAN-M2-PERIF-QA-001), bloqueado por validación OEM y política aprobada de privacidad del audio del micrófono; no inventar ubicación universal.
