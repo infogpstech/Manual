@@ -168,3 +168,21 @@
 - Acción propuesta: expresar directamente las condiciones operativas y eliminar referencias a la estructura del manual o procedencia documental.
 - Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-EDIT-001.
 - QA visual M11 aprobado en cuatro viewports.
+
+## MAN-M12-SOURCE-001 — trazabilidad de la guía OEM JC371
+- Estado: ABIERTO.
+- Hallazgo: no se encontró JC371/Dashcam/Jimi IoT en `manual.html`; no se puede validar la posición y secuencia de las 28 imágenes contra esa fuente.
+- Acción propuesta: identificar la guía OEM aprobada de la JC371 y cotejar todas las figuras, diagramas y pasos contra su página/posición original.
+- Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
+
+## MAN-M12-IMG-001 — alt genéricos y no descriptivos
+- Estado: ABIERTO.
+- Hallazgo: 10 imágenes utilizan alt genérico («Ilustración relacionada…», «4.3 Diagrama» o una instrucción en vez de describir la imagen).
+- Acción propuesta: describir el contenido visual real de cada imagen.
+- Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
+
+## MAN-M12-IMG-002 — alt duplicados y logotipo
+- Estado: ABIERTO.
+- Hallazgo: alt repetidos entre imágenes distintas en pasos 5 y 7; el logotipo Tracklink tiene un alt que reproduce el texto de Consideraciones finales.
+- Acción propuesta: individualizar los alt y describir el logotipo o marcarlo decorativo si corresponde.
+- Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
