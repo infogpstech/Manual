@@ -114,3 +114,7 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Artifact `qa-m2-peripherals-502`, run `48188779072`; auditoría actualizada en `0785c8de8ab1f1ae3329f99fced9c20bafbcffdd`.
 - Advertencias GV58LAU y GV75W quedan debajo de las figuras respectivas. Pendiente confirmar contra Word Parte II las dos imágenes adicionales de arnés GV58LAU y concluir revisión integral de M2.
 - El workflow de extracción global terminó con fallo ajeno a M2 en el script de integración M3 por selector CSS ambiguo; las etapas de extracción/integración específicas de M2 fueron omitidas y no alteraron archivos.
+
+
+### Corrección de fuente pendiente M2
+- La fuente Word correcta para páginas 9–13 es `Manual Borrador_parte I.docx` (no Parte II). La imagen original de modelos obsoletos ya fue identificada como `word/media/image3.png`, párrafo 227. Cotejar las vistas complementarias del arnés GV58LAU con Parte I/PDF/HTML antes de cerrar.
