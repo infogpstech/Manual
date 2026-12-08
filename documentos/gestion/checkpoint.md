@@ -182,3 +182,5 @@
 - **Calidad de imagen Volvo:** la captura de escritorio mostró que el recorte de distribución (432×252 px) se ampliaba a casi 988 px. Se añadió la clase `.m7-volvo-distribution` para limitarlo a su ancho nativo en escritorio y al ancho disponible en móvil, evitando ampliación borrosa. Commit: `b7b8cb4823e80818fefd41f145650411f154b27a`.
 
 - Se añadió la regla CSS `.m7-volvo-distribution img` con `max-width:432px`; el diagrama se reduce en móvil según el contenedor y conserva su resolución nativa en escritorio. Commit: `76f2d64552f843f0c607a51e56444bcfa790db84`.
+
+- **Limpieza de QA:** retirado el job temporal `m7-source-media-extract` y su permiso `contents: write` tras recuperar e incorporar los recursos. El job permanente `m7-rendered-evidence` conserva capturas focalizadas y ahora mide dimensiones renderizadas/nativas; valida que el diagrama Volvo (432 px nativos) no se amplíe en escritorio. Commit: `af92161185ffbd8e4e532a357c5afc6474a8f34a`.
