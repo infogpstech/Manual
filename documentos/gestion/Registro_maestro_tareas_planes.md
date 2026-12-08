@@ -1596,3 +1596,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Artifact `16198999085`: 59 imágenes, cero rotas/alt ausentes/overflow; cuatro secuencias accesibles con geometría correcta en móvil/escritorio.
 - Observación no bloqueante: no retirar variantes PNG/WebP de Ford hasta confirmar equivalencia. Próximo módulo M8.
+
+
+### MAN-M8-VISUAL-001 — auditoría visual (2026-12-08)
+
+- Páginas 109–115 cotejadas; tres advertencias relevantes y ningún diagrama técnico faltante. Rectángulo azul de página 115 sin contenido interpretable, no se replica.
+- QA Chromium focalizado en siete viewports pendiente.

@@ -11959,3 +11959,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Validada la geometría de cuatro secuencias de imágenes de M7 en móvil y escritorio.
 - 59 imágenes cargadas, cero rotas/alt ausentes/overflow; grupos accesibles.
 - Se conserva la variante PNG/WebP de Ford por falta de evidencia de equivalencia.
+
+## 2026-12-08 — MAN-M8-VISUAL-001
+
+- Revisadas visualmente las páginas fuente 109–115 y el HTML de M8.
+- Confirmados tres bloques de advertencia; no se replica el rectángulo azul vacío de la fuente.
+- Se añadió QA Chromium en siete viewports para validar iconos, proporción, carga y overflow.

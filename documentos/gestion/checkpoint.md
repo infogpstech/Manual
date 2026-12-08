@@ -1012,3 +1012,10 @@
 - Capturas 390 px y 1440 px revisadas.
 - No se eliminan las variantes PNG/WebP de fusilera Ford sin demostrar equivalencia.
 - MAN-M7-VISUAL-001 completada; M8 es el siguiente módulo.
+
+## MAN-M8-VISUAL-001 — inicio de auditoría visual (2026-12-08)
+
+- Inspeccionadas las páginas fuente 109–115. No contienen diagramas técnicos adicionales; página 115 presenta un rectángulo azul vacío, sin información interpretable.
+- M8 contiene tres bloques de advertencia. Se conserva icono rojo por el riesgo de daño eléctrico/instrumental, siguiendo la norma de iconografía.
+- Se añadió QA Chromium focalizado en siete viewports con verificación de proporción, carga, alt y overflow.
+- Estado: revisión visual estática completada; QA pendiente.

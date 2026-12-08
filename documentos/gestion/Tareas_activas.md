@@ -72,3 +72,9 @@
 - Evidencia: `qa-rendered-m7-429`, artifact `16198999085`; 59 imágenes, cero rotas/alt ausentes/overflow; M7 sin incidencias en QA visual general.
 - Cuatro secuencias accesibles; apilado móvil y horizontal en escritorio. No se elimina variante PNG/WebP Ford sin prueba de equivalencia.
 - Próximo paso: M8, conservando la observación Ford como no bloqueante.
+## MAN-M8-VISUAL-001 — auditoría visual y responsive de advertencias
+- Estado: auditoría visual completada; QA Chromium focalizado pendiente.
+- Fuente: páginas 109–115. Tres bloques de advertencia; el rectángulo azul de página 115 no contiene información interpretable y no se replica.
+- Los iconos rojos se conservan por el riesgo de daño eléctrico/instrumental descrito.
+- Auditoría: `Auditoria_MAN-M8-VISUAL-001.md`; plan: `Plan_MAN-M8-VISUAL-001.md`.
+- Próximo paso: revisar artifact `qa-m8-visual` en siete viewports.

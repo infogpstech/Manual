@@ -27,3 +27,10 @@ M8 ya conserva el triage inicial, la diferenciación entre fallas del dispositiv
 
 ## Verificación
 Revisión estática del bloque HTML y cotejo textual con páginas 112–113. No se ejecutó navegador; la presentación se revisará en la fase visual posterior.
+
+
+## Complemento visual — MAN-M8-VISUAL-001 (2026-12-08)
+
+- Las páginas fuente 109–115 se inspeccionaron visualmente. No hay diagramas o fotografías técnicas adicionales que trasladar.
+- Se registraron tres triángulos amarillos de origen y un rectángulo azul vacío en página 115. Los tres bloques web se mantienen en rojo por la regla de riesgo eléctrico del proyecto; el rectángulo no aporta contenido interpretable.
+- Se añadió auditoría visual responsive específica; resultado pendiente.
