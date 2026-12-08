@@ -4,8 +4,8 @@ from PIL import Image
 import hashlib, subprocess, os
 
 ROOT = Path(".")
-MEDIA16 = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image16.png"
-MEDIA17 = ROOT / "extraccion/Manual Borrador_parte II.docx_media/image17.png"
+MEDIA16 = ROOT / "extraccion/seleccionada/parte-ii-image16.png"
+MEDIA17 = ROOT / "extraccion/seleccionada/parte-ii-image17.png"
 ASSET16 = ROOT / "assets/images/m3_aseguramiento_area_trabajo.webp"
 ASSET17 = ROOT / "assets/images/m3_protocolo_inspeccion_visual_interior.webp"
 HTML = ROOT / "modulos/modulo3.html"

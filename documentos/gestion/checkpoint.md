@@ -661,3 +661,11 @@
 - Se mantienen dos recursos físicos de fusilera con extensiones distintas (.png y .webp); no se elimina ninguno sin comparación visual directa de los archivos.
 - Los colores de advertencia ya son correctos: rojo para riesgo eléctrico (warning_icon1.png), amarillo para variación de configuración de motocicletas (m7_advertencia_circuito.png).
 - Las tres secuencias accesibles de imágenes ya están implementadas; QA responsive M7 en run 402 pendiente.
+
+
+## MAN-M3-IMG-016-017 — corrección de ruta de medios seleccionados (2026-12-08)
+
+- Run extracción `48107591003`, job `147623464547`: ancla17 corregida, pero la integración se detuvo en comparación SHA de image17.
+- La comparación demostró que el script leía `extraccion/Manual Borrador_parte II.docx_media/image17.png`, mientras el workflow ya había extraído y validado el medio correcto en `extraccion/seleccionada/parte-ii-image17.png` (SHA256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`).
+- Se alinearon las rutas MEDIA16/MEDIA17 del script con los dos medios selectivos validados por el workflow; no se modifican los SHA esperados ni se omite la validación.
+- Próximo paso: repetir extracción e integración, comprobar que image16/17 se inserten una vez y que el script genere los dos WEBP.
