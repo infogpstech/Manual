@@ -855,3 +855,21 @@
 - Se restauró este checkpoint desde la versión íntegra del commit `a76de9f0e816265877f5300a9ae600ce64d29ac9` (837 líneas), conservando su historial y agregando el registro de implementación.
 - La auditoría se restauró por separado desde su propio archivo y se mantuvo su seguimiento de hallazgos.
 - No se revirtió ni se alteró el código productivo del commit de implementación; esta corrección solo restablece la integridad de los documentos de gestión.
+
+
+## QA visual Chromium — run 48122172036 / 2026-12-08
+
+- Artefacto: `qa-m3-battery-sequence-422` (`16193859289`), commit probado `fcbf55c4c6272ad73926016117761ba212788bf1`.
+- Resultado automatizado: PASS en 390, 768 y 1366 px; 39 imágenes, 0 rotas, 0 alt ausentes, 0 overflow, 0 errores JS/consola.
+- Comprobaciones nuevas: 8 nodos en orden INICIO→01–06→FIN; 7 figuras de encendido cargadas una vez con alt; tabla de cuatro posiciones; preinstalación después del inicio de instalación; baterías serie antes de paralelo.
+- Inspección de capturas: el flujo se ve conectado y ordenado. Se detectaron dos defectos visuales que el primer test no comprobaba: el badge «INICIO» se partía en dos líneas y los pasos de encendido conservaban dos columnas en móvil por una regla CSS posterior que sobrescribía la nueva regla responsive.
+- Acción: corregidos ambos puntos en CSS y ampliada la prueba para verificar que el badge no se desborde y que los pasos se apilen en 390 px. El re-test está pendiente.
+
+
+## Refinamiento responsive MAN-M3-VISUAL-001 — 2026-12-08
+
+- HEAD antes del refinamiento: `bb0e0ece9a61c4a10765e1d1a1fbd6b4b62c627d`.
+- Ajustado el nodo INICIO/FIN a 44 px para evitar que «INICIO» se divida; recalibrados conectores horizontales y línea vertical.
+- Corregida la regla móvil posterior que mantenía las tarjetas de encendido en dos columnas; ahora texto e imágenes se apilan a una columna hasta 700 px. Se conserva el par de imágenes manual/automática dentro de su bloque.
+- QA actualizado para comprobar desbordamiento de badges y número de columnas de los pasos por viewport.
+- Re-test Chromium pendiente.

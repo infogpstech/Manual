@@ -14572,3 +14572,14 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [ ] Confirmar una columna para diagramas de baterías, serie antes de paralelo y pies correspondientes.
 - [ ] Confirmar cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola en 390/768/1366 px.
 - [ ] Inspeccionar las capturas y comprobar que correspondan al HTML productivo del commit.
+
+
+## MAN-M3-VISUAL-001 — QA inicial y refinamiento
+- [x] Flujo de ocho nodos en orden y disposición 8 columnas escritorio / 1 columna tablet-móvil (estructura verificada; se refinó el ancho del badge INICIO).
+- [x] Carga única de las siete figuras de encendido y alt descriptivo.
+- [x] Tabla C1 con cuatro posiciones y orden correcto.
+- [x] Preinstalación después del inicio de instalación.
+- [x] Baterías: una columna, serie antes de paralelo y pies correspondientes.
+- [x] Cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola en el run inicial 48122172036.
+- [ ] Re-test después del ajuste del badge INICIO y del apilado de pasos de encendido en móvil.
+- [ ] Inspección final de capturas actualizadas y Code Review.

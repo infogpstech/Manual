@@ -2,7 +2,7 @@
 
 ## MAN-M3-VISUAL-001 — Auditoría visual y corrección de M3
 - Fase: implementación posterior a auditoría registrada.
-- Estado: implementación aplicada; QA focalizado y Code Review pendientes.
+- Estado: implementación y refinamiento responsive aplicados; re-test Chromium y Code Review pendientes.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: comparar el módulo con `documentos/fuentes/manual/manual.html` y sus páginas PNG; mantener correspondencia de contenido, figuras, textos dentro de imágenes, tamaño, proporción, alineación, orden y contexto; convertir QR a reproductores YouTube en el módulo donde existan; conservar el glosario al final.
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.

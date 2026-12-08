@@ -129,3 +129,10 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Solución: restaurar cada archivo desde su blob correcto del commit anterior y añadir las entradas de implementación correspondientes por separado. El checkpoint íntegro (837 líneas) queda conservado.
 - No se perdió el historial original; el código productivo de M3 permanece en el commit fcbf55c.
 - Estado: RESUELTO; revisión posterior confirma que el encabezado de checkpoint y el encabezado de auditoría corresponden a sus rutas.
+
+
+### BLK-014 — reglas responsive posteriores sobrescribían pasos M3 (RESUELTO EN CÓDIGO, 2026-12-08)
+- Síntoma: captura Chromium a 390 px mostró las tarjetas de encendido en dos columnas aunque existía una regla móvil de una columna; una regla `@media(max-width:700px)` posterior en el CSS sobrescribía la nueva disposición.
+- Solución: actualizada la regla posterior para apilar texto e imágenes y mantener el par de imágenes de transmisión en dos columnas internas; ampliada la prueba para comprobar el número de columnas.
+- Hallazgo adicional: el badge INICIO se partía por el ancho de 38 px; se aumentó a 44 px y se ajustaron conectores.
+- Estado: código corregido; re-test Chromium pendiente.

@@ -140,3 +140,18 @@
 - QA focalizado ampliado para verificar flujo, figuras, tabla, orden de secciones y comprobaciones existentes de baterías en 390/768/1366 px. Ejecución pendiente.
 - Pendiente: revisar captura del HTML productivo, corregir defectos visuales si aparecen y completar Code Review.
 - No se modificó la discrepancia técnica del probador de línea ni los módulos 1/2, las fuentes o la rama main.
+
+
+## QA visual Chromium — run 48122172036 / 2026-12-08
+
+- Artefacto: `qa-m3-battery-sequence-422` (`16193859289`), commit probado `fcbf55c4c6272ad73926016117761ba212788bf1`.
+- Resultado automatizado: PASS en 390, 768 y 1366 px; 39 imágenes, 0 rotas, 0 alt ausentes, 0 overflow, 0 errores JS/consola.
+- Comprobaciones nuevas: 8 nodos en orden INICIO→01–06→FIN; 7 figuras de encendido cargadas una vez con alt; tabla de cuatro posiciones; preinstalación después del inicio de instalación; baterías serie antes de paralelo.
+- Inspección de capturas: el flujo se ve conectado y ordenado. Se detectaron dos defectos visuales que el primer test no comprobaba: el badge «INICIO» se partía en dos líneas y los pasos de encendido conservaban dos columnas en móvil por una regla CSS posterior que sobrescribía la nueva regla responsive.
+- Acción: corregidos ambos puntos en CSS y ampliada la prueba para verificar que el badge no se desborde y que los pasos se apilen en 390 px. El re-test está pendiente.
+
+
+## Refinamiento visual posterior a QA — 2026-12-08
+
+- La captura Chromium confirmó el flujo de ocho nodos y la presencia de las siete figuras; el badge INICIO se partía en dos líneas y los pasos de encendido permanecían en dos columnas en 390 px por una regla CSS posterior.
+- Ambos defectos se corrigieron en el CSS: badge de 44 px y pasos en una columna móvil. La prueba ahora incluye aserciones explícitas para ambos aspectos; pendiente re-ejecución.

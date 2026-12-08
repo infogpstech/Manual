@@ -47,3 +47,9 @@
 ## Implementación posterior — 2026-12-08
 
 Los hallazgos vigentes de la secuencia se implementaron en MAN-M3-VISUAL-001: se incorporaron las figuras de encendido de p.27 y se trasladó el bloque de preinstalación al final de la secuencia de recepción/inicio de instalación. El mapa y la numeración se registran en la auditoría visual consolidada. La validación Chromium queda pendiente.
+
+
+## QA visual de implementación — 2026-12-08
+
+- Run 48122172036 confirmó carga de las siete figuras y orden de secciones; la inspección detectó dos defectos responsive (badge INICIO y tarjetas de encendido) corregidos en el refinamiento posterior.
+- La nueva prueba incluye aserciones de estos dos aspectos; re-test pendiente.

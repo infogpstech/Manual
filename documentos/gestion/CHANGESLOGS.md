@@ -11856,3 +11856,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Restaurado `documentos/gestion/checkpoint.md` desde el blob íntegro previo y separado correctamente de `Auditoria_MAN-M3-VISUAL-001.md`.
 - Se conserva el historial del checkpoint; no se modificó el código productivo durante esta corrección documental.
+
+
+## 2026-12-08 — refinamiento responsive MAN-M3-VISUAL-001
+
+- Ajustado el tamaño del badge INICIO/FIN para evitar salto de línea en móvil.
+- Corregido el breakpoint móvil de las tarjetas del procedimiento de encendido: texto e imágenes se apilan en una columna; la prueba QA ahora verifica la estructura y el desbordamiento.
+- Re-test Chromium pendiente.

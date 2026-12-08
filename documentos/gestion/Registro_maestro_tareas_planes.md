@@ -1512,3 +1512,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Archivos: `modulos/modulo3.html`, `assets/css/style.css`, `scripts/qa/m3-battery-sequence.cjs`.
 - Respaldos previos: HTML `6bd913ba32d93682a21bb48dabbdf6c82c846f4d`; CSS `14553585905b1c50563589c2eba33ce1feb9607f`; script QA `bba9709744d01a396e68bc78877b2e58b6bc6b08`.
 - Estado: implementación aplicada; QA focalizado y Code Review pendientes.
+
+
+### MAN-M3-VISUAL-001 — refinamiento posterior a captura (2026-12-08)
+
+- Run 48122172036 pasó las aserciones iniciales en 390/768/1366; inspección visual detectó badge INICIO dividido y tarjetas de encendido en dos columnas en móvil.
+- Ajustados badge, conectores y breakpoint; ampliada la prueba para detectar ambos defectos.
+- Estado: re-test Chromium y Code Review pendientes.

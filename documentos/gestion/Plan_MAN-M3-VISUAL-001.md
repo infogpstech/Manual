@@ -38,3 +38,9 @@
 - Fases 1–4 implementadas en HTML/CSS: flujo progresivo, figuras de encendido y tabla C1, bloque de preinstalación reubicado y numeración corregida.
 - Fase 5: script Chromium ampliado; ejecución pendiente tras el commit.
 - Fases 6–7: revisión de diff y evidencia visual productiva pendientes.
+
+
+## Revisión visual y refinamiento responsive — 2026-12-08
+
+- Run inicial 48122172036: PASS automatizado en 390/768/1366; la inspección de las capturas detectó wrap en badge INICIO y dos columnas en tarjetas de encendido a 390 px.
+- Corregidos ambos defectos y ampliadas las aserciones para detectar regresiones. Re-test pendiente.
