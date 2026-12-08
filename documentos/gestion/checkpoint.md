@@ -229,3 +229,13 @@
 - Se añadió al glosario Unidad PRO/ST-907, Dashcam JC371, unidad recuperada, unidad obsoleta, custodia por cliente, custodia por Tracklink, Roadlink, Transtack y Roadlink Pro. Para Roadlink y Transtack se evita inventar el alcance funcional; se remite a la orden y documentación vigente. Roadlink Pro especifica la instalación de unidad principal + ST-907 en ubicaciones ocultas distintas.
 - Precisión técnica aplicada al contexto hondureño: se distingue el posicionamiento GNSS por satélites de la transmisión por red celular; LBS se describe como estimación aproximada cuando el equipo lo soporta. No se afirma que las antenas celulares sustituyan universalmente al GNSS.
 - Alcance: modificación de modulos/modulo1.html; no se ha ejecutado todavía una prueba de renderizado. Las siguientes implementaciones deben abordar la jerarquía de Fundamentos de Electrónica Vehicular, las fichas de capacidades/periféricos del módulo 2 y la estructura/acordeones del módulo 3.
+
+
+## Implementación de clasificación y periféricos M2 — 2026-12-08
+
+- Se amplió y reorganizó «Clasificación y capacidades» en categorías diferenciadas: localización y seguimiento, telemetría y sensores, funciones de control y seguridad, y comunicación/audio.
+- Apertura de puertas se trasladó al concepto de telemetría/sensores como estado de puertas; apertura remota de seguros quedó separada como función de control. Botón SOS e inmovilizador/paro de motor tienen sus propias definiciones.
+- La figura m1_modelos_de_gps_y_sus_funciones_7.png dejó de presentarse como imagen grande independiente y ahora se usa como icono inline del concepto GND/masa/negativo en el Pin 6.
+- Se retiró literalmente la frase indicada por el responsable en el apartado del buzzer. Se conserva el resto de la referencia fuente sin esa coletilla.
+- Las galerías de periféricos M2 se configuraron en una sola columna para apilar figuras y evitar que la composición genere desplazamiento horizontal por imágenes lado a lado.
+- Revisión estática de las modificaciones; no se ejecutó todavía navegador ni prueba responsive.
