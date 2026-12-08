@@ -2139,3 +2139,11 @@ La cobertura textual de las fuentes I–VII y los manuales de dispositivo se con
 - Periféricos visualmente inspeccionados: botón de pánico, antena, micrófono, parlante, buzzer y sensores. Test Chromium focalizado M2 PASS.
 - Pendiente técnico: ubicación del micrófono respecto de airbags y privacidad/consentimiento de audio; no se altera la ubicación sin validación OEM.
 - Sin QR en M2. Auditoría: `Auditoria_imagenes_M2_MAN-IMG-M2-001.md`.
+
+
+## Verificación de imágenes — M3 (2026-12-08)
+- 38 elementos img / 37 rutas únicas, todas existentes. PDF páginas 20–36 y presentaciones de recepción/inspección cotejadas.
+- Identificación, área, inspección interior, encendido, testigos, funciones, baterías, tensión y relés tienen correspondencia temática con las fuentes.
+- QA de baterías M3 PASS a 390/768/1366 px; cero rutas rotas, overflow o errores de página/consola. Se corrigió el falso positivo de alt en iconos decorativos.
+- Pendientes: infografía de recepción de cuatro pasos difiere de las dos fotografías fuente; ejemplo de orden completada no está representado (formato en blanco sí). M3 no contiene QR.
+- Auditoría: `Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.

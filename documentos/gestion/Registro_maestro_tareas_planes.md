@@ -1223,3 +1223,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - QA Chromium focalizado M2 PASS. No hay QR en el módulo.
 - Ubicaciones de micrófono cercanas a pilares/techo quedan pendientes de validación OEM de airbags y política de privacidad de audio.
 - Auditoría: `documentos/gestion/Auditoria_imagenes_M2_MAN-IMG-M2-001.md`.
+
+
+## MAN-IMG-M3-001 — verificación de imágenes M3 (2026-12-08)
+- Inventario: 38 elementos img / 37 rutas únicas, sin rutas rotas.
+- Se cotejaron páginas 20–36 del PDF y presentaciones de recepción/inspección. QA de baterías PASS a 390/768/1366 px; test corregido para iconos decorativos con alt vacío.
+- Pendientes: infografía de recepción de cuatro pasos vs dos fotos de fuente; muestra de orden completada ausente, aunque el formato en blanco sí está integrado. Sin QR en M3.
+- Auditoría: `documentos/gestion/Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.

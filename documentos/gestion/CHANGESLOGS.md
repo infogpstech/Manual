@@ -11433,3 +11433,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se ajustó la validación: `alt=""` es válido únicamente para los elementos `.warning-icon`; el resto de imágenes informativas sigue requiriendo texto alternativo no vacío.
 - El reporte previo mostraba orden serie/paralelo, captions, columnas responsive y carga de imágenes correctos; el fallo era un falso positivo de accesibilidad.
 - Checkpoint actualizado en el mismo commit.
+
+
+## 2026-12-08 — MAN-IMG-M3-001: revisión de imágenes M3
+- 38 elementos img / 37 rutas únicas; todas las referencias existen.
+- Se cotejaron páginas 20–36 del PDF y presentaciones de recepción/inspección. Identificación, área, inspección, encendido, testigos, batería, tensión y relés tienen correspondencia temática.
+- QA de baterías M3 PASS a 390/768/1366 px; el test fue corregido para reconocer iconos decorativos con `alt=""`.
+- Hallazgos abiertos: infografía de recepción web de cuatro pasos vs dos fotos de fuente; falta la muestra de orden completada (se conserva el formato en blanco).
+- No hay QR en M3. Auditoría: `Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.
