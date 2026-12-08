@@ -97,3 +97,13 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - No se sustituyeron ni eliminaron imágenes. La distribución horizontal actual responde al requisito de presentación del usuario; queda separada de la disposición vertical del original en página 10.
 - Verificación estática del CSS y estructura HTML: completada. Pendiente prueba renderizada en móvil/escritorio, medición de overflow y revisión de legibilidad.
 - Página 9 permanece abierta para corregir la secuencia interna GMT100 antes de CalAmp cuando se disponga de los medios originales separados de Word Parte II; no recortar ni reconstruir recursos por conjetura.
+
+
+## MAN-M2-IMG-RESTART-001 — resultado de Chromium responsive (2026-12-08)
+- Estado: PASS geométrico y carga de recursos en los ocho anchos probados.
+- Workflow: QA visual responsive del manual, run `48186720087`, job `Chromium · QA focalizado de periféricos M2`; artifact `qa-m2-peripherals-496`.
+- Viewports: 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Resultado reportado: `PASS`, 8 ejecuciones, 0 fallos.
+- En los ocho anchos: `documentWidth === viewportWidth`, sin overflow horizontal; 18/18 imágenes del conjunto de periféricos cargadas, 7 galerías y 18 figuras.
+- Los dos grupos de modelos conservan dos columnas; el ancho de scroll de cada grupo coincide con su ancho visible. Las seis imágenes _1–_6 cargan y conservan proporción (error de aspecto máximo observado inferior a 0.0003).
+- Capturas de inspección: `m2-model-overview-1-390.png` confirma los modelos obsoletos en una fila; `m2-model-overview-2-390.png` confirma los modelos actuales en una fila. A 390 px las cuatro unidades actuales son distinguibles; GV75W conserva su forma vertical.
+- Este PASS cubre geometría, carga y overflow, no resuelve el orden semántico de la composición de la página 9 ni equivale al cotejo completo de todas las páginas fuente. M2 permanece abierto hasta resolver esa diferencia y finalizar la comparación integral.
