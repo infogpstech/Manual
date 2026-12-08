@@ -11481,3 +11481,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Dos grupos mixtos de §7.1 requieren revisión móvil: 2692/2934 px de scrollWidth en 390 px y diferencia vertical de 11 px entre filas (BLK-008).
 - Icono rojo 34×34 distorsionado respecto de la proporción original 1798×1963 (ampliación BLK-007).
 - QR: cinco contextos convertidos más Sleep Mode preexistente; seis iframes, cuatro IDs. Playback Beta pendiente.
+
+
+## 2026-12-08 — hallazgos M7 EPC y expectativa QA de videos
+- M7: la fuente p.66 muestra EPC junto al testigo de motor; la web solo incluye el texto EPC y la imagen del testigo motor. Posible omisión gráfica registrada como BLK-009.
+- El test de videos espera cuatro iframes, pero M7 conserva seis contextos válidos (cinco QR + Sleep Mode) y cuatro IDs únicos. Registrar corrección de la expectativa del test (BLK-010); no eliminar reproductores.

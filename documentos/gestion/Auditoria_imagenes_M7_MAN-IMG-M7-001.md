@@ -99,3 +99,12 @@ Se mantiene la rectificación de cinco contextos QR convertidos más el reproduc
 - QR/IDs: cotejo histórico disponible; reproducción real Beta pendiente.
 - Hallazgos abiertos: M7-IMG-001 y M7-IMG-002.
 - No se modificó código productivo durante esta auditoría.
+
+
+### Hallazgo M7-IMG-003 — indicador EPC no reproducido como elemento gráfico
+
+La página visual fuente 66 muestra el indicador EPC en dos ubicaciones junto al testigo de avería del motor. En `modulos/modulo7.html` línea 599–601 se menciona «EPC» en el texto del procedimiento y se incluye `m7_testigo_motor.webp` para el testigo de avería del motor, pero no se localiza un recurso gráfico EPC independiente ni una representación en línea equivalente. Se registra como posible omisión gráfica: la mención textual no sustituye necesariamente el indicador visual que aparece en la fuente. Verificar la imagen original, su procedencia y su ubicación exacta antes de decidir la incorporación. No modificar código durante la auditoría.
+
+### Hallazgo M7-IMG-004 — prueba automatizada de embeds con expectativa obsoleta
+
+El job de QA espera cuatro iframes exactos; la auditoría histórica MAN-M7-QR-VIDEO-EMBED-001 y el código actual documentan seis: cinco contextos QR convertidos y el reproductor Sleep Mode preexistente. Cuatro IDs únicos, con repeticiones contextuales válidas. Registrar la necesidad de actualizar el criterio del test en la fase de QA, sin eliminar reproductores ni alterar el código productivo durante esta auditoría.

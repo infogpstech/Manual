@@ -1272,3 +1272,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Icono de advertencia rojo 34×34 frente a proporción fuente 1798×1963; añadir a BLK-007.
 - QR: cinco contextos convertidos y un reproductor Sleep Mode preexistente; cuatro IDs únicos. Reproducción real Beta pendiente.
 - Auditoría: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`. Sin cambios de código.
+
+
+## MAN-IMG-M7-003/004 — EPC y validación de embeds (2026-12-08)
+- Fuente visual p.66 muestra EPC junto al testigo del motor; web menciona EPC en texto y presenta el testigo del motor, pero no se localiza recurso gráfico EPC independiente. Hallazgo BLK-009.
+- El QA automatizado exige cuatro iframes; el estado aceptado documenta seis contextos (cinco QR convertidos + Sleep Mode) y cuatro IDs únicos. Registrar ajuste del test, no eliminar reproductores. BLK-010.
+- Auditoría M7 continúa abierta; sin cambios productivos.

@@ -83,3 +83,16 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - M7 §7.1, viewport 390 px: grupo 1 de cuatro imágenes alcanza scrollWidth 2692 px en un contenedor de 308 px; grupo 2 de cuatro imágenes alcanza 2934 px. En ambos hay diferencia vertical de 11 px entre dos filas de imágenes. Los contenedores sí tienen role=region, aria-label, tabindex=0 y aviso móvil; el documento no presenta overflow global.
 - Impacto: recorrido horizontal extenso y composición no alineada en móvil. Revisar separación de grupos, orden y estrategia responsive sin perder la relación con el texto ni recortar las figuras.
 - Estado: ABIERTO; no se modificó código durante auditoría.
+
+
+### BLK-009 — indicador EPC de fuente no representado gráficamente en M7 (ABIERTO)
+- Fecha: 2026-12-08. Fuente visual `manual066.png` p.66 muestra el indicador EPC junto al testigo de motor. M7 §7.5, líneas 599–601, menciona EPC en texto e incluye `m7_testigo_motor.webp`, pero no se localiza un recurso gráfico EPC independiente.
+- Impacto: posible pérdida de correspondencia visual con el indicador de tablero mostrado en la fuente. La mención textual no se considera sustituto automático del recurso gráfico.
+- Acción posterior: identificar la figura EPC fuente exacta y comprobar procedencia/licencia del recurso antes de incorporar; no sustituir por un icono genérico.
+- Estado: ABIERTO; sin cambios durante la auditoría.
+
+### BLK-010 — expectativa del test de videos M7 desactualizada (REGISTRADO)
+- Fecha: 2026-12-08. El test en `scripts/qa/visual-manual.cjs` exige cuatro iframes exactos. La auditoría histórica MAN-M7-QR-VIDEO-EMBED-001 documenta seis reproductores: cinco contextos QR convertidos más el video Sleep Mode preexistente, con cuatro IDs únicos.
+- Impacto: falso fallo de QA sobre la cantidad de reproductores; no indica por sí mismo un defecto en el manual. Las repeticiones contextuales son intencionales y están documentadas.
+- Acción posterior: actualizar la expectativa del test a los seis contextos y validar los cuatro IDs únicos; conservar la comprobación de título, host, orden y fallback. No retirar iframes válidos.
+- Estado: REGISTRADO; no modificar el test durante la fase de auditoría visual.
