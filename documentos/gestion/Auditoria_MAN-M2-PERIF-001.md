@@ -152,3 +152,16 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - CORREGIDO: commit `c36df390910c19597d04a1cf4c27bedffd921fd0`. Se retiraron las figuras `m2_arnes_gv58lau_conector_fuente.jpeg` y `m2_arnes_gv58lau_fusible_fuente.png` y el párrafo complementario asociado. Se conservó la composición _8 original y la advertencia queda debajo, como en la fuente.
 - Página 13: advertencia GV75W permanece después de la composición _11.
 - QA focalizado previo a este retiro: PASS; repetir tras la modificación.
+
+
+## CIERRE MAN-M2-SOURCE-VIS — M2 aprobado (2026-12-08)
+- Se cotejaron visualmente las páginas fuente 9–13 (`manual009.png` a `manual013.png`) con la estructura de `modulos/modulo2.html`.
+- Página 9: orden de los cuatro grupos obsoletos corregido a GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp; recortes CSS del recurso existente sin duplicar referencias DOM.
+- Página 10: grupos de modelos actuales adaptados a una sola fila por instrucción expresa del usuario; GV75W conserva proporción.
+- Página 11: pareja de imágenes del conector y pinout colocada junto a su explicación; etiquetas GV300 se conservan bajo su propio encabezado de identificación.
+- Página 12: imagen B1 _8 conservada y advertencia colocada después; se retiraron dos vistas de arnés y texto adicional que no aparecen en la estructura de la fuente.
+- Página 13: composición GV75W _11 y advertencia en orden correcto.
+- QA focalizado final después de todos los cambios: workflow run `48189679494`, artifact `qa-m2-peripherals-503`; PASS en 320/360/390/430/768/850/1024/1440 px, 0 fallos, cero overflow horizontal, 34/34 imágenes cargadas, 7 galerías y 18 figuras.
+- Capturas de modelos revisadas en móvil 390 px y escritorio 1440 px; ambos grupos caben en una sola fila y conservan proporción.
+- Estado: **M2 CERRADO**. No se reemplazaron recursos gráficos; se reubicaron y se retiraron únicamente elementos suplementarios que no pertenecían a la secuencia fuente.
+- Siguiente módulo: M3, continuar con auditoría visual por páginas fuente y corrección productiva de los hallazgos pendientes.
