@@ -135,3 +135,10 @@
 - Acción propuesta: reformular directamente las condiciones técnicas, conservar la limitación de que 0,58 mA es un ejemplo puntual y no una especificación universal.
 - Evidencia: `Auditoria_MAN-M8-VISUAL-001.md`, sección MAN-M8-EDIT-001.
 - Nota QA: MAN-M8-VISUAL-001 completada con Chromium PASS en siete viewports; la tarea editorial no bloquea el cierre visual.
+
+## MAN-M9-EDIT-001 — metatexto editorial en casos especiales
+- Estado: ABIERTO.
+- Hallazgo: referencias a «la fuente disponible», «La fuente establece» y «normas del manual» en M9.
+- Acción propuesta: mantener solo criterios técnicos validados y expresarlos directamente; referir el procedimiento operativo aplicable cuando corresponda.
+- Evidencia: `Auditoria_MAN-M9-VISUAL-001.md`, sección MAN-M9-EDIT-001.
+- QA visual MAN-M9-VISUAL-001: PASS; la tarea editorial no bloquea el cierre visual.
