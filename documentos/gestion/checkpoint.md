@@ -366,3 +366,11 @@
 - Auditoría: `Auditoria_MAN-SRC-097_M4-CHECKLIST.md`; plan: `Plan_MAN-SRC-097_M4-CHECKLIST.md`.
 - Verificación estática: 27 puntos en cinco bloques. Sin navegador ni QA visual; estos se reservan para la etapa final.
 - **Siguiente bloque:** continuar con las brechas de cobertura fuente restantes (antena GPS, accesorios/periféricos y ubicación/fijación) sin introducir pinouts ni procedimientos OEM no aprobados.
+
+
+## Corrección del índice lateral de M3 — 2026-12-08
+
+- El índice de navegación ahora enumera los encabezados principales M3 como subtemas del acordeón de inspección, además de los acordeones independientes de formularios y Orden de Trabajo.
+- Los enlaces mantienen los IDs de encabezado y abren todos los paneles antecesores, incluidos los acordeones creados dinámicamente.
+- Se evita repetir la lista global de subtítulos dentro de cada acordeón; los temas M3 aparecen una sola vez y en orden documental.
+- Revisión estática de la construcción del índice; validación funcional en Chromium pendiente.

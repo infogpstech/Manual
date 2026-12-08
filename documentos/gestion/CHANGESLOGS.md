@@ -11652,3 +11652,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Ajustes editoriales: ubicación GPS conforme a procedimiento aprobado; relés instalados/protegidos/asegurados, sin recomendar ocultamiento universal.
 - Matriz UX035 y registro maestro actualizados; auditoría/plan registrados.
 - Revisión estática y conteo PASS; sin QA visual en esta fase. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — Índice lateral M3
+- Se corrigió la composición del índice M3 para listar una sola vez, en orden de documento, los temas de recepción, formularios, OT y secciones con acordeones dinámicos.
+- Los enlaces de subtema conservan IDs y expanden paneles antecesores.

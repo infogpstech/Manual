@@ -499,26 +499,45 @@ document.addEventListener("DOMContentLoaded", () => {
         const blockHeading = block.querySelector("h2, h3, h4");
         addSearchRecord(number, blockHeading ? blockHeading.textContent : headingText, block.textContent, `${modulePath}#${block.id}`);
       });
+      const m3RootPanel = number === 3 ? page.querySelector("#m1_inspeccion_de_vehiculo") : null;
+      const m3OuterButton = m3RootPanel && m3RootPanel.previousElementSibling?.classList.contains("accordion")
+        ? m3RootPanel.previousElementSibling
+        : null;
       page.querySelectorAll(".accordion").forEach((button, index) => {
+        if (number === 3 && m3RootPanel && button !== m3OuterButton) return;
         const id = `tema-m${number}-${index + 1}`;
         button.id = id;
         const panel = button.nextElementSibling;
-        addSearchRecord(number, button.textContent.trim().replace(/\s+/g, " "), panel && panel.classList.contains("panel") ? panel.textContent : "", `${modulePath}#${id}`);
+        const label = button.textContent.trim().replace(/\s+/g, " ");
+        addSearchRecord(number, label, panel && panel.classList.contains("panel") ? panel.textContent : "", `${modulePath}#${id}`);
         const item = document.createElement("li");
         const link = document.createElement("a");
         link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
-        link.textContent = button.textContent.trim().replace(/\s+/g, " ");
+        link.textContent = label;
         item.appendChild(link);
-        if (number === 3) {
-          const subheadings = page.querySelectorAll(".panel h2[id][data-toc-label], .panel h3[id][data-toc-label], .panel h4[id][data-toc-label]");
-          if (subheadings.length) {
+        if (number === 3 && panel === m3RootPanel) {
+          const nestedTopics = [
+            ...Array.from(m3RootPanel.querySelectorAll(".accordion")),
+            ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-']")).filter(heading => heading.closest(".panel") === m3RootPanel)
+          ].sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
+          if (nestedTopics.length) {
             const sublist = document.createElement("ul");
             sublist.className = "toc-sublist";
-            subheadings.forEach(heading => {
+            nestedTopics.forEach((topic, topicIndex) => {
               const subitem = document.createElement("li");
               const sublink = document.createElement("a");
-              sublink.href = `${link.href.split("#")[0]}#${heading.id}`;
-              sublink.textContent = heading.dataset.tocLabel;
+              if (topic.classList.contains("accordion")) {
+                const nestedId = `tema-m3-sub-${topicIndex + 1}`;
+                topic.id = nestedId;
+                sublink.href = `${link.href.split("#")[0]}#${nestedId}`;
+                sublink.textContent = topic.textContent.trim().replace(/\s+/g, " ");
+                const nestedPanel = topic.nextElementSibling;
+                addSearchRecord(3, sublink.textContent, nestedPanel && nestedPanel.classList.contains("panel") ? nestedPanel.textContent : "", `${modulePath}#${nestedId}`);
+              } else {
+                sublink.href = `${link.href.split("#")[0]}#${topic.id}`;
+                sublink.textContent = topic.textContent.trim().replace(/\s+/g, " ");
+                addSearchRecord(3, sublink.textContent, topic.parentElement?.textContent || "", `${modulePath}#${topic.id}`);
+              }
               subitem.appendChild(sublink);
               sublist.appendChild(subitem);
             });
