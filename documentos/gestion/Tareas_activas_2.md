@@ -118,3 +118,8 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 
 ### Corrección de fuente pendiente M2
 - La fuente Word correcta para páginas 9–13 es `Manual Borrador_parte I.docx` (no Parte II). La imagen original de modelos obsoletos ya fue identificada como `word/media/image3.png`, párrafo 227. Cotejar las vistas complementarias del arnés GV58LAU con Parte I/PDF/HTML antes de cerrar.
+
+
+## MAN-M2-SOURCE-VIS-004 — depuración de figuras no presentes en PDF/HTML
+- Implementado en `c36df390910c19597d04a1cf4c27bedffd921fd0`: retiradas dos fotos suplementarias de arnés GV58LAU y su párrafo, ausentes de la página 12 de la fuente PDF/HTML. Se conserva _8 y la advertencia queda después de la figura.
+- Repetir QA M2 en ocho viewports tras el cambio. No cerrar módulo hasta PASS.
