@@ -2293,3 +2293,5 @@
 
 - Refinamiento M3 adicional: carga diferida `loading=lazy`/decoding async para las figuras interiores _16–_19 y exteriores _21/_22, HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
 - Extractor corregido: el segundo intento detectó que el alt vigente de image17 era más descriptivo que la constante del script; constante sincronizada en commit `2260f82018fbce2219a2ac61facd39e2859b4400`. Nuevo workflow extracción run `48190983497` pendiente; el run anterior `48190565031` falló únicamente por esa discrepancia de alt.
+
+- Auditoría M3 actualizada con refinamiento y bloqueo anterior del extractor en commit `e0a78b7e85b06ea8b043d96bc33e1bfe52f48967`.
