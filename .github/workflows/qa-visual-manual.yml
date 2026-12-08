@@ -12,6 +12,8 @@ on:
       - 'scripts/qa/m2-peripherals.cjs'
       - 'scripts/qa/sticky-heading-offset.cjs'
       - 'scripts/qa/m12-structure-visual.cjs'
+      - 'scripts/qa/m3-battery-sequence.cjs'
+      - 'modulos/modulo3.html'
       - 'modulos/modulo12.html'
       - 'modulos/**'
       - 'assets/css/**'
@@ -219,5 +221,38 @@ jobs:
         with:
           name: qa-m12-structure-${{ github.run_number }}
           path: resultados-qa-m12/
+          if-no-files-found: error
+          retention-days: 14
+
+  m3-battery-sequence:
+    name: Chromium · orden de figuras de baterías M3
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright
+        run: npm install --no-save --no-package-lock playwright
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m3-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-m3-http.log
+          exit 1
+      - name: Verificar orden y composición de baterías M3
+        run: node scripts/qa/m3-battery-sequence.cjs
+      - name: Publicar evidencia M3
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-m3-battery-sequence-${{ github.run_number }}
+          path: resultados-qa-m3/
           if-no-files-found: error
           retention-days: 14

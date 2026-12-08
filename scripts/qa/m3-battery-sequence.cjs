@@ -1,0 +1,59 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const {chromium}=require('playwright');
+const WIDTHS=[390,768,1366],OUT=path.join(process.cwd(),'resultados-qa-m3');
+const failures=[],results=[];
+(async()=>{
+ fs.mkdirSync(OUT,{recursive:true});
+ const browser=await chromium.launch({headless:true});
+ try{
+  for(const width of WIDTHS){
+   const page=await browser.newPage({viewport:{width,height:1000},deviceScaleFactor:1});
+   const pageErrors=[],consoleErrors=[];
+   page.on('pageerror',e=>pageErrors.push(e.message));
+   page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text());});
+   try{
+    const response=await page.goto('http://127.0.0.1:4173/modulos/modulo3.html',{waitUntil:'networkidle',timeout:60000});
+    if(response?.status()!==200)failures.push(`${width}px: HTTP ${response?.status()}`);
+    await page.locator('.accordion').evaluateAll(buttons=>buttons.forEach(button=>{
+     button.classList.add('active');button.setAttribute('aria-expanded','true');
+     const panel=button.nextElementSibling;if(panel?.classList.contains('panel'))panel.style.display='block';
+    }));
+    await page.locator('img').evaluateAll(images=>images.forEach(img=>{img.loading='eager';}));
+    await page.evaluate(async()=>Promise.all(Array.from(document.images).map(img=>img.decode().catch(()=>null))));
+    const m=await page.evaluate(()=>{
+     const pair=document.querySelector('.m3-battery-diagram-pair');
+     const series=document.querySelector('img[src*="m3_baterias_serie_fuente"]');
+     const parallel=document.querySelector('img[src*="m3_baterias_paralelo_fuente"]');
+     const photos=document.querySelector('img[src*="m1_inspeccion_de_vehiculo_8"]');
+     const after=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));
+     const columns=pair?getComputedStyle(pair).gridTemplateColumns.split(' ').filter(Boolean).length:0;
+     const figures=pair?Array.from(pair.querySelectorAll('figure')):[];
+     const images=Array.from(document.images);
+     return {pairCount:document.querySelectorAll('.m3-battery-diagram-pair').length,
+      seriesFirst:after(series,parallel),parallelBeforePhotos:after(parallel,photos),
+      pairContainsBoth:!!(pair&&pair.contains(series)&&pair.contains(parallel)),pairColumns:columns,figureCount:figures.length,
+      seriesCaption:series?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      parallelCaption:parallel?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      photoCaption:photos?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
+      imageCount:images.length,brokenImages:images.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
+      missingAlt:images.filter(x=>!x.hasAttribute('alt')||!x.getAttribute('alt').trim()).map(x=>x.getAttribute('src')),
+      overflow:document.documentElement.scrollWidth>innerWidth,documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth};
+    });
+    if(m.pairCount!==1||!m.pairContainsBoth||m.figureCount!==2||!m.seriesFirst||!m.parallelBeforePhotos)failures.push(`${width}px: orden/agrupación incorrectos`);
+    if(m.pairColumns!==(width<=640?1:2))failures.push(`${width}px: columnas responsive incorrectas (${m.pairColumns})`);
+    if(!m.seriesCaption.includes('serie')||!m.parallelCaption.includes('paralelo')||!m.photoCaption.includes('serie')||!m.photoCaption.includes('paralelo'))failures.push(`${width}px: captions incompletos`);
+    if(m.brokenImages.length||m.missingAlt.length)failures.push(`${width}px: imágenes rotas/alt ausente ${JSON.stringify({broken:m.brokenImages,missingAlt:m.missingAlt})}`);
+    if(m.overflow)failures.push(`${width}px: overflow horizontal`);
+    if(pageErrors.length||consoleErrors.length)failures.push(`${width}px: errores JS/consola ${JSON.stringify({pageErrors,consoleErrors})}`);
+    results.push({width,...m,pageErrors,consoleErrors});
+    await page.screenshot({path:path.join(OUT,`m3-batteries-${width}.png`),fullPage:true});
+   }catch(e){failures.push(`${width}px: ${e.message}`);results.push({width,error:e.message,pageErrors,consoleErrors});}
+   finally{await page.close();}
+  }
+ }finally{await browser.close();}
+ const report={generatedAt:new Date().toISOString(),viewports:WIDTHS,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};
+ fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));
+ console.log(`QA M3 baterías ${report.status}: ${report.executions} viewports, ${report.failures} incidencias.`);
+ if(failures.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1;});

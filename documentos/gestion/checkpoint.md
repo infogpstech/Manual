@@ -17860,3 +17860,11 @@
 - **QA estructura M12 previo:** PASS 390/768/1366; secciones, tabla, 4.7, colores, numeración, pares, figura, alt, overflow.
 - **Ajuste test:** el reporte no exponía ledTableWidth/ledScrollable; se corrige para registrar y exigir min-width 760 y scroll interno 390/768.
 - **QA final/axe:** pendiente tras este commit.
+
+
+## MAN-CP-MAN-CORR-C12-INICIO-170 (2026-12-08)
+- **HEAD anterior:** 5c0571d1d9e999e7c2a1014e13bde086c80f0cd1. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C11 M12:** QA estructural PASS 3 viewports, scroll LED verificado; render M12 4 viewports, 28 imágenes, 19 acordeones, 0 rotas/alt ausentes/overflow/errores; axe M12 0 violaciones.
+- **C12 M3:** QA-VIS-042 fuente PDF p.33/Word Parte III p.4 confirma diagramas serie→paralelo arriba y fotos serie izquierda/paralelo derecha abajo. Web tenía foto compuesta primero y diagramas paralelo→serie. Se reordena y agrupa sin duplicar fotos.
+- **QA C12:** script Chromium M3 390/768/1366 añadido; pendiente.
+- **C07/BLK-006/QA-VIS-090:** permanecen bloqueados por validación técnica.

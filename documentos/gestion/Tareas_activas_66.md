@@ -170,3 +170,11 @@ Obtener ficha OEM o aprobación escrita del responsable técnico antes de confir
 - Auditoría: Auditoria_MAN-CORR-C11.md. Plan: Plan_MAN-CORR-C11.md.
 - Encabezados 01–06 y tabla de parámetros reubicados; tabla LED cromática; marcadores duplicados eliminados; pares fotográficos responsive; figura celular sin duplicado/OCR y captura limitada a 340 px; encabezado 4.7 después de 4.6.
 - QA Chromium 390/768/1366 pendiente.
+
+
+## MAN-CORR-C12 — secuencia de figuras del sistema de baterías M3
+- Fecha: 2026-12-08. Fase 3 — M3. Prioridad P2.
+- Estado: IMPLEMENTACIÓN COMMITED; QA Chromium pendiente.
+- Auditoría: Auditoria_MAN-CORR-C12.md. Plan: Plan_MAN-CORR-C12.md.
+- Orden corregido a diagramas serie→paralelo y luego fotografías compuestas serie izquierda/paralelo derecha; diagramas en grid responsive; alt/captions descriptivos.
+- QA Chromium 390/768/1366 pendiente.
