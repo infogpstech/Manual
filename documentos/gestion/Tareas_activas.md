@@ -25,9 +25,7 @@
 
 ## MAN-NAV-REG-001 — regresión del índice lateral
 - Fase: diagnóstico visual/funcional.
-- Estado: diagnóstico activo; el último Chromium registró 228/233 PASS y cinco fallos concentrados en dos aserciones M3 desactualizadas y una lectura de foco antes de completar requestAnimationFrame.
-- Evidencia: artifact `16196833934`, run `48126781714`.
-- Corrección: actualizar expectativas del sub-TOC según encabezados reales y sincronizar el test con TOC listo/foco del buscador. No se ha modificado navigation.js; re-test pendiente.
+- Estado: cerrado. Chromium PASS 233/233 en siete resoluciones y escenarios; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`. La prueba actualizada deriva el conteo del sub-TOC desde el HTML y espera el foco tras requestAnimationFrame; no se modificó navigation.js.
 
 ## Siguiente módulo
 - M4: iniciar auditoría visual después de cerrar los hallazgos corregibles de M3, sin rehacer M1/M2.
@@ -44,8 +42,4 @@
 - Estado de M2: inventario previo de 36 imágenes/33 rutas y siete galerías/18 figuras conservado; sin nueva causa de overflow confirmada en esta inspección.
 - Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó que image-layout.js convertía automáticamente los cinco contenedores en una galería horizontal. Se agregó data-image-layout="static" para excluirlos del agrupamiento. Re-test PASS en siete anchos; sin overflow, imágenes rotas ni alt ausentes. M2 PASS en ocho anchos, con siete galerías y 18 figuras.
 ## MAN-M4-VISUAL-001 — completar correspondencia visual de M4
-- Estado: implementación aplicada; QA Chromium focalizado pendiente.
-- Hallazgo nuevo: faltaban en el HTML las dos fotos de arnés GV58LAU y el diagrama de conexiones GV300 de la página 40 de la fuente. Se incorporaron con su orden visual original.
-- Se ajustó `.warning-icon` para conservar la proporción natural.
-- Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`; plan: `Plan_MAN-M4-UX-CHECKLIST-001.md` (anexo MAN-M4-VISUAL-001).
-- Próximo paso: revisar el artefacto `qa-m4-visual` en siete viewports y corregir cualquier incidencia real.
+- Estado: completado. QA Chromium PASS en siete viewports (320–1440 px), artifact `qa-m4-visual-429`, ID `16198098516`. 27 imágenes cargadas, cero rotas/alt ausentes/overflow; secuencia de fotos y diagrama en el orden fuente; iconos con proporción natural. Capturas móvil/escritorio revisadas.

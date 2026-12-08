@@ -1541,3 +1541,14 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Añadidas con secuencia horizontal para las fotos y figura independiente para el diagrama. Los recursos compartidos con M2 se reutilizan, sin mover ni eliminar.
 - Corregida la relación de aspecto de los iconos de advertencia globales.
 - QA Chromium focalizado en siete viewports pendiente.
+
+
+### MAN-M4-VISUAL-001 — cierre (2026-12-08)
+
+- QA Chromium PASS en siete anchos, artifact `16198098516`; 27 imágenes, cero rotas/alt ausentes/overflow; secuencia y diagrama de página 40 restaurados.
+- Capturas 390 px y 1440 px revisadas; warning icons mantienen su proporción natural. Tarea cerrada.
+
+### MAN-NAV-REG-001 — cierre (2026-12-08)
+
+- Chromium PASS 233/233; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`.
+- Conteos M3 dinámicos y foco del buscador sincronizado con TOC listo y requestAnimationFrame; sin cambios a navigation.js. Tarea cerrada.

@@ -53,3 +53,15 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - Inventario actualizado esperado: 27 elementos `img`, 24 rutas únicas en M4 (tres recursos compartidos con M2).
 - Se detectó además que `.warning-icon` fijaba ancho y alto en 34 px, deformando la relación natural (1798×1963). Se cambió a ancho de 34 px y alto automático para preservar proporción.
 - QA Chromium focalizado de M4 pendiente; el reporte general anterior mostraba cero imágenes rotas y cero overflow en M4, pero cuatro iconos con relación de aspecto incorrecta.
+
+
+## Resultado QA MAN-M4-VISUAL-001 — PASS
+
+- Commit probado: `bbec1dd14b71df3ab49025508f8add45483c4ebd`.
+- Artifact: `qa-m4-visual-429`, ID `16198098516`.
+- Chromium PASS en 320, 360, 390, 430, 768, 1024 y 1440 px.
+- Inventario: 27 imágenes; las tres referencias recuperadas aparecen una vez y cargan. Cero imágenes rotas, cero alt ausentes, cero overflow horizontal.
+- Las dos fotos del arnés están en una secuencia horizontal accesible; el diagrama GV300 se muestra debajo y ocupa el ancho del contenedor.
+- Cuatro iconos de advertencia conservan la proporción natural: 34×37.1 px para la relación de origen 1798×1963.
+- Capturas móvil 390 px y escritorio 1440 px revisadas; se confirma el orden de dos fotos y diagrama.
+- Estado: MAN-M4-VISUAL-001 completada.

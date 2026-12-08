@@ -936,3 +936,13 @@
 - Se corrigió la relación de aspecto de `.warning-icon` global para evitar deformación.
 - Se añadió QA Chromium focalizado en siete anchos con capturas e informe.
 - Estado: implementación aplicada; QA visual M4 pendiente.
+
+## MAN-M4-VISUAL-001 — cierre de corrección visual (2026-12-08)
+
+- Commit probado: `bbec1dd14b71df3ab49025508f8add45483c4ebd`.
+- Chromium PASS en siete viewports (320, 360, 390, 430, 768, 1024 y 1440); artifact `qa-m4-visual-429`, ID `16198098516`.
+- M4: 27 imágenes cargadas, cero rotas, cero alt ausentes, cero overflow; dos fotos del arnés en secuencia accesible y diagrama GV300 debajo a ancho completo.
+- Cuatro iconos de advertencia mantienen proporción 34×37.1 px.
+- Capturas móvil 390 px y escritorio 1440 px revisadas.
+- MAN-M4-VISUAL-001 cerrada.
+- MAN-NAV-REG-001 cerrada tras Chromium 233/233; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`.

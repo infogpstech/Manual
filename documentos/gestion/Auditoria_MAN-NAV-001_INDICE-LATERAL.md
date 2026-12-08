@@ -58,3 +58,11 @@ Auditoría estática de HTML M3, `main.js`, `navigation.js`, CSS compartido, REA
 - El resto de navegación, deep links, retorno al índice, teclado, búsqueda y drawer pasó en las resoluciones probadas.
 - Corrección de QA: derivar el número esperado de encabezados del HTML fuente + dos acordeones; comprobar unicidad sobre todos los enlaces; esperar TOC listo y foco del buscador antes de medir la reapertura.
 - No se modifica `navigation.js` ni el comportamiento productivo. Repetir Chromium antes de cerrar el hallazgo.
+
+
+## Re-test MAN-NAV-REG-001 — PASS
+
+- Run `48128022647`; artifact `qa-navigation-manual-428`, ID `16199090413`.
+- Resultado: 233/233 comprobaciones PASS; cero incidencias.
+- El sub-TOC M3 se valida con 14 encabezados fuente y dos acordeones; la prueba de reapertura espera TOC listo y foco del buscador.
+- No se modificó `assets/js/navigation.js`; solo se actualizaron las aserciones y sincronización de la prueba.

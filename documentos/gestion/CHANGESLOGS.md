@@ -11910,3 +11910,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Las fotografías se muestran en una secuencia horizontal accesible; el diagrama ocupa una fila independiente a ancho disponible.
 - Los iconos de advertencia conservan su relación de aspecto natural mediante altura automática.
 - Agregado QA Chromium M4 en siete viewports con capturas e informe.
+
+## 2026-12-08 — cierre MAN-M4-VISUAL-001 y MAN-NAV-REG-001
+
+- M4: QA Chromium PASS en siete anchos; 27 imágenes cargadas, sin rotas, alt ausentes ni overflow; dos fotos y diagrama GV300 recuperados de página 40; advertencias sin deformación.
+- Navegación: Chromium PASS 233/233; conteos M3 derivados del HTML y foco medido tras el ciclo requestAnimationFrame.

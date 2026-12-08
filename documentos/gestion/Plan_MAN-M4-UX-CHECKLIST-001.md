@@ -17,3 +17,11 @@ La discrepancia de soldadura del micrófono se mantiene separada hasta cotejar e
 5. Revisar capturas móvil/escritorio y registrar resultados.
 
 Criterios: dos fotos juntas; diagrama debajo y ancho completo; cero recursos rotos/alt ausentes/overflow; warning icons sin deformación.
+
+
+## Resultado — PASS (2026-12-08)
+
+- QA Chromium PASS en siete viewports; artifact `qa-m4-visual-429`, ID `16198098516`.
+- 27 imágenes cargadas, sin alt ausentes, sin overflow. Secuencia de dos fotos y diagrama GV300 en el orden esperado.
+- Iconos de advertencia sin deformación; capturas 390 px y 1440 px revisadas.
+- Criterios de aceptación cumplidos; tarea cerrada.
