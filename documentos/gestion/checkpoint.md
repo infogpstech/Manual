@@ -1450,3 +1450,59 @@
 
 - No se ejecutaron suites automatizadas nuevas; los resultados de revisión estática no equivalen a aprobación visual.
 - `main` permanece intacta.
+
+
+## Checkpoint MAN-IMPL-M1-M12-004 — continuidad con fuentes OEM — 2026-12-08
+
+- Rama: `redesign/manual-ux-2026-11-30`.
+- Rama protegida `main`: intacta; no se realizó merge ni rebase.
+- Comparación con main: `diverged`, 3,633 commits ahead y 4 behind.
+- Head antes de este checkpoint: `431799a2c0aa47b09d769c95ee21f0e5af095cc2`.
+- Fuentes normativas: `NORMAS_DESARROLLO.md`, `Normas_repositorio.md`; README disponible `README.txt`, sin `README.md` raíz.
+
+### M2 — fuente Part VI/VII verificada
+- Part VI confirma compatibilidad GV300W/GV310LAU y cableado rojo→MICP, dorado→AGND.
+- Part VII confirma ubicación recomendada en esquina superior izquierda del parabrisas y panel central de luz de cabina, ocultamiento, fijación, solicitud del cliente y confidencialidad.
+- Las dos imágenes web coinciden con image1/image2 originales y mantienen el orden.
+- Se conserva la advertencia de validación por vehículo y zonas de airbags.
+- Estado: COMPLETADO. Auditoría: `Auditoria_MAN-M2-PERIF-001.md`.
+
+### M3 — VIS-005 y VIS-009 implementados
+- VIS-005: dos fotos fuente de recepción recuperadas desde PDF p.23 mediante SVG viewBox; el texto quedó alineado a saludo y solicitud de llaves.
+- VIS-009: PDF p.34 y Word Parte III confirman que el brillo tenue/intenso del probador es una referencia aproximada. Se corrigió la prohibición absoluta y se recuperaron las dos fotos comparativas desde `manual034.png`.
+- Commits VIS-009: HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
+- QA renderizado de los cuatro recortes SVG en móvil/escritorio pendiente; no se declara PASS.
+
+### M10 — trazabilidad parcial
+- Parte V menciona Audi, Volkswagen, Mercedes-Benz y BMW en alimentación temporizada.
+- Parte VI menciona BMW, Mercedes-Benz y Porsche en restricciones de bloqueo.
+- Toyota/Lexus y Mini no se localizaron en el texto extraído de las partes I–VII. Los apartados web se mantienen como advertencias generales sin pinouts; confirmar si son ampliaciones aprobadas.
+- Glosario duplicado retirado de M10; los 14 términos fuente están en M1.
+
+### M11 — ST-907, pinout corregido
+- Fuente `GPS Tracker ST.pdf/.docx` localizada.
+- Pin 86 rojo +12 V constante; pin 85 negro GND no utilizado; pin 30 verde y 87a azul identificados por color, sin función especificada en el texto fuente.
+- Tabla corregida; diagrama web que asignaba «no se utiliza» a 30/87a retirado del HTML, archivo conservado en assets; advertencia roja añadida.
+- Commit de trazabilidad HTML `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+- La fotografía frontal/posterior del equipo presente en el Word fuente no está integrada; tarea visual parcial. El QA previo queda invalidado tras la corrección; repetir revisión visual.
+
+### M12 — fuente OEM JC371 cotejada
+- Se verificaron las secciones 2.1, 4.1–4.7, 5 y 6.1 contra `Dashcam_JC371_Manual_v2.pdf/.docx`.
+- La figura de limpiaparabrisas corresponde a la imagen 20 de la fuente y su ubicación es correcta.
+- El diagrama 4.3 corresponde a la imagen 8 de la fuente JC371 y está rotulado JC450; la advertencia se ajustó para indicar que la propia guía lo incluye y exigir verificar arnés/variante.
+- La fuente contiene dos indicaciones distintas sobre la ubicación de la unidad; la web lo advierte sin resolver por suposición.
+- SIM/IMEI y prefijo Dash coinciden. Revisión de privacidad del formulario rellenado sigue abierta.
+
+### Estado consolidado y siguientes pasos
+- M1: cotejo completo; sin cambio productivo necesario.
+- M2: cerrado.
+- M3: implementación aplicada; QA render pendiente.
+- M4–M5: correcciones previas completadas.
+- M6: QA renderizado pendiente.
+- M7: secuencia GV58LAU confirmada; cotejo Ford PNG/WEBP pendiente.
+- M8–M9: correcciones previas completadas.
+- M10: trazabilidad parcial de fabricantes.
+- M11: pinout corregido; foto frontal/posterior fuente pendiente y QA visual por repetir.
+- M12: cotejo OEM cerrado; privacidad del formulario pendiente.
+- No se ejecutaron suites automatizadas nuevas; revisión estática no equivale a PASS visual.
+- Registros: `Tareas_activas.md`, `Tareas_activas_3.md`, `Tareas_activas_4.md`, auditorías M2/M3/M10/M11/M12, `Registro_bloqueos_y_metodos_resolucion.md`, implementación y changelog actualizados.
