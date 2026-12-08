@@ -701,3 +701,11 @@
 - Causa: después de insertar image16, el script comparaba el HTML con image17 retirada contra `original_html`, por lo que también detectaba como cambio la inserción válida de image16. Además, la reconstrucción del ancla17 todavía restauraba el ID antiguo.
 - Se corrigió la comparación para usar el HTML intermedio previo a cada inserción y se cambió la inserción de image17 a `INSERT17 + ANCHOR17`, preservando el encabezado actual `m3-inicio-procedimiento-instalacion` sin añadir un cierre de contenedor extra.
 - Próximo paso: repetir el workflow; verificar ambos recursos una sola vez, CSS y commit automático.
+
+
+## MAN-NAV-003 — persistencia del contexto del panel lateral (2026-12-08)
+
+- Auditoría: `Auditoria_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`; plan: `Plan_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`.
+- Hallazgo: `saveSidebarState()` está declarada pero nunca se invoca; `openMenu()` lee `lastLinkText` que nunca se escribe. Solo se restaura `scrollTop`, no el tema activo.
+- Objetivo: guardar href/hash/módulo/etiqueta/scroll del tema actual, y restaurarlo al abrir el drawer, recargar o navegar entre módulos, sin alterar CSS ni contenido.
+- Implementación y QA Chromium pendientes.

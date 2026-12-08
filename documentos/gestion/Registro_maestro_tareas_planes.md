@@ -1422,3 +1422,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Corregir la segunda referencia duplicada a la foto física Ford y usar triángulo rojo para la precaución de positivo constante/picos de tensión; conservar amarillo para nota de variación de motocicletas y motocross.
 - Auditoría/plan: addendum en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
 - Estado: implementación pendiente y QA visual global M7 abierta.
+
+
+## MAN-NAV-003 — conservar contexto del panel lateral
+
+- **Hallazgo:** `saveSidebarState()` no se invoca y `lastLinkText` se lee pero no se escribe; el usuario pierde el tema activo al volver a abrir el drawer.
+- **Acción:** persistir enlace activo por href/hash, módulo y posición del panel; restaurar visibilidad y foco al abrir; guardar destinos desde TOC/búsqueda y validar recarga/historial.
+- **Criterios:** el tema actual se destaca y enfoca sin volver a buscarlo; no se arrastra un tema de otro módulo; no se afectan ARIA, foco, búsqueda ni responsive.
+- **Auditoría/plan:** `Auditoria_MAN-NAV-003_CONTEXTO-PERSISTENTE.md` y `Plan_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`.
+- **Estado:** auditoría y plan registrados; implementación pendiente.
