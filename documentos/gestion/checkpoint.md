@@ -2232,3 +2232,5 @@
 - Auditoría ampliada a páginas fuente 9–13 y discrepancias de presentación registradas en commit `f5daacb69c301e2fa6bebcf3329452dd0f699628`; M2 continúa abierto.
 
 - Registro de tareas para MAN-M2-IMG-ORDER-001 actualizado en commit `96903994b9b3452c59bc2e114d48e3fec30711d3`; QA renderizado de esta nueva implementación sigue pendiente.
+
+- Changelog M2 actualizado en commit `c352855c11c15bb3864c40ac90f16522c81e7747`; nueva ejecución Chromium focalizada para la corrección de recortes está pendiente.
