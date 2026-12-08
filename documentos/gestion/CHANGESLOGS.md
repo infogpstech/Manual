@@ -11662,3 +11662,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — IDs de navegación de acordeones
 - navigation.js asigna en el documento visible los IDs secuenciales que el índice genera al analizar cada módulo, evitando enlaces hash sin destino.
 - Los subtemas M3 continúan apuntando a encabezados/paneles con IDs estables.
+
+
+## 2026-12-08 — Separación vertical de fotografías de baterías M3
+- La composición de dos fotografías (serie/paralelo) se dividió visualmente en dos figuras mediante recorte CSS de la imagen original, presentadas una encima de la otra y con alt/caption específicos.
+- Los diagramas de conexión se mantienen en una columna.
+- Pendiente comprobar que los recortes incluyan completamente cada batería y su etiqueta en los viewports responsive.

@@ -471,8 +471,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .manual-layout .m3-battery-diagram-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:start;margin:1rem 0}
 .manual-layout .m3-battery-diagram-pair .img-container{width:100%;max-width:100%;margin:0}
 .manual-layout .m3-battery-diagram-pair img{display:block;width:100%;height:auto;object-fit:contain}
-.manual-layout .m3-battery-photo-composite{width:100%;max-width:760px;margin:1.25rem auto}
-.manual-layout .m3-battery-photo-composite img{display:block;width:100%;height:auto;object-fit:contain}
+.manual-layout .m3-battery-photo-crop{width:100%;max-width:760px;aspect-ratio:1.15/1;margin:1.25rem auto;overflow:hidden}
+.manual-layout .m3-battery-photo-crop img{display:block;width:100%;height:100%;object-fit:cover}
+.manual-layout .m3-battery-photo-crop--series img{object-position:left center}
+.manual-layout .m3-battery-photo-crop--parallel img{object-position:right center}
 
 
 /* Ajustes específicos de iconografía inline y advertencias M7 */

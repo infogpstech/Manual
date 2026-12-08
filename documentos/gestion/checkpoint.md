@@ -380,3 +380,11 @@
 
 - Se detectó que el índice generaba IDs en una copia parseada del HTML, pero esos IDs no existían en el documento visible. Se asignan los mismos IDs secuenciales a los acordeones reales al cargar el módulo, para que los enlaces del índice apunten a elementos existentes.
 - En M3, los subtemas usan IDs de encabezado o panel ya presentes; el acordeón exterior mantiene el primer ID secuencial.
+
+
+## Separación de fotografías reales de baterías M3 — 2026-12-08
+
+- La imagen compuesta de baterías en serie/paralelo se presenta ahora como dos figuras independientes apiladas verticalmente. Se reutiliza el archivo fuente con recorte CSS: mitad izquierda para serie y mitad derecha para paralelo.
+- Se conservan pies y textos alternativos individuales para distinguir cada instalación real. Los diagramas eléctricos siguen apilados en una sola columna antes de las fotografías.
+- No se alteró el archivo de imagen original; la separación se realiza en presentación para mantener trazabilidad con el recurso fuente.
+- Revisión estática; falta validar el recorte y el comportamiento responsive con Chromium.
