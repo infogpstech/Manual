@@ -454,3 +454,20 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - La captura móvil 390 px revisada confirma el apilado vertical de los grupos editoriales; la captura escritorio 1440 px confirma la composición horizontal.
 - No se elimina ninguna de las variantes PNG/WebP de la fusilera Ford: no se ha demostrado que sean duplicados byte a byte ni que representen exactamente el mismo recorte. Mantener ambas hasta una comparación concluyente.
 - Estado: revisión visual responsive completada; equivalencia de variantes Ford queda como observación no bloqueante.
+
+## MAN-M7-VISUAL-011 — orden y agrupación de fotografías GV58LAU (2026-12-08)
+
+- Fuente visual inspeccionada: `documentos/fuentes/manual/manual045.png`, complementada con páginas 44 y 46.
+- HTML actual: `modulos/modulo7.html`, blob `76981e03ea238d1497819fb39c5c3805d2e87cc5`.
+- En la página fuente 45, el conjunto de arnés y relé (vista lateral, lado del pin 86) aparece primero como fotografía horizontal ancha; debajo aparecen dos detalles: vista lateral y vista inferior.
+- En el HTML, las figuras se presentan en este orden: vista inferior (`m7_rele_gv58lau_vista_inferior_fuente.png`), vista lateral (`m7_rele_gv58lau_vista_lateral_fuente.png`) y conjunto (`m7_rele_gv58lau_conjunto_fuente.png`). El orden está invertido respecto de la fuente y las tres figuras no comparten un contenedor de secuencia común.
+- Impacto: se pierde la secuencia de lectura de la página fuente y se separa el conjunto general de sus vistas de detalle.
+- Recomendación: ordenar conjunto → vista lateral → vista inferior y agrupar las tres figuras como una secuencia accesible/responsive, conservando el orden en móvil y escritorio.
+- Estado: ABIERTO. No se modificó HTML/CSS/JS/assets.
+
+## MAN-M7-EDIT-001 — referencias editoriales a fuentes y metatexto (2026-12-08)
+
+- En `modulos/modulo7.html` se localizaron expresiones como «sección fuente», «La fuente muestra», «documentados en la fuente», «Referencia visual específica del GV58LAU», «Referencia visual de la comprobación…» y «Símbolo de advertencia incluido en el material de referencia» (líneas aproximadas 88–121, 159, 192, 391, 550, 630, 659, 666 y 669).
+- Estas expresiones describen la procedencia o la función editorial de las imágenes en vez del elemento técnico mostrado. Algunas advertencias y limitaciones técnicas que acompañan las figuras sí son útiles y deben conservarse.
+- Recomendación: sustituir captions/metatexto por descripciones directas del componente, posición, conexión o condición visible; eliminar etiquetas genéricas «referencia visual» y menciones a la fuente/manual, sin eliminar advertencias de compatibilidad ni restricciones técnicas.
+- Estado: ABIERTO para fase de corrección autorizada. No se modificó el módulo.
