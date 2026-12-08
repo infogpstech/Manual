@@ -776,3 +776,21 @@ Las tareas históricas también identifican requisitos para: presaberes y jerarq
 ## Regla de integridad para completar la convergencia
 
 Las fichas anteriores constituyen la estructura temática de convergencia, no autorizan a eliminar detalles particulares. Antes de la limpieza de la segunda etapa, cada archivo fuente de tareas y planes debe contrastarse contra estas fichas para incorporar los requisitos específicos que no estén expresados todavía, identificar duplicados reales y trasladar las contradicciones a consultas. Las carpetas de respaldo con copias históricas de tareas también forman parte del inventario de fuentes; no se eliminarán hasta haber comprobado que no contienen requisitos únicos.
+
+
+## Ampliación de requisitos específicos recuperados de planes históricos
+
+### Matriz responsive y pruebas de experiencia
+La evolución de la matriz responsive debe conservarse como contexto: se utilizó una matriz de siete anchos (320/375/390/768/851/1280/1366) y posteriormente se definió una matriz de ocho anchos productivos (320/360/390/430/768/850/1024/1440). La matriz de ocho anchos es la referencia documental más reciente para pruebas futuras; los resultados anteriores deben citarse con su propia matriz, sin mezclarlos ni presentarlos como equivalentes. Las pruebas deben identificar módulos, viewports, cantidad de ejecuciones y hallazgos, y distinguir revisión de logs de inspección visual de capturas.
+
+### Paridad de Parte V y límites de interpretación
+El plan de triage de Parte V exige clasificar por separado bloques POSIBLE_OMISION, REVISAR_PARAFRASIS, PROBABLEMENTE_PRESENTE y EXACTO. Una paráfrasis válida no debe transformarse en una omisión solo por no coincidir literalmente. Los ejemplos de Push Start, bomba, fusilera, continuidad, recorrido por estribo, Sleep Mode, nomenclatura de ignición, BCM, bloqueo de arranque, Kill Switch, motocicletas, Shock, CDI, AC y EFI deben conservar sus matices, condiciones y límites OEM. Las imágenes equivalentes (por ejemplo, una figura fuente ya representada en M7) no se duplican. Las instrucciones genéricas de corte, selección de circuito o fuentes informales no sustituyen documentación OEM.
+
+### Diagnóstico y revisión por fallas
+La documentación de revisión por fallas debe contemplar, cuando corresponda a la fuente y al equipo: pérdida de ubicación, retrasos, relé, periféricos, no-arranque tras bloqueo, preferencia de reemplazo por REC cuando el componente esté descontinuado o dañado y exista confirmación, falsas alertas de movimiento asociadas a señal IGN, fallas del botón de pánico y causas externas de arranque. El diagnóstico externo debe diferenciar energía eléctrica, combustible, aire, chispa, compresión y sincronización; contemplar batería descargada, terminales defectuosas y batería dañada; y establecer cuándo derivar a taller/agencia. La revisión no debe ampliar la competencia del técnico GPS ni incluir pinouts o reparaciones no autorizadas.
+
+### Integridad de fuentes y extracción de medios
+Los planes de extracción deben preservar la identificación de la fuente DOCX/PDF, el contexto OOXML, la relación entre cada medio y su párrafo, hash/tamaño/dimensiones y el inventario de duplicados. La extracción por lotes debe evitar colisiones de nombres y sobrescrituras de medios distintos. La equivalencia visual debe confirmarse antes de insertar una figura; si ya existe una figura equivalente en el destino, se registra la correspondencia y no se duplica. Los formatos no estándar (WDP, WMF/EMF u otros) requieren un método de extracción y validación propio, sin declarar migración por la mera existencia de una referencia.
+
+### Conservación de contexto y restricciones editoriales
+Los planes históricos pueden registrar decisiones de no modificar contenido, no insertar recursos duplicados, no ampliar afirmaciones sin fuente o mantener una imagen fuera de publicación por procedencia/derechos. Esas restricciones son requisitos editoriales y deben trasladarse a la ficha de dominio correspondiente aunque el cambio productivo asociado no se realice. No se deben convertir notas de ejecución, hashes de respaldos ni resultados de CI en requisitos de contenido; se conservarán únicamente cuando aporten trazabilidad necesaria para identificar una fuente o una decisión.
