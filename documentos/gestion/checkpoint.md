@@ -1195,3 +1195,8 @@
 - Los apartados VAG, Toyota/Lexus y BMW/Mini no se encontraron con esos nombres en la fuente HTML consultada; registrar como ampliación web por validar, no como figura faltante.
 - Nuevo hallazgo `MAN-M10-EDIT-001`: 10.5 «Control documental y versiones» es metacontenido editorial del propio manual; revisar traslado al registro de gestión.
 - Commit de auditoría M10: `05ec60a34903c92e6e2063cd969426cac7da2fb4`.
+
+## Registro de tareas M10 (2026-12-08)
+
+- Añadidas `MAN-M10-SOURCE-001` (conciliación de glosario y ampliaciones de fabricantes) y `MAN-M10-EDIT-001` (historial documental dentro del manual).
+- Commit de tareas: `34fcf44b1b430b2f9d977a557068e98c13c91ba3`.
