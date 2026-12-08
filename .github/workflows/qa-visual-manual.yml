@@ -9,6 +9,8 @@ on:
       - 'scripts/qa/visual-manual.cjs'
       - 'scripts/qa/navigation-manual.cjs'
       - 'scripts/qa/accessibility-manual.cjs'
+      - 'scripts/qa/m2-peripherals.cjs'
+      - 'scripts/qa/sticky-heading-offset.cjs'
       - 'modulos/**'
       - 'assets/css/**'
       - 'assets/images/**'

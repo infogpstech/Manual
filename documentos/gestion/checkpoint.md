@@ -501,3 +501,9 @@
 - **Ajuste de calidad del test C09:** corregidos escapes duplicados en las expresiones regulares de normalización de espacios y detección de dominios YouTube. La clasificación externa ahora reconoce únicamente `youtube-nocookie.com`/`youtube.com` cuando el mensaje exacto compute-pressure ocurre con esos frames presentes.
 - **Resultado geométrico previo:** 284/284 encabezados con gap ≥31 px; las únicas dos incidencias fueron los avisos de M7.
 - **Siguiente paso:** repetir job Chromium con los patrones corregidos; cualquier otro error sigue bloqueante.
+
+
+## MAN-CP-MAN-CORR-C09-TRIGGER-158 (2026-12-08)
+- **HEAD anterior:** 2a7a8691f6a77cd584e6422e9ca682ff0bd9d78f. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **Corrección de CI:** el filtro `on.push.paths` del workflow QA no incluía los nuevos scripts focalizados. Se añadieron `scripts/qa/m2-peripherals.cjs` y `scripts/qa/sticky-heading-offset.cjs` para que futuras modificaciones a las pruebas ejecuten el workflow.
+- **C09:** primera ejecución geométrica 284/284 PASS (mínimo 31 px); dos avisos compute-pressure de YouTube documentados. Script regex corregido; se requiere reejecutar job.
