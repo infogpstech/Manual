@@ -536,3 +536,12 @@
 - Próxima implementación M2: MAN-M2-PRIVACY-001. El texto de privacidad del micrófono amplía «terceros o personas ajenas al servicio» a «conductores, usuarios» sin respaldo en la fuente HTML p.87. Ajustar solo ese alcance.
 - Auditoría y plan combinados: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`.
 - MAN-M2-PERIFÉRICOS-001 no se cierra en bloque: compatibilidad/conector de antena y ubicaciones del micrófono siguen condicionados a documentación OEM/validación de vehículo.
+
+
+## MAN-M2-PRIVACY-001 — implementación del ajuste de confidencialidad (2026-12-08)
+
+- Archivo: `modulos/modulo2.html`; respaldo blob `5a2b531689bbc9bcf9885d23e922de5529bf967d`.
+- Se limitó la frase a «información sobre la instalación del micrófono a terceros o personas ajenas al servicio», conforme a la fuente HTML p.87. Se conserva la comunicación exclusiva con el titular del contrato, privada y sin terceros.
+- No se añadieron restricciones para conductores/usuarios, representantes autorizados, normas ni interpretaciones legales no documentadas.
+- Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`; commit de auditoría `e9360eda60c5dbcdf66f6db953d5412088032ef6`.
+- QA M2 posterior al cambio pendiente.

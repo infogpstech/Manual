@@ -11737,3 +11737,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-M3-BATTERY-QA-001: corregir referencia del test
 - Se reemplazó la referencia obsoleta `photos` por `seriesPhoto` en la comprobación de orden diagrama paralelo→fotografías. El fallo previo era un ReferenceError dentro del test, no del manual.
 - Se mantienen la columna única y los captions independientes. Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M2-PRIVACY-001: ajustar alcance de confidencialidad del micrófono
+- Se alineó la frase de privacidad de M2 §2.3.3 con la fuente HTML p.87: la reserva aplica a terceros/personas ajenas al servicio y a información sobre la instalación del micrófono.
+- Se conserva comunicación únicamente con el titular del contrato, de forma privada y sin terceros. No se añadieron restricciones ni referencias normativas nuevas.
+- Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`. QA M2 posterior pendiente.
