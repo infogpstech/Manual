@@ -11743,3 +11743,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se alineó la frase de privacidad de M2 §2.3.3 con la fuente HTML p.87: la reserva aplica a terceros/personas ajenas al servicio y a información sobre la instalación del micrófono.
 - Se conserva comunicación únicamente con el titular del contrato, de forma privada y sin terceros. No se añadieron restricciones ni referencias normativas nuevas.
 - Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`. QA M2 posterior pendiente.
+
+
+## 2026-12-08 — MAN-NAV-002: recuperar subtemas anidados de M3
+- El constructor del índice ahora incorpora todos los encabezados `h2[id^='m3-']` dentro del panel raíz M3, incluidos los que se encuentran dentro de paneles secundarios.
+- Se mantiene el orden documental y los enlaces a acordeones; sin cambios de HTML/CSS.
+- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`. QA Chromium pendiente.

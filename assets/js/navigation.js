@@ -523,7 +523,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (number === 3 && panel === m3RootPanel) {
           const nestedTopics = [
             ...Array.from(m3RootPanel.querySelectorAll(".accordion")),
-            ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-']")).filter(heading => heading.closest(".panel") === m3RootPanel)
+            ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-']"))
           ].sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
           if (nestedTopics.length) {
             const sublist = document.createElement("ul");

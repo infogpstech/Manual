@@ -555,3 +555,13 @@
 - Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`.
 - Respaldo `navigation.js`: blob `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`.
 - Estado: auditoría/plan; implementación y QA Chromium pendientes.
+
+
+## MAN-NAV-002 — implementación del subíndice M3 completo (2026-12-08)
+
+- Archivo: `assets/js/navigation.js`; respaldo blob `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`.
+- Se retiró el filtro que limitaba los encabezados `h2[id^='m3-']` al panel raíz directo. Ahora se incluyen todos los encabezados descendientes del panel raíz M3, incluidos los ubicados en paneles secundarios.
+- Se conserva la recopilación de acordeones secundarios y el orden documental de ambos tipos de entradas.
+- No se modificaron HTML, CSS, identificadores ni rutas.
+- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`; commit de auditoría `fafb1d790593edc4d421786c166c6c2808b12729`.
+- QA Chromium de navegación pendiente.
