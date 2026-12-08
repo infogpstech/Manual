@@ -60,7 +60,7 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 - Estado: ABIERTO.
 - Fuente p.45: se verificó visualmente la secuencia GV58LAU conjunto → lateral → inferior; coincide con la corrección implementada.
-- Pendiente: comparar `ford-territory-2025-fusilera-fisica.png` (1068×1658) con `ford-territory-2025-fusilera-fisica.webp` (755×947). El WebP pudo inspeccionarse; el PNG excedió la respuesta directa del conector. Se intentó recuperación por rangos base64 hasta más de 80,000 líneas, pero no se reconstruyó una imagen verificable. No se modificó ninguno de los dos recursos.
+- Pendiente: comparar PNG (1068×1658) y WebP (755×947). El WebP se inspeccionó; el PNG se leyó en bloques base64 de hasta 18,000 líneas, pero la concatenación completa excede el límite RPC. No se reconstruyó ni modificó el PNG; no sustituirlo por el WebP.
 - Continuación: usar una vía de extracción/inspección que conserve el PNG completo; no sustituirlo por el WebP sin comparar su contenido.
 
 ## MAN-M3-VIS-009 — probador de línea
