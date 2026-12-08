@@ -1104,3 +1104,11 @@
 - Registro M5 agregado a `CHANGESLOGS.md`.
 - Commit de changelog: `f4bd87743a6bd15cd6a73d854036281fd7034d67`.
 - Se conserva el estado de auditoría, sin cambios en HTML/CSS/JS/assets ni en `main`.
+
+## Continuidad — hallazgos visuales M6 (2026-12-08)
+
+- Revisadas directamente las páginas fuente 38–39 como imágenes. La correspondencia y el orden lógico de las cinco figuras de desmontaje en M6 se conservan.
+- Nuevo hallazgo `MAN-M6-VISUAL-002`: la composición web apila las figuras en bloques centrados; la fuente usa distribución asimétrica en p.38 y filas/posición escalonada en p.39. Registrar como diferencia de composición para decisión editorial.
+- Nuevo hallazgo de iconografía: falta el triángulo amarillo junto a la nota de daños accidentales en M6 §6.5. El icono rojo actual en §6.6 corresponde a riesgo de intervención eléctrica y debe mantenerse. Aplicar la norma de iconos amarillo/rojo del proyecto.
+- QA focalizado previo MAN-M6-VISUAL-001 sigue PASS para carga, alt, responsive y overflow en siete anchos; no acredita equivalencia visual de composición.
+- Commit de auditoría M6: `18fe621f9a093560d395549beec365d5b919f5b7`.
