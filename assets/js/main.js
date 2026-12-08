@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const m3Root = document.getElementById("m1_inspeccion_de_vehiculo");
-  if (m3Root && /modulo3\\.html$/i.test(window.location.pathname)) {
+  if (m3Root && /modulo3\.html$/i.test(window.location.pathname)) {
     const sectionHeadings = Array.from(m3Root.querySelectorAll("h2[id^='m3-']"))
       .filter(heading => heading.id !== "m3-flujo-trabajo-profesional")
       .filter(heading => heading.closest(".panel") === m3Root);
