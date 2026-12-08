@@ -513,3 +513,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Fuentes: HTML/PDF pp.14–20, Word Parte II párrs.1–151; web modulos/modulo5.html.
 - Revalidar QA-VIS-016/017/018 y revisar duplicación de cable coaxial/fibra óptica con M4 y desmontaje con M6.
 - No modificar código ni recursos productivos durante la fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-CIERRE-093 (2026-12-07)
+- M5 queda CERRADO mediante QA-VIS-074. Evidencia: PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web 360/390/768/1366.
+- Resultados: 4 acordeones, 33 imágenes cargadas, 0 rotas, 0 alt ausentes, 5 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
+- QA-VIS-016: medidas Torx/hex/sockets y ejemplo Ford Escape 2008–2012 sin respaldo fuente. QA-VIS-017: brillo del probador coincide con fuente p.15 y contradice M3. QA-VIS-018 se cierra como no duplicación sustantiva.
+- Evidencia web: artefacto 16113247664, SHA-256 86f6828fcb92343dae1758138e9c8124dcb4ebabbe7c3cf85c29627f2166c0e0. Word: 16113971132, SHA-256 8a03b5a2237c58bbc5c9f639a5833fb97e0049b47d329e3298483b0814a5db91.
+- M5 queda cerrado en fase observacional; no se modificó código productivo.

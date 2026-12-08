@@ -2606,3 +2606,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se identificó diferencia dimensional de M2: icono fijo 34 px frente a 75–80 px en página fuente; se definió modifier exclusivo M2 de 34–80 px.
 - Se crearon Auditoria_MAN-CORR-A05.md, Plan_MAN-CORR-A05.md, Tareas_activas_57.md; maestro y backlog actualizados.
 - No se modificaron archivos productivos en este commit. Próximo: respaldos exactos y cambios puntuales.
+
+## 2026-12-07 — MAN-CORR-A05: clasificación y escala de avisos M1/M2
+- M1: el aviso «Importante: la ubicación no es universal» cambia al icono rojo warning_icon1.png. Add-a-Fuse queda amarillo y sin decisión final hasta validar QA-VIS-024.
+- M2: los avisos GV300, GV58LAU y GV75W permanecen rojos y reciben modifier warning-icon--m2; CSS escala de 34 a 80 px según viewport.
+- Respaldos exactos: modulo1.html 524820ae2892b78d71907f0699289ae87252eb54; modulo2.html 1a394d6806492ef0d2af3e1de8a9593eabf4a647; style.css 7187a219134437cd6afdc7ff4a1f1eb8d37e9bec.
+- Code Review PASS. Mockup 390/768/1366: iconos 34/61.44/80 px, sin overflow, textos legibles.
+- Integración visual del sitio completo pendiente por falta de red.
+- Próxima tarea: MAN-CORR-A06.

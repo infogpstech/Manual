@@ -26,19 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-CIERRE-093 (2026-12-07)
-- M5 queda CERRADO mediante QA-VIS-074. Evidencia: PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web 360/390/768/1366.
-- Resultados: 4 acordeones, 33 imágenes cargadas, 0 rotas, 0 alt ausentes, 5 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
-- QA-VIS-016: medidas Torx/hex/sockets y ejemplo Ford Escape 2008–2012 sin respaldo fuente. QA-VIS-017: brillo del probador coincide con fuente p.15 y contradice M3. QA-VIS-018 se cierra como no duplicación sustantiva.
-- Evidencia web: artefacto 16113247664, SHA-256 86f6828fcb92343dae1758138e9c8124dcb4ebabbe7c3cf85c29627f2166c0e0. Word: 16113971132, SHA-256 8a03b5a2237c58bbc5c9f639a5833fb97e0049b47d329e3298483b0814a5db91.
-- M5 queda cerrado en fase observacional; no se modificó código productivo.
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-INICIO-094 (2026-12-07)
 - Siguiente etapa iniciada: M6, desmontaje/desinstalación, restauración, pruebas, documentación y reactivación. Tarea activa: Tareas_activas_44.md.
 - Fuentes: HTML/PDF pp.100–108; Word Parte VII párrs.555–721; web modulos/modulo6.html.
@@ -311,4 +298,16 @@
 - **Tarea realizada en este commit:** auditoría semántica por bloque y checkpoint de inicio; aún no se modifican iconos ni CSS.
 - **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html, modulo2.html y style.css; cambiar solo el icono del aviso de ubicación a warning_icon1.png y añadir escala proporcional a los tres iconos M2. Mantener Add-a-Fuse sin cambio.
 - **HEAD anterior:** 107c991fe17beb42d9fa84c09e6d5f1596f17c74. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A05-IMPLEMENTACION-124 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A05 — clasificación semántica y escala de iconos M1/M2.
+- **Archivos:** modulos/modulo1.html, modulos/modulo2.html, assets/css/style.css.
+- **Respaldos exactos:** modulo1.html SHA `524820ae2892b78d71907f0699289ae87252eb54`; modulo2.html SHA `1a394d6806492ef0d2af3e1de8a9593eabf4a647`; style.css SHA `7187a219134437cd6afdc7ff4a1f1eb8d37e9bec`.
+- **M1:** aviso de ubicación cambia a triángulo rojo warning_icon1.png. Add-a-Fuse permanece amarillo y sin clasificación final por QA-VIS-024.
+- **M2:** tres advertencias de rango GV300, secuencia GV58LAU y conector GV75W conservan rojo; clase warning-icon--m2 añadida y CSS exclusivo usa clamp(34px,8vw,80px).
+- **Code Review estático:** PASS; no se modificó el marco warning-box, el texto técnico ni el tamaño global de otros iconos.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390/768/1366; tamaño M2 34/61.44/80 px, sin overflow de documento y texto legible. Capturas 390/1366 inspeccionadas.
+- **Limitación:** mockup focalizado PASS; validación integrada del sitio completo pendiente por falta de red.
+- **Siguiente tarea:** MAN-CORR-A06 — revisar galerías y video M7, con auditoría y checkpoint propios.
+- **HEAD anterior:** af07c2780ff8c5f2e1b79cfae9f78c03e5f53503. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

@@ -37,3 +37,15 @@
 
 ## Estado
 Auditoría semántica completada; implementación autorizada. Ningún archivo productivo fue modificado durante esta auditoría.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldos exactos:** modulo1.html SHA `524820ae2892b78d71907f0699289ae87252eb54`; modulo2.html SHA `1a394d6806492ef0d2af3e1de8a9593eabf4a647`; style.css SHA `7187a219134437cd6afdc7ff4a1f1eb8d37e9bec`.
+- **M1:** el aviso «Importante: la ubicación no es universal» cambia a warning_icon1.png (rojo). El aviso Add-a-Fuse permanece con warning_icon.png (amarillo), sin clasificación final ni cambio de contenido.
+- **M2:** los tres avisos de GV300, GV58LAU y GV75W conservan el icono rojo warning_icon1.png y reciben la clase warning-icon--m2.
+- **CSS:** modifier exclusivo M2 con width/flex-basis `clamp(34px,8vw,80px)`, height:auto; el tamaño global de .warning-icon no cambia.
+- **Code Review estático:** PASS; una sustitución de recurso, tres clases modifier y una regla CSS. Sin cambios en textos, marco warning-box ni otros módulos.
+- **Previsualización:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390×844, 768×1024 y 1366×900. Ancho calculado de iconos M2: 34 px, 61.44 px y 80 px respectivamente. documentElement.scrollWidth coincide con viewport en todos los tamaños.
+- **Inspección visual:** capturas mockup de 390 y 1366 px revisadas; los textos no se comprimen ni se desbordan y la escala de iconos se aproxima a la proporción fuente en escritorio.
+- **Limitación:** el mockup no es render del sitio completo; validación integrada pendiente por falta de red en el navegador local.

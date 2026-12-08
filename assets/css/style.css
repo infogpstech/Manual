@@ -374,3 +374,6 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 /* MAN-MEDIA-FUEL-IGNITION-001: figuras OEM M7 responsive. */
 .m7-source-figure{max-width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}.m7-source-figure img{display:block;width:100%;height:auto;max-height:75vh;object-fit:contain;margin:0 auto}.m7-source-figure figcaption{margin:8px 0 0;color:var(--text-secondary);font-size:.88rem;line-height:1.5;text-align:left}
+
+/* MAN-CORR-A05 — escala proporcional exclusiva de avisos M2 */
+.warning-icon--m2{width:clamp(34px,8vw,80px);height:auto;flex-basis:clamp(34px,8vw,80px)}
