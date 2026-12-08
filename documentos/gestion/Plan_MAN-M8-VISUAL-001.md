@@ -13,3 +13,10 @@ No agregar figuras de relleno ni inventar contenido para el rectángulo vacío d
 
 - La primera ejecución midió los iconos en paneles cerrados y no es válida para evaluar dimensiones.
 - Se añadió expansión explícita de los cuatro acordeones y aserciones de ancho/alto visibles; re-test pendiente.
+
+
+## Resultado válido — PASS
+
+- Artifact `16201048154`; siete viewports, cuatro acordeones expandidos, tres iconos visibles y proporcionales, cero overflow.
+- La primera ejecución se descartó por medir paneles cerrados; la segunda ejecución corrigió ese defecto de prueba y cumple los criterios.
+- Tarea cerrada.

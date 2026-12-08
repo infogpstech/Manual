@@ -13,3 +13,11 @@ Cotejo de las páginas fuente 075–076 (`manual075.png`, `manual076.png`) con `
 - Chromium focalizado en siete viewports (320, 360, 390, 430, 768, 1024 y 1440 px).
 - Criterios: tres bloques/iconos, cinco acordeones expandidos, iconos cargados y con proporción natural, cero alt ausentes, cero overflow y errores JS/consola.
 - Resultado pendiente de workflow.
+
+
+## Resultado QA — PASS (2026-12-08)
+
+- Artifact: `qa-m9-visual-436`, ID `16199049382`, run `48134449441`.
+- Chromium PASS en siete viewports, cinco acordeones expandidos.
+- Tres iconos rojos visibles de 34×37.11 px, proporción natural preservada; cero imágenes rotas/alt ausentes, cero overflow y cero errores JS/consola.
+- MAN-M9-VISUAL-001 completada.

@@ -73,17 +73,9 @@
 - Cuatro secuencias accesibles; apilado móvil y horizontal en escritorio. No se elimina variante PNG/WebP Ford sin prueba de equivalencia.
 - Próximo paso: M8, conservando la observación Ford como no bloqueante.
 ## MAN-M8-VISUAL-001 — auditoría visual y responsive de advertencias
-- Estado: auditoría visual completada; QA Chromium focalizado pendiente.
-- Fuente: páginas 109–115. Tres bloques de advertencia; el rectángulo azul de página 115 no contiene información interpretable y no se replica.
-- Los iconos rojos se conservan por el riesgo de daño eléctrico/instrumental descrito.
-- Auditoría: `Auditoria_MAN-M8-VISUAL-001.md`; plan: `Plan_MAN-M8-VISUAL-001.md`.
-- Próximo paso: revisar artifact `qa-m8-visual` en siete viewports.
+- Estado: completado. Artifact `qa-m8-visual-436` (`16201048154`); PASS en siete viewports, cuatro acordeones expandidos, tres iconos visibles de proporción natural y cero overflow.
 ## MAN-M9-VISUAL-001 — auditoría visual y responsive de casos especiales
-- Estado: auditoría visual completada; QA Chromium focalizado pendiente.
-- Fuente: páginas 075–076, ambas sin figuras técnicas.
-- M9 conserva tres advertencias rojas por riesgo eléctrico/equipo; no se agregan imágenes sin respaldo.
-- Auditoría: `Auditoria_MAN-M9-VISUAL-001.md`; plan: `Plan_MAN-M9-VISUAL-001.md`.
-- Próximo paso: revisar artifact `qa-m9-visual` en siete viewports.
+- Estado: completado. Artifact `qa-m9-visual-436` (`16199049382`); PASS en siete viewports, cinco acordeones expandidos, tres iconos visibles de proporción natural y cero overflow.
 ## MAN-M10-VISUAL-001 — cotejo de páginas fuente y M10 web
 - Estado: auditoría iniciada; mapa de figuras pendiente.
 - M10 web tiene cuatro acordeones y cero imágenes. La prueba de renderizado incluye páginas fuente 66–73 y 94–98, con material de fusileras, relés, QR, conectores y arneses.
@@ -91,11 +83,7 @@
 - Auditoría: `Auditoria_MAN-M10-VISUAL-001.md`; plan: `Plan_MAN-M10-VISUAL-001.md`.
 - Próximo paso: revisar artifact `qa-visual-render-m10` tras el push y mapear páginas a secciones.
 ## MAN-M11-VISUAL-001 — clasificar figuras ST-907
-- Estado: corrección aplicada; QA general pendiente.
-- Diagnóstico: no faltaban imágenes. La prueba contaba la captura del formulario como tercera imagen de hardware por compartir `.source-image-figure`.
-- Se conservan las tres imágenes y se separa el formulario con `.img-formulario-orden.m11-order-form-figure`; las dos figuras de hardware siguen con `.source-image-figure`.
-- Auditoría: `Auditoria_MAN-M11-VISUAL-001.md`; plan: `Plan_MAN-M11-VISUAL-001.md`.
-- Próximo paso: confirmar QA general en ocho anchos.
+- Estado: completado. Artifact `qa-visual-render-m11-st907-24` (`16202350469`); PASS en cuatro viewports, tres imágenes cargadas, dos figuras hardware diferenciadas del formulario, tabla de pines y R2/«solo la ubicación» validados.
 
 ## MAN-M4-EDIT-001 — auditoría de metatexto en M4
 - Fase: auditoría visual/editorial; corrección reservada para fase posterior autorizada.

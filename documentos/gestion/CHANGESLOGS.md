@@ -11997,3 +11997,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Renderizado técnico M10 PASS en cuatro viewports; cinco acordeones, sin overflow/errores.
 - Detectado que el conjunto de páginas fuente de la prueba contiene figuras de M4/M6/M7; queda pendiente mapear páginas correctas de M10 y no duplicar imágenes.
+
+## 2026-12-08 — cierre QA visual M8/M9/M11
+
+- M8 y M9: Chromium PASS en siete viewports; iconos visibles con proporción natural, acordeones expandidos, sin overflow.
+- M11: Chromium PASS en cuatro viewports; tres imágenes cargadas, dos de hardware y una de formulario diferenciada; tabla de pines y registro R2 validados.

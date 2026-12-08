@@ -25,3 +25,12 @@ Cotejo visual de las páginas fuente 109–115 (`manual109.png` a `manual115.png
 - El primer artifact `qa-m8-visual-434` se descarta como evidencia de geometría porque el script midió los tres iconos dentro de paneles de acordeón cerrados (rectángulos 0×0).
 - Se corrigió `m8-visual-layout.cjs` para expandir los cuatro acordeones antes de medir y exigir dimensiones visibles mayores que cero, además de confirmar el estado expandido.
 - Se requiere repetir Chromium en siete viewports antes de cerrar MAN-M8-VISUAL-001.
+
+
+## Resultado QA válido — PASS (2026-12-08)
+
+- Artifact: `qa-m8-visual-436`, ID `16201048154`, run `48134449441`.
+- Chromium PASS en siete viewports (320–1440 px), con los cuatro acordeones expandidos.
+- Tres iconos visibles de 34×37.11 px, proporción natural preservada; tres bloques de advertencia, cero imágenes rotas/alt ausentes y cero overflow.
+- El artifact anterior `qa-m8-visual-434` se mantiene descartado porque medía paneles cerrados.
+- MAN-M8-VISUAL-001 completada.

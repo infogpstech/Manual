@@ -1627,3 +1627,13 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Artifact `16200753919`: 13 páginas fuente y cuatro viewports renderizados; cinco acordeones, cero overflow/errores.
 - El conjunto de páginas capturado contiene material visual de M4/M6/M7, no una fuente exclusiva de M10. Mapeo VAG/Toyota/BMW pendiente; no duplicar figuras.
+
+
+### MAN-M8-VISUAL-001 — cierre
+- Artifact `16201048154`: siete viewports, cuatro acordeones, tres iconos visibles y proporcionales; PASS.
+
+### MAN-M9-VISUAL-001 — cierre
+- Artifact `16199049382`: siete viewports, cinco acordeones, tres iconos visibles y proporcionales; PASS.
+
+### MAN-M11-VISUAL-001 — cierre
+- Artifact `16202350469`: cuatro viewports, tres imágenes cargadas, dos hardware diferenciadas del formulario; tabla y R2 validados; PASS.

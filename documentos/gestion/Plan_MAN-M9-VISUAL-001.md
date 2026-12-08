@@ -7,3 +7,9 @@
 5. Cerrar con cero imágenes rotas/alt ausentes/overflow, iconos visibles con proporción natural y cero errores.
 
 No inventar figuras ni replicar páginas fuente vacías.
+
+
+## Resultado — PASS
+
+- Artifact `16199049382`; siete viewports, cinco acordeones expandidos, tres advertencias con iconos visibles y proporcionales; cero overflow/errores.
+- Tarea cerrada.

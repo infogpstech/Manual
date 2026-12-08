@@ -1077,3 +1077,10 @@
 - Renderizado M10 PASS: run `48134253218`, artifact `16200753919`; 13 páginas fuente, cuatro viewports, cinco acordeones, cero imágenes rotas/overflow/errores, sin solapamiento de navegación.
 - El conjunto de páginas fuente 66–73 y 94–98 contiene material que coincide con M4/M6/M7; no se considera fuente exclusiva de M10.
 - M10 HTML sigue texto-only, responsive. Queda pendiente mapear las páginas exactas de VAG, Toyota/Lexus y BMW/Mini en la fuente documental; no se insertan imágenes sin correspondencia.
+
+## Cierre M8, M9 y M11 — QA focalizado (2026-12-08)
+
+- M8: PASS en siete viewports; artifact `16201048154`; cuatro acordeones expandidos, tres iconos visibles 34×37.11 px, cero overflow.
+- M9: PASS en siete viewports; artifact `16199049382`; cinco acordeones expandidos, tres iconos visibles 34×37.11 px, cero overflow.
+- M11: PASS en cuatro viewports; artifact `16202350469`; tres imágenes cargadas, dos hardware y una de formulario diferenciada, cero overflow/errores; tabla y texto R2/solo ubicación validados.
+- Tareas MAN-M8-VISUAL-001, MAN-M9-VISUAL-001 y MAN-M11-VISUAL-001 cerradas.
