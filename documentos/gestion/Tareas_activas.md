@@ -116,3 +116,15 @@
 - M6 sí contiene la versión reorganizada del contenido conceptual de desmontaje en 6.1 y 6.2. El hallazgo es la duplicación porque M5 conserva el bloque original 1.1–1.6.
 - Acción propuesta: mantener la versión organizada de M6 y retirar la repetición de M5 en fase autorizada.
 - Se añadió metatexto en M5 línea 266 («Este manual no recomienda…») para reformulación directa, conservando la advertencia técnica.
+
+## MAN-M7-VISUAL-011 — orden de vistas del relé GV58LAU
+- Estado: ABIERTO.
+- Hallazgo: orden web actual inferior → lateral → conjunto; la fuente p.45 presenta conjunto → lateral → inferior. Las tres figuras no están agrupadas como secuencia común.
+- Acción propuesta: reordenar y agrupar las tres imágenes en una secuencia accesible/responsive.
+- Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, sección MAN-M7-VISUAL-011.
+
+## MAN-M7-EDIT-001 — metatexto en captions de M7
+- Estado: ABIERTO.
+- Hallazgo: referencias editoriales a la fuente y captions «referencia visual» en varias figuras de M7.
+- Acción propuesta: redactar captions directos que describan lo mostrado; conservar advertencias técnicas y limitaciones de compatibilidad.
+- Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, sección MAN-M7-EDIT-001.
