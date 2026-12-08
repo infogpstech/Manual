@@ -20,7 +20,7 @@
  .manual-layout.nav-open .manual-nav-toggle{z-index:50}
  .manual-layout.nav-open:after{content:"";position:fixed;inset:0;background:#0006;z-index:35}
  .manual-layout>.container{padding:16px}
- .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem}
+ .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:3.5rem}
 }
 @media(min-width:851px){.manual-nav-toggle{display:none}}
 

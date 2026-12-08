@@ -2548,3 +2548,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Code Review estático PASS. No se alteró JavaScript, HTML ni comportamiento desktop.
 - Inspección visual de navegador pendiente por falta de previsualizador en el entorno; no se declara aceptación visual.
 - Próxima tarea: MAN-CORR-A01 después de completar la verificación visual pendiente de A02.
+
+## 2026-12-07 — Ajuste de offset y previsualización MAN-CORR-A02
+- `assets/css/style.css`: `scroll-margin-top` ajustado a 3.5rem; combinado con el `scroll-padding-top:1rem` existente, el offset total es 4.5rem (72 px).
+- Respaldo exacto de la versión previa al ajuste: SHA `2510eada9bc11e611aa96cc702240232b2c661c9`; el ajuste modifica un único valor.
+- Mockup local focalizado probado con Playwright 1.57.0/Chromium 144.0.7559.96. Targets accordion/panel/heading en 360, 390, 768 y 1366 px: cero intersecciones; capturas 390 y 768 inspeccionadas.
+- El mockup no representa el sitio completo. La validación integrada queda pendiente porque el navegador no pudo acceder a GitHub por falta de resolución de red.
+- Próxima tarea: MAN-CORR-A01.

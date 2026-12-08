@@ -26,24 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-INICIO-085 (2026-12-07)
-- Siguiente etapa iniciada automáticamente: M3, continuación del mismo ciclo de auditoría visual comparativa.
-- Tarea activa: Tareas_activas_41.md. Fuentes previstas: PDF pp.20–35 y DOCX Parte II; web modulos/modulo3.html; utilizar documentos/fuentes/manual/manual.html para localizar y renderizar páginas exactas.
-- Antecedentes a revalidar: QA-VIS-010–013 y QA-VIS-042. No asumir que sus conclusiones siguen vigentes sin cotejo actual.
-- Próximo paso: inspección de M3 HTML/CSS/recursos y localización de páginas fuente PDF/Word antes de generar evidencia. No modificar código ni contenido productivo.
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-INICIO-086 (2026-12-07)
 - M3 inicia la inspección visual renderizada. Fuente HTML/PDF a renderizar: páginas 20–35; fuente Word: Manual Borrador_parte II.docx, párrafos 155–259; web: modulos/modulo3.html.
 - Se preparó un flujo auxiliar que captura M3 en 360, 390, 768 y 1366 px, expande el acordeón principal, registra las 38 referencias de imagen, errores, overflow y posible solapamiento sticky con el encabezado 3.1.6.1.
@@ -338,4 +320,13 @@
 - **Limitación:** inspección visual real en navegador pendiente por falta de navegador/previsualizador integrado. No declarar aceptación visual ni PASS en 360/390/768/1366 hasta verificar.
 - **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, después de completar la inspección visual pendiente de A02. Mantener A02 abierto solo para esa verificación visual.
 - **HEAD anterior:** 12394a0dab8e7690df21f28bce0fd899d0deccaf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A02-PREVIEW-116 (2026-12-07)
+- **Ajuste de precisión:** el offset CSS se afinó de 4.5rem a 3.5rem porque el documento ya aporta `scroll-padding-top:1rem`; el offset combinado queda en 4.5rem (72 px), evitando espacio superior excesivo.
+- **Previsualización:** mockup local con estructura y reglas CSS relevantes, Playwright 1.57.0 / Chromium 144.0.7559.96.
+- **Viewports:** 360×800, 390×844, 768×1024 y 1366×900. Targets: accordion, panel y encabezado. En 360/390/768, target y=72.2 px; borde inferior del sticky y=56.4 px; cero intersecciones. En 1366 el botón no aparece.
+- **Inspección visual:** capturas 390×844 y 768×1024 revisadas. Es un mockup focalizado, no una captura del sitio completo; falta confirmación integrada porque el navegador local no pudo resolver acceso a GitHub por red.
+- **Estado:** regla ajustada; mockup PASS; inspección del sitio completo pendiente. No se declara aceptación integrada total.
+- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, con auditoría y checkpoint de inicio separados.
+- HEAD anterior: 08138048eabbebd9dd800518c65d92776983ef52. main sin cambios.
 

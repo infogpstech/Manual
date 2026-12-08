@@ -449,3 +449,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Hallazgo nuevo: el control sticky «Contenido» se solapa con el encabezado 2.3.6 en móvil/tablet. Las demás diferencias permanecen en QA-VIS-057/059/061/063/065/066/068/070. No se corrigió código productivo.
 - Evidencia web: run 47936007594, artefacto 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Evidencia Word: artefacto 16111492718, SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84.
 - Los auxiliares scripts/qa/visual-m2.cjs y .github/workflows/qa-visual-m2.yml se retiran después de completar la evidencia. main permanece intacta.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-INICIO-085 (2026-12-07)
+- Siguiente etapa iniciada automáticamente: M3, continuación del mismo ciclo de auditoría visual comparativa.
+- Tarea activa: Tareas_activas_41.md. Fuentes previstas: PDF pp.20–35 y DOCX Parte II; web modulos/modulo3.html; utilizar documentos/fuentes/manual/manual.html para localizar y renderizar páginas exactas.
+- Antecedentes a revalidar: QA-VIS-010–013 y QA-VIS-042. No asumir que sus conclusiones siguen vigentes sin cotejo actual.
+- Próximo paso: inspección de M3 HTML/CSS/recursos y localización de páginas fuente PDF/Word antes de generar evidencia. No modificar código ni contenido productivo.

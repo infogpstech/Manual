@@ -27,7 +27,7 @@ Añadir dentro de `@media(max-width:850px)` una única regla CSS para:
 - `.manual-layout main [id]`
 - `.manual-layout main .accordion`
 
-con `scroll-margin-top:4.5rem`. Esto cubre el encabezado inicial, los encabezados con IDs, los paneles y los acordeones a los que JavaScript asigna IDs. No modifica la portada, el CSS de escritorio ni la lógica de navegación.
+con `scroll-margin-top:3.5rem`. Esto cubre el encabezado inicial, los encabezados con IDs, los paneles y los acordeones a los que JavaScript asigna IDs. No modifica la portada, el CSS de escritorio ni la lógica de navegación.
 
 ## Dependencias y riesgos
 - No hay dependencia de contenido técnico ni de fuentes OEM.
@@ -44,9 +44,9 @@ Auditoría terminada; implementación autorizada. Ningún archivo productivo se 
 - **Respaldo exacto:** blob SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7` (coincide con el SHA original del archivo, sin cambios).
 - **Archivo modificado:** `assets/css/style.css`.
 - **Cambio:** dentro de `@media(max-width:850px)` se añadió una sola regla:
-  ` .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem} `
+  ` .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:3.5rem} `
 - **Cobertura:** encabezado `#inicio-modulo`, encabezados/secciones/paneles con ID y botones accordion (incluidos los IDs asignados dinámicamente por `navigation.js`).
 - **Comparación con respaldo:** PASS. El archivo pasa de 376 a 377 líneas; solo se añadió la regla indicada. No hay cambios en `navigation.js`, HTML de módulos ni portada.
 - **Code Review estático:** PASS. El selector queda limitado al layout de módulos y al breakpoint móvil/tablet; 4.5rem (72 px con raíz de 16 px) reserva la franja ocupada por el botón (top 8 px, alto observado ~48 px) y una separación adicional aproximada de 16 px. No se altera la navegación hash/foco ni el comportamiento desktop.
-- **Inspección visual posterior:** PENDIENTE. No hay navegador/previsualizador integrado disponible en este entorno para renderizar el sitio real. No se declara validación visual ni se inventan capturas.
+- **Previsualización local focalizada:** PASS en mockup de estructura y estilos relevantes. Playwright 1.57.0 con Chromium 144.0.7559.96; se inspeccionaron capturas 390×844 y 768×1024. Se probaron targets accordion, panel y encabezado en 360×800, 390×844, 768×1024 y 1366×900; cero intersecciones. La página completa del repositorio no pudo cargarse por falta de acceso de red, por lo que queda pendiente la confirmación integrada.
 - **Estado:** cambio CSS implementado y revisado estáticamente; aceptación visual final permanece pendiente.
