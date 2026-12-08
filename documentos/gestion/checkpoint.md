@@ -26,20 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-INICIO-090 (2026-12-07)
-- Siguiente etapa iniciada: M4, arnés y conexiones. Tarea activa: Tareas_activas_42.md.
-- Fuentes previstas para render: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138.
-- Web: modulos/modulo4.html. Viewports 360, 390, 768 y 1366 px; revalidar QA-VIS-014–016 y revisar imágenes, periféricos, responsive y pruebas.
-- No modificar código ni recursos productivos durante la fase observacional.
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-CIERRE-091 (2026-12-07)
 - M4 queda CERRADO mediante QA-VIS-073. Evidencia: HTML/PDF índices 10–12, 35–50 y 84–90 (26 páginas), Word Parte III párrs.194–236 y Parte IV párrs.21–138 (14 páginas), web 360/390/768/1366.
 - Resultados: 5 acordeones, 24 imágenes cargadas, 0 rotas, 0 alt ausentes, 4 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
@@ -315,4 +301,16 @@
 - **Limitación:** mockup focalizado PASS; sitio completo no pudo cargarse por falta de red en navegador local. No se declara integración visual total.
 - **Siguiente tarea:** MAN-CORR-A04 — corregir alineación del propósito y economía editorial de títulos/metatexto M1, con auditoría y checkpoint propios.
 - **HEAD anterior:** 49fdcbf65efe4edbae7a50caf50e9a0b8af82df6. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A04-INICIO-121 (2026-12-07)
+- **Tarea:** MAN-CORR-A04 — corregir alineación del bloque Propósito del manual y reducir metatexto editorial redundante en M1.
+- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgos:** QA-VIS-029 y QA-VIS-034.
+- **Auditoría:** modulos/modulo1.html: sección #m1-introduccion líneas 28–34; acordeón 1.3 línea 316 y párrafo final línea 330; acordeón 1.4 línea 334 y párrafo final línea 370. assets/css/style.css: regla #m1-introduccion línea 162.
+- **Decisión sobre alineación:** CHANGESLOGS registra «excepción local de alineación izquierda» como hallazgo pendiente y aclara que no se modificó CSS; no se encontró aprobación posterior. La norma de repositorio exige texto justificado. Por tanto, la excepción no está autorizada y debe eliminarse.
+- **Acción editorial:** acortar título 1.3 a «1.3. Conocimientos y habilidades básicas» (la instalación ya está implícita en el contexto); conservar el listado de siete competencias y la referencia concreta a los módulos de herramientas/recepción/instalación/diagnóstico; retirar solo la segunda oración metatextual de 1.3. En 1.4 conservar el título y la primera explicación útil del glosario, retirar la frase final que repite que los procedimientos se desarrollan en otros módulos.
+- **Previsualización comparativa:** mockup con los cuatro párrafos actuales a 390 y 1440 px comparó alineación izquierda y justificada. La justificada coincide con la norma; se mantiene el criterio editorial general y no se modifica el contenido de los cuatro párrafos.
+- **Tarea realizada en este commit:** auditoría focalizada, confirmación de ausencia de aprobación y checkpoint de inicio; aún no se modifica HTML/CSS.
+- **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html y style.css; cambiar únicamente la alineación y las frases/título indicados; previsualizar 390 y 1440 px.
+- **HEAD anterior:** 34366738b2f62a4f64219da719ad0936a8a4d28a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

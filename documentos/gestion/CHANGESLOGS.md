@@ -2586,3 +2586,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Mockup Playwright/Chromium PASS en 320/390/575/576/700/768/851/915/1366: hint visible solo con overflow real; glosario sin hint; página sin overflow. Fallback MutationObserver PASS.
 - Validación integrada del sitio completo pendiente por falta de red en navegador local.
 - Próxima tarea: MAN-CORR-A04.
+
+## 2026-12-07 — Inicio MAN-CORR-A04: propósito y economía editorial M1
+- Se confirmó que la excepción de alineación izquierda fue registrada como hallazgo pendiente, no como aprobación; se aplicará la norma de texto justificado.
+- Se delimitaron cambios editoriales: título 1.3 más breve, conservar referencia a módulos concretos, retirar segunda oración metatextual de 1.3 y frase final genérica de 1.4; conservar contenido técnico y cuatro párrafos del propósito.
+- Se crearon Auditoria_MAN-CORR-A04.md, Plan_MAN-CORR-A04.md y Tareas_activas_56.md; se actualizó el backlog y registro maestro.
+- No se modificó código productivo en este commit. Próximo: respaldos exactos e implementación focalizada.

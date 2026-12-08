@@ -488,3 +488,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - QA-VIS-013 se cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotos reales de baterías. QA-VIS-042 permanece por el orden de fotos/diagramas.
 - Verificación cruzada: herramientas de ratchet/llaves/palanca y cable coaxial/fibra óptica aparecen en M5; relé general 12/24 V no localizado en M3/M4/M5.
 - Diferencias Smart Key, voltaje y secuencia quedan registradas, sin corrección durante auditoría. main permanece intacta.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-INICIO-090 (2026-12-07)
+- Siguiente etapa iniciada: M4, arnés y conexiones. Tarea activa: Tareas_activas_42.md.
+- Fuentes previstas para render: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138.
+- Web: modulos/modulo4.html. Viewports 360, 390, 768 y 1366 px; revalidar QA-VIS-014–016 y revisar imágenes, periféricos, responsive y pruebas.
+- No modificar código ni recursos productivos durante la fase observacional.

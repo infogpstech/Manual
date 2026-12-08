@@ -45,9 +45,9 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 
 **MAN-CORR-A04 — Corregir alineación del propósito y economía editorial M1**
 - QA: 029, 034.
-- Archivo: `modulos/modulo1.html`.
-- Acción: justificar/alinear el bloque según la norma editorial y acortar títulos/metatexto sin retirar información didáctica ni cambiar conceptos.
-- Aceptación: jerarquía coherente, títulos breves, sin metatexto de elaboración y sin pérdida de contenido técnico.
+- Archivos: `modulos/modulo1.html`, `assets/css/style.css`.
+- Acción: cambiar `#m1-introduccion` a texto justificado (la excepción izquierda no fue aprobada); acortar 1.3 a «Conocimientos y habilidades básicas»; conservar la referencia a módulos concretos y retirar solo la segunda oración metatextual de 1.3; conservar título/introducción útil de 1.4 y retirar la frase final genérica.
+- Aceptación: cuatro párrafos del propósito y siete competencias intactos; alineación justificada; referencias útiles conservadas; metatexto redundante retirado.
 
 **MAN-CORR-A05 — Clasificar iconos de avisos por consecuencia**
 - QA: 032, 041, 044, 063; criterio normativo de QA-VIS-035.
