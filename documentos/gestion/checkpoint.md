@@ -2273,3 +2273,5 @@
 - Auditoría cerrada: `d3064b17cde7d875392f231a2ed4ea34fe6fd219`; tareas cerradas: `659d1c5b55c945dc888326a8e7a4f445f8bba9d0`.
 - Siguiente etapa: M3. Prioridad: continuar implementación de los pendientes ya registrados, resolver la discrepancia del selector CSS que bloqueó el workflow de extracción y revisar imágenes/composición contra fuentes PDF/Word/HTML.
 - `main` permanece intacta; todos los cambios se aplicaron a `redesign/manual-ux-2026-11-30`.
+
+- Changelog de cierre M2 actualizado en `79e70ece3f60884b650e9818d35ae1287562c93f`; comenzar M3 desde el checkpoint de pendientes ya existente.
