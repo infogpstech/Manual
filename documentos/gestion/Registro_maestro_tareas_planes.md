@@ -1060,3 +1060,59 @@ Los planes históricos pueden registrar decisiones de no modificar contenido, no
 - CONS-032 — CAN/LIN/BCM: fuente adicional requerida para par trenzado, funciones BCM y afirmaciones específicas.
 - CONS-033 — figura/relé Parte II image8: identificar fabricante, modelo y número de terminales antes de usar en M7.
 - CONS-034 — medios con marcas de agua: resolver procedencia/licencia antes de mantener/publicar; no recortar marca de agua para eludirla.
+
+## Requisitos adicionales de planes históricos UX011–UX063
+
+### Recepción e inspección M3
+- La recepción se estructura en secuencia: asegurar área de trabajo; aproximación/saludo; identidad del vehículo; inspección visual interior; procedimiento de encendido y testigos; verificación de funciones eléctricas; inspección física interior/exterior; comunicación de resultados y registro en OT.
+- La identificación textual debe incluir marca, modelo, color, año, placa y VIN. Si hay discrepancia entre documentos y vehículo físico, detener el proceso, registrarla y reportarla antes de intervenir.
+- El área debe permitir apertura completa de puertas, estar libre de tránsito de personas y de trabajos simultáneos incompatibles; confirmar que el vehículo puede encenderse antes de iniciar la inspección.
+- La inspección visual interior conserva ocho componentes fuente y la exterior conserva puntos específicos de carrocería, parabrisas, VIN, luces, defensas, espejos, guardafangos, neumáticos/copas, esquinas y paneles. Registrar rayones, golpes, abolladuras y piezas faltantes con evidencia.
+- El saludo/presentación profesional se incorpora antes de la recepción; no duplicar la aproximación ni alterar el orden operativo sin decisión.
+- El encendido depende de transmisión y fabricante: freno de estacionamiento, P/neutral, llave mecánica o Smart Key según OEM. No usar secuencias fijas de pulsaciones ni conducir para apagar testigos.
+- La infografía de cinco verificaciones del área de trabajo y las figuras de recepción, identidad, freno, pedal, selector, botón Start/Stop, llave y OT deben mantener su contexto exacto. No reemplazar collages por fotos parecidas.
+- La orden de trabajo debe mostrarse con resolución suficiente; los datos personales deben anonimizarse o contar con autorización antes de publicar.
+- Las imágenes WMF/EMF/WDP se conservan como fuente original y las versiones raster/WebP se identifican como derivados; no borrar los originales durante el cotejo.
+- La secuencia de batería en serie/paralelo es operativa de M3. Mantener diagramas y fotografías en el orden fuente, con proporciones naturales, dos columnas en escritorio/tablet ancho y una en móvil.
+
+### M4 — instalación, arnés y checklist de aceptación
+- La fuente Parte VII contiene 13 grupos de requisitos generales de instalación. Deben asignarse a módulos según función: seguridad, identificación, alimentación, tierra, empalmes, tendido, ubicación GPS, antena, accesorios, relés/bloqueos, vehículos no convencionales, pruebas y condición final.
+- El checklist fuente 8.8 es el único checklist final post-instalación; ubicarlo en M4 §20 «Estándares de Calidad y Protocolo de Entrega», sin duplicarlo en M3/M6/M8. Conserva cinco bloques y 27 puntos, con condicionales «cuando aplique».
+- El contenido de enseñanza y procedimientos de cada módulo no debe duplicar las casillas del checklist. M3 conserva recepción/registro; M6 desmontaje/limpieza; M8 diagnóstico; M4 reúne aceptación final.
+- El arnés se dimensiona según corriente requerida, longitud/caída de tensión, aislamiento y funciones reales. No convertir calibres 16/22 AWG, colores o longitudes en regla universal.
+- M4 debe describir ruta próxima al arnés original, sujeción contra vibración/roce/movimiento, separación de calor/bordes/piezas móviles, prevención de aplastamiento, protección adicional y holgura de conectores; la ubicación GPS debe ser segura, mantenible y no interferir con sistemas del vehículo.
+- Distribuir unidad GPS, alimentación, conexiones, relé y botón de pánico para evitar concentración en un único punto, sin recomendar ocultamiento encubierto ni ubicaciones universales.
+- Los empalmes Wester Short/T y encintado deben conservar secuencia fuente y estructura semántica; retirar medidas no respaldadas como pelar 4–5 cm y utilizar «longitud necesaria» cuando corresponda.
+- No cortar hebras para forzar dos conductores en un terminal. Elegir terminal compatible con cantidad/calibre o alternativa aprobada.
+- Los detalles de terminales, pines 85/30, expansión con probador y modificación de terminal redonda requieren ficha exacta de equipo/herramienta y aprobación antes de publicarse.
+- El checklist de aceptación cubre seguridad, instalación eléctrica, arnés, componentes, integridad física, pruebas, documentación y limpieza. Una prueba obligatoria fallida/no ejecutada no permite declarar instalación aprobada.
+- La puesta en marcha requiere asegurar conector y esperar inicio/comunicación GPS antes de pruebas. Interpretar LED según modelo/firmware/servicio, no mediante secuencias universales.
+- La coordinación con Monitoreo debe documentar tipo de trabajo/servicio, funciones instaladas, ubicación, observaciones, OT y evidencias por canal autorizado; no imponer WhatsApp/Telegram ni duplicar pruebas manuales ya documentadas.
+
+### M5 y M6 — herramientas, seguridad y desmontaje
+- El inventario de herramientas distingue desarmadores, multímetro, probador de línea, cutter, pelacables, crimpadora/remachadora y herramientas plásticas. Cada imagen debe estar debajo de la herramienta correcta; cutter, pelacables y crimpadora no deben intercambiarse por similitud.
+- Las herramientas plásticas son preferibles para paneles/clips; no utilizar cinceles ni herramientas de impacto. No recomendar lubricante/aerosol genérico para clips sin compatibilidad OEM.
+- No importar métodos de sondeo/pinchado de conductores, medición de corriente en serie, prueba con lámpara incandescente o afirmaciones de protección de LED sin ficha de instrumento y procedimiento seguro.
+- El multímetro digital debe tener explicación de función/precauciones e ilustración genérica sin valores o conexiones inventados; una imagen con marca de agua no se publica.
+- M6 debe comenzar el desmontaje por borde/esquina con presión suave y uniforme; si el panel no cede, revisar fijaciones en vez de aumentar fuerza. Apagar el vehículo antes de manipular conectores, revisar orientación/seguros, no tirar de cables y registrar posición/fijaciones.
+- Separar almacenamiento ordenado de paneles, tornillos y clips, higiene durante trabajo y limpieza final. No duplicar el checklist post-instalación.
+
+### Navegación, semántica y accesibilidad
+- El panel de portada debe abrir/cerrar sin interferir con el menú de los módulos; conservar SVG/etiqueta del botón, estado ARIA, Escape, clic exterior y restauración de foco.
+- Enlaces de retorno del contenido regresan al inicio del módulo; el enlace de cabecera vuelve al índice principal. Mantener destinos distintos.
+- El TOC M3 puede incluir subtemas con IDs estables/data-toc-label sin reescribir encabezados fuente ni dividir acordeones.
+- Los encabezados deben seguir jerarquía semántica sin saltos; descripciones y texto corrido no deben quedar dentro de headings.
+- Los acordeones deben tener type=button, IDs estables y relación aria-controls/aria-expanded correcta. El drawer móvil no debe dejar foco dentro de contenido oculto.
+- Los ocho alt de imágenes informativas se redactan solo tras inspección visual; describir lo visible, no inferir datos eléctricos ni transcribir datos personales. Alt vacío se reserva a decoración redundante con el texto.
+- Los recursos de advertencia se clasifican por consecuencia, no por etiqueta o color. La proporción original de iconos triangulares 34:37 debe conservarse; no forzar 34×34 si deforma.
+- Los avisos de scroll se muestran solo cuando existe overflow real. Los wrappers de tabla deben ser regiones accesibles, enfocables y con scroll interno; el documento no debe desbordarse.
+- Los cambios visuales se validan en mockup y producción. Los mockups no sustituyen pruebas del sitio desplegado ni aceptación Beta.
+
+### Trazabilidad y límites de automatización
+- Los comparadores Word→HTML producen candidatos heurísticos; cada bloque debe clasificarse como cubierto, paráfrasis suficiente, omisión válida, duplicado, obsoleto/no aplicable, inseguro/privacidad o pendiente de evidencia. No insertar automáticamente por similitud.
+- La matriz de trazabilidad debe conservar parte, página/párrafo, módulo/section destino, recurso/hash, decisión y evidencia. La clasificación de cobertura se basa en suficiencia contextual, no coincidencia literal.
+- Los tests Chromium pueden medir HTTP, overflow, imágenes, alt, consola, navegación, teclado, responsive y estructura. No certifican contenido OEM, privacidad, reproducción cross-origin, lector de pantalla ni Beta física.
+- El análisis axe distingue violaciones de elementos incomplete; contraste puede requerir cálculo manual con fondo real. No declarar certificación WCAG por un reporte sin violaciones.
+- Los resultados históricos de matrices distintas no se combinan como si fueran el mismo conjunto. La matriz productiva más reciente es 320/360/390/430/768/850/1024/1440.
+- La extracción de fuentes debe evitar colisiones/sobrescrituras, conservar hashes y validar que los artefactos correspondan al HEAD actual. Una extracción antigua no prueba estado actual.
+- La idempotencia evita duplicar recursos ya integrados; una referencia existente debe cotejarse por hash/contexto antes de concluir equivalencia.
