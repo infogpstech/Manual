@@ -345,7 +345,7 @@ jobs:
           <figure class="img-container m7-source-figure"><img src="../assets/images/m7_volvo_distribucion_fusibles_reles.png" alt="Tabla de distribución de fusibles y relés Volvo con referencias y ubicación de componentes." loading="lazy" decoding="async"><figcaption>Distribución de fusibles y relés Volvo: consulte la referencia y la posición de cada componente antes de identificar el circuito.</figcaption></figure>
           '''
           if 'm7_volvo_fusilera_leyenda.png' not in module:
-              module = module[:kia_end] + '\\n' + volvo + module[kia_end:]
+              module = module[:kia_end] + '\n' + volvo + module[kia_end:]
           relay_anchor = '<h4>Consideraciones sobre la bobina del relé de ignición</h4>'
           relay_pos = module.index(relay_anchor)
           relay_figure = '''
