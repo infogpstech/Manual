@@ -186,3 +186,15 @@
 - **Limpieza de QA:** retirado el job temporal `m7-source-media-extract` y su permiso `contents: write` tras recuperar e incorporar los recursos. El job permanente `m7-rendered-evidence` conserva capturas focalizadas y ahora mide dimensiones renderizadas/nativas; valida que el diagrama Volvo (432 px nativos) no se amplíe en escritorio. Commit: `af92161185ffbd8e4e532a357c5afc6474a8f34a`.
 
 - **Matriz responsive M7:** se amplió el job focalizado de dos viewports a los ocho anchos normativos 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Se mantienen capturas completas solo en 390 y 1440 para controlar el tamaño del artefacto; las ocho anchuras ejecutan las mismas aserciones de carga, overflow, figuras, iconos y proporciones. Commit: `5cfa28b6a80105db44ab7ab90430835ce358bbb8`.
+
+
+## Cambio de prioridad: implementación de contenido antes de auditoría visual — 2026-12-08
+
+- **Instrucción vigente del responsable:** suspender el avance de la auditoría visual global y priorizar la incorporación del contenido fuente faltante y las tareas de implementación pendientes. La auditoría visual comparativa se conserva como última fase del plan general; no debe desplazar la migración de contenido.
+- **HEAD verificado al iniciar esta fase:** `00f041cd43c7751d5d8d9841ed584202c71cb1be`, rama `redesign/manual-ux-2026-11-30`. `main` permanece protegida y no se modifica.
+- **Estado de M7 contenido:** el HEAD actual ya contiene las inserciones de Volvo, la composición Ford Territory única, EPC y la subsección independiente Italika Z125; estas son incorporaciones de contenido/medios, no una declaración de cierre de QA visual.
+- **Siguiente bloque de contenido:** MAN-UX-CONT-089, cotejo de densidad/cobertura fuente en M6/M8/M9/M10. No ampliar por inferencia: cada inserción debe estar respaldada por una fuente concreta.
+- **Brecha fuente confirmada para M9:** páginas 75–76 de `documentos/fuentes/manual/manual.html` contienen criterios no reflejados completamente en `modulos/modulo9.html`: restricción de bloqueo cuando el sistema de accesorios supera 36 V; evaluación separada del servicio de ubicación con circuito compatible de 12–36 V; limitación de bloqueo para determinadas arquitecturas de alta gama; y advertencia de no asumir que una línea aparentemente asociada al encendido es un punto de bloqueo válido. La ficha del dispositivo y el procedimiento OEM deben prevalecer para confirmar compatibilidad.
+- **Respaldo de producción previo a la edición:** `modulos/modulo9.html`, blob SHA `7f52b43672d498732fcb455256e4c277bb566302`. No se ha modificado aún el archivo productivo en este checkpoint.
+- **Alcance excluido en esta fase:** capturas, QA visual comparativo, ajustes de imagen y cierre de M7. Se retomarán después de completar contenido y las tareas de implementación priorizadas.
+- **Próximo paso inmediato:** completar la cobertura textual M9 con los criterios omitidos de las páginas 75–76, registrar la auditoría de contenido, el plan y el changelog en el mismo commit de implementación; después continuar el cotejo fuente de M6/M8/M10.
