@@ -1345,3 +1345,16 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - La fuente OEM `Dashcam_JC371_Manual_v2.docx` contiene dos ubicaciones distintas (parte inferior central y parte superior central detrás del retrovisor).
 - M12 ahora declara la contradicción y condiciona la fijación y el recorrido final del cable a confirmación de Jimi IoT para la variante/revisión exactas; conserva la exigencia de no obstruir cámara 2 ni visibilidad del conductor.
 - No se escoge una ubicación universal sin aclaración OEM. Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`.
+
+
+## MAN-NAV-001 — regresión del índice lateral M3
+
+**Objetivo:** recuperar la generación de subtemas del módulo 3 en el índice lateral global.
+
+**Requisito confirmado:** la condición de inicialización de subsecciones debe reconocer la ruta real `/modulos/modulo3.html`; la expresión regular debe utilizar el escape correcto del punto. La corrección se limita a `assets/js/main.js`.
+
+**Dependencias:** `#m1_inspeccion_de_vehiculo`, encabezados `h2[id^='m3-']`, generación dinámica de acordeones y constructor del índice en `assets/js/navigation.js`.
+
+**Criterios de aceptación:** reconocer la URL del módulo 3; ejecutar la transformación de secciones; mostrar sus subsecciones en el panel lateral; conservar navegación de los otros once módulos; no alterar CSS ni rutas.
+
+**Trazabilidad:** auditoría y plan en `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`. La implementación corrige la expresión regular; verificación estática del patrón completada. Queda pendiente comprobación visual/interactiva en navegador y Beta.
