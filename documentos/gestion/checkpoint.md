@@ -527,3 +527,12 @@
 - Se corrige `parallelBeforePhotos` para comparar el diagrama paralelo con la fotografía de serie, que es la primera figura fotográfica después de ambos diagramas. El test sigue verificando los pies de serie y paralelo por separado.
 - Solo se modifica `scripts/qa/m3-battery-sequence.cjs`; sin cambios en HTML/CSS/medios.
 - Resultado del nuevo job pendiente.
+
+
+## Cierre MAN-M2-PERIF-QA-001 y continuidad de contenido (2026-12-08)
+
+- QA focalizado M2 PASS: run `48101768219`, job `147602692231`, artefacto `16185722213`; 8/8 viewports (320–1440 px), 3 acordeones expandidos, 7 galerías, 18 imágenes cargadas con alt, cero overflow, caption de módulo adicional correcto, offset sticky 31–32 px en 320–850 px y cero errores JS/consola.
+- Conteos históricos 4 acordeones/6 galerías/14 figuras quedan obsoletos; el HTML vigente tiene 3/7/18.
+- Próxima implementación M2: MAN-M2-PRIVACY-001. El texto de privacidad del micrófono amplía «terceros o personas ajenas al servicio» a «conductores, usuarios» sin respaldo en la fuente HTML p.87. Ajustar solo ese alcance.
+- Auditoría y plan combinados: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`.
+- MAN-M2-PERIFÉRICOS-001 no se cierra en bloque: compatibilidad/conector de antena y ubicaciones del micrófono siguen condicionados a documentación OEM/validación de vehículo.

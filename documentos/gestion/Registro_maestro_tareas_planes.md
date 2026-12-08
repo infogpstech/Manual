@@ -1396,3 +1396,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M3-BATTERY-QA-001 — ajuste del selector:** se corrigió la variable usada para verificar que el diagrama paralelo preceda a las fotografías (`seriesPhoto`); el run anterior falló por una referencia no definida del test. Nueva ejecución pendiente.
+
+
+### MAN-M2-PRIV-QA-001 — cierre de QA y corrección de privacidad
+- MAN-M2-PERIF-QA-001 queda cerrada con PASS en run `48101768219`, job `147602692231`, artefacto `16185722213`: 8/8 viewports, 3 acordeones, 7 galerías, 18 figuras con alt, cero overflow/errores y offset sticky correcto.
+- Siguiente bloque: `MAN-M2-PRIVACY-001`, ajustar el alcance del párrafo de privacidad del micrófono a la fuente HTML p.87. Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`.
+- No cerrar MAN-M2-PERIFÉRICOS-001 completa mientras compatibilidad/conector de antena y ubicación de micrófono dependan de ficha OEM o validación del vehículo.
