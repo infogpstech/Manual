@@ -118,16 +118,24 @@ document.addEventListener("DOMContentLoaded", () => {
     sidebar.setAttribute("aria-hidden", "false");
     updateToggleState(true);
     const state = readSidebarState();
-    const rememberedLink = state.lastLinkText
-      ? Array.from(sidebar.querySelectorAll(".toc-list a")).find(link => link.textContent.trim() === state.lastLinkText)
-      : null;
+    const tocLinks = Array.from(sidebar.querySelectorAll(".toc-list a[href]"));
+    const rememberedLink = state.lastLinkHref
+      ? tocLinks.find(link => new URL(link.href, window.location.href).href === state.lastLinkHref)
+      : (state.lastLinkText ? tocLinks.find(link => link.textContent.trim() === state.lastLinkText) : null);
     const firstControl = rememberedLink || (searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput);
     requestAnimationFrame(() => {
       if (typeof state.scrollTop === "number") sidebar.scrollTop = state.scrollTop;
+      if (rememberedLink) {
+        const sidebarRect = sidebar.getBoundingClientRect();
+        const linkRect = rememberedLink.getBoundingClientRect();
+        if (linkRect.top < sidebarRect.top) sidebar.scrollTop -= sidebarRect.top - linkRect.top;
+        else if (linkRect.bottom > sidebarRect.bottom) sidebar.scrollTop += linkRect.bottom - sidebarRect.bottom;
+      }
       if (firstControl) firstControl.focus({ preventScroll: true });
-      if (typeof state.scrollTop === "number") sidebar.scrollTop = state.scrollTop;
+      saveSidebarState({ scrollTop: sidebar.scrollTop });
     });
   };
+  sidebar.addEventListener("scroll", () => saveSidebarState(), { passive: true });
   toggle.addEventListener("click", () => {
     if (sidebar.classList.contains("is-open")) closeMenu(true);
     else openMenu();
@@ -135,6 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
   toc.addEventListener("click", (event) => {
     const link = event.target.closest("a");
     if (!link) return;
+    setActiveLink(link);
     closeMenu();
     const targetUrl = new URL(link.href, window.location.href);
     if (targetUrl.pathname === window.location.pathname && targetUrl.hash) {
@@ -147,8 +156,12 @@ document.addEventListener("DOMContentLoaded", () => {
   searchResults.addEventListener("click", event => {
     const link = event.target.closest("a[href]");
     if (!link) return;
-    closeMenu();
     const targetUrl = new URL(link.href, window.location.href);
+    const tocDestination = Array.from(toc.querySelectorAll(".toc-list a[href]"))
+      .find(item => new URL(item.href, window.location.href).href === targetUrl.href);
+    if (tocDestination) setActiveLink(tocDestination);
+    else saveSidebarState({ lastLinkHref: targetUrl.href, lastLinkText: link.textContent.trim() });
+    closeMenu();
     if (targetUrl.pathname === window.location.pathname && targetUrl.hash) {
       event.preventDefault();
       history.pushState(null, "", targetUrl.hash);
@@ -206,7 +219,19 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   function setActiveLink(link) {
     toc.querySelectorAll('a[aria-current="location"]').forEach(active => active.removeAttribute("aria-current"));
-    if (link) link.setAttribute("aria-current", "location");
+    if (link) {
+      link.setAttribute("aria-current", "location");
+      const url = new URL(link.href, window.location.href);
+      const moduleMatch = url.pathname.match(/modulo(\d+)\.html$/i);
+      saveSidebarState({
+        lastLinkHref: url.href,
+        lastLinkText: link.textContent.trim(),
+        lastModule: moduleMatch ? Number(moduleMatch[1]) : 0,
+        lastSectionId: url.hash ? decodeURIComponent(url.hash.slice(1)) : ""
+      });
+    } else {
+      saveSidebarState({ lastLinkHref: "", lastLinkText: "", lastModule: currentModule, lastSectionId: "" });
+    }
   }
   function updateActiveLink() {
     if (!location.hash) {
@@ -266,6 +291,10 @@ document.addEventListener("DOMContentLoaded", () => {
         targets.forEach(target => scrollObserver.observe(target));
       };
       createObserver();
+      if (!toc.querySelector('a[aria-current="location"]')) {
+        const firstRelevant = targets.find(target => target.getBoundingClientRect().bottom > getActivationBand().offset);
+        if (firstRelevant) setActiveLink(targetLinks.get(firstRelevant));
+      }
       window.addEventListener("resize", createObserver, { passive: true });
       return;
     }
@@ -285,6 +314,10 @@ document.addEventListener("DOMContentLoaded", () => {
         })).filter(item => item.link && item.rect.top <= bandBottom && item.rect.bottom > offset)
           .sort((a, b) => Math.abs(a.rect.top - offset) - Math.abs(b.rect.top - offset));
         if (candidates.length) setActiveLink(candidates[0].link);
+        else if (!toc.querySelector('a[aria-current="location"]')) {
+          const firstRelevant = targets.find(target => target.getBoundingClientRect().bottom > offset);
+          if (firstRelevant) setActiveLink(targetLinks.get(firstRelevant));
+        }
       });
     };
     window.addEventListener("scroll", updateFromScroll, { passive: true });

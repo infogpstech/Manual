@@ -202,6 +202,18 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await deepPage.goForward();
   await deepPage.waitForFunction(()=>location.hash==='#m3-inicio-procedimiento-instalacion'&&document.activeElement?.id==='m3-inicio-procedimiento-instalacion',{timeout:15000});
   record('Adelante restaura hash y foco',new URL(deepPage.url()).hash==='#m3-inicio-procedimiento-instalacion'&&await deepPage.locator('#m3-inicio-procedimiento-instalacion').evaluate(el=>el===document.activeElement));
+  const persistedBeforeOpen=await deepPage.evaluate(()=>JSON.parse(sessionStorage.getItem('manual-sidebar-context-v1')||'{}'));
+  record('El tema activo se persiste por href y hash',persistedBeforeOpen.lastLinkHref?.endsWith('/modulo3.html#m3-inicio-procedimiento-instalacion')&&persistedBeforeOpen.lastSectionId==='m3-inicio-procedimiento-instalacion',JSON.stringify(persistedBeforeOpen));
+  await deepPage.locator('#manual-nav-toggle').click();
+  await deepPage.waitForFunction(()=>document.querySelector('#manual-sidebar')?.classList.contains('is-open')&&document.querySelector('#manual-toc a[aria-current="location"]')?.getAttribute('href')?.endsWith('#m3-inicio-procedimiento-instalacion'),{timeout:10000});
+  const restoredContext=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),active=sidebar?.querySelector('a[aria-current="location"]'),r=active?.getBoundingClientRect(),s=sidebar?.getBoundingClientRect();return {href:active?.getAttribute('href')||'',focused:document.activeElement===active,visible:!!r&&!!s&&r.top>=s.top-1&&r.bottom<=s.bottom+1,scrollTop:sidebar?.scrollTop||0};});
+  record('Reabrir panel restaura y enfoca el tema activo',restoredContext.focused&&restoredContext.visible&&restoredContext.href.endsWith('#m3-inicio-procedimiento-instalacion'),JSON.stringify(restoredContext));
+  await deepPage.reload({waitUntil:'networkidle'});
+  await deepPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
+  await deepPage.locator('#manual-nav-toggle').click();
+  await deepPage.waitForFunction(()=>document.querySelector('#manual-sidebar')?.classList.contains('is-open')&&document.querySelector('#manual-toc a[aria-current="location"]')?.getAttribute('href')?.endsWith('#m3-inicio-procedimiento-instalacion'),{timeout:10000});
+  record('Recarga conserva el tema contextual',await deepPage.locator('#manual-toc a[aria-current="location"]').getAttribute('href').then(h=>h.endsWith('#m3-inicio-procedimiento-instalacion')));
+  await deepPage.locator('#manual-nav-toggle').click();
   await deepPage.locator('#manual-nav-toggle').click();
   const sidebarBounds=await deepPage.locator('#manual-sidebar').boundingBox();
   const viewport=deepPage.viewportSize();

@@ -1431,3 +1431,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - **Criterios:** el tema actual se destaca y enfoca sin volver a buscarlo; no se arrastra un tema de otro módulo; no se afectan ARIA, foco, búsqueda ni responsive.
 - **Auditoría/plan:** `Auditoria_MAN-NAV-003_CONTEXTO-PERSISTENTE.md` y `Plan_MAN-NAV-003_CONTEXTO-PERSISTENTE.md`.
 - **Estado:** auditoría y plan registrados; implementación pendiente.
+
+
+**MAN-NAV-003 — implementación:** persistencia de href/hash/módulo/etiqueta y scroll del panel conectada al seguimiento de sección y selección TOC/búsqueda. Al abrir, el tema se resuelve por href, se hace visible y recibe foco. Añadidas pruebas Chromium de persistencia, reapertura y recarga. PASS pendiente.

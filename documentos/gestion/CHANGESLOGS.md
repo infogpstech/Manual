@@ -11749,3 +11749,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El constructor del índice ahora incorpora todos los encabezados `h2[id^='m3-']` dentro del panel raíz M3, incluidos los que se encuentran dentro de paneles secundarios.
 - Se mantiene el orden documental y los enlaces a acordeones; sin cambios de HTML/CSS.
 - Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`. QA Chromium pendiente.
+
+
+## 2026-12-08 — MAN-NAV-003
+
+- Conectada la persistencia del contexto temático del panel lateral: enlace activo, href/hash, módulo y posición del drawer.
+- La reapertura restaura la ubicación temática visible y el foco; la selección desde TOC y búsqueda guarda el destino antes de navegar.
+- QA de navegación ampliado para persistencia, reapertura y recarga. Resultado pendiente de CI.

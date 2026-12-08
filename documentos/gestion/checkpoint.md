@@ -709,3 +709,11 @@
 - Hallazgo: `saveSidebarState()` está declarada pero nunca se invoca; `openMenu()` lee `lastLinkText` que nunca se escribe. Solo se restaura `scrollTop`, no el tema activo.
 - Objetivo: guardar href/hash/módulo/etiqueta/scroll del tema actual, y restaurarlo al abrir el drawer, recargar o navegar entre módulos, sin alterar CSS ni contenido.
 - Implementación y QA Chromium pendientes.
+
+
+## MAN-NAV-003 — implementación de contexto persistente (2026-12-08)
+
+- `assets/js/navigation.js`: el enlace activo guarda href absoluto, módulo, hash y etiqueta; el scroll del panel conserva su posición. TOC y búsqueda guardan el destino antes de navegar.
+- Al abrir el drawer, se resuelve el tema por href, se desplaza dentro del panel hasta hacerlo visible y se enfoca sin mover la página. Si el módulo inicia sin hash, se selecciona el primer tema visible como contexto inicial.
+- `scripts/qa/navigation-manual.cjs`: añadidas aserciones para persistencia del tema, reapertura del panel y recarga.
+- QA Chromium pendiente; no declarar la tarea cerrada hasta PASS.
