@@ -396,3 +396,18 @@ En la figura junto a la precaución sobre positivo constante y riesgo de picos d
 
 ### Estado
 M7-IMG-009: composición combinada implementada; duplicación de foto física pendiente de retirar. M7-IMG-010: hallazgo confirmado; corrección pendiente. La auditoría visual global de M7 sigue abierta hasta completar cotejo de todas las figuras, QR/video, iconos inline y capturas finales.
+
+
+## Addendum M7-IMG-001 — secuencias de imágenes y responsividad (2026-12-08)
+
+El render de M7 confirma que no existen grupos `.image-sequence` en el HTML actual (`m7ImageSequences=0`), aunque el test focalizado define tres pares que deben permanecer agrupados: `m2_configuracion_del_relee_1/2`, `m2_configuracion_del_relee_4/5` y `m2_empalmes_1/2`. Los elementos están presentes, pero carecen de un contenedor semántico común para navegación por teclado y distribución responsive.
+
+El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado vertical en móvil/tablet (≤850 px), con imágenes limitadas en altura. El QA genérico actual no contempla esa excepción y espera alineación horizontal y hint visible a 390 px. Ajustar el test para aceptar el apilado vertical y el hint oculto de M7, sin cambiar la regla responsive aprobada.
+
+### Plan
+1. Envolver cada par indicado en `div.image-sequence.image-sequence--m7[role=region][tabindex=0]` con `aria-label` único que empiece «Imágenes relacionadas:».
+2. Mantener el orden original de cada pareja y añadir el hint hermano previsto por la estructura, oculto en M7 según CSS.
+3. Ajustar el QA para exigir 3 grupos, dos imágenes por grupo, horizontal en escritorio y vertical en móvil; no exigir el hint móvil para grupos M7.
+4. Añadir comprobación global de una sola fotografía física Ford Territory.
+5. Retirar la segunda referencia duplicada a `ford-territory-2025-fusilera-fisica.webp` y cambiar el primer triángulo de precaución eléctrica a `warning_icon1.png` rojo; conservar amarillo en la advertencia de variación de motocicletas.
+6. Repetir captura M7 y responsive QA en los ocho viewports.

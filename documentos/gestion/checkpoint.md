@@ -603,3 +603,12 @@
 - EPC: dos iconos cargados a 19×19; Volvo: dos figuras; Z125: una composición y encabezado independiente; icono de advertencia mantiene proporción 34×37.
 - Auditoría y plan de corrección añadidos a `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
 - Siguiente paso: retirar foto duplicada, aplicar triángulo rojo en la precaución eléctrica, actualizar QA focalizado y repetir captura. La auditoría global M7 permanece abierta.
+
+
+## MAN-M7-IMG-001 — restaurar agrupación semántica de imágenes (2026-12-08)
+
+- El render M7 reporta `m7ImageSequences=0`, aunque el test y el plan identifican tres pares que deben formar grupos semánticos: configuración de relé 1/2, configuración de relé 4/5 y empalmes 1/2.
+- CSS `.image-sequence--m7` ya define escritorio horizontal y móvil/tablet vertical. El test debe respetar esa excepción y no exigir hint visible a 390 px.
+- Plan: crear tres regiones accesibles con `aria-label`, validar 3 grupos y su respuesta por viewport; además retirar foto física Ford duplicada y aplicar triángulo rojo en la precaución eléctrica.
+- Auditoría/plan: addendum en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Implementación y captura QA pendientes.
