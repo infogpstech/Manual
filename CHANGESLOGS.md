@@ -135,3 +135,10 @@
 - `scripts/qa/m3-image-layout.cjs`: añadido render de páginas fuente 23/34, métricas de recortes SVG y capturas enfocadas de recepción/probador en 390/1440 px.
 - Se comprueba el orden, los viewBox, la referencia a la página fuente, la visibilidad y el comportamiento responsive de la pareja del probador.
 - Sin cambios productivos M3; QA pendiente.
+
+
+## 2026-12-08 — MAN-M2-PERIF-QA-002 / cierre
+- QA M2 run 48162302164 artifact 16219375298 PASS en ocho anchos.
+- Se corrigió la evidencia automatizada para decodificar todas las imágenes y registrar las 37 imágenes de documento; las cinco figuras de micrófono quedaron visibles en las capturas completas.
+- Cotejo Partes VI/VII confirmado. No hubo cambios productivos en HTML/CSS/medios.
+- Se cierra el alcance de contenido y presentación visual de M2; el pinout queda limitado a los modelos/revisiones documentados.

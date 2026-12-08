@@ -30,3 +30,14 @@ Tarea: `MAN-M2-PERIF-QA-001`
 Estado: COMPLETADO.
 
 No se requieren cambios de contenido ni de posición de las imágenes en M2. La redacción web recoge compatibilidad, cableado, ubicaciones, fijación y confidencialidad. No se detectaron imágenes faltantes ni inversión de secuencia en las siete galerías/18 figuras.
+
+
+## MAN-M2-PERIF-QA-002 — validación renderizada y cierre visual (2026-12-08)
+
+- El artifact anterior 16213867732 mostraba cajas aparentemente blancas en la captura fullPage. El problema estaba en la evidencia: el script esperaba las imágenes de las galerías, pero no forzaba decodificación global antes de capturar; no se concluyó que faltaran recursos.
+- Se respaldó `scripts/qa/m2-peripherals.cjs` (blob exacto `929e142d1f96e5c5f0ae62fd444b85251db944cb`) y se corrigió para cargar/decodificar todas las imágenes, registrar sus dimensiones/visibilidad y devolver el scroll al inicio antes del fullPage screenshot.
+- Run 48162302164, job 147817766629 SUCCESS; artifact `qa-m2-peripherals-476` ID 16219375298. PASS en 320/360/390/430/768/850/1024/1440 px.
+- Resultados: 37 imágenes de documento cargadas con dimensiones renderizadas; 18 figuras en 7 galerías; cinco imágenes asociadas al micrófono cargadas y visibles (micrófono, conductores MICP/AGND, pinout, ubicación en parabrisas y luz de cabina); cero overflow, cero errores JS/consola. Todas las galerías conservan sus alt.
+- Inspección visual directa de fullPage en 390 y 1440 px: las figuras del micrófono y sus dos ubicaciones aparecen completas y en el orden correcto. La evidencia anterior con cajas blancas se descarta como captura incompleta.
+- El cotejo con Word Part VI/VII mantiene compatibilidad limitada a GV300W/GV310LAU, rojo MICP pin 1, dorado AGND pin 2 y las dos ubicaciones como referencias sujetas a evaluación del vehículo. La advertencia de airbag, cubiertas y recorrido del cable permanece.
+- Resultado: MAN-M2-PERIF-QA-001 y QA-002 CERRADOS para contenido fuente y presentación visual. No se modificó HTML, CSS ni imágenes productivas de M2.

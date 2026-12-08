@@ -154,3 +154,11 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Medios Word image2–25, image27, image30, image32 presentes; image31 se muestra en SVG accesible con máscaras. image1 es icono PDF, image26 marcador diminuto, image33 logo duplicado sin referencia de párrafo.
 - QA run 48159504574 artifact 16214002891 PASS en 390/768/1366: 28 imágenes, cero rotas/alt ausentes/overflow/errores; parejas responsive 1/2/2 columnas y tabla LED desplazable.
 - Pendiente independiente: MAN-M12-PRIVACY-001 PARCIAL, porque el original de orden de trabajo sigue accesible en assets por URL directa aunque esté enmascarado en la página.
+
+
+### MAN-M2-PERIF-QA-001 / MAN-M2-PERIF-QA-002 — cierre de cotejo y QA visual
+- Estado: CERRADO para contenido fuente y presentación visual.
+- Part VI/VII cotejadas: GV300W/GV310LAU; rojo MICP pin 1, dorado AGND pin 2; dos ubicaciones ilustradas como referencias sujetas a evaluación del vehículo; confidencialidad y solicitud del titular conservadas.
+- QA run 48162302164 artifact 16219375298 PASS en ocho anchos (320–1440 px): 37 imágenes cargadas, 18 figuras/7 galerías, cinco imágenes de micrófono visibles, cero overflow/errores.
+- El artefacto anterior con cajas blancas se descarta como evidencia incompleta; el nuevo fullPage muestra las imágenes cargadas.
+- Sin cambios productivos M2. No aplicar ubicaciones como regla universal ni extrapolar pinout a otras revisiones.

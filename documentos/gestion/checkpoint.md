@@ -1815,3 +1815,13 @@
 - Verifica dos recortes p.23 con sus viewBox y referencias a `manual023.png`; verifica dos recortes p.34 con referencias a `manual034.png`, apilado móvil y dos columnas de escritorio.
 - Se fuerza carga y decodificación de todas las imágenes antes de medir y capturar.
 - Ejecución pendiente. Sin cambios productivos en M3.
+
+
+## Checkpoint MAN-M2-PERIF-QA-002 — cierre de QA y cotejo (2026-12-08)
+
+- Commit de instrumentación: `e6bcdfc6e7c4ff72637e7ae21e0911d5ec354051`; script respaldado previamente en `documentos/gestion/respaldo/2026-12-08_MAN-M2-PERIF-QA-002/m2-peripherals.cjs`.
+- Run 48162302164, job 147817766629 SUCCESS; artifact 16219375298. PASS en 320/360/390/430/768/850/1024/1440 px.
+- Todas las 37 imágenes de M2 cargan y tienen dimensiones renderizadas; 18 figuras/7 galerías; cinco imágenes del servicio de micrófono visibles; cero overflow, errores JS o consola.
+- Inspección manual fullPage 390/1440: micrófono, conductores, pinout y dos ubicaciones aparecen correctamente. La captura anterior con espacios blancos era un falso negativo por decodificación incompleta.
+- M2 periféricos queda cerrado para cotejo de contenido y visual. No se modificó HTML/CSS productivo.
+- Siguiente etapa: completar QA de recortes fuente M3 p.23/p.34 mediante el script `m3-image-layout.cjs` actualizado en el commit `edcf3951bff45f40ec96d4a5d48ae068ccb40bd1`.
