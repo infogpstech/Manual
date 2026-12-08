@@ -1213,3 +1213,8 @@
 - La fuente `manual.html` no contiene referencias ST-907/CrediQ/R2; se registra `MAN-M11-SOURCE-001` para identificar la fuente aprobada de esta ampliación y sus tres imágenes.
 - Nuevo hallazgo `MAN-M11-EDIT-001`: metatexto «Este módulo reúne…» y «la nota de la fuente indica…». Conservar la instrucción operativa, eliminar autorreferencias y mencionar solo el alcance técnico.
 - Commit de auditoría M11: `7cf01d55a4e378509901873437b6b5a4da59eb3e`.
+
+## Registro de tareas M11 (2026-12-08)
+
+- Añadidas `MAN-M11-SOURCE-001` (trazabilidad de contenido ST-907) y `MAN-M11-EDIT-001` (metatexto).
+- Commit de tareas: `5641b993544f43d11e97ae63cf3765fe3daf5d5e`.
