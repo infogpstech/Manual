@@ -11589,3 +11589,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M5: se retiraron medidas de cubos y asociación Ford Escape 2008–2012 sin respaldo localizado; se conserva la selección por fijación real.
 - Auditoría y plan: `Auditoria_QA-VIS-016_M4-M5.md`, `Plan_QA-VIS-016_M4-M5.md`.
 - Revisión estática; sin cambios de comportamiento ni QA visual. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — Consolidación acumulativa M1–M3
+- M1: reestructuración de presaberes GPS/GNSS, distinción GPS de navegación frente a GPS Tracker, comunicación celular/LBS y sistemas de encendido; ampliación del glosario con Unidad PRO/ST-907, JC371, custodia, unidades recuperadas/obsoletas y servicios Roadlink/Transtack/Roadlink Pro.
+- M1: Fundamentos de Electrónica Vehicular comienza por arquitectura y recorrido de energía, batería/carga, masa/chasis, distribución, fusibles, relés y señales; se evita repetir conceptos básicos.
+- M2: clasificación separada de localización, telemetría/sensores, control/seguridad y audio; botón SOS, inmovilizador/paro y apertura remota con conceptos propios. Icono GND junto a Pin 6; galerías en columna; retirada de frase del buzzer indicada por el responsable.
+- M3: formularios y registro OT en acordeones independientes, mapa conceptual, nota de seguridad manual reubicada y acordeones individuales para secciones principales; navegación preserva contexto lateral y abre paneles antecesores.
+- Revisión estática. Las pruebas de navegador/responsive y aceptación Beta quedan separadas y pendientes.

@@ -281,3 +281,12 @@
 - Auditoría: `Auditoria_QA-VIS-016_M4-M5.md`; plan: `Plan_QA-VIS-016_M4-M5.md`.
 - Revisión estática; sin navegador ni QA visual.
 - **Siguiente tarea independiente:** continuar con el resto de P2 del backlog y con las implementaciones seguras no bloqueadas por decisiones OEM. La auditoría visual final sigue al término del plan.
+
+
+## Consolidación acumulativa de implementaciones M1–M3 — 2026-12-08
+
+- Se consolidó el contenido de presaberes y glosario M1 en el árbol vigente, junto con la reorganización de Fundamentos de Electrónica Vehicular. La explicación GNSS evita resolver la consulta pendiente de terminología y conserva latitud, longitud y altitud.
+- Se consolidó la clasificación de capacidades M2, separando localización, telemetría/sensores, control/seguridad y audio. Se corrigió el uso del icono GND, se retiró la frase indicada del buzzer y las galerías se apilan en una columna.
+- M3 mantiene formularios y registro de OT en acordeones estáticos separados, el mapa conceptual y la nota de seguridad reubicada. main.js convierte los encabezados de las demás secciones M3 en acordeones individuales antes de inicializar los listeners, conservando los IDs.
+- Se mantienen los cambios de navegación por anclas y persistencia de contexto del panel lateral.
+- Revisión estática; los acordeones dinámicos requieren validación funcional en navegador/CI. No se declara QA visual ni Beta.

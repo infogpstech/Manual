@@ -1,4 +1,36 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const m3Root = document.getElementById("m1_inspeccion_de_vehiculo");
+  if (m3Root && /modulo3\\.html$/i.test(window.location.pathname)) {
+    const sectionHeadings = Array.from(m3Root.querySelectorAll("h2[id^='m3-']"))
+      .filter(heading => heading.id !== "m3-flujo-trabajo-profesional")
+      .filter(heading => heading.closest(".panel") === m3Root);
+    sectionHeadings.forEach(heading => {
+      const parent = heading.parentElement;
+      if (!parent || parent.closest(".panel") !== m3Root) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "accordion";
+      button.textContent = heading.textContent.trim();
+      const panel = document.createElement("div");
+      panel.className = "panel";
+      panel.id = "m3-section-" + heading.id;
+      button.setAttribute("aria-expanded", "false");
+      button.setAttribute("aria-controls", panel.id);
+      parent.insertBefore(button, heading);
+      parent.insertBefore(panel, heading);
+      panel.appendChild(heading);
+      let node = panel.nextSibling;
+      while (node) {
+        const containsNextSection = node.nodeType === 1 &&
+          (node.matches("h2[id^='m3-']") || node.querySelector("h2[id^='m3-']"));
+        if (containsNextSection) break;
+        const next = node.nextSibling;
+        panel.appendChild(node);
+        node = next;
+      }
+    });
+  }
+
   const accordions = Array.from(document.querySelectorAll(".accordion"));
   let activeAccordion = null;
   let lastScrollY = window.scrollY;
