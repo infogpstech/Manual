@@ -2264,3 +2264,12 @@
 - M2 sigue abierto hasta que el nuevo QA pase y se termine el cotejo visual de todas las imágenes de páginas 9–13.
 
 - Auditoría, tareas y changelog de la depuración GV58LAU actualizados en commits `ee4eb5af2df5862ee6b34ea1e80b1ddf989fbaf3`, `9c8b47bf002d01127ec6873c9819dd5ec2affbcc` y `8f4292e54a817d12ef7ea9be816e4f3bc66ca9d8`; falta QA Chromium posterior al commit HTML.
+
+
+## Checkpoint MAN-M2-CLOSE-001 — M2 cerrado y siguiente M3 (2026-12-08)
+- Estado M2: CERRADO tras cotejo visual de páginas fuente 9–13 e implementación de los cambios de orden y presentación.
+- QA focalizado final: run `48189679494`, artifact `qa-m2-peripherals-503`; PASS 8/8 viewports (320, 360, 390, 430, 768, 850, 1024, 1440 px), 0 overflow, 34/34 imágenes cargadas, 7 galerías/18 figuras.
+- Modelos obsoletos y actuales en una fila horizontal; orden obsoletos igual a fuente; _5/_6 juntos; advertencias después de imágenes GV58LAU y GV75W; dos figuras suplementarias ajenas a la fuente retiradas.
+- Auditoría cerrada: `d3064b17cde7d875392f231a2ed4ea34fe6fd219`; tareas cerradas: `659d1c5b55c945dc888326a8e7a4f445f8bba9d0`.
+- Siguiente etapa: M3. Prioridad: continuar implementación de los pendientes ya registrados, resolver la discrepancia del selector CSS que bloqueó el workflow de extracción y revisar imágenes/composición contra fuentes PDF/Word/HTML.
+- `main` permanece intacta; todos los cambios se aplicaron a `redesign/manual-ux-2026-11-30`.
