@@ -102,3 +102,11 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - El run HTML5/ESLint detectó ResizeObserver como no definido en main.js. Es una API nativa del navegador y el código la utiliza correctamente.
 - Se añadió ResizeObserver como global readonly en scripts/qa/eslint-manual.config.cjs. No se modifica JavaScript de producción.
 - El workflow HTML5 se vuelve a ejecutar por el cambio del archivo de configuración.
+
+
+### Resultado QA visual 315 — análisis de incidencias
+- M2 en producción: viewports 320, 360, 390, 430, 768, 850, 1024 y 1440 px; en los ocho: HTTP 200, sin overflow, cero imágenes rotas y cero alt ausentes.
+- Las únicas 8 incidencias etiquetadas M2 proceden de una aserción obsoleta que exigía iconos 34×34. Los recursos son 34×37 y el modifier M2 escala su ancho con clamp(34px,8vw,80px), conservando la proporción original 34:37.
+- Se actualizó visual-manual.cjs para validar el tamaño responsive y la proporción 34:37, en vez de exigir 34×34.
+- Las demás incidencias del informe corresponden a M4, M7 y M11 y no a las nuevas galerías M2; se registran para sus tareas específicas.
+- Pendiente: repetir QA con la aserción corregida y confirmar que M2 queda sin incidencias.

@@ -2754,3 +2754,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se registró ResizeObserver como global readonly en eslint-manual.config.cjs para reconocer la API nativa usada por main.js.
 - No se modificó JavaScript productivo; se corrige un falso positivo del linter para poder evaluar HTML5/JS.
 - Próximo: revisar el run HTML5 y QA visual responsive.
+
+## 2026-12-08 — MAN-CORR-C05: calibrar QA de iconos M2
+- QA visual 315 confirma M2 sin overflow, imágenes rotas ni alt ausentes en ocho viewports.
+- Se corrigió la aserción obsoleta 34×34 para validar triángulos 34×37 y escala responsive clamp(34px,8vw,80px).
+- Incidencias restantes de M4/M7/M11 se separan de C05.
+- Próximo: repetir QA visual y cerrar C05 si M2 permanece sin incidencias.

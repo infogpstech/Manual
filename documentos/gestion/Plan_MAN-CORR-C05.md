@@ -59,3 +59,11 @@ El repositorio expone PNG de páginas completas, no los objetos gráficos indivi
 - Workflow de extracción finalizó SUCCESS.
 - 14 medios originales y 6 galerías integradas con manifiesto de hashes/dimensiones.
 - **Pendiente para aceptación:** QA visual del sitio integrado en 390/768/1366 px; revisar orden, tamaño, captions, overflow, sticky y accesibilidad. C05 permanece abierta.
+
+
+## QA visual 315 — resultado y corrección del test
+- M2: ocho viewports (320–1440 px), sin overflow, imágenes rotas ni alt ausentes.
+- La prueba falló por una expectativa desactualizada de iconos 34×34; los triángulos fuente son 34×37 y los tres avisos M2 escalan de acuerdo con clamp(34px,8vw,80px), preservando su proporción.
+- Se ajustó scripts/qa/visual-manual.cjs para validar el ancho responsive y la proporción fuente 34:37.
+- Incidencias de M4/M7/M11 quedan fuera del alcance C05 y se registran para sus tareas correspondientes.
+- Siguiente: repetir QA visual con la aserción corregida.

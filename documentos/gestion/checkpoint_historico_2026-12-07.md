@@ -711,3 +711,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - **Limitación:** inspección visual real en navegador pendiente por falta de navegador/previsualizador integrado. No declarar aceptación visual ni PASS en 360/390/768/1366 hasta verificar.
 - **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, después de completar la inspección visual pendiente de A02. Mantener A02 abierto solo para esa verificación visual.
 - **HEAD anterior:** 12394a0dab8e7690df21f28bce0fd899d0deccaf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-CORR-A02-PREVIEW-116 (2026-12-07)
+- **Ajuste de precisión:** el offset CSS se afinó de 4.5rem a 3.5rem porque el documento ya aporta `scroll-padding-top:1rem`; el offset combinado queda en 4.5rem (72 px), evitando espacio superior excesivo.
+- **Previsualización:** mockup local con estructura y reglas CSS relevantes, Playwright 1.57.0 / Chromium 144.0.7559.96.
+- **Viewports:** 360×800, 390×844, 768×1024 y 1366×900. Targets: accordion, panel y encabezado. En 360/390/768, target y=72.2 px; borde inferior del sticky y=56.4 px; cero intersecciones. En 1366 el botón no aparece.
+- **Inspección visual:** capturas 390×844 y 768×1024 revisadas. Es un mockup focalizado, no una captura del sitio completo; falta confirmación integrada porque el navegador local no pudo resolver acceso a GitHub por red.
+- **Estado:** regla ajustada; mockup PASS; inspección del sitio completo pendiente. No se declara aceptación integrada total.
+- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, con auditoría y checkpoint de inicio separados.
+- HEAD anterior: 08138048eabbebd9dd800518c65d92776983ef52. main sin cambios.

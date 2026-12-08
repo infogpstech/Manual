@@ -93,3 +93,10 @@ El script scripts/integrar_perifericos_m2.py valida hashes Git de las fuentes y 
 - El orden de micrófono sigue la fuente: accesorio, conductores, conector de 16 pines, tabla MICP/AGND y dos ubicaciones.
 - Se corrigió el orden del botón de pánico en la fase previa.
 - C05 no se cierra todavía: falta validar render integrado a 390/768/1366 px, altura/alineación de figuras, ausencia de overflow y relación con el control sticky.
+
+
+## QA visual 315 — análisis por módulo
+- Producción M2 comprobada a 320/360/390/430/768/850/1024/1440 px: HTTP 200, ancho de documento igual al viewport, sin overflow horizontal, cero imágenes rotas y cero alt ausentes.
+- Las 8 incidencias M2 reportadas se originan en una aserción antigua que exigía 34×34 px. Los triángulos originales tienen proporción 34:37; el modifier aplica clamp(34px,8vw,80px) al ancho y conserva altura automática.
+- Se corrigió la aserción de QA para validar el ancho esperado según viewport y la proporción 34:37. Se repetirá el workflow.
+- Las incidencias restantes corresponden a M4 (altura editorial fija), M7 (secuencias/medidas y 6 iframes frente a expectativas antiguas) y M11 (figuras ST-907 faltantes); no son regresiones de C05 y deben atenderse en tareas propias.

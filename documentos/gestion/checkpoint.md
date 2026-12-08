@@ -26,15 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-CORR-A02-PREVIEW-116 (2026-12-07)
-- **Ajuste de precisión:** el offset CSS se afinó de 4.5rem a 3.5rem porque el documento ya aporta `scroll-padding-top:1rem`; el offset combinado queda en 4.5rem (72 px), evitando espacio superior excesivo.
-- **Previsualización:** mockup local con estructura y reglas CSS relevantes, Playwright 1.57.0 / Chromium 144.0.7559.96.
-- **Viewports:** 360×800, 390×844, 768×1024 y 1366×900. Targets: accordion, panel y encabezado. En 360/390/768, target y=72.2 px; borde inferior del sticky y=56.4 px; cero intersecciones. En 1366 el botón no aparece.
-- **Inspección visual:** capturas 390×844 y 768×1024 revisadas. Es un mockup focalizado, no una captura del sitio completo; falta confirmación integrada porque el navegador local no pudo resolver acceso a GitHub por red.
-- **Estado:** regla ajustada; mockup PASS; inspección del sitio completo pendiente. No se declara aceptación integrada total.
-- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, con auditoría y checkpoint de inicio separados.
-- HEAD anterior: 08138048eabbebd9dd800518c65d92776983ef52. main sin cambios.
-
 ## MAN-CP-MAN-CORR-A01-INICIO-117 (2026-12-07)
 - **Tarea:** MAN-CORR-A01 — sincronizar el enlace activo del índice lateral con la sección visible al desplazarse manualmente.
 - **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua») para ejecutar la siguiente tarea registrada.
@@ -362,4 +353,12 @@
 - **Corrección:** scripts/qa/eslint-manual.config.cjs declara ResizeObserver como global readonly. No se modifica JavaScript de producción.
 - **Siguiente paso:** revisar el nuevo run HTML5 y completar QA responsive/accesibilidad M2.
 - **HEAD anterior:** 5e07f1c850b7540c93bba0533ae7de8e1c3d8313. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-QA-147 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — ajustar aserción de QA para la escala real de los triángulos M2.
+- **QA visual 315:** M2 en 320/360/390/430/768/850/1024/1440 px: HTTP 200, sin overflow, 0 imágenes rotas y 0 alt ausentes. Las galerías M2 no registraron incidencias.
+- **Falso positivo:** la prueba exigía 34×34 px; los iconos fuente son 34×37 y el modifier M2 conserva proporción al escalar ancho con clamp(34px,8vw,80px).
+- **Corrección:** scripts/qa/visual-manual.cjs ahora valida ancho responsive y proporción 34:37. Las incidencias restantes son de M4/M7/M11, ajenas a C05.
+- **Siguiente paso:** repetir QA visual para confirmar M2 sin incidencias y luego cerrar C05.
+- **HEAD anterior:** e1f25130bf4e024de5a2095ddd6e48d2623971c1. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
