@@ -537,7 +537,9 @@ document.addEventListener("DOMContentLoaded", () => {
     loadingNotice.remove();
     toc.setAttribute("aria-busy", "false");
     searchInput.disabled = false;
-    initializeScrollTracking();\n    const savedSidebarState = readSidebarState();\n    if (typeof savedSidebarState.scrollTop === "number") sidebar.scrollTop = savedSidebarState.scrollTop;
+    initializeScrollTracking();
+    const savedSidebarState = readSidebarState();
+    if (typeof savedSidebarState.scrollTop === "number") sidebar.scrollTop = savedSidebarState.scrollTop;
     const unavailable = results.filter(result => !result.document).map(result => result.number);
     if (unavailable.length) {
       const notice = document.createElement("p");

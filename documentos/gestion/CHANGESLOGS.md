@@ -11603,3 +11603,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M1: se incorporó una explicación conceptual de CAN Bus y BCM en Presaberes, sin publicar pinouts, valores o instrucciones de conexión no respaldadas. Se añadió el término al glosario.
 - M2: se retiró el acordeón CAN/LIN de la sección de periféricos y se conservaron las cuatro figuras de botón de pánico en orden fuente con captions individuales y disposición vertical.
 - Revisión estática; QA visual y responsive se reservan para la etapa final.
+
+
+## 2026-12-08 — Corrección de sintaxis de navigation.js
+- CI detectó secuencias de salto de línea literales en la restauración del panel lateral. Se corrigió la sintaxis antes de repetir pruebas.
+- Se registran como incidencias independientes el salto de jerarquía de encabezados en M6 y el archivo de tareas M11 ausente que bloquea el integrador ST-907.

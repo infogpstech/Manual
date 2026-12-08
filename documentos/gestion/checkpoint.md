@@ -299,3 +299,10 @@
 - Se añadió CAN Bus al glosario.
 - Las cuatro figuras del botón de pánico se agruparon en una sola galería vertical, conservando el orden documentado: pulsador redondo, pulsador rectangular, empalme/cableado y ubicación instalada. Cada figura tiene un pie que la vincula con su contenido.
 - Revisión estática; no se ejecutó navegador ni prueba responsive.
+
+
+## Corrección de sintaxis de navegación — 2026-12-08
+
+- La ejecución CI detectó que la restauración del panel lateral había quedado insertada con secuencias de salto de línea literales en navigation.js, provocando un error de sintaxis.
+- Se corrigió la secuencia y se mantiene el guardado/restauración de scroll y tema activo.
+- La misma ejecución reportó un error HTML5 independiente en M6 (h3 directamente después de h1), y el flujo de extracción falló porque el script intenta actualizar un archivo Tareas_activas_36.md inexistente. Ambos quedan registrados para corregirse por separado.
