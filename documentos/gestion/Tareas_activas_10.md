@@ -1,7 +1,6 @@
 # MAN-UX-EDITORIAL-001 — continuación UX101: cobertura de mockups M2/M4
 
 - Fase: UX101 — implementación editorial delimitada.
-- Estado: implementación de mockups completada; QA estática PASS; QA navegador pendiente.
 - Rama: redesign/manual-ux-2026-11-30.
 - HEAD base: 876863b47d75767587967b9b0c33860d0fc1c049.
 - Auditoría: documentos/gestion/Auditoria_UX101_M2_M4.md.
@@ -14,7 +13,6 @@
 
 
 ## C2 — implementación M2/M4 completada (2026-12-02)
-- Estado: implementación de mockups completada; QA estática PASS; QA navegador pendiente.
 - M2: añadidos 2.3.2 Antena GPS externa y 2.3.3 Servicio de micrófono. Jerarquía normalizada: 2.3 H2; 2.3.1–2.3.3 H3; subtítulos internos H4.
 - M4: añadidos distribución/tendido/protección, ubicación/fijación, protocolo GV300 como referencia sin pinouts, evidencia fotográfica y checklist 4.4.1–4.4.5, incluida higiene/limpieza.
 - Pruebas: 15/15 imágenes por módulo; 0 faltantes/extras, 0 alt incorrectos/ausentes, 0 rutas inexistentes, 0 IDs duplicados, etiquetas balanceadas, viewport y media query móvil.
@@ -97,7 +95,6 @@
 
 ## MAN-UX104 — habilitar QA visual real con Chromium (2026-12-02)
 - Fase UX / QA visual; prioridad P1.
-- Estado: automatización incorporada; ejecución real pendiente de verificar.
 - Rama `redesign/manual-ux-2026-11-30`; no modificar `main`.
 - Ejecutar M1–M10 en 360, 390, 768 y 1366 px.
 - Workflow `.github/workflows/qa-visual-manual.yml`; script `scripts/qa/visual-manual.cjs`; Playwright temporal, Chromium y servidor HTTP.
@@ -135,14 +132,12 @@
 
 
 ### Cierre MAN-UX104 — QA responsive Chromium (2026-12-03)
-- Estado: **PASS automatizado**. Run `47005493436`; 40/40 M1–M10 × cuatro viewports.
 - 0 overflow, 0 imágenes rotas, 0 alt ausentes, 0 errores JS, 0 HTTP/recursos locales fallidos.
 - M5 corregido en el mockup tras 3 desbordamientos iniciales; repetición completa aprobada. Artefacto `15672181056`.
 - Queda pendiente revisión manual de lector de pantalla/contraste para cierre global UX101.
 
 
 ### Cierre MAN-UX105 — QA navegación/teclado (2026-12-03)
-- Estado: **PASS automatizado**, 21/21 checks en run `47005493436`.
 - TOC, menú móvil, ARIA, foco, Tab/Shift+Tab, Escape, enlaces profundos M1/M3, expansión de acordeón y retorno al índice aprobados.
 - Artefacto `15671821388`. Lector de pantalla/WCAG requiere revisión manual.
 
@@ -150,11 +145,9 @@
 ### MAN-UX105 — ampliación de navegación M1–M10 y teclado nativo
 - Se añaden pruebas directas para el primer acordeón de los diez módulos, HTTP/hash/expansión/panel, y capturas a 390 px.
 - M1 añade activación Enter/Space y click real de retorno a index.html.
-- Estado: test implementado; ejecución pendiente.
 
 
 ### Cierre MAN-UX105 — navegación M1–M10 y teclado (2026-12-03)
-- Estado: **PASS automatizado / cerrada en alcance**. Run `47007025735`, 45/45 comprobaciones.
 - TOC 10 módulos/60 enlaces; menú móvil ARIA/foco/Tab/Shift+Tab/Escape; M1 Enter/Space y retorno real al índice; deep links M1–M10 10/10 con HTTP 200, hash y acordeón expandido; 0 excepciones JS.
 - Viewports 360/1366; enlaces profundos 390. Artefacto `15671498014`.
 - Lector de pantalla y WCAG requieren revisión manual; no se declara accesibilidad integral.
@@ -192,7 +185,6 @@
 
 
 ## MAN-UX107 — QA responsive de producción M1–M10 (2026-12-03)
-- Estado: suite incorporada; ejecución Chromium pendiente.
 - Cobertura adicional: 20 ejecuciones de módulos productivos M1–M10 en 390/1366 px, con todos los acordeones expandidos y carga de imágenes forzada.
 - Controles: HTTP, overflow, imágenes rotas, alt ausente (alt vacío permitido para decorativas), acordeones abiertos, errores JS y fallos locales.
 - Capturas full-page por módulo/viewports, reporte integrado con QA mockups/M5.
@@ -201,14 +193,12 @@
 
 
 ### Cierre MAN-UX107 — QA responsive de módulos productivos (2026-12-03)
-- Estado: **PASS / cerrada en alcance automatizado**. Run `47009179316`, 63/63 pruebas totales.
 - M1–M10 productivos 20/20 en 390/1366 px con todos los acordeones expandidos; 0 overflow, imágenes rotas, alt ausentes, errores JS o fallos locales.
 - Alt vacío de iconos decorativos se conserva como válido. Artefacto `15673493511` con 20 capturas productivas más el resto de la matriz.
 - No sustituye evaluación manual con lector de pantalla/contraste.
 
 
 ## MAN-UX108 — QA de dimensiones de imágenes e iconos (2026-12-03)
-- Estado: instrumentación añadida; ejecución pendiente.
 - M1–M10 productivos, 390/1366 px: imágenes estándar 260 px con `object-fit:contain`; excepciones de formularios/infografías conservan tamaño automático.
 - Warning icons 34×34 px; remote-control icons 24 px de alto y máximo 24 px de ancho.
 - Registra métricas renderizadas por imagen y falla ante discrepancias no justificadas. No se cambia CSS hasta verificar el resultado.
@@ -217,12 +207,10 @@
 ### MAN-UX-IMG-HEIGHT-002 — corrección de lock/unlock inline en M3
 - Run `47010051794` detectó dos iconos remotos lock/unlock en M3 de 203×260 px; el resto de figuras estándar 260 px y warning icons 34×34 estaban correctos.
 - Causa: selector `.img-container img` más específico que `.remote-control-icon`.
-- Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial.
-- Pendiente repetir matriz Chromium M1–M10.
+- Se añade override `.img-container img.remote-control-icon` con altura/máximo 24 px, inline-block y alineación vertical. Los iconos remotos y de advertencia quedan fuera de la regla de altura editorial. repetir matriz Chromium M1–M10.
 
 
 ### Cierre MAN-UX108 — QA dimensiones de imágenes e iconos (2026-12-03)
-- Estado: **PASS / cerrada**. Run `47010605291`, 63/63 ejecuciones.
 - M1–M10 producción 390/1366: imágenes estándar 260px, excepciones auto; warning icons 34×34; lock/unlock M3 20×24. 0 discrepancias.
 - Corrección CSS aplicada y verificada: `.img-container img.remote-control-icon` anula correctamente la regla editorial general.
 - Artefacto `15675376137`.
@@ -240,12 +228,12 @@
 **Ejecución de referencia:** GitHub Actions run `47013527856` — SUCCESS.
 Artefactos: navegación `15675523022`, axe-core `15675503328`, responsive `15675392633`.
 
-- **MAN-UX104 — CERRADA:** matriz de Chromium completa, 63/63 PASS, 0 incidencias.
-- **MAN-UX105 — CERRADA:** navegación, enlaces profundos, teclado y buscador, 53/53 PASS.
-- **MAN-UX107 — CERRADA:** 20 páginas productivas M1–M10 en 390/1366 px; HTTP 200, acordeones expandidos, 0 overflow, 0 imágenes rotas, 0 alt ausentes y 0 errores JS.
-- **MAN-UX108 — CERRADA:** dimensiones verificadas en los diez módulos; imágenes editoriales 260 px, iconos de advertencia 34×34 px y controles remotos 20×24 px (dentro del máximo 24 px); cero discrepancias.
-- **MAN-UX-HEIGHT-002 — CERRADA:** lock/unlock de M3 miden 20×24 px; cero discrepancias.
-- **MAN-UX-IMG-074 — CERRADA en alcance de QA visual:** M7 revisado en captura móvil 390 px; iconos lock/unlock inline 20×24 px; cero overflow/medios rotos.
+- **MAN-UX104:** matriz de Chromium completa, 63/63 PASS, 0 incidencias.
+- **MAN-UX105:** navegación, enlaces profundos, teclado y buscador, 53/53 PASS.
+- **MAN-UX107:** 20 páginas productivas M1–M10 en 390/1366 px; HTTP 200, acordeones expandidos, 0 overflow, 0 imágenes rotas, 0 alt ausentes y 0 errores JS.
+- **MAN-UX108:** dimensiones verificadas en los diez módulos; imágenes editoriales 260 px, iconos de advertencia 34×34 px y controles remotos 20×24 px (dentro del máximo 24 px); cero discrepancias.
+- **MAN-UX-HEIGHT-002:** lock/unlock de M3 miden 20×24 px; cero discrepancias.
+- **MAN-UX-IMG-074 en alcance de QA visual:** M7 revisado en captura móvil 390 px; iconos lock/unlock inline 20×24 px; cero overflow/medios rotos.
 - **C2 M2/M4 — QA navegador CERRADA:** los dos mockups forman parte de la matriz de 40 páginas/4 viewports; 0 incidencias.
 - **MAN-UX-EDITORIAL-001:** QA estática y responsive automatizada completadas; permanece abierta únicamente para prueba manual de lector de pantalla.
 - **MAN-UX106:** 22 escaneos axe-core, 0 violaciones confirmadas; estado REVIEW por frame-tested M7 (contenido cross-origin) y color-contrast M10 móvil (incomplete ya triageado).
