@@ -304,6 +304,21 @@ jobs:
           if not scans:
               raise SystemExit('No se encontraron documentos Word Parte I–VII')
           PY
+      - name: Recortar figura Volvo de la página fuente 63
+        run: |
+          python3 -m pip install --break-system-packages pillow
+          python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          source = Path('documentos/fuentes/manual/manual063.png')
+          output = Path('m7-source-media/m7_volvo_distribucion_fusibles_reles_p63.png')
+          with Image.open(source) as page:
+              if page.size != (918, 1188):
+                  raise SystemExit(f'Dimensiones inesperadas en la página 63: {page.size}')
+              crop = page.crop((414, 864, 846, 1116))
+              crop.save(output, format='PNG', optimize=True)
+              print(f'VOLVO_P63_CROP: {output} {crop.size}')
+          PY
       - name: Publicar medios fuente extraídos
         uses: actions/upload-artifact@v4
         with:
