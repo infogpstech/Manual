@@ -145,3 +145,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 ### Corrección de trazabilidad de fuente — M2
 - La fuente Word correspondiente al contenido de las páginas 9–13 (M2) es `Manual Borrador_parte I.docx`, no Parte II. La evidencia ya inspeccionada de la composición original es `word/media/image3.png` del documento Parte I (párrafo 227), con el orden GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp.
 - La comparación pendiente de los recursos complementarios del arnés GV58LAU debe hacerse contra Word Parte I y PDF/HTML de páginas 12–13. Se corrige la referencia errónea a Parte II en los registros anteriores; no cambia la implementación visual ya aplicada.
+
+
+## MAN-M2-SOURCE-VIS-004 — figuras suplementarias fuera de la fuente (2026-12-08)
+- En la página fuente 12 (`manual012.png`), el bloque GV58LAU muestra tabla, composición B1 _8 y advertencia; no aparecen dos fotografías independientes del arnés ni el párrafo adicional que se había insertado en la web.
+- CORREGIDO: commit `c36df390910c19597d04a1cf4c27bedffd921fd0`. Se retiraron las figuras `m2_arnes_gv58lau_conector_fuente.jpeg` y `m2_arnes_gv58lau_fusible_fuente.png` y el párrafo complementario asociado. Se conservó la composición _8 original y la advertencia queda debajo, como en la fuente.
+- Página 13: advertencia GV75W permanece después de la composición _11.
+- QA focalizado previo a este retiro: PASS; repetir tras la modificación.
