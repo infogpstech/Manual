@@ -2,7 +2,7 @@
 
 ## MAN-M3-VISUAL-001 — Auditoría visual y corrección de M3
 - Fase: implementación posterior a auditoría registrada.
-- Estado: hallazgos implementables 001–004 aplicados; QA Chromium PASS y Code Review completado. Pendiente contraste de recepción con Word Parte III (VIS-005) y decisión técnica del probador (VIS-009), registrados por separado.
+- Estado: hallazgos implementables 001–004 aplicados; pendiente VIS-005 por diferencia de composición confirmada en PDF p.23 y VIS-009 por decisión técnica del probador. La comparación no depende de Word Parte III: el PDF es la fuente equivalente indicada por el usuario.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: comparar el módulo con `documentos/fuentes/manual/manual.html` y sus páginas PNG; mantener correspondencia de contenido, figuras, textos dentro de imágenes, tamaño, proporción, alineación, orden y contexto; convertir QR a reproductores YouTube en el módulo donde existan; conservar el glosario al final.
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.
@@ -56,7 +56,7 @@
 - Capturas 390 px y 1440 px revisadas.
 
 ## MAN-M7-VISUAL-001 — auditoría renderizada y secuencias de figuras
-- Estado: auditoría de fuente y recuperación de brechas implementada; QA geométrico de secuencias PASS. Auditoría visual integral y cotejo de recursos Ford siguen abiertos.
+- Estado: QA geométrico de secuencias PASS y orden GV58LAU cotejado con p.45. Auditoría visual integral y comparación de los recursos Ford PNG/WEBP siguen abiertos; la descarga segmentada del PNG no produjo una imagen verificable.
 - Captura actual: run `48131318690`, artifact `qa-rendered-m7-430`, ID `16200122627`; ocho viewports, 59 imágenes, cero rotas/alt ausentes/overflow; EPC inline, figuras Volvo/Z125 y warning icon con proporción correcta.
 - Tres grupos de imágenes (4/2/4) verificados con Chromium: columna hasta 850 px, fila desde 1024 px, orden conservado e hints ocultos; PASS en ocho viewports, artifact `qa-rendered-m7-432` ID `16198883476`.
 - Pendiente: comparar ambos archivos de fotografía física Ford (PNG 1068×1658 / WEBP 755×947) y completar cotejo de todas las páginas fuente.
@@ -144,7 +144,7 @@
 - QA visual MAN-M9-VISUAL-001: PASS; la tarea editorial no bloquea el cierre visual.
 
 ## MAN-M10-SOURCE-001 — conciliar contenido de M10 con la fuente
-- Estado: ABIERTO.
+- Estado: PARCIAL — glosario duplicado retirado de M10 y centralizado en M1; sigue abierta la trazabilidad de los apartados de fabricantes.
 - Hallazgo: glosario web de 19 entradas frente a 14 en p.8; falta «Pruebas de Plataforma» como entrada independiente; existen ampliaciones y definiciones reescritas. Los apartados de fabricantes no se localizaron con esos títulos en el HTML fuente consultado.
 - Acción propuesta: conciliar el glosario y documentar qué apartados de fabricantes son ampliaciones aprobadas de la versión web.
 - Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-SOURCE-001.
@@ -176,13 +176,13 @@
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
 
 ## MAN-M12-IMG-001 — alt genéricos y no descriptivos
-- Estado: ABIERTO.
+- Estado: COMPLETADO — 18 descripciones alternativas actualizadas tras inspeccionar los recursos originales; se eliminaron los alt genéricos.
 - Hallazgo: 10 imágenes utilizan alt genérico («Ilustración relacionada…», «4.3 Diagrama» o una instrucción en vez de describir la imagen).
 - Acción propuesta: describir el contenido visual real de cada imagen.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
 
 ## MAN-M12-IMG-002 — alt duplicados y logotipo
-- Estado: ABIERTO.
+- Estado: COMPLETADO — se individualizaron alt repetidos de los pasos 5 y 7 y se conservó el alt descriptivo del logotipo.
 - Hallazgo: alt repetidos entre imágenes distintas en pasos 5 y 7; el logotipo Tracklink tiene un alt que reproduce el texto de Consideraciones finales.
 - Acción propuesta: individualizar los alt y describir el logotipo o marcarlo decorativo si corresponde.
 - Evidencia: `Auditoria_MAN-M12-VISUAL-001.md`.
