@@ -11850,3 +11850,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `assets/css/style.css`: conectores del flujo, adaptación vertical para tablet/móvil, composición responsive de figuras de encendido y tabla de posiciones.
 - `scripts/qa/m3-battery-sequence.cjs`: añadidas aserciones de flujo, imágenes, tabla y orden de secciones.
 - QA Chromium pendiente de ejecución y revisión visual de capturas.
+
+
+## 2026-12-08 — corrección de integridad documental MAN-M3-VISUAL-001
+
+- Restaurado `documentos/gestion/checkpoint.md` desde el blob íntegro previo y separado correctamente de `Auditoria_MAN-M3-VISUAL-001.md`.
+- Se conserva el historial del checkpoint; no se modificó el código productivo durante esta corrección documental.

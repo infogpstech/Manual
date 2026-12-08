@@ -121,3 +121,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Resultado: commit documental `a76de9f0e816265877f5300a9ae600ce64d29ac9`, actualización de referencia confirmada con `expected_sha` coincidente.
 - El método de árboles multiarchivo volvió a responder correctamente; no fue necesario cambiar a Contents API. No se utilizó force push ni se modificó `main`.
 - El incidente queda resuelto; reutilizar este flujo y verificar siempre el HEAD antes de actualizar la referencia.
+
+
+### BLK-013 — asignación cruzada de checkpoint y auditoría (RESUELTO, 2026-12-08)
+- En el commit `fcbf55c4c6272ad73926016117761ba212788bf1`, por un error de correspondencia entre rutas y contenidos al construir los blobs, `checkpoint.md` recibió temporalmente el contenido de la auditoría y `Auditoria_MAN-M3-VISUAL-001.md` recibió el checkpoint.
+- Detección: comparación de tamaño, encabezado y número de líneas entre las versiones en `a76de9f0e816265877f5300a9ae600ce64d29ac9` y el commit de implementación.
+- Solución: restaurar cada archivo desde su blob correcto del commit anterior y añadir las entradas de implementación correspondientes por separado. El checkpoint íntegro (837 líneas) queda conservado.
+- No se perdió el historial original; el código productivo de M3 permanece en el commit fcbf55c.
+- Estado: RESUELTO; revisión posterior confirma que el encabezado de checkpoint y el encabezado de auditoría corresponden a sus rutas.
