@@ -1434,3 +1434,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-003 — implementación:** persistencia de href/hash/módulo/etiqueta y scroll del panel conectada al seguimiento de sección y selección TOC/búsqueda. Al abrir, el tema se resuelve por href, se hace visible y recibe foco. Añadidas pruebas Chromium de persistencia, reapertura y recarga. PASS pendiente.
+
+
+## MAN-M4-UX-CHECKLIST-001 — evitar duplicación de verificación final
+- Se retiró la repetición de cinco puntos de limpieza que duplicaba el bloque 5 del checklist único; el desarrollo remite al checklist canónico.
+- Se sustituyó la exigencia de «ocultar» unidad GPS/relés por ubicación conforme a procedimiento, instalación, protección y aseguramiento.
+- La recomendación de soldadura de micrófono sigue pendiente de cotejo directo; no publicar una conclusión general.
+- Auditoría/plan: `Auditoria_MAN-M4-UX-CHECKLIST-001.md` y `Plan_MAN-M4-UX-CHECKLIST-001.md`. QA pendiente.

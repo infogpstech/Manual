@@ -11756,3 +11756,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Conectada la persistencia del contexto temático del panel lateral: enlace activo, href/hash, módulo y posición del drawer.
 - La reapertura restaura la ubicación temática visible y el foco; la selección desde TOC y búsqueda guarda el destino antes de navegar.
 - QA de navegación ampliado para persistencia, reapertura y recarga. Resultado pendiente de CI.
+
+
+## 2026-12-08 — MAN-M4-UX-CHECKLIST-001
+
+- Eliminada la duplicación de cinco puntos de limpieza al remitir al checklist post-instalación único.
+- Corregido el lenguaje de ubicación para no exigir ocultamiento universal de unidad GPS y relés.
+- Pendiente QA Chromium; la recomendación de soldadura específica de micrófono sigue sujeta a cotejo de fuente.

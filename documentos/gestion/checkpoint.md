@@ -717,3 +717,11 @@
 - Al abrir el drawer, se resuelve el tema por href, se desplaza dentro del panel hasta hacerlo visible y se enfoca sin mover la página. Si el módulo inicia sin hash, se selecciona el primer tema visible como contexto inicial.
 - `scripts/qa/navigation-manual.cjs`: añadidas aserciones para persistencia del tema, reapertura del panel y recarga.
 - QA Chromium pendiente; no declarar la tarea cerrada hasta PASS.
+
+
+## MAN-M4-UX-CHECKLIST-001 — implementación (2026-12-08)
+
+- Se eliminó la repetición de cinco puntos de limpieza al final de §4.4.5; ahora remite al bloque 5 del checklist único de 27 puntos.
+- Se corrigió la redacción que presentaba «ocultar» unidad GPS/relés como requisito universal. La ubicación se define por procedimiento aprobado, instalación, protección y acceso de mantenimiento.
+- La recomendación específica de soldadura para micrófono sigue pendiente de cotejo directo de fuente; no se generalizó.
+- Producción: commit `e5bd585ed44dbbe40c6e1f085fb09aaa4d8d67da`; QA Chromium pendiente.
