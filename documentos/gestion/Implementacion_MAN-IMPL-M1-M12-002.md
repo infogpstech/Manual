@@ -160,3 +160,9 @@ No se modificó `main`; no se realizaron merge ni rebase.
 - M12: fuente OEM cotejada; alts y advertencias completados; privacidad pendiente.
 - M7: comparación Ford PNG/WEBP pendiente.
 - M10: trazabilidad parcial de fabricantes.
+
+
+### M7 — nuevo intento de recuperación del PNG Ford
+- Se probaron lecturas base64 por rangos: 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas devuelven fragmentos, pero la reconstrucción completa en una sola ejecución excede el límite RPC.
+- No se obtuvo una imagen PNG verificable ni se sustituyó por el WebP. Se mantienen ambos recursos sin cambios.
+- Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, BLK-017.
