@@ -217,3 +217,13 @@
 - Verificación manual: M2 nota antes de galería; dos imágenes de ubicación permanecen en orden; 18 figuras M2. M3 comprobación → arranque → registro posterior; diagramas de batería serie antes de paralelo. Sin suite larga; no se declara PASS automatizado nuevo.
 - Pendientes abiertos: aprobación OEM de la ubicación concreta del micrófono; decisión técnica sobre probador de línea M3/M5; contraste Word Parte III para composición de recepción.
 - Siguiente: continuar con revisión e implementación M4, sin omitir M2/M3 pendientes bloqueados.
+
+## Implementación productiva M4–M6 — MAN-IMPL-M4-M6-001 — 2026-12-08
+
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
+- M4: implementada limpieza de metatexto y aclaración de ubicación protegida con acceso para mantenimiento. 27 imágenes preservadas. Commit `71905757058015822ca736404d8ed2ff4b0d2a73`.
+- M5: retirado el bloque procedimental duplicado de desmontaje; las herramientas plásticas siguen identificadas y en orden. Se eliminó la duplicación de advertencia de batería y metatexto. 29 imágenes preservadas. Commit `f9006f5ce216500c87890d5e06c8efa640162d10`.
+- M6: incorporado almacenamiento de piezas, registro fotográfico de orientación y nota de daños accidentales con icono amarillo; se conserva el icono rojo de riesgo eléctrico. Commit `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
+- Revisión manual: metatexto M4 intervenido ausente; M5 sin bloque de procedimiento duplicado; M6 imágenes 13→15→16 y nota amarilla después de la secuencia.
+- No se ejecutaron suites largas ni se declara PASS automatizado nuevo.
+- Siguiente: M7.
