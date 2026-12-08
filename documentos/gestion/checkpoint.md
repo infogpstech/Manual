@@ -1925,3 +1925,11 @@
 - M12: glosario final añadido después de Consideraciones finales; 31 términos existentes + cinco nuevos. Capturas móvil/desktop del artifact `16219257121` inspeccionadas.
 - Job dedicado M12 falló únicamente por conteo esperado 19 vs 20 acordeones en cuatro viewports; el job «estructura y figuras M12» pasó. MAN-QA-EXPECTATIONS-003 registra el conteo obsoleto.
 - MAN-M12-PRIVACY-001 sigue parcial: recurso original de orden de trabajo accesible públicamente.
+
+
+## Checkpoint MAN-M3-EDIT-001/002 — duplicación y metatexto (2026-12-08)
+
+- HEAD previo: `5a8c70c8ada3c4811d13458372b2001ca31bc10a`; rama `redesign/manual-ux-2026-11-30`.
+- M3 HTML actual contiene dos pares de encabezados duplicados: 3.1.2 (Formularios de recepción / Formulario de Orden de Trabajo) y 3.1.3 (Registro de la Orden de Trabajo / Aproximación inicial con el cliente). La fuente Word Parte III estructura el contenido como secciones 9–12, no como 3.1.x; la jerarquía web debe resolverse por tema/orden, sin renumerar por suposición.
+- MAN-M3-EDIT-002: párrafo §3.1.8 «Para evitar duplicar esa lista… indicados en la fuente» es metatexto web-only, no localizado en Word Parte III. Reformular en fase editorial conservando elementos técnicos.
+- QA de recortes p.23/p.34 continúa PASS y cerrado; no se realizaron cambios productivos.

@@ -310,3 +310,11 @@
 - El traslado del glosario añadió un acordeón: 20 reales frente a 19 esperados en `scripts/qa/visual-m12.cjs` (360/390/768/1366 px).
 - Artifact `qa-visual-render-m12-dashcam-16` ID `16219257121`; cuatro capturas generadas. El job de estructura y figuras M12 pasó; la tabla del glosario aparece al final sin overflow.
 - Ajuste de expectativa pendiente; no revertir el glosario ni cambiar HTML durante la auditoría.
+
+
+## MAN-M3-EDIT-001 / MAN-M3-EDIT-002 — hallazgos adicionales (2026-12-08)
+
+- Se confirman dos pares de encabezados duplicados: 3.1.2 (Formularios de recepción / Formulario de Orden de Trabajo) y 3.1.3 (Registro de la Orden de Trabajo / Aproximación inicial con el cliente). No renumerar hasta resolver jerarquía.
+- La fuente Word Parte III usa secciones 9–12 y no una numeración 3.1.x; usar correspondencia temática/orden para definir la numeración web.
+- M3 §3.1.8 contiene el metatexto «Para evitar duplicar esa lista… elementos específicos … indicados en la fuente», no localizado en Word Parte III. Debe reformularse en fase editorial sin perder los elementos técnicos.
+- Estado: ABIERTO para corrección autorizada; sin cambios productivos durante la auditoría.

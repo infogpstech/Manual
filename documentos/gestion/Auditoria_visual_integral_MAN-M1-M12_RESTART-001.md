@@ -88,3 +88,9 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - La captura móvil M12 de artifact `qa-visual-render-m12-dashcam-16` ID `16219257121` muestra el glosario al final; el desktop 1366 px conserva la secuencia. La tabla no desborda el viewport.
 - La prueba `visual-m12.cjs` reportó cuatro fallos, todos por conteo: esperaba 19 acordeones y encontró 20 en 360/390/768/1366 px. No se detectaron otros fallos en ese script; el job global «estructura y figuras M12» terminó success.
 - Clasificación: expectativa QA obsoleta por el nuevo acordeón de glosario, no defecto visual. Actualizar la expectativa en la fase autorizada de ajuste de herramientas.
+
+
+## M3 — ampliación de hallazgos editoriales (2026-12-08)
+
+- Se amplía MAN-M3-EDIT-001: duplicación de numeración en 3.1.2 y 3.1.3. El Word Parte III usa secciones 9–12, por lo que la jerarquía web debe reconstruirse por correspondencia temática; no copiar números sin cotejo.
+- Se registra MAN-M3-EDIT-002: el texto web «Para evitar duplicar esa lista… indicados en la fuente» es metatexto de edición y no se encontró en Word Parte III. Mantener el contenido técnico y retirar la referencia a la fuente en fase autorizada.

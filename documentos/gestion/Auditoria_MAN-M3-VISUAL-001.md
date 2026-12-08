@@ -225,3 +225,17 @@
 - Chromium PASS en 320/360/390/430/768/1024/1440 px: cuatro recortes, referencias a los PNG fuente, dimensiones positivas, disposición responsive esperada, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
 - Capturas inspeccionadas: `m3-reception-390.png`, `m3-reception-1440.png`, `m3-tester-pair-390.png`, `m3-tester-pair-1440.png`; identidad y composición de las fotografías confirmadas.
 - Estado: QA visual de recortes M3 CERRADO. MAN-M3-EDIT-001 continúa ABIERTO: confirmar la numeración de los encabezados duplicados contra Word Parte III antes de cambiarla. No se modificó HTML/CSS productivo durante esta revisión.
+
+
+## MAN-M3-EDIT-001 ampliado — numeración y metatexto (2026-12-08)
+
+- La inspección del HTML vigente identifica dos pares de encabezados con numeración duplicada: `3.1.2. Formularios de recepción` (línea 71 aprox.) y `3.1.2. Formulario de Orden de Trabajo` (línea 74); `3.1.3. Registro de la Orden de Trabajo` (línea 109) y `3.1.3. Aproximación inicial con el cliente` (línea 130).
+- El texto fuente `Manual Borrador_parte III.docx` estructura el contenido como secciones 9, 10, 11 y 12, no usa la numeración interna 3.1.x; por ello, la correspondencia de jerarquía debe verificarse por tema/orden, no copiar números fuente de forma literal. No renumerar por suposición.
+- La sección 3.1.8 contiene una frase que vuelve a numerar un párrafo como «3.1.6.»; no es encabezado, pero debe revisarse si la referencia apunta a la sección correcta.
+
+## MAN-M3-EDIT-002 — metatexto sobre duplicación y fuente (2026-12-08)
+
+- Ubicación: `modulos/modulo3.html`, §3.1.8 «Revisión complementaria del interior», párrafo que comienza «Para evitar duplicar esa lista…» (línea 282 aprox.).
+- Texto web: «Para evitar duplicar esa lista, esta sección complementa la revisión con los elementos específicos de preparación indicados en la fuente».
+- No se identifica en el texto extraído de Word Parte III; describe una decisión editorial de organización y menciona la fuente, no el procedimiento del técnico.
+- Clasificación: metatexto / referencia al documento fuente. Estado ABIERTO para fase de corrección autorizada. Mantener los elementos técnicos de la revisión complementaria; reformular sin aludir a duplicación ni a fuente.
