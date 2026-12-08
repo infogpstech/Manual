@@ -95,3 +95,11 @@
 - Próximo paso: mantener el hallazgo en la consolidación de correcciones autorizadas; continuar el cotejo del siguiente módulo sin cerrar los pendientes independientes de M2/M3.
 
 - Estado actualizado MAN-M10-VISUAL-001: renderizado técnico PASS (run `48134253218`, artifact `16200753919`); cinco acordeones, cero overflow/errores. La correspondencia de las páginas fuente listadas con M10 sigue pendiente; no insertar imágenes de M4/M6/M7 por duplicado.
+
+## MAN-M5-CONT-001 — coherencia del procedimiento de desmontaje entre M5 y M6
+- Estado: ABIERTO — auditoría, pendiente de decisión editorial.
+- Hallazgo: M5 mantiene el bloque textual «Técnicas para desarmar plásticos» y apartados 1.1–1.6 de las páginas 38–39, pero cuatro figuras del procedimiento ya fueron reubicadas en M6. El texto equivalente no se encontró en el HTML de M6.
+- Evidencia: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md`, sección MAN-M5-CONT-001.
+- Acción propuesta para la fase autorizada: trasladar el bloque textual 1.1–1.6 a M6 junto con las figuras, o documentar una separación editorial deliberada. Evitar duplicación.
+- Restricción actual: no modificar HTML/CSS/JS/assets durante la etapa de auditoría visual.
+- QA: el workflow general `48130173808` falló en `chromium-responsive` (149 ejecuciones, 84 incidencias); se requiere diagnóstico y ejecución focalizada posterior para M5/M6.
