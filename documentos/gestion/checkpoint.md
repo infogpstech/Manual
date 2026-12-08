@@ -1261,3 +1261,17 @@
 - Rectificación de inventario M1 y actualización QA M5 agregadas a `CHANGESLOGS.md`.
 - Commit de changelog: `cc167fa2054e0c36258b78051202d2de3c0a435f`.
 - Los registros de continuidad de M1–M12 quedan actualizados hasta el módulo 12. La auditoría visual OEM de M12 permanece abierta por falta de la guía JC371.
+
+
+## Inicio de fase de implementación MAN-IMPL-M2-M12-001 — 2026-12-08
+
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin modificaciones.
+- HEAD de inicio de fase: `4081b2173a6ef62b69996bc0fb11afa302b8dc04`.
+- Plan: `documentos/gestion/Plan_IMPLEMENTACION_CORRECCIONES_M2-M12_001.md`.
+- Prioridad: M2 → M3 → M4 → M5 → M6 → M7 → M8 → M9 → M10 → M11 → M12.
+- Regla de aceptación: texto, procedimientos, imágenes y diagramas deben mantener el mismo orden visual que la fuente aprobada PDF/Word o `manual.html`; la adaptación responsive no puede alterar el orden fuente.
+- Método de QA solicitado: revisión manual del código, recursos, diff y Code Review focalizado; evitar suites largas y registrar solo comprobaciones realmente realizadas.
+- M2: código e inventario revisados. Las 7 galerías/18 figuras están presentes y no se encontró defecto de orden que autorice reordenarlas. Las ubicaciones del micrófono siguen bloqueadas hasta disponer de validación OEM por modelo/variante y criterio operativo aprobado para audio/privacidad.
+- M3: se verificó que los hallazgos principales MAN-M3-VIS-001–004 ya están implementados. MAN-M3-VIS-005 requiere contraste de Word Parte III para resolver la composición de recepción; MAN-M3-VIS-009 requiere decisión técnica por contradicción del probador. No se altera contenido técnico por inferencia.
+- Resultado de esta sesión: arranque documental y revisión manual realizados; sin cambios productivos M2/M3 porque los pendientes prioritarios carecen de fuente/decisión suficiente. Próximo paso: desbloquear M2/M3 y continuar secuencialmente con M4–M12.
+- Commits de arranque: plan `78d94555f845935d306442428a724e32e0dbd5b4`; tareas `d693cf4785a4ae0fdcaa260b502ecc8dd59f767a`.
