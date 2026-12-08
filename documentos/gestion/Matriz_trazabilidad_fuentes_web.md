@@ -2154,3 +2154,10 @@ La cobertura textual de las fuentes I–VII y los manuales de dispositivo se con
 - Puntos de conexión, recorrido del arnés, calibre 16/22, kill switch, relé de motocicleta, empalmes, encintado y terminales cotejados con PDF páginas 40–52.
 - Figura coaxial/fibra óptica ubicada en M5; diagramas de relé cortacorriente ubicados en M7. No se consideran omisiones de M4 por su asignación temática.
 - Sin QR en M4. Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.
+
+
+## Verificación de imágenes — M5/M6 (2026-12-08)
+- M5: herramientas, materiales, prevención y figura coaxial/fibra óptica (pág. 36) verificados; 29 img / 26 rutas únicas tras reubicación.
+- Las imágenes de las páginas 38–39 sobre molduras, retiro de cubiertas, panel de fusibles y desmontaje de tablero se reubicaron de M5 a M6, donde corresponde al procedimiento.
+- M6: seis imágenes después de la reubicación; QA responsive pendiente.
+- Auditorías: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md`, `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.

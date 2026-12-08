@@ -11448,3 +11448,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se cotejaron puntos de conexión, recorrido del arnés, calibres 16/22, kill switch, relé de motocicleta, empalmes, encintado y terminales con las páginas fuente 40–52.
 - Coaxial/fibra óptica se encuentra en M5; diagramas de relé cortacorriente se encuentran en M7, de acuerdo con la distribución temática.
 - No hay QR en M4. Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.
+
+
+## 2026-12-08 — MAN-IMG-M5-001 / reubicación de imágenes de desmontaje
+- Se verificó M5: herramientas, materiales, prevención y figura coaxial/fibra óptica de página 36.
+- Se detectaron cuatro imágenes de desmontaje (páginas 38–39) bajo «Otros materiales utilizados» en M5.
+- Se reubicaron a M6, junto a los pasos de desmontaje: detalle de moldura, retiro de cubierta, panel de fusibles/conectores y secuencia de tablero.
+- M5 queda con 29 img / 26 rutas únicas; M6 con seis img. Auditorías M5 y M6 registradas; checkpoint actualizado.

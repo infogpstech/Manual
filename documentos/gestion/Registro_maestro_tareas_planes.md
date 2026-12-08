@@ -1236,3 +1236,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - 24 elementos img / 21 rutas únicas, todas existentes. Cotejados puntos de conexión, tendido, calibre de cable, kill switch, empalmes, encintado y terminales con PDF páginas 40–52.
 - Coaxial/fibra óptica se revisa en M5; diagramas de relé cortacorriente en M7. No hay QR en M4.
 - Auditoría: `documentos/gestion/Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.
+
+
+## MAN-IMG-M5-001 / MAN-IMG-M6-001 — revisión y reubicación de imágenes (2026-12-08)
+- M5: 29 elementos img / 26 rutas únicas tras la reubicación; herramientas, materiales, prevención y coaxial/fibra óptica de página 36 verificados.
+- Cuatro imágenes de las páginas 38–39 se movieron de M5 a M6 por corresponder al procedimiento de desmontaje: detalle de moldura, retiro de cubierta, panel de fusibles y secuencia de tablero.
+- M6 ahora contiene seis imágenes; QA responsive pendiente.
+- Auditorías: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md` y `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.
