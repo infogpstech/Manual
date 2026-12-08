@@ -49,3 +49,14 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - Se corrigió la tilde de «aquí».
 - Inventario conservado: 3 imágenes y 3 acordeones.
 - Commit: `a400b39a451a3c0868d189e1b40d6c3a6ddcf711`.
+
+
+
+## Cotejo con fuente OEM ST-907 y corrección de pinout — 2026-12-08
+
+- Se localizaron los textos `GPS Tracker ST.pdf.txt` y `GPS Tracker ST.docx.txt` en el paquete de trazabilidad de fuentes.
+- La fuente confirma: instalación exclusiva en vehículos financiados por CrediQ; complemento de GV58LAU/GV310LAU; alimentación +12 V y GND desde puntos distintos; ubicación oculta y separada; prefijo R2 para IMEI y SIM; pruebas de Monitoreo limitadas a ubicación.
+- Corrección crítica: la fuente identifica el pin 85 (negro, GND) como no utilizado. El pin 86 (rojo) es +12 V constante. Los pines 30 (verde) y 87a (azul) se identifican por color, pero el texto fuente no especifica sus funciones.
+- La tabla M11 se corrigió; se retiró del HTML el diagrama web que atribuía «no se utiliza» a los pines 30 y 87a. El recurso gráfico se conserva en `assets/images`, pero ya no se muestra para evitar una asignación incorrecta.
+- Commit de trazabilidad del pinout: `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+- La web conserva la fotografía interna del equipo y la orden de trabajo. El Word fuente contiene además una fotografía frontal/posterior del dispositivo que no está representada todavía; la tarea visual sigue parcial hasta integrar el recurso original. No usar sustitutos.
