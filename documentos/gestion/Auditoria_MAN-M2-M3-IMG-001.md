@@ -58,3 +58,13 @@
 - Se retiraron las reglas de cuadrícula EPC que dejaron de utilizarse. No se modificaron HTML de M2 ni reglas globales de imágenes o galerías.
 - Revisión estructural: las cinco referencias objetivo permanecen; EPC queda en el párrafo y fuera de un contenedor; las figuras 14 y 15 permanecen en contenedores independientes.
 - La captura visual lado a lado y Chromium móvil/escritorio aún no se han ejecutado; no se declara aprobación visual final.
+
+
+## QA automatizado específico agregado
+
+- Script: `scripts/qa/m3-image-layout.cjs`.
+- Workflow: job `m3-image-layout-focused` en `.github/workflows/qa-visual-manual.yml`.
+- Viewports: 320, 360, 390, 430, 768, 1024 y 1440 px.
+- Aserciones: 3 materiales en filas independientes y ≤140 px; imágenes 14–15 a ancho de contenedor en filas separadas; EPC dentro del párrafo, sin wrapper y no más alto que la línea; cero overflow horizontal, imágenes rotas, alt ausente o errores JS/consola.
+- Artefactos: capturas por viewport e informe JSON.
+- Estado: prueba agregada, ejecución pendiente.

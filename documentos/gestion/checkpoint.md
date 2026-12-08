@@ -889,3 +889,10 @@
 - CSS: reglas específicas M3; altura máxima de 140 px para materiales, ancho completo/altura automática para figuras 14–15 y altura EPC de 1em.
 - No se modificó HTML M2 ni reglas globales de imágenes/galerías.
 - Revisión estructural realizada; comparación final de diff y captura visual Chromium responsive pendientes.
+
+## MAN-M2-M3-IMG-001 — QA visual focalizado agregado (2026-12-08)
+
+- Se agregó `scripts/qa/m3-image-layout.cjs` y un job dedicado en `.github/workflows/qa-visual-manual.yml`.
+- El job mide siete anchos (320, 360, 390, 430, 768, 1024 y 1440 px), comprueba apilado de materiales, altura máxima, ancho y separación de figuras 14–15, tamaño inline EPC, carga de imágenes, atributos alt y overflow horizontal.
+- Publica capturas completas por viewport e informe JSON.
+- Estado: prueba agregada; ejecución en Actions pendiente de resultados. No cerrar la tarea hasta revisar el reporte y las capturas.
