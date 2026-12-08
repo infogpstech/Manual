@@ -11702,3 +11702,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldo comparativo: blob anterior `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`; el diff contiene únicamente la sustitución de la expresión regular.
 - Verificación estática de ruta: patrón corregido coincide con `/modulos/modulo3.html`; patrón defectuoso no coincide. No se ejecutó navegador/Chromium, prueba responsive ni Beta.
 - Auditoría/plan: `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
+
+
+## 2026-12-08 — MAN-M2-PERIF-QA-001: corregir conteo del test focalizado
+- El test de periféricos M2 ahora espera 7 galerías y 18 figuras, correspondientes al inventario real del HTML vigente.
+- Se conserva la verificación de carga de todas las imágenes, alt, acordeones, overflow, caption del sensor de temperatura, offset sticky y errores JS/consola.
+- Cambio limitado a `scripts/qa/m2-peripherals.cjs`; no se modificó contenido productivo.
+- Auditoría/plan: `Auditoria_MAN-M2-PERIF-QA-001.md`, `Plan_MAN-M2-PERIF-QA-001.md`.
+- Respaldo del script: `ea16adabbc96cff6ee73634cfe300a743d175944`.
+- Resultado Chromium pendiente.

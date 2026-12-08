@@ -463,3 +463,12 @@
 - Hallazgo: el test `scripts/qa/m2-peripherals.cjs` espera 14 imágenes/6 galerías, pero M2 contiene 18 figuras/7 galerías válidas. Run 48097972129/job 147589190414 falló por timeout del predicado imposible en 8/8 viewports; no registró errores JS/consola.
 - Respaldo del test: blob `ea16adabbc96cff6ee73634cfe300a743d175944`. HTML M2: `5a2b531689bbc9bcf9885d23e922de5529bf967d`. Auditoría de imágenes: `441f214842c12b800b4e1431fccd25e7ce47e8fb`.
 - Fase actual: auditoría y diseño completados; pendiente commit de implementación, reejecución Chromium y cierre con evidencia. Sin cambios productivos en esta fase.
+
+
+## MAN-M2-PERIF-QA-001 — implementación del ajuste de conteo (2026-12-08)
+
+- Se modificó únicamente `scripts/qa/m2-peripherals.cjs`; respaldo blob `ea16adabbc96cff6ee73634cfe300a743d175944`.
+- Se declararon expectativas únicas de 7 galerías y 18 figuras, reutilizadas en la espera de carga y las aserciones de métricas. No se redujeron ni retiraron controles de carga, alt, overflow, acordeones, caption, offset o errores.
+- Comparación de alcance: únicamente las expectativas 14/6 fueron sustituidas por constantes 18/7; HTML, CSS, imágenes y contenido productivo permanecen intactos.
+- Commit de auditoría/plan/inicio: `636735f96491ef1ac12bb2e81ba56089cad5d576`.
+- Estado: implementación preparada; pendiente resultado del workflow Chromium sobre este commit.

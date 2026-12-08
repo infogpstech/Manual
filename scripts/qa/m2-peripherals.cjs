@@ -4,6 +4,8 @@ const { chromium } = require('playwright');
 
 const OUTPUT = path.join(process.cwd(), 'resultados-qa-m2');
 const WIDTHS = [320, 360, 390, 430, 768, 850, 1024, 1440];
+const EXPECTED_GALLERY_COUNT = 7;
+const EXPECTED_FIGURE_COUNT = 18;
 const failures = [];
 const results = [];
 
@@ -36,10 +38,10 @@ const results = [];
         await page.locator('.m2-peripheral-gallery img').evaluateAll(images => {
           images.forEach(image => { image.loading = 'eager'; });
         });
-        await page.waitForFunction(() => {
+        await page.waitForFunction(expectedCount => {
           const images = Array.from(document.querySelectorAll('.m2-peripheral-gallery img'));
-          return images.length === 14 && images.every(image => image.complete && image.naturalWidth > 0);
-        }, null, { timeout: 30000 });
+          return images.length === expectedCount && images.every(image => image.complete && image.naturalWidth > 0);
+        }, EXPECTED_FIGURE_COUNT, { timeout: 30000 });
 
         let stickyHeadingLayout = null;
         if (width <= 850) {
@@ -98,8 +100,8 @@ const results = [];
 
         if (metrics.horizontalOverflow) failures.push(`${width}px: overflow ${metrics.documentWidth}>${metrics.viewportWidth}`);
         if (metrics.accordionCount !== 4 || metrics.expandedAccordionCount !== 4) failures.push(`${width}px: no se expandieron los cuatro acordeones`);
-        if (metrics.galleryCount !== 6 || metrics.figureCount !== 14) failures.push(`${width}px: galerías/figuras esperadas 6/14; obtenidas ${metrics.galleryCount}/${metrics.figureCount}`);
-        if (metrics.images.length !== 14 || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes no cargadas o sin texto alternativo`);
+        if (metrics.galleryCount !== EXPECTED_GALLERY_COUNT || metrics.figureCount !== EXPECTED_FIGURE_COUNT) failures.push(`${width}px: galerías/figuras esperadas ${EXPECTED_GALLERY_COUNT}/${EXPECTED_FIGURE_COUNT}; obtenidas ${metrics.galleryCount}/${metrics.figureCount}`);
+        if (metrics.images.length !== EXPECTED_FIGURE_COUNT || metrics.images.some(image => !image.loaded || !image.alt?.trim())) failures.push(`${width}px: imágenes no cargadas o sin texto alternativo`);
         if (!metrics.temperatureTextFound || !metrics.temperatureCaption?.toLowerCase().includes('requiere el módulo adicional')) failures.push(`${width}px: discrepancia en el texto del sensor de temperatura`);
         if (pageErrors.length) failures.push(`${width}px: errores JavaScript ${pageErrors.join(' | ')}`);
         if (consoleErrors.length) failures.push(`${width}px: errores de consola ${consoleErrors.join(' | ')}`);

@@ -1367,3 +1367,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - **Respaldo:** blob de `scripts/qa/m2-peripherals.cjs` `ea16adabbc96cff6ee73634cfe300a743d175944` en HEAD `3ad25527de2fcbfe48c45be5d7077fe18b9445ba`.
 - **Aceptación:** job M2 Chromium PASS en 320/360/390/430/768/850/1024/1440; 4 acordeones expandidos, 18 figuras cargadas con alt, 7 galerías, cero overflow y errores, caption/offset correctos.
 - **Estado:** auditoría y plan registrados; implementación y nueva ejecución pendientes.
+
+
+**MAN-M2-PERIF-QA-001 — implementación:** se actualizaron las expectativas del test focalizado a 7 galerías/18 figuras mediante constantes reutilizadas en espera y aserciones. Se conservaron todas las validaciones restantes. Auditoría/plan registrados; el PASS final queda condicionado al nuevo run Chromium.
