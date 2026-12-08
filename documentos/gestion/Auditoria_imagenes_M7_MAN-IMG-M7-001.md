@@ -305,3 +305,52 @@ La inspección de las 52 referencias `img` de M7 y de sus menciones textuales co
 ### Límite de esta revisión
 
 Las ubicaciones anteriores identifican el contexto funcional para la futura migración, pero no cierran la auditoría completa de M7. Siguen pendientes el mapeo integral de las figuras restantes, la validación visual del DOM en escritorio/móvil y el cotejo de la totalidad del contenido de las páginas fuente. No se modificó `modulos/modulo7.html` ni ningún recurso productivo.
+
+
+
+## Cotejo visual completo de las páginas fuente 63–74 — matriz de cobertura y hallazgos (2026-12-08)
+
+### Alcance y método
+
+Se inspeccionaron visualmente las doce páginas PNG enlazadas por `documentos/fuentes/manual/manual.html` (`manual063.png`–`manual074.png`) y se contrastaron con las referencias de imagen, captions, títulos y bloques de contenido de `modulos/modulo7.html`. La fuente HTML se mantiene como referencia prioritaria. La estructura web es independiente; se cotejan identidad, función, secuencia, relación con el texto y presencia de cada elemento visual.
+
+### Matriz de cobertura fuente → módulo web
+
+| Página fuente | Elementos gráficos observados | Resultado del cotejo con M7 |
+|---|---|---|
+| 63 | Diagrama de relé; fotografía/leyenda de fusilera Volvo; tabla/diagrama de distribución Volvo | El diagrama de relé tiene una correspondencia funcional en los diagramas de relé del módulo. Las dos figuras Volvo no están en M7: M7-IMG-006. |
+| 64 | Leyenda de fusibles Kia con FUEL PUMP; fotografía de arnés/conexiones detrás de fusilera | Hay recursos web para la leyenda Kia (`m7_bomba_fusible_diagrama.png`) y acceso a la parte posterior de la fusilera (`m7_bomba_fusible_parte_posterior.jpeg`). La posición y escala renderizadas quedan pendientes de captura comparativa. |
+| 65 | Fotografía compuesta de ubicación/arnés; dos QR de videos | El módulo contiene un ejemplo fotográfico de arnés BAIC X55 y los dos contextos de video correspondientes. La equivalencia de contenido se identifica por contexto; falta revisar captura renderizada para certificar posición, tamaño y secuencia. |
+| 66 | QR de video; dos iconos de cierre/apertura; dos representaciones EPC, una junto al testigo de motor | Lock/Unlock están representados mediante recursos inline. El recurso `EPC_CHECK.png` existe, pero no está referenciado en M7; brecha M7-IMG-003. El contexto QR se conserva como reproductor integrado según el registro histórico. |
+| 67 | Composición única Ford Territory 2025 con tabla RY02, tabla F29 y esquema de fusilera | La imagen original compuesta existe como `ford-territory-2025-rele-encendido-ry02.png` (SHA `ced0b044cff9eb331ade7944ece423d838bee1c5`). M7 la divide incorrectamente en dos recursos WEBP y los coloca como dos figuras. Hallazgo M7-IMG-009. |
+| 68 | Fotografía vertical de fusilera con varios relés/fusibles señalados; diagrama explicativo de relé en la zona inferior | Falta la fotografía de la fusilera; M7-IMG-007. El diagrama de relé tiene recurso relacionado en el módulo, pero no sustituye la fotografía. |
+| 69 | Tres fotografías compuestas de ubicación de arnés, fusilera/conectores y zona de trabajo | M7 contiene recursos de ubicación de ignición, conectores y comprobación del arnés. La asignación individual exacta y la secuencia visual de las tres figuras no se certifican sin captura renderizada comparativa; mantenerlo como verificación de presentación pendiente, no como ausencia confirmada. |
+| 70 | Fotografía de cable mecánico; diagrama de relé; triángulo amarillo de advertencia | Se encuentran recursos web correspondientes: `m7_bloqueo_arranque_cable_mecanico.png`, `m7_rele_ignicion_bobina_diagrama.png` y `m7_advertencia_circuito.png`. La posición/escala final requiere cotejo de captura. |
+| 71 | Fotografía de fusilera de motocicleta; mando Kill Switch; detalle de conductores | M7 contiene recursos correspondientes de fusilera, mando y conductores Kill Switch. Confirmar escala, orden y alineación en render. |
+| 72 | Fotografía compuesta del arnés Yamaha WR155; QR de video; triángulo amarillo | M7 contiene el recurso del arnés WR155, el contexto de video integrado y el triángulo amarillo. Confirmar posición/escala en render. |
+| 73 | Fotografía de conector/cableado; diagrama de relé | M7 contiene imágenes del conector/arnés y diagramas de relé para los métodos de motocicleta. La correspondencia individual exacta y su orden renderizado quedan pendientes de captura. |
+| 74 | Fusilera Honda Africa Twin 2022; composición de bobina de alta Italika Z125; diagrama de relé; triángulo amarillo | La fusilera Honda, el diagrama y la advertencia tienen recursos web. Falta la composición Z125 y su subsección independiente; M7-IMG-008. La imagen DM150/ahogador no es equivalente. |
+
+### Hallazgo M7-IMG-009 — composición Ford Territory dividida y mal distribuida
+
+- **Archivo:** `modulos/modulo7.html`.
+- **Referencias actuales:** `ford-territory-2025-rele-encendido-ry02.webp` (línea aproximada 504) y `ford-territory-2025-fusible-encendido-f29.webp` (línea aproximada 507).
+- **Recurso original correcto:** `assets/images/ford-territory-2025-rele-encendido-ry02.png`, SHA `ced0b044cff9eb331ade7944ece423d838bee1c5`.
+- **Verificación visual del recurso:** la imagen PNG contiene en una sola composición la tabla de relés con RY02 resaltado, la tabla de fusibles con F29 de 10 A resaltado y el esquema de ubicación de la fusilera. Por tanto, las dos WEBP no son figuras independientes: son una división errónea de una misma figura.
+- **Problema de distribución:** M7 presenta dos figuras separadas, con captions distintos, en vez de conservar la composición completa. La figura debe aparecer una sola vez junto al texto que explica conjuntamente RY02 y F29, dentro de «Ejemplo de identificación: Ford Territory 2025», después de la explicación de ambas referencias y antes de continuar con la fotografía física de la fusilera.
+- **Acción solicitada por el responsable:** sustituir las dos referencias WEBP por una sola referencia PNG y retirar la duplicación. La ejecución queda para la fase de corrección, una vez cerrado el registro de auditoría conforme al proceso normativo.
+- **Estado:** hallazgo confirmado; corrección específica solicitada, aún no aplicada en esta fase de auditoría.
+
+### Revisión de QA Chromium y límites de evidencia
+
+- Se consultó el run `48062029944`, probado sobre el commit `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`. El job `chromium-responsive` terminó FAIL: 149 ejecuciones y 99 incidencias en el conjunto del manual.
+- El informe previo de ese run registra para M7 ocho anchos (320, 360, 390, 430, 768, 850, 1024 y 1440 px), 52 imágenes cargadas, cero imágenes rotas, cero alt ausentes y cero overflow horizontal del documento. También registra dos grupos de galerías horizontales en §7.1 con anchos internos de 2692 y 2934 px en viewport de 390 px y una diferencia vertical de 11 px entre filas.
+- El mismo QA registra el icono rojo `warning_icon1.png` en una caja de 34×34 px pese a que el recurso tiene proporción 1798×1963, lo que lo deforma (M7-IMG-002).
+- El artefacto `qa-visual-manual-336` pesa 387,414,984 bytes. No se descargó por su tamaño, siguiendo las normas de gestión de recursos. Por ello no se inspeccionaron las capturas individuales del módulo web en esta sesión. La evidencia automatizada no permite certificar por sí sola la ubicación, proporción, alineación y relación visual de cada figura en el DOM.
+- El HTML del módulo conserva el mismo blob SHA `8f562ccfed3e1e4bb3dc873c98211face7cdd410` en el HEAD actual; el resultado anterior es útil como evidencia del mismo contenido HTML, pero no equivale a una nueva captura del HEAD actual.
+
+### Estado consolidado de M7
+
+Hallazgos visuales confirmados: M7-IMG-001 (galerías horizontales/filas desalineadas), M7-IMG-002 (proporción del triángulo rojo), M7-IMG-003 (EPC gráfico no incorporado), M7-IMG-005 (ubicación del triángulo amarillo), M7-IMG-006 (dos figuras Volvo ausentes), M7-IMG-007 (fotografía de fusilera con relés ausente), M7-IMG-008 (figura y procedimiento Italika Z125 ausentes) y M7-IMG-009 (composición Ford dividida y mal colocada). M7-IMG-004 se conserva como nota de expectativa obsoleta del test, no como defecto de contenido.
+
+**La auditoría de las páginas fuente 63–74 queda completada en cuanto a inspección de fuente y detección de brechas. M7 NO se declara cerrado en QA visual renderizado:** quedan pendientes la captura/inspección del DOM web en escritorio y móvil, la medición exacta de las figuras, la comprobación de los grupos de imágenes y la verificación posterior de las correcciones. No se deben convertir las correspondencias temáticas en certificación de presentación visual.

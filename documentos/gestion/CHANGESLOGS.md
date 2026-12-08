@@ -11537,3 +11537,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - **Archivo:** `documentos/gestion/checkpoint.md`.
 - **Cambio:** se registró el avance y el siguiente paso de cotejo integral M7.
 - **Alcance:** únicamente registros de gestión. Sin cambios en `modulos/modulo7.html`, CSS, JS ni recursos productivos.
+
+
+## 2026-12-08 — matriz visual de cobertura M7 y hallazgo Ford Territory
+- Auditoría: inspeccionadas visualmente las páginas fuente 63–74 y contrastadas con las referencias del módulo 7; se añadió matriz de cobertura en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Se confirman las brechas M7-IMG-006/007/008 y se registra M7-IMG-009: la composición Ford Territory con RY02, F29 y esquema de fusilera es una sola imagen PNG; el módulo la divide en dos WEBP y la distribuye como figuras separadas.
+- Se identifica la ubicación funcional correcta de la composición: dentro del ejemplo Ford Territory 2025, junto al texto que explica conjuntamente RY02 y F29, antes de la fotografía física de la fusilera.
+- Run Chromium 48062029944: responsive FAIL (149 ejecuciones, 99 incidencias globales). Evidencia anterior de M7: 52 imágenes cargadas y sin roturas/alt ausentes/overflow global en ocho anchos; persisten galerías extensas/desalineadas y deformación del triángulo rojo.
+- No se descargó el artefacto visual de 387 MB. La inspección de capturas renderizadas del DOM web escritorio/móvil sigue pendiente; no se declara M7 cerrado. Sin cambios en HTML/CSS/JS ni recursos productivos.
+- HEAD de partida: 36e636722c033d6b1a69974cbc31d5960e829e58; commit documental únicamente; rama protegida `main` sin cambios.

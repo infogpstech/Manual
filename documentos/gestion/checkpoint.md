@@ -84,3 +84,16 @@
 - **M7-IMG-008:** se confirma brecha de texto además de imagen. La fuente p.74 incluye una subsección independiente «Corte a la alimentación de la bobina de alta»; M7 solo contiene una mención general a señal AC dentro del bloque de ahogador (Shock), sin conservar todo el procedimiento ni la figura Italika Z125. Registrar como brecha de migración de texto e imagen.
 - **Iconografía:** locks/unlocks y testigo de motor sí tienen referencias gráficas; EPC solo aparece como texto y no tiene imagen independiente entre las 52 referencias.
 - **Estado:** auditoría en curso; no se modificó código, contenido productivo ni recursos. Próximo paso: cotejar el resto de las figuras y los contenidos de las páginas fuente restantes de M7, después validar presentación responsive.
+
+
+
+## Auditoría de cobertura de imágenes M7 — páginas fuente 63–74 (2026-12-08)
+
+- Se completó la inspección visual de las doce páginas fuente `manual063.png`–`manual074.png` enlazadas desde `documentos/fuentes/manual/manual.html`; se agregó matriz de cobertura y contexto en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Hallazgos confirmados: M7-IMG-006 (dos figuras Volvo ausentes), M7-IMG-007 (fotografía de fusilera con relés ausente), M7-IMG-008 (figura y subsección Italika Z125 ausentes) y M7-IMG-009 (composición Ford Territory dividida en dos WEBP y mal distribuida).
+- La composición Ford correcta existe como `assets/images/ford-territory-2025-rele-encendido-ry02.png`, SHA `ced0b044cff9eb331ade7944ece423d838bee1c5`; contiene RY02, F29 y el esquema de ubicación en una sola figura. Corrección solicitada, aún no aplicada.
+- Correspondencias de fuente de páginas 64–66 y 70–74 identificadas a nivel de recurso; ubicación, escala y secuencia renderizadas requieren captura web.
+- Se revisó el run Chromium 48062029944: job responsive FAIL (149 ejecuciones, 99 incidencias globales); el informe previo registra en M7 52 imágenes cargadas, sin roturas/alt ausentes/overflow global en ocho anchos, pero dos galerías horizontales extensas y filas desalineadas, además del icono rojo deformado.
+- No se descargó el artefacto visual de 387 MB. Por tanto, no se declara cierre de QA visual renderizado ni paridad completa. La auditoría fuente 63–74 sí queda inspeccionada; la fase M7 continúa hasta obtener y revisar capturas de escritorio/móvil y verificar correcciones.
+- HEAD de inicio de esta continuidad: 36e636722c033d6b1a69974cbc31d5960e829e58. Commit de carga de usuario preservado; `main` permanece en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 y no se modifica.
+- Próximo paso: completar la inspección visual renderizada de M7 con evidencia focalizada de capturas, corregir los hallazgos aprobados en fase de implementación y repetir QA responsive de las áreas afectadas. No avanzar a M8 hasta cerrar M7.
