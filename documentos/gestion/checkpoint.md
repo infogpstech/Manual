@@ -1301,3 +1301,15 @@
 - M6 actualizado: se completó el almacenamiento de piezas y el registro de orientación; se recuperó la nota de daño accidental con triángulo amarillo. Orden de figuras 13→15→16. 8 imágenes actuales. Commit `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
 - Revisión manual de HTML, conteos y secuencia de figuras completada. Sin suites largas; sin nuevo PASS automatizado.
 - Próximo módulo: M7.
+
+## Avance productivo de implementación M7–M12 — 2026-12-08
+
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M7-M12-001.md`.
+- M7: GV58LAU conjunto→lateral→inferior, secuencia accesible, 59 imágenes preservadas. Commit `20c3d95ef7651d9a2c0868ee0277187040d26b6f`.
+- M8: metatexto de medición 0,58 mA retirado. Commit `0e8131e23dc947ebc54bcccb323e4a87427f019d`.
+- M9: cierre de paneles corregido, acordeones no anidados, metatexto retirado; div 24/24. Commit `f464b2630bbd595e2eaf4b57cc10efb9410fdd9e`.
+- M10: historial editorial trasladado a gestión y apartado 10.5 retirado; 4 acordeones técnicos permanecen. Commit `9fad5aca2d5ed5e15ec29ffed88ba2530cb26bad`.
+- M11: alcance ST-907 y prueba «solo ubicación» expresados directamente. Commit `a400b39a451a3c0868d189e1b40d6c3a6ddcf711`.
+- M12: alt del logo Tracklink corregido y metatexto reformulado; 28 imágenes preservadas. Commit `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
+- Verificación manual de código y estructura; no se ejecutaron suites largas.
+- Fase de implementación M2–M12: primera pasada productiva completada. Pendientes técnicos con dependencia externa siguen abiertos en sus fichas; no se consideran resueltos por este avance.
