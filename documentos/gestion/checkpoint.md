@@ -1722,3 +1722,12 @@
 - Respaldo exacto del CSS: `documentos/gestion/respaldo/2026-12-08_MAN-M11-LAYOUT-005/style.css`, blob SHA `d983c965bffad0298d9ef5ac5a373b7f50406fb1`; SHA original `d983c965bffad0298d9ef5ac5a373b7f50406fb1`.
 - Se leyeron el HTML completo de M11 y la hoja CSS compartida; la intervención queda limitada al contenedor de figuras M11 y sus reglas CSS específicas. No modificar estilos compartidos ni otros módulos.
 - Próximo paso: restaurar el flujo fuente (dispositivo junto al texto; arnés debajo del bloque explicativo) y validar render comparativo.
+
+
+## Checkpoint MAN-M11-LAYOUT-005 — implementación inicial (2026-12-08)
+
+- HEAD de respaldo: `d4283fcdcb80f0424bcd57c191c240a88011157e`; respaldos exactos en `documentos/gestion/respaldo/2026-12-08_MAN-M11-LAYOUT-005/`.
+- HTML/CSS actualizados para seguir el orden de la fuente: figura del dispositivo flotada junto al bloque introductorio en escritorio y centrada en móvil; diagrama del arnés centrado después del bloque 11.1 y antes del apartado de pines.
+- Se conserva el texto, pinout, advertencia, formulario, recursos originales, alt y pies. No se modifican reglas generales ni otros módulos.
+- Revisión estática: eliminada única referencia a `.m11-source-image-pair`; cada figura fuente tiene una referencia única; clases nuevas limitadas a M11.
+- Pendiente: render Chromium comparativo PDF/Word/web en 390/768/1366 px, inspección manual, HTML5/CSS conformance y Code Review. No declarar fidelidad visual hasta revisar capturas.

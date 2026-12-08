@@ -19,3 +19,13 @@ Base auditada: `b358f0354809364ba13e4d6968cb2b957048deec`
 
 - [ ] Confirmar si los datos visibles en `st907_orden_trabajo.webp` son ficticios.
 - [ ] Si no son ficticios, preparar una copia anonimizada y resolver el acceso público al original sin alterar la fuente OEM.
+
+
+## Revalidación tras MAN-M11-LAYOUT-005
+
+- [ ] Capturas actualizadas 390/768/1366 px.
+- [ ] Dispositivo junto al texto introductorio en escritorio; centrado antes del texto en móvil.
+- [ ] Arnés después del bloque 11.1, centrado y legible.
+- [ ] Orden de lectura coincide con PDF/Word p.1.
+- [ ] Ambas imágenes cargan una vez, alt y pies presentes, sin overflow ni errores.
+- [ ] Revisión visual manual y Code Review.

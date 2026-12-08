@@ -120,3 +120,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Restricciones: no alterar el pinout, la tabla, los textos de seguridad ni la discrepancia documental PDF/Word del pin 87a. No editar los documentos fuente.
 - Criterios de aceptación: comparación lado a lado con renders PDF/Word y web a 390/768/1366 px; posición y orden fuente reproducidos; tamaño relativo razonable; ambas imágenes cargan una vez; alt presente; cero overflow/errores; inspección manual de capturas. Code Review y QA posterior obligatorios.
 - Respaldo previo obligatorio: conservar blobs exactos del HTML y CSS antes de modificar. El respaldo de la implementación actual es el HEAD auditado `b358f0354809364ba13e4d6968cb2b957048deec`; no reutilizar el backup anterior a MAN-M11-LAYOUT-004 como sustituto de la versión actual.
+
+
+### MAN-M11-LAYOUT-005 — implementación inicial
+- Estado: IMPLEMENTADO; QA renderizado/Code Review pendientes.
+- El dispositivo acompaña el bloque introductorio; el arnés se presenta debajo del bloque 11.1, en el orden observado en PDF/Word p.1.
+- No se modificaron tabla de pines, advertencias ni recursos originales.
+- Pendiente: inspección comparativa en 390/768/1366 px y validación del flujo responsive.

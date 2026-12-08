@@ -85,3 +85,9 @@
 - Se corrigió el criterio de la auditoría: la fuente no presenta dispositivo y arnés lado a lado; el dispositivo acompaña al texto introductorio y el arnés aparece debajo. La composición web actual no conserva ese orden ni escala relativa.
 - Se registró MAN-M11-LAYOUT-005 para restaurar el flujo fuente. Sin cambios productivos en este commit.
 - QA técnico PASS en carga/overflow/errores; fidelidad visual NO PASS. Privacidad del formulario sigue abierta.
+
+
+## 2026-12-08 — MAN-M11-LAYOUT-005
+- `modulos/modulo11.html`: se eliminó el contenedor paralelo de figuras; la vista del dispositivo acompaña el texto introductorio y el diagrama del arnés se ubica después del bloque 11.1.
+- `assets/css/style.css`: se añadieron reglas específicas M11 para flotado proporcional del dispositivo en escritorio y apilado móvil; el arnés se centra debajo del bloque. Sin cambios en reglas compartidas ni otros módulos.
+- Se conservaron los recursos originales, alt, pies, texto técnico y pinout. QA render comparativo y Code Review pendientes.
