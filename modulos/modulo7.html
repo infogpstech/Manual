@@ -85,8 +85,8 @@
      <div class="img-container">
       <img src="../assets/images/m2_configuracion_del_relee_2.png" alt="Vista inferior de un relé con las terminales 30, 85, 86, 87 y 87a identificadas."/>
      </div>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_carcasa_sellada.png" alt="Relé automotriz de carcasa sellada, mostrado en la sección fuente sobre relés de 12 V o 24 V." loading="lazy" decoding="async"/><figcaption>Ejemplo físico de relé incluido en la fuente. La tensión y la disposición de terminales deben confirmarse en el marcado del componente.</figcaption></figure>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>La fuente muestra dos relés con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique siempre el marcado y diagrama del relé específico.</figcaption></figure>
+<figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_carcasa_sellada.png" alt="Relé automotriz de carcasa sellada, mostrado en la sección fuente sobre relés de 12 V o 24 V." loading="lazy" decoding="async"/><figcaption>Relé de carcasa sellada. Confirme la tensión nominal y la disposición de terminales en el marcado del componente.</figcaption></figure>
+<figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Dos relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el marcado y el diagrama del relé específico.</figcaption></figure>
 </div>
 <p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
      <div class="text-block">
@@ -108,19 +108,22 @@
        <li><strong>Relé activado:</strong> el contacto cambia de 30–87a a 30–87, interrumpiendo la continuidad hacia 87a y realizando el corte del circuito intervenido.</li>
       </ol>
       <!-- MAN-PARTE-III-MEDIA-001: GV58LAU relay source photos -->
-<div class="text-block"><p><strong>Referencia visual específica del GV58LAU:</strong> las siguientes fotografías muestran vistas físicas de un arnés y relé de cinco pines documentados en la fuente. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p></div>
-<figure class="img-container">
- <img src="../assets/images/m7_rele_gv58lau_vista_inferior_fuente.png" alt="Vista inferior de un relé de cinco pines conectado al arnés de referencia GV58LAU." loading="lazy" decoding="async"/>
- <figcaption>Vista inferior del conjunto de relé y arnés GV58LAU documentado en la fuente.</figcaption>
-</figure>
-<figure class="img-container">
- <img src="../assets/images/m7_rele_gv58lau_vista_lateral_fuente.png" alt="Vista lateral de un relé conectado al arnés GV58LAU, desde el lado identificado como pin 86 en la fuente." loading="lazy" decoding="async"/>
- <figcaption>Vista lateral de referencia del relé y el arnés GV58LAU. Confirme la numeración en el diagrama del relé específico.</figcaption>
-</figure>
-<figure class="img-container">
- <img src="../assets/images/m7_rele_gv58lau_conjunto_fuente.png" alt="Vista general del conjunto de dispositivo GPS, arnés y relé de la referencia GV58LAU." loading="lazy" decoding="async"/>
- <figcaption>Vista general del conjunto ilustrado para GV58LAU; no representa una conexión universal.</figcaption>
-</figure>
+<div class="text-block"><p><strong>Conjunto de relé y arnés GV58LAU:</strong> las siguientes imágenes muestran primero el conjunto general y después dos vistas de detalle. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p></div>
+<div class="image-sequence image-sequence--m7" role="region" aria-label="Secuencia de vistas del conjunto de relé y arnés GV58LAU" tabindex="0">
+ <figure class="img-container">
+  <img src="../assets/images/m7_rele_gv58lau_conjunto_fuente.png" alt="Vista general del dispositivo GPS, el arnés y el relé del conjunto GV58LAU." loading="lazy" decoding="async"/>
+  <figcaption>Vista general del conjunto de dispositivo GPS, arnés y relé GV58LAU.</figcaption>
+ </figure>
+ <figure class="img-container">
+  <img src="../assets/images/m7_rele_gv58lau_vista_lateral_fuente.png" alt="Vista lateral del relé conectado al arnés GV58LAU, con el lado del pin 86 visible." loading="lazy" decoding="async"/>
+  <figcaption>Vista lateral del relé y el arnés GV58LAU. Confirme la numeración en el diagrama del relé específico.</figcaption>
+ </figure>
+ <figure class="img-container">
+  <img src="../assets/images/m7_rele_gv58lau_vista_inferior_fuente.png" alt="Vista inferior de un relé de cinco pines conectado al arnés GV58LAU." loading="lazy" decoding="async"/>
+  <figcaption>Vista inferior del relé de cinco pines conectado al arnés GV58LAU.</figcaption>
+ </figure>
+</div>
+<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
 <h3>Diagnóstico de zumbido o vibración del relé</h3>
       <p>Si el relé produce un zumbido o vibra repetidamente al recibir la señal de bloqueo, revise su configuración y la alimentación de la bobina. Una posible causa es que la bobina dependa del mismo circuito que el relé interrumpe: al activarse, pierde su alimentación y se desactiva; al restablecerse el circuito, vuelve a activarse. Este ciclo puede repetirse rápidamente y producir el ruido o la vibración.</p>
       <ol>
@@ -156,7 +159,7 @@
 <p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
       <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
       <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
-      <figure class="img-container m7-source-figure"><img src="../assets/images/m7_probador_linea_brillo_alto.png" alt="Probador de línea encendido durante una comprobación sobre el cableado del vehículo." loading="lazy" decoding="async"/><figcaption>Referencia visual de la comprobación del brillo del probador de línea descrita en la fuente.</figcaption></figure>
+      <figure class="img-container m7-source-figure"><img src="../assets/images/m7_probador_linea_brillo_alto.png" alt="Probador de línea encendido durante una comprobación sobre el cableado del vehículo." loading="lazy" decoding="async"/><figcaption>Probador de línea encendido durante una comprobación del cableado. No determine el voltaje por la intensidad del brillo.</figcaption></figure>
       <h2>
        Estrategias de Inmovilización
       </h2>
@@ -189,11 +192,11 @@
      <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: sistema Kill Switch y empalmes de motocicleta" tabindex="0">
 <figure class="img-container m7-source-figure">
       <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor Kill Switch identificado." loading="lazy" decoding="async"/>
-      <figcaption>Referencia visual del Kill Switch en el mando derecho. La función y los conductores deben confirmarse con el diagrama de la motocicleta atendida.</figcaption>
+      <figcaption>Interruptor Kill Switch en el mando derecho de la motocicleta. Confirme su función y conductores con el diagrama del modelo atendido.</figcaption>
      </figure>
      <figure class="img-container m7-source-figure">
       <img src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de relé de interfaz para enviar un pulso negativo al circuito Kill Switch de una motocicleta." loading="lazy" decoding="async"/>
-      <figcaption>Ejemplo de interfaz con relé para una señal negativa de apagado en motocicleta. No extrapolar terminales ni conexiones sin comprobar el esquema del modelo.</figcaption>
+      <figcaption>Interfaz con relé para una señal negativa de apagado en motocicleta. No extrapole terminales ni conexiones sin comprobar el esquema del modelo.</figcaption>
      </figure>
      <div class="img-container">
       <img src="../assets/images/m2_empalmes_1.png" alt="Diagrama de relé para motocicleta que muestra las conexiones al interruptor corta corriente y los terminales 30, 85, 86 y 87a."/>
