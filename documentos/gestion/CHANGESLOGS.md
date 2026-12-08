@@ -12025,3 +12025,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Registrado MAN-M7-EDIT-001: metatexto en captions y referencias genéricas a la fuente/manual.
 - QA focalizado M7 previo PASS en ocho viewports y 59 imágenes; auditoría integral y prueba Beta de reproducción QR/video continúan abiertas.
 - Actualizados registro M7, tareas activas y checkpoint. Sin cambios productivos.
+
+## 2026-12-08 — auditoría M8
+
+- Cotejo de páginas fuente 109–115 completado para figuras y advertencias; no se detectaron figuras técnicas faltantes.
+- QA visual focalizado MAN-M8-VISUAL-001 PASS en siete viewports, cuatro acordeones expandidos y triángulos rojos a 34×37.11 px.
+- Run global 48134449441: Chromium M8 y chromium-responsive success.
+- Registrado MAN-M8-EDIT-001 por dos referencias editoriales al propio manual/fuente. La corrección queda para fase autorizada.
+- Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
