@@ -12127,3 +12127,15 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA visual renderizado M3 pendiente; no se declara PASS de recortes. No se ejecutaron suites automatizadas.
 - Auditorías y registro de bloqueos actualizados; nuevas tareas en `Tareas_activas_3.md`.
 - `main` sin modificaciones.
+
+
+## 2026-12-08 — fuentes OEM M2/M11/M12 y resolución M3 VIS-009 (MAN-IMPL-M1-M12-003)
+
+- M2: cotejadas Partes VI/VII. Se confirmó compatibilidad/cableado del micrófono, las dos ubicaciones fuente y las imágenes originales; tarea cerrada. Auditoría `Auditoria_MAN-M2-PERIF-001.md`.
+- M3: se alineó el brillo del probador con PDF p.34 y Word Parte III; se recuperaron dos fotos comparativas mediante SVG recortados. HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
+- M11: pinout ST-907 corregido según fuente OEM: pin 85 no se utiliza; pines 30/87a no tienen función descrita en el texto. Se retiró del HTML el diagrama web con asignaciones incorrectas y se añadió advertencia roja. El recurso gráfico permanece en assets.
+- M12: fuente OEM JC371 cotejada; figura de limpiaparabrisas confirmada como parte de la fuente; diagrama JC450 también pertenece a la guía JC371 y conserva advertencia de verificación del arnés/variante. Privacidad del formulario sigue pendiente.
+- M10: Parte V/VI confirman referencias Audi/VW/Mercedes/BMW/Porsche; Toyota/Lexus y Mini no se encontraron en el texto de las partes I–VII. La trazabilidad queda parcial.
+- QA visual renderizado M3 y M11 pendiente; no se declara PASS tras los cambios recientes. M7 Ford PNG/WEBP sigue abierto.
+- Auditorías y tareas actualizadas; checkpoint siguiente: `MAN-IMPL-M1-M12-004`.
+- `main` permanece intacta.
