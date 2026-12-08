@@ -2018,3 +2018,11 @@
 - M4 QA artifact `qa-m4-visual-484` ID `16220522785`: siete fallos, todos por la prueba que aún esperaba un contenedor scrollable (`role=region`, `tabIndex=0`, overflow auto/scroll). El comportamiento nuevo es grupo estático `role=group`, aria-label, `tabIndex=-1`, overflow visible; la prueba se actualiza para verificar que no exista scroll interno.
 - M7 QA artifact `qa-rendered-m7-484` ID `16220807386`: secuencias sin overflow en 8 viewports; imagen Volvo natural 432 px se amplió a 442 px en 1024. Se limita también el contenedor a 432 px.
 - Re-test de ambos módulos pendiente; no se modificó contenido textual.
+
+
+## Checkpoint M7-IMG-007 — foto fuente posterior de fusilera confirmada (2026-12-08)
+
+- HEAD previo: `8c3bb3fb1907c9c464c2abd4c860357118b3caae`; rama `redesign/manual-ux-2026-11-30`.
+- Word Parte V `image8.jpeg` (párrafo55, 1626×3629) coincide visualmente y en dimensiones con `assets/images/m7_bomba_fusible_parte_posterior.jpeg`; HTML M7 la referencia una vez en la inspección posterior de fusilera.
+- Artifact M7 484 ID `16220807386`: imagen cargada en ocho viewports, alt descriptivo y cero overflow. M7-IMG-007 queda cerrado; `relayFusePhotoCount=0` es otro selector y no indica omisión.
+- El fallo M7 pendiente es el ancho Volvo 432→442 px a 1024; regla CSS de limitación a 432 px aplicada, re-test pendiente.

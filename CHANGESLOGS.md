@@ -280,3 +280,8 @@
 - M4: prueba actualizada para validar grupo estático accesible sin scroll, en lugar de exigir una región desplazable con tab stop.
 - M7: se limita el contenedor y la imagen Volvo a 432 px, respetando el ancho natural.
 - Backups de script y CSS registrados en checkpoint; re-test pendiente.
+
+
+## 2026-12-08 — M7-IMG-007 / cierre de foto de fusilera
+- Word Parte V image8.jpeg y web `m7_bomba_fusible_parte_posterior.jpeg` coinciden visualmente y en tamaño natural 1626×3629. El HTML la referencia una vez; QA 484 confirma carga en ocho viewports.
+- Se corrige el nombre del recurso consignado en el registro anterior. M7-IMG-007 cerrado; pendiente re-test del ancho natural de la figura Volvo.

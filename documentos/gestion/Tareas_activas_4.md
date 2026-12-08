@@ -241,3 +241,8 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - M4: el job 48169423135 falló solo porque el test exigía una región desplazable (`role=region`, `tabIndex=0`, `overflow:auto/scroll`). El layout nuevo es un grupo estático accesible (`role=group`, aria-label, sin tab stop y sin scroll); se alinea la prueba y se verifica `scrollWidth <= clientWidth`.
 - M7: se limita también el contenedor de la figura Volvo a 432 px, además de la imagen.
 - Backups: `scripts/qa/m4-visual-layout.cjs` blob `8c28d48aff2ecda5fc78d851792f2d13a4832497`; `assets/css/style.css` blob `e7e60b14f5f0ad07d83814b93c9edd1106f033d9`. Re-test pendiente.
+
+
+## M7-IMG-007 — cierre de correspondencia fotográfica (2026-12-08)
+- Word Parte V image8.jpeg (párrafo55, 1626×3629) corresponde a `assets/images/m7_bomba_fusible_parte_posterior.jpeg`, mismo contenido y dimensiones naturales.
+- HTML M7 la referencia una vez; QA 484 confirma carga en ocho viewports, alt y cero overflow. CERRADO en cuanto a presencia/posición fuente. El nombre `m7_fusilera_reles_foto_fuente.png` del registro anterior se corrige al nombre productivo real.

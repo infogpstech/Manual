@@ -534,3 +534,12 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - El global reporta 24 fallos M7 repetidos en ocho viewports. Dos expectativas son obsoletas: la prueba espera tres grupos y un inventario anterior, mientras que la estructura actual documentada tiene cuatro grupos 4/3/2/4; la corrección de Ford/Honda ya eliminó la figura WEBP Ford mal asignada. No se debe restaurar ese recurso ni el inventario anterior.
 - El tercer fallo es real y queda asociado a MAN-M7-IMG-002: el grupo GV58LAU se convierte en fila horizontal desplazable a partir de 1024 px (`scrollWidth` 2241 frente a 575/988 px disponibles), cuando la fuente p.45 presenta una imagen ancha seguida por dos detalles debajo.
 - La consola reporta además un error externo de YouTube `compute-pressure` en `youtube-nocookie.com`; no se clasifica como error JS local.
+
+
+## Corrección M7-IMG-007 — foto posterior de fusilera verificada (2026-12-08)
+
+- Se cotejó Word Parte V `word/media/image8.jpeg` (párrafo 55, 1626×3629 px), correspondiente a la nota de inspección de la parte posterior de la fusilera.
+- El recurso web `assets/images/m7_bomba_fusible_parte_posterior.jpeg` es visualmente la misma fotografía y tiene las mismas dimensiones naturales 1626×3629 px. El HTML M7 la referencia una vez, dentro del procedimiento de inspección posterior de la fusilera.
+- El artifact `qa-rendered-m7-484` ID `16220807386` confirma que carga en los ocho viewports, con alt descriptivo y sin overflow global. `relayFusePhotoCount=0` mide un selector de clase separado y no indica ausencia de esta fotografía.
+- Se corrige la referencia de nombre anterior `m7_fusilera_reles_foto_fuente.png`: el archivo productivo vigente es `m7_bomba_fusible_parte_posterior.jpeg`. M7-IMG-007 queda CERRADO en cuanto a presencia y correspondencia de esta fotografía.
+- El único fallo M7 del run 48169423135 fue el ancho de la figura de distribución Volvo (432 px naturales renderizados a 442 px en 1024); corrección CSS registrada en MAN-IMG-LAYOUT-004E/004F, re-test pendiente.
