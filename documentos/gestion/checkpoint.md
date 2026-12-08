@@ -2240,3 +2240,9 @@
 - QA del cambio anterior: run `48187963363`, job M2, FAIL en 8 viewports por 16 aserciones del script: esperaba exactamente dos elementos `img` por grupo y una sola referencia por cada recurso _1–_4. No detectó overflow ni pérdida de proporción; el fallo fue la duplicación DOM del recurso _1 al representar CalAmp.
 - Corrección: commit HTML `e94bd26a7515992f1f1291607534e99d8d5c1996`; commit CSS `9c41c20ee9c26aaeda0f71e7dd8decf8321f2fb7`. Se deja una sola etiqueta `img` para el recurso _1 y se dibuja el segmento CalAmp con pseudo-elemento CSS usando el mismo archivo como fondo, con `role=img` y etiqueta accesible. Así se mantiene la secuencia visual y el conteo de recursos originales sin duplicar nodos `img`.
 - QA nuevo pendiente para confirmar el conteo exacto, carga del fondo, orden visual y ausencia de overflow. No reutilizar el PASS previo como validación de esta revisión.
+
+
+## Checkpoint MAN-M2-SOURCE-VIS-003 — posición de advertencias GV58LAU y GV75W (2026-12-08)
+- Cotejo fuente: `manual012.png` y `manual013.png`. En ambas páginas la advertencia amarilla aparece después de las figuras/tabla del modelo, no antes.
+- Implementación: commit HTML `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`. La advertencia de GV58LAU se trasladó después de la composición _8 y las dos vistas de arnés complementarias; la advertencia de GV75W se trasladó después de la imagen compuesta _11. No se reemplazaron imágenes ni se alteró su contenido.
+- Pendiente: QA HTML5/Chromium posterior a este commit y revisión visual de las capturas para confirmar orden, lectura y ausencia de espacios vacíos.
