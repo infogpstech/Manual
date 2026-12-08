@@ -1180,3 +1180,9 @@
 
 - Se añadió `MAN-M9-EDIT-001` a tareas activas.
 - Commit de tarea: `daa5ea9be7cb3cb9b0edbff527af3399cf86c70c`.
+
+## Registro changelog M9 (2026-12-08)
+
+- Auditoría M9 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `b01509fcf3b8d9646d668f6b862ddd043fa3cb0c`.
+- Sin cambios productivos ni modificaciones a `main`.
