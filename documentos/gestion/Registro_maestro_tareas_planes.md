@@ -1158,3 +1158,24 @@ Los planes históricos pueden registrar decisiones de no modificar contenido, no
 - **M7 testigo Check Engine:** confirmar escala compacta en navegador antes de clasificar la presentación como defecto; distinguir icono de testigo de fotografía/figura de procedimiento.
 - **M7 fuentes de medios:** diagramas de relé image4/image18/image23 no son intercambiables por similitud; fotografías de fusileras/cableado se asignan por contexto. QR requiere destino/contenido/autorización. No asociar una figura de relé sin identificar modelo y terminales legibles.
 - **M7 videos:** la integración de reproductores conserva posición relativa y contextos fuente, pero la aceptación requiere reproducción real, audio/video y alternativa externa; carga del iframe no basta.
+
+## Fuentes históricas de respaldo revisadas
+
+Se revisaron 13 copias históricas de Tareas_activas.md dentro de respaldos de tareas. Se compararon sus identificadores y secciones finales con el histórico consolidado y los registros numerados; los requisitos particulares que aportaban (incluidos MAN-SRC-079, MAN-UX-SEM-077/080/082, MAN-UX-NAV-078/081, MAN-UX-PERF-083 y MAN-UX-TEST-084/087/088) se integraron en las fichas anteriores. No se detectó una familia de requisitos adicional que deba mantenerse como registro paralelo.
+
+Rutas de las copias históricas revisadas:
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-CUT-METHODS-005/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-IMG-MATRIX-004A/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-INTRO-IMG/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-PARTV-IMG-006A/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-PRESABERES-002/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-008/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009A/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-RECEPTION-IMG-009B/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-003/documentos__gestion__Tareas_activas.md
+- documentos/gestion/respaldo/2026-12-01_MAN-UX-TOOLS-DETAIL-007/documentos__gestion__Tareas_activas.md
+
+La consolidación de la primera etapa cubre 66 registros de tareas (incluido el histórico consolidado), 286 planes, 21 auditorías y 13 copias históricas de registros. Las fichas no contienen campos de estado ni casillas de seguimiento. Los archivos originales se mantienen como fuentes hasta la limpieza de la segunda etapa.
