@@ -188,3 +188,14 @@
 - Verificación estática: dos SVG, dos referencias al PNG fuente, 54 elementos li y 64 div balanceados.
 - QA visual renderizado pendiente: revisar los límites exactos de recorte y el flujo en 390 px/escritorio. No se declara PASS visual.
 - El pendiente técnico del probador de línea continúa separado (MAN-M3-VIS-009).
+
+
+
+## Resolución MAN-M3-VIS-009 — brillo del probador de línea y fotografías fuente — 2026-12-08
+
+- Se cotejó PDF p.34 y Word `Manual Borrador_parte III.docx`: el texto fuente indica que una luz más tenue podría señalar menor voltaje y una más intensa mayor voltaje, como referencia para seleccionar el relé.
+- La redacción web anterior prohibía de forma absoluta usar el brillo como referencia; esa frase contradecía la fuente. Se cambió por una descripción aproximada y se mantiene la medición/verificación con multímetro como control complementario.
+- Se recuperaron las dos fotografías comparativas de p.34 mediante SVG inline con viewBox separados sobre `manual034.png`; solo se muestran las fotos, no la página completa. En escritorio se muestran en dos columnas y en móvil se apilan.
+- Commits: HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
+- Resultado: discrepancia de contenido y omisión visual resueltas. QA renderizado de recortes pendiente; no se declara PASS visual.
+- Se corrige la atribución anterior: el conflicto era entre la redacción web y la fuente p.34; M5 no contiene una indicación de brillo que requiera cambio.
