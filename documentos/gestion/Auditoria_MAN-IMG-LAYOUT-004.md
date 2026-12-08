@@ -43,3 +43,11 @@ Se modifican únicamente `assets/js/image-layout.js` y `assets/css/style.css`. S
 - El job falló porque la aserción antigua exigía que todos los elementos de cada grupo estuvieran en una sola fila en escritorio; eso contradice la composición de la fuente. Se cambia la prueba para validar orden no decreciente, composición principal→detalles, y `scrollWidth <= clientWidth`.
 - Se mantiene la comprobación de cuatro grupos y cantidades 4/3/2/4, imágenes cargadas, alt, iconos y ausencia de overflow global.
 - Backup exacto del workflow previo: blob `f796f3e0578c6422b57996296ae12156d7bb9b4a`. No se modifica el HTML/CSS/JS del manual en este ajuste de QA.
+
+
+## MAN-IMG-LAYOUT-004D — corrección de prueba de navegación para secuencias (2026-12-08)
+
+- Run `48168123100`, job navegación `147838440430`, artifact `qa-navigation-manual-481` ID `16219959713`: 232/233 comprobaciones. Único fallo: mockup editorial 390 px esperaba que tabla y secuencia de imágenes tuvieran scroll interno (`table=true`, `sequence=false`).
+- La nueva regla responsive elimina el scroll horizontal de las secuencias de imágenes y conserva scroll en tablas; este comportamiento es el requerido por las normas del proyecto. No es una regresión funcional.
+- Se actualiza la aserción del mockup para exigir `table=true` y `sequence=false`, manteniendo el resto de las 232 comprobaciones.
+- Backup exacto de `scripts/qa/navigation-manual.cjs`: blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`. No se modifica el manual productivo en este ajuste.

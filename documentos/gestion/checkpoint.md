@@ -1977,3 +1977,11 @@
 - Run `48167899679`, job M7 capturas `147837642930`, artifact `16221726133`: cuatro grupos M7 4/3/2/4, sin imágenes rotas/alt ausentes/overflow global. El grupo GV58LAU ya conserva la composición fuente: imagen general primero y detalles debajo; a 1440 px los detalles comparten fila, a 1024 px se apilan si no caben, en móvil se apilan.
 - El job falló porque la aserción exigía que todos los elementos de cada grupo estuvieran en una sola fila en escritorio. Se corrige la prueba para validar orden, wrapping y ausencia de scroll interno en lugar de forzar una sola fila.
 - No se modificó contenido productivo ni el CSS/JS en este ajuste. Re-ejecución pendiente.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004D — prueba de navegación alineada con responsive (2026-12-08)
+
+- HEAD previo: `45480ad617b9e1dd97b5fd35ec95ea8903087cc0`; rama `redesign/manual-ux-2026-11-30`.
+- Backup exacto de `scripts/qa/navigation-manual.cjs`: blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`.
+- Run `48168123100`, job `147838440430`, artifact `16219959713`: navegación 232/233. Único fallo del mockup: esperaba scroll de tabla y secuencia; el nuevo layout permite scroll en tabla y elimina scroll de imágenes, como exige la norma.
+- Se cambia la aserción a tabla desplazable y secuencia sin scroll. No se modifica HTML/CSS/JS productivo.

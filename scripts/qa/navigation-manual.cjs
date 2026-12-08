@@ -399,7 +399,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
       await mockPage.waitForFunction(()=>document.querySelector('#tema-editorial-2')?.getAttribute('aria-expanded')==='true',{timeout:15000});
       record('Mockup demuestra autoavance al final del panel',await mockSecond.getAttribute('aria-expanded')==='true');
       const innerScroll=await mockPage.evaluate(()=>({table:document.querySelector('.table-scroll').scrollWidth>document.querySelector('.table-scroll').clientWidth,sequence:document.querySelector('.image-sequence').scrollWidth>document.querySelector('.image-sequence').clientWidth}));
-      record('Tablas y secuencias desplazan dentro de su contenedor',innerScroll.table&&innerScroll.sequence,JSON.stringify(innerScroll));
+      record('Tablas desplazables y secuencias de imágenes sin scroll horizontal',innerScroll.table&&!innerScroll.sequence,JSON.stringify(innerScroll));
       const mockThird=mockPage.locator('#tema-editorial-3');
       await mockThird.focus();
       await mockPage.keyboard.press('Enter');

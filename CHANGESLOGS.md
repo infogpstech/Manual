@@ -253,3 +253,8 @@
 - Se corrigió la aserción de `qa-visual-manual.yml`: el grupo GV58LAU debe mostrar la imagen general arriba y dos detalles debajo, no forzar todas las figuras a una sola fila.
 - La nueva prueba valida orden, wrapping y `scrollWidth <= clientWidth`. Se conserva la verificación de grupos 4/3/2/4, imágenes, alt e iconos.
 - Sin cambios en el manual productivo.
+
+
+## 2026-12-08 — MAN-IMG-LAYOUT-004D / QA de navegación
+- La prueba de navegación esperaba scroll horizontal en un grupo de imágenes, contrario a la norma responsive vigente. Se actualizó para exigir scroll en tablas y ausencia de scroll en secuencias.
+- Sin cambios productivos.

@@ -225,3 +225,8 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Se actualiza el QA M7: la secuencia GV58LAU debe mostrar la imagen general antes de los dos detalles; no se exige una sola fila en escritorio. Se verifica orden, wrapping y ausencia de scroll interno (`scrollWidth <= clientWidth`).
 - Backup del workflow `.github/workflows/qa-visual-manual.yml`: blob `f796f3e0578c6422b57996296ae12156d7bb9b4a`.
 - La prueba anterior falló por esperar todos los elementos en una misma fila, contrario a la fuente p.45. Se conserva el resto de aserciones.
+
+
+## MAN-IMG-LAYOUT-004D — actualización de prueba de navegación
+- El único fallo de navegación 48168123100 fue una expectativa antigua que exigía scroll horizontal también en la secuencia de imágenes del mockup. La norma vigente permite scroll en tablas, no en grupos de imágenes.
+- La prueba ahora verifica `table=true` y `sequence=false`. Backup `scripts/qa/navigation-manual.cjs` blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`.
