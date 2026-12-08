@@ -38,6 +38,16 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       if (group.length > 1) {
+        const isM7SourceSequence = group.every(figure => figure.classList.contains("m7-source-figure"));
+        if (isM7SourceSequence) {
+          group.forEach(figure => {
+            figure.classList.remove("figure-float", "figure-float-left", "figure-float-right", "figure-block-horizontal", "figure-block-unknown", "figure-sequence-item");
+            figure.classList.add("figure-block-context");
+            figure.dataset.imageLayoutProcessed = "true";
+          });
+          continue;
+        }
+
         const sequence = document.createElement("div");
         sequence.className = "image-sequence";
         sequence.setAttribute("role", "region");
@@ -61,13 +71,7 @@ document.addEventListener("DOMContentLoaded", () => {
           .replace(/\s+/g, " ")
           .trim();
         sequenceNumber += 1;
-        const isM7SourceSequence = group.every(figure => figure.classList.contains("m7-source-figure"));
-        if (isM7SourceSequence) {
-          sequence.classList.add("image-sequence--m7");
-          sequence.setAttribute("aria-label", `Secuencia de imágenes: ${contextTitle} (grupo ${sequenceNumber})`);
-        } else {
-          sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
-        }
+        sequence.setAttribute("aria-label", `Imágenes relacionadas: ${contextTitle} (grupo ${sequenceNumber})`);
         sequence.tabIndex = 0;
         group[0].before(sequence);
         group.forEach(figure => {
