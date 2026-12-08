@@ -70,3 +70,21 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 ## Alineación con QA general — 2026-12-08
 
 - Las tres figuras recuperadas de página 40 (dos fotos de arnés y diagrama GV300) tienen escalas propias por proporción y no deben cumplir el valor genérico de 260 px. Se añadieron como excepciones explícitas al inventario de imágenes generales, manteniendo la validación específica del trabajo MAN-M4-VISUAL-001.
+
+## MAN-M4-EDIT-001 — metatexto y referencias editoriales en M4 (2026-12-08)
+
+- Rama auditada: `redesign/manual-ux-2026-11-30`; HEAD de referencia al inicio de esta continuidad: `f01f9d3fd830340b3cfa6e40c36ca2d4a75c17cb`.
+- Archivo web: `modulos/modulo4.html`, blob `a3eb08b526d073d9cf6ee148c36ef1afae4e52c3`.
+- Tipo: texto editorial / metatexto.
+- Hallazgos confirmados:
+  - Línea 81: «Como referencia del procedimiento documentado»; la figura siguiente se presenta como «Referencia visual de calibres citados en la fuente» y el texto alternativo indica «identificados en la fuente». Son menciones al proceso/documento de origen, no al contenido técnico de la figura.
+  - Línea 138: «El manual recomienda no desconectar la batería…». La instrucción técnica debe conservarse, pero la referencia al propio manual es metatexto.
+  - Línea 495: «Como referencia, los requisitos de la fuente técnica se diferencian de la siguiente manera».
+  - Líneas 542 y 548: «La fuente técnica contempla…» al describir compatibilidad del parlante y del sensor de nivel de combustible.
+  - Línea 591: «la fuente contempla…» al explicar el procedimiento de micrófono; el párrafo también contiene una referencia cruzada a M2 §2.3.3.
+- Impacto: el lector recibe comentarios sobre la procedencia o redacción del contenido en lugar de una instrucción directa. Las referencias genéricas a la fuente/manual no cumplen la norma de pureza del contenido.
+- Clasificación: metatexto / redundancia editorial.
+- Recomendación para fase posterior: redactar directamente las condiciones técnicas y mantener las restricciones de seguridad, compatibilidad y coordinación; no eliminar el contenido operativo. Evaluar por separado si la referencia cruzada a M2 aporta utilidad real.
+- Dimensiones, relación de aspecto, alineación y viewport: no aplicables al hallazgo textual; no se registran medidas visuales no disponibles.
+- Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML, CSS, JavaScript, imágenes ni recursos durante esta auditoría.
+- Evidencia de M4 conservada: 27 elementos `img`; QA Chromium PASS en 320/360/390/430/768/1024/1440 px, artifact `qa-m4-visual-429` (ID `16198098516`), capturas 390 y 1440 px revisadas. El HTML M4 y `assets/css/style.css` no figuran entre los cambios de los 14 commits posteriores al commit probado `bbec1dd14b71df3ab49025508f8add45483c4ebd`; por tanto, la evidencia focalizada sigue correspondiendo al código actual.
