@@ -34,3 +34,12 @@ Se modifican únicamente `assets/js/image-layout.js` y `assets/css/style.css`. S
 2. M5: verificar orden fuente p.35–36, grupos históricos y triángulo amarillo/rojo.
 3. M7: verificar secuencia GV58LAU y galerías de relés/motocicletas.
 4. Continuar con los módulos siguientes y actualizar este registro con evidencia por módulo.
+
+
+## MAN-IMG-LAYOUT-004C — corrección de expectativa M7 (2026-12-08)
+
+- La ejecución `qa-rendered-m7-479` (run `48167899679`, artifact `16221726133`) confirmó que el nuevo layout ya no genera scroll horizontal en los cuatro grupos M7 y conserva el orden 4/3/2/4.
+- El grupo GV58LAU de tres figuras ahora coincide con la fuente p.45: imagen general primero y dos detalles debajo; en escritorio los detalles comparten fila cuando el ancho lo permite, y en 1024 px pueden apilarse. En móvil se apilan todos.
+- El job falló porque la aserción antigua exigía que todos los elementos de cada grupo estuvieran en una sola fila en escritorio; eso contradice la composición de la fuente. Se cambia la prueba para validar orden no decreciente, composición principal→detalles, y `scrollWidth <= clientWidth`.
+- Se mantiene la comprobación de cuatro grupos y cantidades 4/3/2/4, imágenes cargadas, alt, iconos y ausencia de overflow global.
+- Backup exacto del workflow previo: blob `f796f3e0578c6422b57996296ae12156d7bb9b4a`. No se modifica el HTML/CSS/JS del manual en este ajuste de QA.

@@ -1968,3 +1968,12 @@
 - El ResizeObserver actualiza el límite de 95%/100% de las secuencias cuando cambia su clasificación.
 - Respaldo exacto del script previo a esta corrección: blob `893576f5ca031a3d6d119e54113acdd846e97836`.
 - Compilación sintáctica JavaScript: PASS. Inspección visual Chromium sigue pendiente.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004C — ajuste de QA M7 (2026-12-08)
+
+- HEAD previo: `64460a9fb5e29d55558a3ce82f20c7a860f8e04e`; rama `redesign/manual-ux-2026-11-30`.
+- Backup exacto de `.github/workflows/qa-visual-manual.yml`: blob `f796f3e0578c6422b57996296ae12156d7bb9b4a`.
+- Run `48167899679`, job M7 capturas `147837642930`, artifact `16221726133`: cuatro grupos M7 4/3/2/4, sin imágenes rotas/alt ausentes/overflow global. El grupo GV58LAU ya conserva la composición fuente: imagen general primero y detalles debajo; a 1440 px los detalles comparten fila, a 1024 px se apilan si no caben, en móvil se apilan.
+- El job falló porque la aserción exigía que todos los elementos de cada grupo estuvieran en una sola fila en escritorio. Se corrige la prueba para validar orden, wrapping y ausencia de scroll interno en lugar de forzar una sola fila.
+- No se modificó contenido productivo ni el CSS/JS en este ajuste. Re-ejecución pendiente.

@@ -247,3 +247,9 @@
 - Ajuste de revisión MAN-IMG-LAYOUT-004A: se corrigió el ancho de contenedor de figuras >65% y se limitó al 95% el ancho de las secuencias de figuras pequeñas/medianas. QA render pendiente.
 
 - MAN-IMG-LAYOUT-004B: revisión sintáctica PASS; corregido el ancho del contenedor de figuras grandes y el recálculo del ancho de secuencias al redimensionar. QA visual pendiente.
+
+
+## 2026-12-08 — MAN-IMG-LAYOUT-004C / QA M7
+- Se corrigió la aserción de `qa-visual-manual.yml`: el grupo GV58LAU debe mostrar la imagen general arriba y dos detalles debajo, no forzar todas las figuras a una sola fila.
+- La nueva prueba valida orden, wrapping y `scrollWidth <= clientWidth`. Se conserva la verificación de grupos 4/3/2/4, imágenes, alt e iconos.
+- Sin cambios en el manual productivo.

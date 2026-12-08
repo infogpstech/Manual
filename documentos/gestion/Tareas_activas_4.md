@@ -219,3 +219,9 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Revisión estática adicional MAN-IMG-LAYOUT-004A: corregido el doble escalado de figuras grandes y establecido límite del 95% para filas de figuras medianas/pequeñas. Chromium pendiente.
 
 - MAN-IMG-LAYOUT-004B: corregida la sintaxis detectada en revisión y actualizado el ResizeObserver para recalcular la clasificación y el ancho máximo de las filas. Compilación sintáctica JavaScript PASS; render Chromium pendiente.
+
+
+## MAN-IMG-LAYOUT-004C — expectativa M7 alineada con fuente (2026-12-08)
+- Se actualiza el QA M7: la secuencia GV58LAU debe mostrar la imagen general antes de los dos detalles; no se exige una sola fila en escritorio. Se verifica orden, wrapping y ausencia de scroll interno (`scrollWidth <= clientWidth`).
+- Backup del workflow `.github/workflows/qa-visual-manual.yml`: blob `f796f3e0578c6422b57996296ae12156d7bb9b4a`.
+- La prueba anterior falló por esperar todos los elementos en una misma fila, contrario a la fuente p.45. Se conserva el resto de aserciones.
