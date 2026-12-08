@@ -1472,3 +1472,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M4-SOLDER-SCOPE-001 — implementación:** la advertencia general de soldadura se delimitó a empalmes de arnés y se aclaró que no es prohibición absoluta. Se documentó la excepción de micrófono M2 §2.3.3 según fuente, sin generalizarla. QA pendiente.
+
+
+**MAN-NAV-003 — ajuste tras QA:** al reabrir el drawer, `openMenu()` reaplica `aria-current` al enlace recordado por href antes de posicionarlo. Se conserva el buscador como primer foco. Nueva ejecución Chromium pendiente.

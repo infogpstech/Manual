@@ -11795,3 +11795,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Delimitado el alcance de la advertencia de soldadura en M4: no es prohibición absoluta y reconoce el procedimiento específico de micrófono de M2 §2.3.3, con soldadura recomendada, aislamiento individual y alternativa condicionada de cola de rata.
 - Sin extrapolar el método a otros circuitos. QA pendiente.
+
+
+## 2026-12-08 — MAN-NAV-003, restauración explícita
+
+- Corregido el caso en que el enlace recordado no recibía `aria-current` al reabrir después de una recarga. El panel ahora reactiva el tema guardado antes de restaurar su visibilidad.
+- El buscador mantiene el foco inicial.

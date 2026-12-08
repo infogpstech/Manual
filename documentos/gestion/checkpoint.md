@@ -774,3 +774,10 @@
 - Se documentó la excepción específica de M2 §2.3.3 para micrófono: conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada cuando no se puede soldar.
 - No se generalizan terminales, pines ni métodos del micrófono a otros circuitos.
 - Producción: commit `3ea87164b04913d7051438e91e649e79705f9cec`; QA HTML5/Chromium pendiente.
+
+
+## MAN-NAV-003 — restauración explícita del enlace activo (2026-12-08)
+
+- El QA tras recarga mostró que el panel podía abrirse sin volver a aplicar `aria-current` al enlace recordado. Se corrigió `openMenu()` para reactivar el enlace resuelto por href antes de restaurar su visibilidad.
+- Se conserva el buscador como primer foco; el tema contextual queda destacado y visible.
+- Producción: commit `c9a09e9d3aaecf2a33a86a11b0caf0fa04ee2e7e`; nueva validación Chromium pendiente.
