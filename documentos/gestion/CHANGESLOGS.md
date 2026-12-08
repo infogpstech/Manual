@@ -2535,3 +2535,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se reemplazó la tabla de rangos por una asignación individual para cada identificador QA-VIS-001–090.
 - Se preservaron alias de identificadores históricos duplicados y se separaron defectos accionables de registros de evidencia/proceso/cierre.
 - Próxima tarea: MAN-CORR-A02 — inspección y corrección focalizada del sticky/encabezados en móvil/tablet.
+
+## 2026-12-07 — Inicio MAN-CORR-A02: auditoría focalizada sticky/encabezados
+- Archivos auditados: `assets/css/style.css` (línea 1, 17, 108), `assets/js/navigation.js` (navegación por hash y scrollIntoView, líneas 145–180) y estructura común de módulos 1–12.
+- Causa identificada: el control sticky móvil/tablet ocupa la franja superior; los destinos internos se alinean al inicio del viewport y no reservan margen suficiente.
+- Se creó `Auditoria_MAN-CORR-A02.md`, `Plan_MAN-CORR-A02.md` y `Tareas_activas_53.md`.
+- No se modificó código productivo en el commit de inicio. Próximo: respaldo exacto de style.css y aplicación del offset CSS focalizado.

@@ -1,0 +1,39 @@
+# Auditoría focalizada — MAN-CORR-A02: sticky y encabezados
+
+- **Fecha:** 2026-12-07.
+- **Rama:** `redesign/manual-ux-2026-11-30`.
+- **Checkpoint:** MAN-CP-MAN-CORR-A02-INICIO-114.
+- **Hallazgos base:** QA-VIS-070–080 y QA-VIS-087 de `Auditoria_QA_Visual_Funcional_2026-12-07.md`.
+
+## Evidencia previa reproducible
+Los informes QA registran el control «Contenido» en y=8–56 px y encabezados desplazados a y=16–64 px en viewports móviles/tablet. La intersección está confirmada en 360, 390 y 768 px. En 1366 px el botón no se presenta y no existe intersección. Los módulos 2–12 contienen el mismo control; módulo 1 comparte la misma estructura.
+
+## Inspección de código
+
+| Archivo | Ubicación | Estado observado | Impacto |
+|---|---|---|---|
+| `assets/css/style.css` | línea 1 | `html{scroll-padding-top:1rem}` | Reserva 16 px; insuficiente para el control sticky. |
+| `assets/css/style.css` | líneas 16–18 | `.manual-nav-toggle` se muestra sticky en ≤850 px con `top:8px`, padding vertical 10 px y margen inferior 10 px | El control permanece en la parte superior del viewport. |
+| `assets/css/style.css` | línea 108 | `#contenido-manual{scroll-margin-top:18px}` | Regla exclusiva de portada; no cubre destinos de módulos. |
+| `assets/js/navigation.js` | líneas 145–180 | `navigateToHash` abre acordeones/paneles y llama `scrollIntoView({behavior, block:"start"})` | Alinea el destino en el inicio del viewport sin offset específico para el control sticky. |
+| `modulos/modulo1.html`–`modulo12.html` | estructura inicial y contenido | control `.manual-nav-toggle`; encabezado `#inicio-modulo`; paneles con IDs; acordeones reciben IDs en JS | Un offset CSS común puede cubrir los destinos sin duplicar reglas por módulo. |
+
+## Diagnóstico
+La evidencia coincide con un problema de offset de desplazamiento, no con un error en el cálculo de hash ni en el control de apertura del panel. La navegación solicita alineación `block:start`, mientras el control sticky ocupa la franja superior. La regla de scroll-padding global de 1rem no reserva la altura necesaria y los targets de los módulos carecen de scroll-margin propio.
+
+## Cambio mínimo propuesto
+Añadir dentro de `@media(max-width:850px)` una única regla CSS para:
+- `.manual-layout .container > header[id]`
+- `.manual-layout main [id]`
+- `.manual-layout main .accordion`
+
+con `scroll-margin-top:4.5rem`. Esto cubre el encabezado inicial, los encabezados con IDs, los paneles y los acordeones a los que JavaScript asigna IDs. No modifica la portada, el CSS de escritorio ni la lógica de navegación.
+
+## Dependencias y riesgos
+- No hay dependencia de contenido técnico ni de fuentes OEM.
+- Riesgo bajo: el cambio solo afecta alineación vertical de destinos internos de módulos en ≤850 px.
+- Verificar que los acordeones con IDs dinámicos, los paneles directos y los encabezados con `data-toc-label` quedan visibles.
+- El margen de 4.5rem deja aproximadamente 16 px libres bajo el botón (alto observado ~48 px, top 8 px); no debe producir un salto excesivo ni afectar la portada.
+
+## Estado
+Auditoría terminada; implementación autorizada. Ningún archivo productivo se ha modificado en esta auditoría.
