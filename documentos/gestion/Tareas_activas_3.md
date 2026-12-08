@@ -52,9 +52,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 ## MAN-M12-PRIVACY-001 — datos visibles en formulario de orden de trabajo
 
-- Estado: ABIERTO.
-- Hallazgo: la imagen `dashcam_82ecc4246868fd65.webp` muestra una orden de trabajo con campos personales y de vehículo rellenados.
-- Acción: confirmar que los datos son ficticios/de prueba o reemplazar la imagen por una copia anonimizada antes de publicar. El alt no reproduce esos datos.
+- Estado: COMPLETADO.
+- No se pudo confirmar que los datos rellenados fueran ficticios; por prevención, la vista web ahora usa un SVG que oculta identidad, teléfonos, dirección, datos del vehículo, seriales y números SIM/IMEI, y muestra valores Dash genéricos.
+- El archivo original `dashcam_82ecc4246868fd65.webp` permanece intacto en assets; la figura conserva etiquetas, formato y recuadros de registro. El logotipo se trasladó a «Consideraciones finales» y se eliminó texto duplicado.
 
 ## MAN-M7-VISUAL-001 — cotejo de fotografías Ford
 
@@ -111,4 +111,4 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - La figura de limpiaparabrisas es la imagen 20 de la fuente y corresponde al paso de selección de ubicación; MAN-M12-VISUAL-002 queda cerrado.
 - La figura 4.3 es la imagen 8 de la fuente OEM y está rotulada JC450; se conserva con advertencia de verificación del arnés/variante.
 - La contradicción de ubicación (zona inferior central frente a zona superior detrás del retrovisor) existe en la propia fuente; la web la señala sin escoger una por suposición.
-- La orden de trabajo de la fuente contiene datos rellenados; revisión de privacidad sigue abierta.
+- La orden de trabajo de la fuente contiene datos rellenados; la vista web quedó anonimizada mediante SVG y el recurso original se conserva.
