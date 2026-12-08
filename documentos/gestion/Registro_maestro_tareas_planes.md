@@ -1116,3 +1116,24 @@ Los planes históricos pueden registrar decisiones de no modificar contenido, no
 - Los resultados históricos de matrices distintas no se combinan como si fueran el mismo conjunto. La matriz productiva más reciente es 320/360/390/430/768/850/1024/1440.
 - La extracción de fuentes debe evitar colisiones/sobrescrituras, conservar hashes y validar que los artefactos correspondan al HEAD actual. Una extracción antigua no prueba estado actual.
 - La idempotencia evita duplicar recursos ya integrados; una referencia existente debe cotejarse por hash/contexto antes de concluir equivalencia.
+
+### Requisitos históricos adicionales recuperados de respaldos de tareas
+
+- **MAN-UX-SEM-077:** normalizar jerarquía h1/h2/h3/h4 en M2/M3/M4/M5/M7/M8 sin cambiar títulos técnicos, numeración, IDs, data-toc-label, clases, acordeones ni estilos. M3 conserva «Formulario de Tracklink» como h3 subordinado y separa descripciones del encabezado. Mantener los diez subenlaces M3 y sus destinos.
+- **MAN-UX-NAV-078:** distinguir semánticamente «Volver al Índice Principal» (portal) de «Volver al inicio del módulo» (ancla local); corregir enlaces rotos sin crear fragmentos ficticios.
+- **MAN-SRC-079:** resolver si el flujo de seis pasos de M3 es general de instalación o específico de recepción. Si es recepción, cotejar con la secuencia fuente de 11 pasos; no mezclar ambas secuencias. Confirmar la numeración incompleta, incluir año/VIN según formulario/procedimiento y detener/reportar discrepancias entre OT y vehículo con responsable y registro.
+- **MAN-UX-SEM-080:** la eliminación de contenedores vacíos no autoriza borrar activos sin referencias; conservar logotipos/activos hasta comprobar sus usos en presentaciones y páginas.
+- **MAN-UX-NAV-081:** la integridad estática de rutas no sustituye pruebas de navegador de carga HTTP/MIME, navegación entre módulos, recarga, hash y fallos de fetch.
+- **MAN-UX-SEM-082:** los paneles de acordeón necesitan IDs únicos, relación aria-controls correcta y aria-expanded sincronizado; mantener adyacencia botón/panel.
+- **MAN-UX-PERF-083:** inicializar toggle, Escape, cierre exterior, hashchange y popstate antes de esperar las peticiones del TOC; poblar el índice progresivamente, aislar fallos/timeout por módulo y mantener accesibles los enlaces directos.
+- **MAN-UX-TEST-084 / MAN-UX-A11Y-085 / MAN-UX-TEST-086 / MAN-UX-TEST-087:** separar pruebas estáticas, validador HTML5, CSS/JS sintácticos, runtime de navegador y lector de pantalla. Solo ejecutar navegador en entorno autorizado; no presentar parser tolerante como conformidad HTML ni CI como validación de lector de pantalla.
+- **MAN-UX-PLAN-088:** las prioridades P0 técnicas requieren fuente OEM/responsable; P1 UX se ejecuta con tarea atómica y evidencia; imágenes deben inspeccionarse antes de alt/reubicación; P2/P3 no desplazan los bloqueos de seguridad.
+- **MAN-UX-CONT-089:** la densidad de M6/M8/M9/M10 se determina cotejando fuente, no por longitud ni ausencia de figuras. No ampliar por inferencia.
+- **MAN-SRC-090:** la extracción de fuentes II–VII debe incluir texto, tablas, medios y contexto; si falta acceso binario, no declarar revisión exhaustiva.
+- Las matrices y artefactos históricos de Word→HTML contienen candidatos heurísticos. Se conservan sus criterios de clasificación y no se convierten en omisiones confirmadas por el mero resultado del comparador.
+- La introducción original del PDF maestro p.5 debe permanecer visible en M1 antes del primer acordeón; los cuatro apartados de presaberes se organizan antes del material suplementario, sin eliminar contenido adicional ni inventar procedimientos.
+- La matriz visual de Parte I debe identificar cada recurso por hash y contexto; reutilizar duplicados exactos una sola vez; no publicar marcas de agua/derechos inciertos; no asignar imagen por nombre.
+- El multímetro digital en M5 requiere descripción general segura e ilustración original autorizada; no añadir medición de corriente en serie, instrucciones de puntas ni pruebas sobre circuitos energizados.
+- La matriz de recepción Parte II distingue imágenes originales de collages similares. No sustituir formularios oficiales sin confirmar vigencia, ni publicar formularios con datos personales.
+- La matriz de Parte V distingue diagramas de relé diferentes aunque tengan nombres parecidos; QR solo se publica tras verificar destino, contenido y autorización; image28 puede ser duplicado visual de un recurso existente y no debe duplicarse.
+- La limpieza M6 debe permanecer separada del checklist post-instalación de M4; la verificación post-instalación 8.8 es una sola lista y no debe replicarse en varios módulos.
