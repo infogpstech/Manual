@@ -1243,3 +1243,9 @@
 - Auditoría M12 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `8e862bf875db0e8d6b4551fe28fa0af81284ed2b`.
 - Sin cambios productivos ni modificaciones a `main`.
+
+## Actualización de QA global posterior (2026-12-08)
+
+- El workflow más reciente `48134449441` terminó con `chromium-responsive` success. Reemplaza el resultado global fallido del run `48130173808`.
+- M5: responsive general del sitio PASS; no hubo un job focalizado nuevo para geometría de sus 29 imágenes, por lo que el cotejo visual específico permanece abierto. Hallazgos de duplicación y metatexto continúan abiertos.
+- Commit de actualización M5: `e1cfd6592d4ed7ef15b5f33dfe03d7f16d2eebd2`.
