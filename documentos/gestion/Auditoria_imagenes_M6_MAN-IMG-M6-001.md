@@ -91,3 +91,14 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 - Resultado de QA técnico focalizado previo: MAN-M6-VISUAL-001 PASS en 320/360/390/430/768/1024/1440 px, 7 imágenes, cero rotas, cero alt ausentes, cero overflow, triángulo rojo a 34×37.1 px. Este PASS valida responsive/carga, no equivalencia de composición de página fuente.
 - Estado: ABIERTO para revisión visual/editorial. No se modificó HTML/CSS/JS/assets.
 - Recomendación: decidir si se conserva el rediseño centrado o se aproxima la disposición de la fuente; en cualquier caso, recuperar el icono amarillo junto a la nota de daños accidentales en 6.5, sin reemplazar el icono rojo de 6.6.
+
+## Implementación MAN-M6-VISUAL-002 / transferencia de contenido M5 — 2026-12-08
+
+- Estado: IMPLEMENTADO EN M6.
+- Se completó §6.2 con registro fotográfico de orientación de piezas y almacenamiento ordenado de piezas, tornillos y clips.
+- Se incorporó la nota de daños accidentales después de las figuras de desmontaje, con triángulo amarillo `warning_icon.png`.
+- El triángulo rojo `warning_icon1.png` permanece en la precaución eléctrica de §6.6 y no fue reemplazado.
+- Orden de figuras verificado: `m2_prevencion_de_corto_circuito_13.png` → `_15.png` → `_16.png`; la nota amarilla aparece después de la tercera figura y antes de reinstalación.
+- Inventario actual: 8 imágenes, incluye el nuevo icono amarillo. No se modificaron ni sustituyeron las fotografías.
+- Commit M6: `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
+- Registro global: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
