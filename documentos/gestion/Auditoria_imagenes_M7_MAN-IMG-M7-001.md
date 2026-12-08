@@ -517,3 +517,20 @@ El CSS ya define `.image-sequence--m7`: fila horizontal en escritorio y apilado 
 - El intento de enviar el data URI completo al visor de imágenes falla por límite RPC; fragmentos parciales no constituyen un PNG válido. No se pudo materializar el archivo localmente con las herramientas disponibles.
 - El WebP mide 755×947 (relación 0.797); la diferencia de proporción impide asumir equivalencia o simple compresión.
 - Estado: BLOQUEADO para cotejo visual. Mantener ambos archivos sin cambios hasta disponer de materialización binaria local.
+
+
+## MAN-M7-IMG-002 — composición responsive de la secuencia GV58LAU (2026-12-08)
+
+- Fuente renderizada: `documentos/fuentes/manual/manual045.png` (918×1188 px). La página muestra el diagrama del relé en la zona superior; después, una fotografía ancha del conjunto arnés/relé; debajo, dos detalles separados en una fila: vista lateral y vista inferior.
+- Web: `modulos/modulo7.html`, contenedor `.image-sequence.image-sequence--m7` con los tres recursos en el orden correcto ya implementado por MAN-M7-VISUAL-011: conjunto → vista lateral → vista inferior.
+- Capturas web de M7: `production-module-m7-390.png` y `production-module-m7-1440.png`, artifact `qa-visual-manual-477` ID `16218987177`; métricas del mismo informe.
+- En 390 px, el grupo se apila verticalmente: tres imágenes de 286×128, 286×137 y 286×242 px; contenedor 308 px, sin scroll horizontal. En 1440 px, las tres imágenes se presentan en una sola fila: 804×360, 662×316 y 342×289 px; el contenedor tiene 988 px y `scrollWidth` 2241 px. En 1024 px el contenedor tiene 575 px y `scrollWidth` 2241 px.
+- Diferencia frente a p.45: en escritorio la web no conserva la composición de una imagen ancha arriba y dos detalles debajo; las tres figuras quedan en una sola fila desplazable. La secuencia se ordenó correctamente, pero la agrupación visual no coincide con la fuente y requiere scroll horizontal incluso en escritorio.
+- Dimensiones individuales de las figuras dentro del PNG fuente: no disponibles como metadato independiente; se registra el tamaño de página 918×1188 px y la disposición relativa descrita, sin estimar píxeles de cada objeto.
+- Clasificación: composición / escala / desplazamiento horizontal. Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML/CSS/JS/assets.
+
+## MAN-QA-EXPECTATIONS-002 — clasificación de incidencias M7 del run 48162724041
+
+- El global reporta 24 fallos M7 repetidos en ocho viewports. Dos expectativas son obsoletas: la prueba espera tres grupos y un inventario anterior, mientras que la estructura actual documentada tiene cuatro grupos 4/3/2/4; la corrección de Ford/Honda ya eliminó la figura WEBP Ford mal asignada. No se debe restaurar ese recurso ni el inventario anterior.
+- El tercer fallo es real y queda asociado a MAN-M7-IMG-002: el grupo GV58LAU se convierte en fila horizontal desplazable a partir de 1024 px (`scrollWidth` 2241 frente a 575/988 px disponibles), cuando la fuente p.45 presenta una imagen ancha seguida por dos detalles debajo.
+- La consola reporta además un error externo de YouTube `compute-pressure` en `youtube-nocookie.com`; no se clasifica como error JS local.

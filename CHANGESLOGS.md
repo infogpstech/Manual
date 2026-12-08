@@ -196,3 +196,12 @@
 - QA global run 48162724041: FAIL, 149 ejecuciones, 57 incidencias. M3 24, M6 8, M7 24, M10 1; error externo de consola YouTube `compute-pressure`.
 - Se registran los grupos de fallos para investigación diferenciada; no se reducen umbrales ni se declaran como obsoletos sin cotejo.
 - Reporte JSON extraído de forma selectiva del artifact 16218987177 con `unzip -p`; sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M7-IMG-002
+- Se comparó la secuencia GV58LAU de M7 con `manual045.png`. El orden conjunto→lateral→inferior está corregido, pero la web coloca las tres figuras en una sola fila desplazable en escritorio; la fuente muestra una figura ancha arriba y dos detalles debajo.
+- Se registra la diferencia de composición y scroll horizontal: 2241 px de contenido frente a 575 px (1024) y 988 px (1440) disponibles. Sin cambios productivos.
+
+## 2026-12-08 — diagnóstico MAN-QA-EXPECTATIONS-002
+- Run global 48162724041: 57 incidencias. Se separan expectativas probablemente obsoletas (M3/M6 y dos aserciones M7), un defecto real de composición M7 y un indicador pendiente M10.
+- Error `compute-pressure` de YouTube registrado como externo. No se redujeron umbrales ni se modificó el manual.

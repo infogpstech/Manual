@@ -1891,3 +1891,12 @@
 - Run global 48162724041 (workflow 477) terminó FAIL: 149 ejecuciones, 57 incidencias. M3 24 (expectativas de límites de formulario/infografías), M6 8 (dos imágenes con altura distinta de 260 px), M7 24 (expectativas de secuencias/inventario y grupo GV58LAU con scroll), M10 1 (indicador de scroll ausente). Error externo adicional YouTube `compute-pressure`. Reporte `resultados-qa-visual/report.json` extraído selectivamente con `unzip -p` del artifact 16218987177; no se extrajeron todas las capturas.
 - Las incidencias no se clasifican automáticamente como defectos ni como tests obsoletos. Próximo paso: cotejar M7 con fuente p.45 y revisar M3/M6/M10 contra capturas y estructura vigente; corregir únicamente las expectativas verificadamente obsoletas en scripts auxiliares.
 - M5 y la suite global no se declaran cerradas. No hubo cambios productivos en HTML/CSS/JS/assets.
+
+
+## Checkpoint MAN-M7-IMG-002 — composición GV58LAU y diagnóstico de QA global (2026-12-08)
+
+- HEAD previo: `cc5ce13210507945bddd7ff4feb6bf27fe221a34`; rama `redesign/manual-ux-2026-11-30`.
+- Fuente `manual045.png` inspeccionada: foto ancha del conjunto arnés/relé seguida por dos detalles (lateral e inferior). Web conserva orden conjunto→lateral→inferior, pero agrupa las tres en una sola fila desplazable a 1024/1440 px: scrollWidth 2241 px frente a 575/988 px disponibles. En 390 px se apilan y no hay overflow.
+- MAN-M7-IMG-002 abierto para corregir composición desktop y eliminar scroll horizontal, preservando orden.
+- Run global 48162724041: 149 ejecuciones, 57 fallos. M3 24 por tres expectativas repetidas de límites/selectores (posiblemente obsoletas); M6 8 por expectativa fija de 260 px en dos imágenes panorámicas; M7 24 (dos expectativas antiguas de inventario/grupos y un defecto real de composición GV58LAU); M10 1 por hint de desplazamiento ausente. Error externo YouTube `compute-pressure` registrado.
+- M5 continúa abierto por orden p.35, grupos horizontales e iconografía p.36. M6 composición/triángulos cotejados y cerrados. Próximo módulo en revisión secuencial: M7.

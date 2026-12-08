@@ -273,3 +273,20 @@
 - Run 48162724041 terminó FAIL con 149 ejecuciones y 57 incidencias. Los fallos se agrupan en M3 (24, tres expectativas de límites de formularios/infografías repetidas en ocho viewports), M6 (8, dos imágenes no alcanzan altura fija 260 px), M7 (24, expectativas antiguas de agrupación e inventario más secuencia GV58LAU con scrollWidth mayor al contenedor) y M10 (1, falta de indicación visible de scroll).
 - Un error de consola adicional proviene del reproductor externo YouTube (`compute-pressure` no permitido); debe distinguirse de errores locales.
 - Las pruebas focalizadas M2/M3/M4/M6/M7/M8/M9/M12 y navegación/teclado reportaron PASS, pero no sustituyen la investigación de las 57 incidencias. Comparar cada expectativa con la fuente y el DOM/captura antes de decidir si es test obsoleto o defecto real.
+
+
+## MAN-M7-IMG-002 — composición de la secuencia GV58LAU (2026-12-08)
+
+- Estado: ABIERTO para fase de corrección autorizada.
+- La fuente p.45 muestra una foto ancha del conjunto arriba y dos detalles debajo. La web mantiene el orden correcto, pero a 1024/1440 px pone las tres figuras en una sola fila con scroll horizontal: 2241 px de contenido frente a 575/988 px disponibles. A 390 px se apilan correctamente.
+- Evidencia: artifact `qa-visual-manual-477` ID `16218987177`, `production-module-m7-390.png` y `production-module-m7-1440.png`; fuente `manual045.png`.
+- Mantener orden conjunto → lateral → inferior; adaptar la composición de escritorio para reproducir la relación espacial de la fuente sin scroll horizontal.
+
+## MAN-QA-EXPECTATIONS-002 — diagnóstico de run global 48162724041
+
+- M3 (24 incidencias): tres aserciones repetidas en ocho anchos consultan límites/selectores de formulario e infografías que devuelven `null`/vacío en la estructura actual. La captura muestra los formularios y figuras presentes; el QA focalizado M3 pasa. Clasificar como expectativa posiblemente obsoleta, confirmar selectores antes de ajustar script.
+- M6 (8 incidencias): dos imágenes panorámicas fuente (`m2_prevencion_de_corto_circuito_13.png` 1218×298 y `_16.png` 757×194) se renderizan a 268×66 y 268×69 en 390 px; el test espera altura fija 260 px. La proporción natural coincide con su formato horizontal, por lo que la aserción genérica no es válida.
+- M7 (24 incidencias): dos aserciones esperan inventario/grupos antiguos (3 grupos en vez de cuatro grupos 4/3/2/4 y la figura Ford WEBP ya retirada); la tercera detecta un defecto real de composición del grupo GV58LAU en escritorio, registrado como MAN-M7-IMG-002.
+- M10 (1 incidencia): falta la indicación visible de desplazamiento horizontal; pendiente inspección visual del bloque y de su tabla a 390 px.
+- Error externo YouTube `compute-pressure` documentado como diagnóstico externo, no como excepción de JavaScript local.
+- No modificar el manual ni relajar umbrales; actualizar solo las expectativas comprobadas como obsoletas, con respaldo y revisión del script.
