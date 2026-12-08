@@ -169,3 +169,14 @@ Secuencia de ejecución aplicable:
 5. Continuar con las demás tareas del plan y efectuar la auditoría visual comparativa final como última fase.
 
 Esta aclaración concreta la prioridad operativa del plan del 8 de diciembre y debe prevalecer al organizar la ejecución de las actividades.
+
+
+## Aclaración operativa de fuente HTML — 2026-12-08
+
+Se confirma la existencia de `documentos/fuentes/manual/manual.html`, que contiene la representación HTML del mismo manual PDF. Este archivo es la **referencia de trabajo prioritaria** para cotejar contenido, orden de lectura y distribución de figuras, siempre que incluya la información requerida. Para el módulo M7 se deben revisar sus páginas fuente 63–74 y contrastarlas con `modulos/modulo7.html`.
+
+No es necesario generar ni utilizar un nuevo render de PDF o Word cuando la información y las figuras ya están disponibles en el HTML fuente. Se recurrirá a los originales PDF/Word únicamente si el HTML no contiene un dato, hay una contradicción o hace falta validar la procedencia de un elemento.
+
+El HTML fuente sirve como referencia documental; **no impone su estructura al Manual web**. El Manual web mantiene su propia arquitectura, navegación, animaciones, funciones y presentación. El cotejo debe verificar que el contenido aplicable esté presente y que las imágenes conserven identidad, contexto, orden y relación con el texto, no que ambos documentos compartan la misma maquetación.
+
+Esta aclaración concreta el método de las fases de inventario, migración y verificación de imágenes sin cambiar la secuencia ni las prioridades del plan rector.

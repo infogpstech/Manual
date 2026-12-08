@@ -98,12 +98,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Estado: REGISTRADO; no modificar el test durante la fase de auditoría visual.
 
 
-### BLK-011 — captura web y render DOCX M7 no disponibles en la sesión (PARCIAL)
-- Fecha: 2026-12-08. Tarea/fase: auditoría visual M7; HEAD de referencia `2a0e78b310bcc13d927f705144ad67c05478adb0`.
-- Operaciones pendientes: obtener una captura renderizada real de `modulos/modulo7.html` en escritorio y móvil y renderizar/cotejar `documentos/fuentes/Manual Borrador_parte V.docx`.
-- Evidencia de disponibilidad: el DOCX Parte V existe en la rama (blob `74d3f58116a5b4f46ab42037edec2c91a651e80c`). El run QA visual responsive 336 tiene el artefacto `qa-visual-manual-336` de 387,414,984 bytes; no se descargó por su tamaño, conforme a la norma de gestión eficiente de artefactos. El artefacto pequeño disponible `qa-source-render-m1` corresponde a Parte I/M1 y no sirve como evidencia para M7.
-- Alternativa probada: descarga directa del DOCX desde `raw.githubusercontent.com` mediante `container.download` y urllib; ambas fallaron por resolución DNS/red (`Temporary failure in name resolution`). El conector GitHub permite consultar metadatos y texto, pero el archivo DOCX es binario y no se materializó en esta sesión. No hay herramienta de navegador/captura web disponible en las acciones expuestas en esta sesión.
-- Causa comprobada: fallo de resolución DNS en la descarga directa y ausencia de una acción de navegador/captura en el conjunto de herramientas disponible. No se afirma que el DOCX esté dañado ni que el sitio no sea accesible en general.
-- Resultado: M7 sigue abierto. No se declara paridad visual, ni se confirman M7-IMG-006/007/008. No se modificó el contenido productivo.
-- Próximo paso: reutilizar el renderizado Word con LibreOffice headless y PyMuPDF documentado en BLK-001 cuando el archivo pueda materializarse; obtener capturas de navegador reales en 1440 px y 390 px o viewport equivalente; completar el cotejo y continuar con M8.
-- Estado: PARCIAL; no bloquea el registro de hallazgos ya respaldados, pero sí el cierre visual de M7.
+### BLK-011 — referencia HTML fuente identificada; bloqueo anterior superado
+- Fecha de rectificación: 2026-12-08. La hipótesis de que era necesario renderizar el DOCX/PDF para continuar el cotejo M7 queda descartada.
+- Fuente disponible y prioritaria para el cotejo: `documentos/fuentes/manual/manual.html` (blob `c2727b9ef46d6fd9f78c4e6ebd6eac3185fbc035`, 920,066 bytes según el árbol Git). Es la versión HTML del mismo manual PDF; contiene páginas fuente 63–74 como contenedores `page63-div` a `page74-div`, con imágenes de página `manual063.png`–`manual074.png` y texto extraído/posicionado.
+- Objetivo de uso: contrastar integridad de información, orden/secuencia y distribución de figuras con `modulos/modulo7.html`. La estructura, navegación, animaciones, funciones y diseño del Manual web son propios; no se exige replicar la estructura de páginas del HTML fuente.
+- Método: inspección directa del HTML fuente y de sus páginas/figuras asociadas, junto con inspección del HTML del módulo web y la evidencia responsive ya disponible. Consultar PDF/Word solo si el HTML fuente no contiene el dato, existe una contradicción o se necesita validar procedencia; no generar render de PDF/Word como requisito rutinario.
+- Verificación inicial: se localizó el HTML fuente y se extrajeron sus páginas 63–74. El módulo web M7 contiene 52 elementos `img`. El análisis de términos realizado es exploratorio y no constituye por sí solo prueba de paridad semántica; los hallazgos deben confirmarse por sección/figura antes de clasificarse.
+- Resultado: BLK-011 queda **SUPERADO como bloqueo de acceso a la fuente**. La auditoría M7 continúa abierta por el cotejo detallado de contenido e imágenes, no por falta de render DOCX/PDF. Los candidatos M7-IMG-006/007/008 deben verificarse primero contra el HTML fuente; no se consideran omisiones definitivas hasta completar ese cotejo.
+- No se modificó código ni contenido productivo. No se declara M7 cerrado.

@@ -11514,3 +11514,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Archivos: `documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md`, `documentos/gestion/checkpoint.md`.
 - Se registran los intentos fallidos de descarga del DOCX por DNS, la indisponibilidad de captura de navegador en esta sesión y la decisión de no descargar el artefacto QA de 387 MB. No se realizaron cambios productivos ni se declaró paridad visual.
+
+
+## 2026-12-08 — rectificación de fuente prioritaria para auditoría M7
+- Se identificó `documentos/fuentes/manual/manual.html`, HTML del mismo manual PDF, con páginas 63–74 para M7 y sus imágenes de página.
+- Se ajustó el método: cotejar primero el HTML fuente con `modulos/modulo7.html`; no exigir render PDF/Word si la referencia HTML ya contiene la información.
+- Se aclaró que la estructura del Manual web es independiente y no debe copiar la maquetación del HTML fuente.
+- BLK-011 se marcó superado como bloqueo de acceso a la fuente; M7 permanece abierto por cotejo detallado. Sin cambios productivos.

@@ -55,3 +55,14 @@
 - No se declara paridad visual ni cierre de M7. M7-IMG-006/007/008 continúan como candidatos pendientes de cotejo Word; M7-IMG-001/002/003/005 permanecen abiertos conforme a la auditoría.
 - Próximo paso: materializar/renderizar Parte V mediante el procedimiento BLK-001, obtener capturas reales del sitio en escritorio y móvil, completar cotejo M7 y luego avanzar M8. No modificar el manual durante la auditoría.
 - HEAD al inicio de este registro: `2a0e78b310bcc13d927f705144ad67c05478adb0`; rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
+
+
+## Rectificación de fuente prioritaria para M7 — 2026-12-08
+
+- Se localizó `documentos/fuentes/manual/manual.html` (blob `c2727b9ef46d6fd9f78c4e6ebd6eac3185fbc035`, 920,066 bytes): HTML del mismo manual PDF. Contiene las páginas fuente 63–74 con imágenes de página `manual063.png`–`manual074.png` y texto extraído/posicionado.
+- Esta fuente HTML es la primera referencia para cotejar información, orden y distribución de figuras de M7. No se requiere renderizar PDF/Word cuando el HTML contiene la información. Consultar los originales solo ante ausencia, contradicción o necesidad de validar procedencia.
+- El Manual web conserva su propia estructura, navegación, animaciones y funciones. No se exige copiar la maquetación del HTML fuente; se cotejan contenido, identidad/contexto/orden de figuras y relación con el texto.
+- BLK-011 queda superado como bloqueo de acceso a la fuente. La auditoría M7 continúa abierta por el cotejo detallado; M7-IMG-006/007/008 deben verificarse primero contra el HTML fuente.
+- El análisis textual preliminar de páginas 63–74 no es prueba de paridad ni constituye hallazgos por sí solo.
+- Próximo paso: cotejar directamente cada sección y figura del HTML fuente con M7, actualizar la matriz de cobertura y registrar solo diferencias comprobadas. Mantener la fase como auditoría sin cambios productivos.
+- La rama protegida main permanece intacta.

@@ -218,3 +218,20 @@ Estas correspondencias acreditan identidad/contenido de archivos, no tamaño, po
 ### Alcance pendiente
 
 Las páginas 63–74 se han revisado visualmente como fuente PDF y se han confirmado varias correspondencias a nivel de archivo. Los hallazgos M7-IMG-006/007/008 son candidatos sujetos a confirmación con Word; no se consideran omisiones definitivas. La captura web de escritorio/móvil y la medición de tamaño, proporción y posición permanecen pendientes. No se modificó contenido productivo.
+
+
+## Rectificación de método y fuente prioritaria — 2026-12-08
+
+Se localizó la fuente HTML que ya existe en el repositorio:
+
+- **HTML fuente:** `documentos/fuentes/manual/manual.html`, blob `c2727b9ef46d6fd9f78c4e6ebd6eac3185fbc035`, 920,066 bytes según el árbol Git.
+- **Representación:** HTML del mismo manual PDF; contiene páginas `page63-div` a `page74-div`, con imágenes de página `manual063.png`–`manual074.png` y texto extraído/posicionado.
+- **Manual web:** `modulos/modulo7.html`, blob `8f562ccfed3e1e4bb3dc873c98211face7cdd410`; inventario estático de 52 elementos `img`.
+
+A partir de esta rectificación, el cotejo M7 debe usar primero el HTML fuente para revisar información, orden y distribución de figuras. No se debe exigir renderizar PDF/Word ni descargar artefactos de render si el HTML ya proporciona la referencia. Los originales solo se consultan ante ausencia, contradicción o necesidad de verificar procedencia.
+
+La comparación no exige igualdad de estructura: el Manual web conserva su propio diseño, navegación, animaciones y funciones. Se evalúa la presencia del contenido, la identidad y el contexto de las imágenes, su secuencia y su relación con el texto. El diseño editorial del HTML fuente es una referencia documental, no una plantilla obligatoria para la web.
+
+Se inspeccionó estructuralmente el HTML fuente en las páginas 63–74 y se extrajo texto de esas páginas. Una comparación automatizada preliminar de términos arrojó solapamientos variables y contiene falsos positivos por diferencias de redacción/HTML; no se convierte en hallazgo ni certifica paridad. Continuar con cotejo semántico y visual por sección y por figura. Los candidatos M7-IMG-006/007/008 deben verificarse contra este HTML antes de confirmarse.
+
+Esta nota sustituye el requisito anterior de renderizar la Parte V DOCX/PDF para poder continuar el cotejo. La evidencia responsive existente sigue siendo útil para revisar el Manual web, pero no sustituye la comprobación de cada figura.
