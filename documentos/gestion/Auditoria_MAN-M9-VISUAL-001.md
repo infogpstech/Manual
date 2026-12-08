@@ -34,3 +34,11 @@ Cotejo de las páginas fuente 075–076 (`manual075.png`, `manual076.png`) con `
 ## QA visual vigente
 - MAN-M9-VISUAL-001 PASS en siete viewports; cinco acordeones expandidos, tres iconos rojos visibles a 34×37.11 px, cero imágenes rotas/alt ausentes, cero overflow y cero errores JS/consola.
 - Las páginas fuente 75–76 no aportan figuras técnicas; no se añadieron imágenes sin respaldo.
+
+## Implementación estructural/editorial M9 — 2026-12-08
+
+- En `modulos/modulo9.html` se cerró el panel 9.3 antes del acordeón 9.4, evitando anidamiento accidental.
+- Se retiró un cierre excedente al final del contenido.
+- Verificación manual de estructura: 24 etiquetas `div` de apertura y 24 de cierre; pila de elementos sin cierres excedentes ni contenedores abiertos.
+- Se reformuló el texto de reactivación REC y el criterio de cumplimiento sin referencias metatextuales a la fuente o al manual.
+- Commit final: `f464b2630bbd595e2eaf4b57cc10efb9410fdd9e`.
