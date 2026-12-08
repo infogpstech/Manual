@@ -2131,3 +2131,11 @@ La cobertura textual de las fuentes I–VII y los manuales de dispositivo se con
 - PDF históricos: cobertura y diferencias de versión registradas; no se reintroducen procedimientos obsoletos ni se asume que el PDF sea la única versión maestra.
 
 **Criterio de transición:** los contenidos verificables están migrados; los bloqueos técnicos permanecen registrados y no impiden iniciar la fase de imágenes. Se inicia revisión secuencial M1→M12, sin mezclarla con la migración textual. Los QR de YouTube se resolverán dentro del módulo que los contenga.
+
+
+## Verificación de imágenes — M2 (2026-12-08)
+- Páginas fuente 9–13 cotejadas con recursos de modelos, etiquetas, conectores y arneses publicados en M2.
+- 36 elementos img / 33 rutas únicas; todas las rutas existen. Las dos apariciones del compuesto `m1_modelos_de_gps_y_sus_funciones_1.png` son recortes front/rear intencionales documentados en CSS, no duplicación accidental.
+- Periféricos visualmente inspeccionados: botón de pánico, antena, micrófono, parlante, buzzer y sensores. Test Chromium focalizado M2 PASS.
+- Pendiente técnico: ubicación del micrófono respecto de airbags y privacidad/consentimiento de audio; no se altera la ubicación sin validación OEM.
+- Sin QR en M2. Auditoría: `Auditoria_imagenes_M2_MAN-IMG-M2-001.md`.

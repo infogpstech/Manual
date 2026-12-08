@@ -11418,3 +11418,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se detectó deformación leve por regla cuadrada 34×34 px; se añadió `.warning-icon--m1` con altura automática para preservar proporción 1798×1963.
 - Páginas 5–8 del HTML fuente son marcadores repetidos y no permiten cotejo visual de figuras; M1 no contiene figuras técnicas de contenido.
 - Auditoría: `Auditoria_imagenes_M1_MAN-IMG-M1-001.md`. Checkpoint actualizado.
+
+
+## 2026-12-08 — MAN-IMG-M2-001: revisión de imágenes M2
+- Se cotejaron visualmente las páginas fuente 9–13 con los recursos de modelos y conectores de M2.
+- Se inspeccionaron los recursos de botón de pánico, antena, micrófono, parlante, buzzer y sensores; las rutas existen y los textos alternativos describen los contenidos.
+- Las dos apariciones de `m1_modelos_de_gps_y_sus_funciones_1.png` son recortes front/rear intencionales del mismo compuesto; no se eliminaron.
+- QA Chromium focalizado de M2: PASS. Ubicaciones de micrófono quedan sujetas a validación OEM por airbags y privacidad de audio.
+- Auditoría: `Auditoria_imagenes_M2_MAN-IMG-M2-001.md`. Checkpoint actualizado.

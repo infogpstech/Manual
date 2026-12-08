@@ -1215,3 +1215,11 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se corrigió la proporción en M1 con altura automática; se conserva ancho 34 px.
 - El HTML de referencia tiene marcadores vacíos en páginas 5–8; no hay figuras técnicas M1 que comparar. «Use siempre Add-a-Fuse» sigue como observación editorial sin respaldo directo, sin alteración en esta tarea.
 - Auditoría: `documentos/gestion/Auditoria_imagenes_M1_MAN-IMG-M1-001.md`.
+
+
+## MAN-IMG-M2-001 — verificación de imágenes M2 (2026-12-08)
+- Cotejadas páginas fuente 9–13 con imágenes de modelos, etiquetas, conectores y arneses; inspeccionadas imágenes de periféricos y sus textos alternativos.
+- Inventario estático: 36 elementos img, 33 rutas únicas; todas existen. Las apariciones repetidas del compuesto de modelos y de los iconos tienen función contextual.
+- QA Chromium focalizado M2 PASS. No hay QR en el módulo.
+- Ubicaciones de micrófono cercanas a pilares/techo quedan pendientes de validación OEM de airbags y política de privacidad de audio.
+- Auditoría: `documentos/gestion/Auditoria_imagenes_M2_MAN-IMG-M2-001.md`.
