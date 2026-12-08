@@ -574,3 +574,205 @@ Toda nueva tarea o cambio de alcance se incorpora en este documento. Las fuentes
 
 **Decisión requerida:** definir la formulación con fuente técnica identificable y alcance de aplicación antes de editar.
 
+
+
+## Fichas unificadas — tareas históricas y requisitos transversales
+
+### MAN-UX-BASE-001 — estructura editorial, portada e identidad del manual
+
+**Fuentes históricas integradas:** MAN-UX-001, MAN-UX-003, MAN-UX-007, MAN-UX-009, MAN-UX-010 y MAN-UX-011; planes generales P1/P2/P3/P4 y planes editoriales relacionados.
+
+**Objetivo:** mantener una presentación editorial clara y consistente, con portada informativa, jerarquía de títulos comprensible y una estructura documental que facilite localizar los procedimientos.
+
+**Requisitos consolidados**
+- Organizar los módulos por tema y utilizar títulos breves, descriptivos y consistentes.
+- La portada debe identificar el manual, explicar su propósito y facilitar el acceso al índice y a los módulos.
+- Mantener la jerarquía visual, el centrado y la distribución del título principal sin sacrificar legibilidad en pantallas pequeñas.
+- El índice debe ser accesible y permitir llegar al apartado correspondiente; los enlaces internos y anclas deben conservar destinos correctos.
+- La organización del repositorio debe separar conceptualmente portal, módulos, estilos/scripts, recursos multimedia, fuentes y documentación de gestión, con rutas y enlaces coherentes.
+- Evitar duplicación editorial, estilos visuales innecesariamente distintos y espacio desperdiciado.
+- Los contenidos de cada módulo deben conservar la información técnica y el contexto, aunque se reorganice su presentación.
+- Cuando se utilicen ilustraciones de portada, conservar la relación con la fuente identificada y no presentar recreaciones como recortes originales.
+
+**Criterios de aceptación**
+- Portada e índice se entienden y utilizan en móvil y escritorio.
+- Títulos, enlaces y jerarquía de los módulos son consistentes.
+- No se pierde contenido técnico ni se rompen referencias documentales al reorganizar la estructura.
+
+### MAN-UX-NAV-001 — navegación global, índice y controles de lectura
+
+**Fuentes históricas integradas:** MAN-UX-004 y MAN-UX-009; planes de navegación, índice, acordeones y UX asociados.
+
+**Objetivo:** proporcionar una navegación temática global, predecible y accesible entre los módulos y sus apartados.
+
+**Requisitos consolidados**
+- Presentar los temas agrupados por módulo y permitir abrir la página que contiene el tema seleccionado.
+- Posicionar el contenido en el encabezado o apartado solicitado, incluyendo navegación por hash y carga directa de enlaces profundos.
+- Cuando el destino esté dentro de un acordeón, permitir que el apartado correspondiente quede visible; para secciones directas, desplazar el área principal al encabezado.
+- En escritorio, la navegación debe estar disponible de forma persistente sin invadir el contenido.
+- En móvil, el panel debe poder abrirse y cerrarse con un control identificable y utilizable por teclado.
+- Mantener el estado activo, los atributos semánticos/ARIA, el foco visible y la navegación mediante teclado.
+- Los controles de lectura y acordeones deben comunicar su estado y conservar un comportamiento consistente.
+- El índice no debe duplicar innecesariamente contenidos que ya se presentan en el panel global.
+
+**Criterios de aceptación**
+- Todos los módulos y apartados previstos son alcanzables mediante navegación, hash y carga directa.
+- Los controles funcionan con teclado y en tamaños móviles.
+- El estado activo y la apertura/cierre son perceptibles y semánticamente identificables.
+
+### MAN-UX-IMG-001 — fidelidad, ubicación, accesibilidad y migración de imágenes
+
+**Fuentes históricas integradas:** MAN-UX-005, MAN-UX-INTRO-IMG-001, MAN-UX-IMG-MATRIX-004, MAN-UX-PARTV-IMG-006, MAN-UX-RECEPTION-IMG-009, MAN-UX-M6-VISUAL-003, MAN-UX-GLOBAL-IMG-009, MAN-M7-IMG-SOURCE-001, MAN-M7-IMG-LAYOUT-002, MAN-PDF-MEDIA-M4-M7-001, MAN-HISTORICAL-PDF-MIGRATION-001, MAN-DOCX-NONSTANDARD-MEDIA-001 y planes de medios/imágenes relacionados.
+
+**Objetivo:** asegurar que cada figura publicada sea la figura fuente correcta, esté ubicada junto a su explicación y conserve su integridad visual y documental.
+
+**Requisitos consolidados**
+- Inventariar las referencias de medios de cada DOCX/PDF, incluidos los recursos repetidos, formatos no estándar y relaciones OOXML.
+- Verificar identidad mediante hash, dimensiones y contexto de origen; una coincidencia de nombre no es prueba suficiente.
+- Inspeccionar visualmente los medios y cotejar el contenido representado con el apartado de destino.
+- Conservar el orden de las secuencias, orientación, proporción, detalles legibles, pies y contexto explicativo.
+- No insertar páginas completas como si fueran figuras independientes ni fabricar/recrear imágenes para sustituir recursos originales.
+- No duplicar una figura cuando el mismo recurso ya está integrado en el contexto adecuado.
+- Excluir o retener para decisión recursos con marcas de agua, procedencia dudosa o derechos no aclarados; no normalizar su publicación sin resolver su procedencia.
+- Mantener las figuras junto a la explicación que describen y evitar que una imagen de un procedimiento/modelo quede asociada a otro.
+- Proporcionar texto alternativo descriptivo a figuras informativas; los iconos puramente decorativos deben tener alternativa vacía cuando corresponda.
+- La distribución responsive debe conservar proporciones y permitir leer diagramas, fotografías y detalles; los grupos de figuras deben mantener su orden y presentarse de forma coherente en móvil.
+- Registrar para cada medio la fuente, identificador interno, hash, dimensiones, contexto, destino y decisión editorial.
+
+**Criterios de aceptación**
+- Cada figura tiene correspondencia temática y fuente identificable.
+- No existen duplicados injustificados, figuras desplazadas, recursos rotos ni texto alternativo ausente en imágenes informativas.
+- Las figuras y secuencias siguen siendo legibles en móvil y escritorio.
+
+### MAN-CONTENT-RECEPTION-001 — recepción e inspección inicial del vehículo
+
+**Fuentes históricas integradas:** MAN-UX-RECEPTION-008 y MAN-UX-RECEPTION-IMG-009; planes de recepción y medios de Parte II.
+
+**Objetivo:** completar y ordenar el protocolo de recepción del vehículo, conservando la secuencia documental y la correspondencia de sus imágenes.
+
+**Requisitos consolidados**
+- Documentar la recepción e inspección inicial con pasos y verificaciones respaldados por la fuente.
+- Mantener la secuencia de inspección, controles, fotografías y observaciones asociadas a cada apartado.
+- Las figuras deben corresponder al vehículo, componente o condición que describe el texto; conservar su contexto y no reutilizar una imagen fuera de su propósito.
+- Separar observaciones de recepción, daños preexistentes y verificaciones del proceso de instalación.
+- No introducir pasos o responsabilidades que no estén respaldados por el material fuente.
+
+### MAN-CONTENT-TOOLS-001 — herramientas, multímetro y comprobaciones
+
+**Fuentes históricas integradas:** MAN-UX-TOOLS-003, MAN-UX-TOOLS-DETAIL-007 y planes de herramientas/medición.
+
+**Objetivo:** describir el uso correcto de herramientas de instalación y medición, con precauciones claras y figuras pertinentes.
+
+**Requisitos consolidados**
+- Recuperar y explicar el uso del multímetro digital, sus funciones de medición y selección de escala cuando la fuente lo documente.
+- Diferenciar herramientas por su función y describir el uso correcto de cada una.
+- Incorporar precauciones para evitar daños al vehículo, al equipo y al usuario.
+- Mantener las figuras de puntas, terminales, herramientas y medición junto al apartado que corresponda.
+- No recomendar pruebas invasivas ni mediciones sobre circuitos sin una condición segura y un procedimiento respaldado.
+- No inferir valores, conexiones o métodos de prueba que no estén definidos por la documentación aplicable.
+
+### MAN-CONTENT-CUT-001 — métodos de apagado, corte y seguridad de ignición
+
+**Fuentes históricas integradas:** MAN-UX-CUT-METHODS-005, MAN-UX-IGN-SAFE-012, MAN-PARTE-IV-IGNITION-CUT-001, MAN-PARTE-IV-MOTO-RELAY-001, MAN-PARTE-IV-CUT-SAFETY-001, MAN-PARTE-IV-CUT-ENDS-001 y planes de Parte IV/V relacionados.
+
+**Objetivo:** organizar los métodos de apagado y corte por tipo de vehículo y configuración, sin convertir un caso específico en una instrucción universal.
+
+**Requisitos consolidados**
+- Diferenciar métodos por arquitectura del vehículo, tipo de ignición, motocicleta, sistema de combustible, Smart Key, pulso positivo/negativo y configuraciones de relé.
+- Identificar claramente qué método aplica a cada condición y qué datos deben confirmarse antes de intervenir.
+- Conservar la trazabilidad de ubicación, señal, cable, terminal y configuración al modelo/año/variante y fuente correspondiente.
+- Describir la identificación de extremos, aislamiento y protección de conductores sin generalizar colores, pines o procedimientos entre vehículos.
+- Retirar de la documentación cualquier recomendación de prueba invasiva que no esté justificada por un procedimiento seguro y una fuente técnica.
+- Las figuras y diagramas deben representar el método y configuración descritos; no trasladar diagramas de motocicleta a procedimientos de automóvil ni viceversa.
+- Las condiciones de seguridad, compatibilidad OEM y preservación de sistemas del vehículo tienen prioridad sobre simplificaciones editoriales.
+- Las decisiones sobre configuraciones ambiguas de relé, terminales o señales deben registrarse como consultas técnicas antes de redactar instrucciones.
+
+**Criterios de aceptación**
+- Cada procedimiento identifica sus condiciones de aplicación y límites.
+- Ningún método se presenta como universal si depende de modelo, año, variante o sistema.
+- No se incluyen pruebas invasivas ni conexiones sin respaldo técnico.
+
+### MAN-CONTENT-PARTS-001 — paridad histórica de Partes I–VII
+
+**Fuentes históricas integradas:** MAN-SRC-001/002, MAN-WORD-MIGRATION-002, MAN-MEDIA-FUEL-IGNITION-001, MAN-PARIDAD-PARTE-IV-001, MAN-PARIDAD-PARTE-V-001, MAN-HISTORICAL-PDF-MEDIA-001, MAN-HISTORICAL-PDF-CROSSCHECK-002 y tareas de paridad de Partes I–VII.
+
+**Objetivo:** mantener una matriz documental única que permita reconocer qué contenido fuente está representado en los módulos y dónde corresponde cada elemento.
+
+**Requisitos consolidados**
+- Comparar las fuentes Word/PDF por bloques y registrar cobertura, cobertura parcial, omisión, duplicación, paráfrasis, contradicción, especificidad de modelo y no aplicabilidad.
+- Distinguir una omisión real de una paráfrasis válida o de un contenido ya presente en otro apartado.
+- Revisar tanto el texto como los medios, tablas, diagramas y figuras; no concluir paridad únicamente por coincidencia de títulos.
+- Mantener referencias a parte, página/párrafo, identificador de medio y módulo/apartado de destino.
+- No incorporar contenido repetido ni trasladar material a un módulo solo por semejanza visual.
+- Identificar las fuentes maestras y sus versiones; cuando dos versiones difieran, registrar la diferencia y solicitar decisión si cambia el significado técnico.
+- Los medios vectoriales/no estándar deben conservar su contexto y pasar por un método de extracción verificable antes de considerarse migrados.
+- Registrar restricciones de procedencia y derechos de uso de imágenes, diagramas y recursos externos.
+
+**Criterios de aceptación**
+- Cada bloque revisado tiene una clasificación y referencia rastreable.
+- Las omisiones incorporadas son reales, pertinentes y aparecen una sola vez.
+- Las discrepancias de fuente y los límites técnicos permanecen visibles como consultas, no como decisiones implícitas.
+
+### MAN-CONTENT-M3-001 — sistemas eléctricos, batería y recepción técnica
+
+**Fuentes históricas integradas:** MAN-UX-M6-VISUAL-003, MAN-PARTE-III-M3-TACHOMETER-001, MAN-PARTE-III-M6-DISASSEMBLY-001 y planes de Parte III/M3/M6 relacionados.
+
+**Objetivo:** conservar la secuencia y exactitud de los contenidos eléctricos, de batería, inspección y desmontaje vinculados a los apartados de Parte III.
+
+**Requisitos consolidados**
+- Mantener diferenciados los esquemas de conexión en serie y paralelo y sus fotografías ilustrativas; las figuras deben seguir la secuencia explicativa correspondiente.
+- Explicar las verificaciones de batería, alimentación y señales de acuerdo con la fuente aplicable.
+- Mantener separados los procedimientos de inspección, desmontaje y medición.
+- Las figuras de tacómetro, instrumentos, conexiones y componentes deben conservar su contexto y texto alternativo descriptivo.
+- No extrapolar procedimientos de una configuración a otra ni añadir valores no documentados.
+
+### MAN-CONTENT-M7-001 — integración de contenido, figuras y ejemplos de instalación
+
+**Fuentes históricas integradas:** MAN-M7-IMG-SOURCE-001, MAN-M7-IMG-LAYOUT-002, MAN-PDF-MEDIA-M4-M7-001/003/004, MAN-PDF-FORD-TERRITORY-CAPTION-001, MAN-PDF-HISTORICAL-UNIQUE-IMAGE-001 y planes de M7/Parte V.
+
+**Objetivo:** mantener correspondencia exacta entre los procedimientos de M7, los ejemplos de vehículo y las figuras fuente.
+
+**Requisitos consolidados**
+- Cada figura debe permanecer asociada al procedimiento y vehículo que representa, conservando advertencias sobre año, versión o variante no identificados.
+- Mantener dimensiones, proporciones, orientación y orden de las imágenes fuente.
+- No reutilizar un diagrama o fotografía de una configuración específica como ejemplo general.
+- Las imágenes con marca de agua o procedencia externa deben someterse a decisión de publicación antes de incorporarse o mantenerse como material editorial.
+- Las figuras de fusilera, relé, ignición, bomba, bloqueo y motocicletas deben estar separadas por contexto y método.
+- Los pies deben describir lo visible y no añadir conclusiones técnicas que la figura no demuestra.
+
+### MAN-CONTENT-M12-001 — documentación de Dashcam y dispositivos de video
+
+**Fuentes históricas integradas:** MAN-UX-DASHCAM-AI-010, MAN-UX-DASHCAM-ALT-011, MAN-UX-GLOBAL-IMG-009 y planes de M12/ST907/Dashcam.
+
+**Objetivo:** presentar las características, imágenes y advertencias de dispositivos de video con descripciones fieles y sin atribuir capacidades no verificadas.
+
+**Requisitos consolidados**
+- Diferenciar imágenes originales, capturas, ilustraciones y contenido generado por IA; advertirlo cuando corresponda.
+- Evitar duplicación de figuras y proporcionar textos alternativos que describan el contenido real.
+- No atribuir funciones de IA, audio bidireccional, comunicación o capacidades que no estén confirmadas por documentación del fabricante.
+- Mantener las figuras junto a la función o parámetro que ilustran y conservar proporciones en móvil.
+- Las especificaciones y parámetros deben conservar su fuente y modelo exacto.
+
+### MAN-QA-UX-001 — accesibilidad, calidad visual y pruebas de aceptación documental
+
+**Fuentes históricas integradas:** MAN-UX-012, MAN-UX-RESP-098, planes QA visual/funcional, accesibilidad, rendimiento, HTML, CSS y navegación relacionados.
+
+**Objetivo:** unificar los criterios de revisión visual y de uso que acompañan la documentación, sin confundir una prueba focalizada con la aceptación de todo el manual.
+
+**Requisitos consolidados**
+- Evaluar la presentación en móvil, tablet y escritorio mediante una matriz de viewports documentada.
+- Revisar overflow horizontal, imágenes rotas, proporciones, legibilidad, jerarquía, contraste, foco, teclado y navegación.
+- Revisar encabezados y estructura semántica, nombres accesibles y textos alternativos.
+- Comprobar que los elementos sticky no cubran títulos, controles o contenido y que el desplazamiento a anclas sea utilizable.
+- Revisar galerías, acordeones, tablas y diagramas en tamaños estrechos.
+- Separar hallazgos por módulo, componente y viewport; no atribuir fallos globales a una tarea focalizada.
+- Conservar evidencia suficiente para reproducir cada observación y distinguir pruebas estáticas, automatizadas y visuales.
+- Las métricas o resultados históricos se conservan como antecedentes de prueba, no como estados administrativos de tareas.
+
+## Alcance histórico adicional incorporado
+
+Las tareas históricas también identifican requisitos para: presaberes y jerarquía fuente de M1; recuperación de introducción y figuras; selección de medios de Partes V, VI y VII; contenido de herramientas y multímetro; procedimientos de corte y apagado; seguridad de ignición; configuración de relés para motocicletas; criterios de señal de tacómetro; sistemas CDI AC/EFI; fusibles y formatos de fusileras; bomba de combustible; desinstalación/reactivación; pruebas manuales; autodescarga de batería; protección y reinstalación; diagnóstico de no arranque; monitoreo; y clasificación de material histórico PDF/DOCX. Estos asuntos quedan comprendidos en las fichas de dominio anteriores y deben conservar sus referencias de parte, página, párrafo, modelo y medio al integrar el detalle de cada plan fuente.
+
+## Regla de integridad para completar la convergencia
+
+Las fichas anteriores constituyen la estructura temática de convergencia, no autorizan a eliminar detalles particulares. Antes de la limpieza de la segunda etapa, cada archivo fuente de tareas y planes debe contrastarse contra estas fichas para incorporar los requisitos específicos que no estén expresados todavía, identificar duplicados reales y trasladar las contradicciones a consultas. Las carpetas de respaldo con copias históricas de tareas también forman parte del inventario de fuentes; no se eliminarán hasta haber comprobado que no contienen requisitos únicos.
