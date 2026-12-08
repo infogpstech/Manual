@@ -26,14 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-CIERRE-M10-INICIO-101 (2026-12-07)
-- M9 cerrado mediante QA-VIS-078; workflow 47943983075 completado. Evidencia Word Parte VI párrs.23–75 (págs.1–4), Parte VII párrs.555–721 (págs.14 y 22–28), PDF/HTML índices100–108 contextual y web M9 a 360/390/768/1366.
-- M9: cinco acordeones, tres iconos decorativos cargados, cero imágenes rotas, cero overflow y cero errores JS/consola. Sticky se superpone a «Evaluación previa» en 360/390/768.
-- Hallazgos: 9.2 contiene solo el enunciado de interferencia por parabrisas térmico, sin desarrollo; 9.3 coincide con la lista de modelos fuente; 9.4/9.5 amplían M6 sin duplicación completa; falta en web el paso explícito de seguir el cable del botón de pánico hasta el arnés GPS descrito en Word Parte VII pp.22–23.
-- M9 cerrado en fase observacional; no se modificó contenido productivo. M10 abierto para fabricantes, glosario y control documental.
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M10-CIERRE-M11-INICIO-102 (2026-12-07)
 - M10 cerrado mediante QA-VIS-079; workflow 47945151004 completado. Evidencia PDF/HTML contextual índices66–73 y94–98 (13 páginas) y web a 360/390/768/1366.
 - M10: cinco acordeones, cero imágenes, cero overflow y cero errores JS/consola. Sticky se solapa en móvil/tablet; glosario 10.4 es extenso y genera paneles de 4466/4044 px en 360/390.
@@ -326,4 +318,15 @@
 - **Estado:** BLOQUEADA por decisión técnica requerida; no se marca como completada.
 - **Siguiente tarea ejecutable:** MAN-CORR-B04 — matriz de trazabilidad de contenido eléctrico añadido en M1; clasificar cada afirmación como fuente directa, complemento aprobado o pendiente de aprobación, sin modificar contenido no validado.
 - **HEAD anterior:** 6ecccac8e79521e12e419ded3e464519fd17628d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B04-MATRIZ-132 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-B04 — auditoría de trazabilidad de las diez subsecciones de M1 1.2 y clasificación de afirmaciones añadidas.
+- **Fuentes cotejadas:** PDF consolidado y DOCX Partes I–VII, artefacto textual run 47842603679 / artifact 16070121595. PDF SHA 2fb4f9e24421a53108803d5e1a4c140c560a8def; DOCX I–VII SHA registrados en QA-VIS-023.
+- **Resultado:** se creó Matriz_trazabilidad_M1_1.2.md con referencias por subsección y clasificación: respaldado, parcialmente respaldado o ampliación sin fuente directa localizada.
+- **Hallazgos críticos:** Add-a-Fuse «siempre», Micro2/Mini/JCASE, PWM «no usar para reporte de ignición», rango analógico 0–12 V, Ley de Ohm y P=V×I no aparecen en las siete fuentes principales. Deben permanecer sin modificación hasta aprobación técnica. La mención de analógico/digital sí aparece en fuentes al describir probadores, no como clasificación general de señales del vehículo.
+- **Correspondencias:** 12/24 V y configuraciones de batería en Parte III ¶54/59–62; BAT+ en Parte VI ¶108–116; ignición en Parte VI ¶147–170; alternador/regulador/correa/carga inteligente en Parte VII ¶1266–1291; fusibles en Parte III ¶217 y Parte VII ¶797–840; masa en Parte VII ¶159–163; relés en Parte III ¶106–107/¶246–251.
+- **Inventario aclarado:** dentro de 1.2 existe una tabla (ubicación de componentes) y dos avisos; la otra tabla de M1 es el glosario 1.4, fuera del panel 1.2.
+- **Código:** no se modificó. La sección 1.2 queda provisional; la auditoría/matriz se completó, no la aprobación técnica del contenido.
+- **Siguiente tarea:** MAN-CORR-B05 — resolver la diferencia de cobertura del alternador entre PDF consolidado y DOCX Parte VII; determinar fuente prevalente o alcance diferenciado sin editar hasta decisión.
+- **HEAD anterior:** b5959e6b9c28af7fa63e9a6c1df1292d74a82520. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

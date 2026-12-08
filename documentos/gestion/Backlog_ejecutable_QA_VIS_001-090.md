@@ -81,11 +81,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: no editar hasta recibir aprobación técnica. La fuente usa «Triangulación»; la web usa «Trilateración», término más preciso para el cálculo GNSS basado en distancias. Propuesta: mantener trilateración, mencionar el término de la fuente si se desea y explicitar latitud, longitud y altitud.
 - Aceptación: decisión técnica escrita; HTML modificado solo después de aprobación. Siguiente tarea ejecutable: MAN-CORR-B04.
 
-**MAN-CORR-B04 — Cotejar y aprobar contenido eléctrico añadido**
+**MAN-CORR-B04 — Trazabilidad de ampliaciones eléctricas M1**
 - QA: 023-HALLAZGO, 023-EXTRACCION, 023-MATRIZ, 024-CONTENIDO, 024-OBSERVACIONES, 026, 040, 050, 054.
-- Archivo: `modulos/modulo1.html`, panel 1.2 y sus diez subsecciones.
-- Acción: usar matriz individual de trazabilidad ya levantada; marcar cada concepto como fuente directa, ampliación aprobada, o contenido pendiente. Resolver las afirmaciones de 0–12 V, PWM, alternador y tipos modernos de encendido sin introducir reglas universales.
-- Aceptación: cada concepto tiene fuente o aprobación; no se presenta una ampliación como si estuviera en la fuente; no se retira contenido útil sin decisión.
+- Archivo: `modulos/modulo1.html`, panel 1.2 y diez subsecciones.
+- Acción: cotejar PDF y DOCX I–VII, clasificar cada afirmación como respaldada, parcial o ampliación sin fuente. Registrar por separado Ley de Ohm/P=V×I, 0–12V, PWM, Add-a-Fuse, batería, alternador, relés y ubicaciones. No modificar contenido hasta aprobación técnica.
+- Aceptación: matriz por subsección con referencias exactas; no se presenta una ampliación como fuente directa; riesgos universales quedan bloqueados y visibles.
 
 **MAN-CORR-B05 — Resolver prevalencia PDF/DOCX de alternador**
 - QA: 025, 043.

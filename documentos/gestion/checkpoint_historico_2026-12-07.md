@@ -579,3 +579,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Fuentes: Word Parte VI párrs.23–75 (casos especiales/modelos restringidos); Word Parte VII párrs.555–721 y PDF M6 pp.100–108 (desinstalación/reactivación).
 - Revisar 9.2 «parabrisas térmicos» (aparenta título sin desarrollo) y duplicación M6/M9 §§6.6–6.7 / 9.4–9.5.
 - Capturar 360/390/768/1366 px. No modificar código productivo durante fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-CIERRE-M10-INICIO-101 (2026-12-07)
+- M9 cerrado mediante QA-VIS-078; workflow 47943983075 completado. Evidencia Word Parte VI párrs.23–75 (págs.1–4), Parte VII párrs.555–721 (págs.14 y 22–28), PDF/HTML índices100–108 contextual y web M9 a 360/390/768/1366.
+- M9: cinco acordeones, tres iconos decorativos cargados, cero imágenes rotas, cero overflow y cero errores JS/consola. Sticky se superpone a «Evaluación previa» en 360/390/768.
+- Hallazgos: 9.2 contiene solo el enunciado de interferencia por parabrisas térmico, sin desarrollo; 9.3 coincide con la lista de modelos fuente; 9.4/9.5 amplían M6 sin duplicación completa; falta en web el paso explícito de seguir el cable del botón de pánico hasta el arnés GPS descrito en Word Parte VII pp.22–23.
+- M9 cerrado en fase observacional; no se modificó contenido productivo. M10 abierto para fabricantes, glosario y control documental.

@@ -2665,3 +2665,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se documentó que trilateración es el término técnico preciso para el cálculo basado en distancias; se propone conservar la precisión técnica y mencionar la terminología fuente.
 - La tarea queda BLOQUEADA hasta aprobación del responsable; no se modifica HTML.
 - Siguiente tarea ejecutable: MAN-CORR-B04, matriz de trazabilidad de ampliaciones eléctricas M1.
+
+## 2026-12-07 — MAN-CORR-B04: matriz de trazabilidad de M1 1.2
+- Se cotejaron las diez subsecciones con PDF y DOCX I–VII, usando extracción verificable artifact 16070121595.
+- Se creó Matriz_trazabilidad_M1_1.2.md con referencias por subsección y clasificación respaldado/parcial/ampliación no localizada.
+- Se documentó como riesgo prioritario «Use siempre Add-a-Fuse», además de PWM, 0–12V, Ley de Ohm y P=V×I sin respaldo directo.
+- Se aclaró que el panel 1.2 contiene una tabla y dos avisos; la segunda tabla de M1 es el glosario 1.4.
+- No se modificó código productivo. Próximo: MAN-CORR-B05, cobertura de alternador PDF/DOCX.
