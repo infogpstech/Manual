@@ -14551,3 +14551,14 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - [x] Cero overflow, errores JS/consola; caption de módulo adicional correcto y separación del encabezado 2.3.6 frente al control sticky.
 - **Resultado inicial:** PASS, run 48101768219, job 147602692231, artefacto 16185722213.
 - **Revalidación tras MAN-M2-PRIVACY-001:** PASS, run 48102552764, job 147605480651, artefacto 16187710990. Ocho viewports, cero incidencias.
+
+
+## MAN-M3-VISUAL-001 — cotejo y corrección de secuencia visual
+- [ ] Verificar que el mapa conceptual muestre Inicio → etapas ordenadas → Cierre/Fin y conectores en 390/768/1366 px.
+- [ ] Confirmar presencia única de las siete figuras de encendido de la página 27: freno de estacionamiento, cambio manual, selector automático, pedal, llave/testigos, botón Start/Stop y diagrama C1/tabla de posiciones.
+- [ ] Confirmar orden de recepción/testigos/funciones/interior/exterior/comunicación/inicio de instalación.
+- [ ] Confirmar que consideraciones de preinstalación, baterías y relé aparezcan después de «Inicio de la instalación».
+- [ ] Verificar numeración 3.1.9.1 y 3.1.10.1.
+- [ ] Inspeccionar proporción, alineación, recorte, pies y legibilidad de figuras fuente en 390/768/1366 px.
+- [ ] Reconciliar la procedencia de capturas del artefacto focalizado; no aceptar capturas cuyo DOM no corresponda al HTML productivo del commit.
+- [ ] Mantener abierta la discrepancia técnica sobre el brillo del probador hasta decisión documentada.

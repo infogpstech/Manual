@@ -1493,3 +1493,14 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **QA MAN-M3:** la comprobación de remisión Smart Key ahora verifica directamente la presencia de «Smart Key» y «manual OEM» en el mismo bloque.
+
+
+### MAN-M3-VISUAL-001 — auditoría visual y correcciones M3 (2026-12-08)
+
+- Auditoría: `Auditoria_MAN-M3-VISUAL-001.md`.
+- Plan: `Plan_MAN-M3-VISUAL-001.md`.
+- Tareas: `Tareas_activas.md`.
+- Fuentes: `documentos/fuentes/manual/manual.html`, páginas 23–35 y PNG correspondientes.
+- Hallazgos: mapa sin secuencia; siete figuras de encendido de p.27 sin referencias productivas; preinstalación desplazada antes del resto de recepción; numeración interna incorrecta; discrepancia técnica de probador p.34 abierta; contenido coaxial/fibra distribuido entre M4/M5.
+- Alcance autorizado: corregir mapa, figuras de encendido, orden de preinstalación y numeración. No modificar módulos 1/2, fuentes ni main.
+- QA visual productivo pendiente de reconciliar por discrepancia de procedencia del artefacto 16193502192.

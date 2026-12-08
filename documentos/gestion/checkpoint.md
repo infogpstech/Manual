@@ -821,3 +821,16 @@
 
 - Se simplificó la aserción de QA para verificar presencia conjunta de «Smart Key» y «manual OEM» en el bloque de encendido, evitando un patrón de expresión regular innecesariamente complejo.
 - Producción: commit `3c3e6d9e49f36a38198815d205ef50aa27ebc2ec`; QA Chromium pendiente.
+
+
+## MAN-M3-VISUAL-001 — auditoría visual M3 completada / 2026-12-08
+
+- HEAD auditado: `66e819c8e68b8b9f6cb3708359120e4475781fae`; rama `redesign/manual-ux-2026-11-30`; módulos 1 y 2 no modificados.
+- Fuente cotejada visualmente: `documentos/fuentes/manual/manual.html`, páginas 23–35, con PNG `manual023.png`–`manual035.png`.
+- Método visual de fuente: `fetch_file(encoding=base64)` → quitar whitespace del base64 → renderizar como data URL PNG. El método permite revisar la página original aunque el HTML fuente tenga texto posicionado sobre la imagen de página.
+- Hallazgos principales: mapa conceptual sin Inicio/Fin/conectores; siete figuras de encendido de p.27 sin referencia en el HTML productivo; bloque de voltaje/baterías/relé ubicado antes de testigos y antes de inspección/comunicación, cuando la fuente lo coloca tras el inicio de instalación; numeración interna errónea en subtítulos de carrocería e informe de observaciones.
+- Correspondencias observadas: infografías p.24–26, testigos/funciones p.28–29, inspección interior/exterior p.30–31, comunicación p.32 y baterías p.33. Página 34 conserva una discrepancia técnica no resuelta sobre el brillo del probador; no se cambia por suposición. Coaxial/fibra se distribuye entre M4 (texto) y M5 (figura/explicación); evitar duplicar sin decisión.
+- QR: no se identifican QR en M3, páginas 23–35.
+- QA: artifact `16193502192` / run `48117230975` reporta PASS para la prueba focalizada de baterías (390/768/1366, sin imágenes rotas, alt ausentes, overflow ni errores); sus capturas contienen recursos no referenciados por el HTML productivo del SHA revisado, por lo que no se aceptan como evidencia de paridad visual global. Reconciliación pendiente.
+- Docs de gestión: `Auditoria_MAN-M3-VISUAL-001.md`, `Plan_MAN-M3-VISUAL-001.md`, `Tareas_activas.md`, `Pruebas_Beta_Manual.md`, `Registro_maestro_tareas_planes.md` y changelog actualizados.
+- Fase siguiente autorizada por el responsable: implementación de hallazgos M3-VIS-001 a 004; después prueba focalizada y Code Review. La discrepancia M3-VIS-009 y la regresión del índice lateral siguen abiertas.

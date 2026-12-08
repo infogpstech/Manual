@@ -34,3 +34,11 @@
 4. Smart Key remite al OEM y no prescribe un número fijo de pulsaciones.
 5. El sub-TOC M3 incluye todos los encabezados nuevos en orden y los destinos abren los paneles antecesores.
 6. QA Chromium sin errores, imágenes rotas, alt ausentes ni overflow.
+
+
+## Actualización de estado — 2026-12-08 / HEAD 66e819c8e68b8b9f6cb3708359120e4475781fae
+
+- La secuencia web actual ya presenta aproximación → identidad → aseguramiento del área → protocolo de inspección visual → encendido. Los hallazgos históricos 2–6 de esta auditoría están parcialmente resueltos en el HTML actual; no se deben repetir como omisiones vigentes.
+- Se confirma una nueva diferencia de orden: el bloque de identificación de voltaje/baterías/relé aparece antes de la verificación de testigos y antes de la inspección interior/exterior, mientras que la fuente lo presenta después del inicio del procedimiento de instalación (págs. 32–35).
+- Las figuras de encendido de la página 27 siguen ausentes de las referencias del HTML productivo, aunque los recursos están disponibles en `assets/images/`.
+- La auditoría visual consolidada y el estado de los hallazgos actuales se mantienen en `Auditoria_MAN-M3-VISUAL-001.md`.

@@ -11834,3 +11834,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — QA MAN-M3, ajuste de aserción
 
 - Simplificada la validación de remisión OEM para Smart Key; se evita una regex innecesaria.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-001 / auditoría visual
+
+- Registrada auditoría visual de M3 frente a las páginas fuente 23–35; se documentaron correspondencias y diferencias de figuras, secuencia, numeración y distribución entre módulos.
+- Identificados siete recursos de encendido existentes que no estaban referenciados en el HTML productivo.
+- No se modificó contenido productivo durante la fase de auditoría.
+- Plan y tareas derivados registrados; correcciones autorizadas para la fase siguiente.

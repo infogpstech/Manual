@@ -1,0 +1,129 @@
+# Auditoría visual comparativa — MAN-M3-VISUAL-001
+
+- Fecha: 2026-12-08.
+- Repositorio: `infogpstech/Manual`.
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD auditado: `66e819c8e68b8b9f6cb3708359120e4475781fae`.
+- Fuente principal: `documentos/fuentes/manual/manual.html`, páginas fuente 23–35 y sus imágenes `manual023.png`–`manual035.png`.
+- Fuente complementaria: PDF consolidado equivalente; Word Parte III queda como contraste complementario donde sea necesario.
+- Archivos web auditados: `modulos/modulo3.html`, `assets/css/style.css`, recursos de `assets/images/` y prueba focalizada `scripts/qa/m3-battery-sequence.cjs`.
+- Estado: auditoría visual de contenido y figuras realizada en el alcance accesible; responsive de la producción pendiente de evidencia Chromium válida. No se modificó contenido productivo durante esta fase.
+
+## Método y evidencia visual
+
+1. Se inspeccionó la capa HTML de `manual.html` y se visualizaron las páginas PNG originales 23–35. Método reproducible: recuperar cada `documentos/fuentes/manual/manualNNN.png` con `fetch_file` en `encoding: base64`, quitar saltos de línea del base64 y renderizar el resultado como `data:image/png;base64,...`.
+2. Se cotejaron las figuras fuente con los recursos reales del repositorio, sus nombres, dimensiones en píxeles, proporciones y posición semántica en el HTML M3.
+3. Se revisó el artefacto focalizado `qa-m3-battery-sequence-420`, run `48117230975`, commit probado `9de8a69d0312c757aded1e3c62ae1d3c23e0fc9d`, artifact `16193502192`. Su `report.json` registra PASS en 390/768/1366 px, 32 imágenes, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola para las aserciones de batería. Sin embargo, las capturas contienen figuras de encendido que no están referenciadas en el HTML productivo `modulos/modulo3.html` (blob `6bd913ba32d93682a21bb48dabbdf6c82c846f4d`). Por esta discrepancia, el artefacto sirve para validar las aserciones específicas de batería, pero no se acepta como evidencia visual íntegra de la página productiva en el HEAD auditado. La causa de esta discrepancia queda pendiente de reproducir.
+4. La fuente HTML presenta páginas como imágenes de página con texto HTML posicionado. Por ello, las dimensiones individuales de cada objeto gráfico dentro de la página fuente no siempre están disponibles como metadato independiente; cuando no pueden separarse, se registra la dimensión de la página renderizada y se indica «no disponible» para la figura individual.
+
+## Hallazgos
+
+### MAN-M3-VIS-001 — mapa conceptual sin progresión visual
+- Ubicación web: `modulos/modulo3.html`, líneas 36–43; estilos `assets/css/style.css`, bloque `.m3-concept-map` desde línea 491.
+- Fuente: resumen del proceso previo a la secuencia de recepción, PDF/HTML fuente, págs. 23–35.
+- Estado actual: seis tarjetas independientes (Recepción, Documentación, Preparación, Instalación, Verificación y Cierre); no existe nodo de inicio, nodo final diferenciado ni conectores que expresen dirección y continuidad.
+- Clasificación: diagrama incompleto / secuencia visual.
+- Impacto: el lector ve categorías paralelas, no un proceso de ejecución ordenado.
+- Recomendación: sustituir por un flujo semántico ordenado con Inicio, etapas numeradas, conectores y Cierre/Fin; escritorio y móvil deben mantener la misma secuencia.
+
+### MAN-M3-VIS-002 — figuras del procedimiento de encendido ausentes
+- Ubicación web: `modulos/modulo3.html`, sección `#m3-encendido-verificacion-inicial`, desde línea 184.
+- Fuente: página 27 (`manual027.png`), cuatro etapas visuales y referencia inferior de posiciones de llave.
+- Recursos existentes sin referencia en el HTML productivo: `m3_freno_estacionamiento.webp` (600×400), `m3_cambio_manual_velocidades.webp` (628×437), `m3_selector_cambios.webp` (1200×675), `m3_pedal_freno_arranque.webp` (768×576), `m3_giro_llave_y_testigos.webp` (1226×356), `m3_boton_start_stop.webp` (626×417) y `m1_inspeccion_de_vehiculo_7.png` (diagrama C1 y tabla de posiciones; dimensiones por confirmar en el registro de implementación).
+- Estado actual: el texto menciona freno, transmisión, pedal, ignición y Smart Key, pero la página productiva no incorpora esas siete figuras. Los estilos `.procedure-steps` y `.procedure-step__media` ya existen, pero no se aplican a esta sección.
+- Clasificación: omisión de figuras / pérdida de apoyo visual.
+- Impacto: el procedimiento no conserva la composición didáctica de la página fuente.
+- Recomendación: integrar las figuras en el orden de los cuatro pasos y conservar el diagrama C1/tabla Lock–Accesorios–Ignición–Start. No recrear ni sustituir los recursos existentes.
+
+### MAN-M3-VIS-003 — bloque de preinstalación desplazado
+- Ubicación web: comienza en `modulos/modulo3.html`, línea 190, con «III. Identificación del voltaje de operación» y continúa con baterías, voltaje en cabina y selección del relé; termina antes de la verificación de testigos.
+- Fuente: páginas 32–35. La página 32 cierra comunicación e inicio del procedimiento; la sección de consideraciones de preinstalación y el bloque de voltaje/baterías continúan después.
+- Estado actual: el bloque de voltaje y baterías aparece inmediatamente después del encendido y antes de testigos, inspección interior/exterior, comunicación y comienzo de instalación.
+- Clasificación: desplazamiento / orden pedagógico.
+- Impacto: interrumpe la secuencia de recepción y adelanta las consideraciones de preinstalación.
+- Recomendación: ubicar el bloque después de «3.1.11. Inicio de la instalación», bajo un encabezado de consideraciones de preinstalación; mantener testigos y funciones en la secuencia de recepción de las págs. 28–29.
+
+### MAN-M3-VIS-004 — numeración interna inconsistente
+- Ubicación web: `modulos/modulo3.html`, línea 326, subtítulo «3.1.8.1. Revisión de la Carrocería»; línea 348, «3.1.9.1. Informe de Observaciones».
+- Fuente: págs. 30–32 y jerarquía actual del módulo.
+- Estado actual: ambos subtítulos usan el número del apartado anterior.
+- Clasificación: numeración / jerarquía editorial.
+- Impacto: referencias internas confusas.
+- Recomendación: alinear con sus apartados contenedores: 3.1.9.1 para carrocería y 3.1.10.1 para informe de observaciones.
+
+### MAN-M3-VIS-005 — composición de la recepción distinta a la página fuente
+- Ubicación web: recurso `m3_procedimiento_recepcion_vehiculo.webp` (842×1264), asociado a la aproximación con el cliente.
+- Fuente: página 23, que muestra dos fotografías independientes (acercamiento/saludo y entrega de llaves).
+- Estado actual: la web utiliza una infografía vertical de cuatro paneles con textos y fotografías. Incluye imágenes relacionadas con la fuente, pero su composición y número de pasos visuales difieren.
+- Clasificación: composición / ampliación visual.
+- Impacto: posible divergencia entre dos pasos de la fuente y cuatro acciones visuales en la infografía web.
+- Recomendación: contrastar con Word Parte III antes de alterar el recurso. No retirar textos ni paneles sin comprobar que no aporten contenido fuente válido.
+
+### MAN-M3-VIS-006 — figuras de testigos y habitáculo
+- Ubicación web: sección de verificación de testigos y funciones, antes de `#m3-inspeccion-interior-vehiculo`.
+- Fuente: págs. 28–29.
+- Estado actual: se encuentran `m3_testigos_tablero_compacto.webp`, el indicador EPC, el diagrama del habitáculo y las imágenes de funciones/controles. El EPC es un complemento adicional; no aparece en el conjunto de siete testigos de la página 28.
+- Clasificación: correspondencia gráfica / ampliación.
+- Impacto: no se observa omisión de los siete testigos principales; el EPC debe mantenerse claramente diferenciado del Check Engine.
+- Recomendación: conservar la distinción semántica EPC/Check Engine y revisar alineación/tamaño en captura de producción.
+
+### MAN-M3-VIS-007 — inspección interior, exterior y comunicación
+- Ubicación web: `#m3-inspeccion-interior-vehiculo`, `#m3-inspeccion-exterior-vehiculo`, `#m3-comunicacion-resultados-cliente` y `#m3-inicio-procedimiento-instalacion`.
+- Fuente: págs. 30–32.
+- Estado actual: las figuras de interior (imágenes 16–19), el par exterior (21–22) y la fotografía de comunicación (23) están referenciadas. La imagen de comunicación coincide visualmente con la fotografía de la página 32. La figura 19 agrupa los dos diagramas de asiento/herramientas en un solo recurso compuesto.
+- Clasificación: cotejo gráfico.
+- Resultado: correspondencia visual observada en las fuentes revisadas; dimensiones individuales de los objetos en el PNG de página: no disponibles.
+
+### MAN-M3-VIS-008 — baterías serie/paralelo
+- Ubicación web: bloque de baterías, figuras `m3_baterias_serie_fuente.jpeg`, `m3_baterias_paralelo_fuente.jpeg` y dos recortes de `m1_inspeccion_de_vehiculo_8.png`.
+- Fuente: página 33.
+- Estado actual: los diagramas serie y paralelo están en el orden correcto y la fotografía compuesta se divide en dos figuras con recortes específicos y pies individuales.
+- Clasificación: cotejo gráfico.
+- Resultado: correspondencia observada con los dos diagramas y las dos fotografías de la fuente. QA focalizado reporta una columna en 390/768/1366 px, cero imágenes rotas, cero alt ausentes y cero overflow; las capturas requieren reconciliación de procedencia antes de usarse como prueba visual global.
+
+### MAN-M3-VIS-009 — diferencia de criterio y figuras de probador de línea
+- Ubicación web: bloque «Verificación del voltaje en la cabina», línea de texto que prohíbe determinar voltaje por el brillo del probador.
+- Fuente: página 34, que muestra dos fotografías comparativas de brillo del probador.
+- Estado actual: las dos fotografías comparativas no están presentes en M3; la web advierte que no se determine el voltaje por el brillo del probador.
+- Clasificación: omisión visual / discrepancia técnica.
+- Impacto: existe una contradicción documentada en `Registro_maestro_tareas_planes.md` entre la interpretación de M3 y el uso del brillo como referencia aproximada en M5.
+- Recomendación: mantener el hallazgo abierto y solicitar decisión técnica. No incorporar las figuras ni cambiar el texto por suposición; conservar la advertencia vigente hasta resolver la contradicción.
+
+### MAN-M3-VIS-010 — relé y contenido de coaxial/fibra óptica
+- Ubicación web: imagen de relés en M3; texto breve sobre coaxial/fibra en M4; figura `m5_cable_coaxial_fibra_optica.webp` en M5.
+- Fuente: página 35.
+- Estado actual: el relé está presente en M3; las definiciones breves aparecen en M4 y la figura comparativa con explicación ampliada aparece en M5.
+- Clasificación: distribución entre módulos.
+- Impacto: el contenido no está perdido, pero la figura no está junto a la mención breve de M4. La explicación ampliada de M5 aporta contexto propio.
+- Recomendación: conservar trazabilidad y revisar la continuidad M4→M5; no duplicar la figura sin una decisión editorial.
+
+### MAN-M3-VIS-011 — QR y video
+- Fuente: páginas 23–35.
+- Estado actual: no se identifica QR ni instrucción de escanear un código para abrir video en estas páginas; M3 tampoco contiene QR ni reproductor YouTube.
+- Resultado: no aplica conversión de QR a reproductor en M3. La regla se verificará en el módulo donde aparezca cada QR.
+
+## Estado por secciones fuente
+
+| Fuente | Resultado del cotejo |
+|---|---|
+| p.23 | Infografía web de recepción; composición distinta, requiere contraste Word |
+| p.24 | Infografía de identidad presente |
+| p.25 | Infografía de aseguramiento presente |
+| p.26 | Infografía de inspección visual presente |
+| p.27 | Omisión confirmada de siete figuras del procedimiento de encendido |
+| p.28 | Testigos, diagrama del habitáculo y advertencia presentes; EPC es adicional |
+| p.29 | Imágenes de funciones y controles presentes |
+| p.30 | Imágenes de inspección interior presentes |
+| p.31 | Dos figuras de inspección exterior presentes |
+| p.32 | Comunicación e inicio de instalación presentes |
+| p.33 | Diagramas y fotografías de baterías presentes |
+| p.34 | Figuras comparativas del probador omitidas; discrepancia técnica abierta |
+| p.35 | Relé en M3; texto y figura de cables distribuidos en M4/M5 |
+
+## Pendientes y límites
+
+- Capturar el HTML productivo del HEAD auditado a 390/768/1366 px y reconciliarlo con los artefactos existentes; no usar capturas que no correspondan al DOM de la revisión.
+- Confirmar en Word Parte III la composición de recepción de la página 23 y la procedencia de los recursos de encendido.
+- Registrar dimensiones renderizadas de figuras web en navegador; no inferirlas desde el tamaño original del archivo.
+- Resolver la discrepancia de probador de línea mediante decisión técnica.
+- La revisión M3 no implica aprobación global del módulo ni cierre de navegación lateral.

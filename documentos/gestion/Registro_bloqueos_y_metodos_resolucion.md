@@ -106,3 +106,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Verificación inicial: se localizó el HTML fuente y se extrajeron sus páginas 63–74. El módulo web M7 contiene 52 elementos `img`. El análisis de términos realizado es exploratorio y no constituye por sí solo prueba de paridad semántica; los hallazgos deben confirmarse por sección/figura antes de clasificarse.
 - Resultado: BLK-011 queda **SUPERADO como bloqueo de acceso a la fuente**. La auditoría M7 continúa abierta por el cotejo detallado de contenido e imágenes, no por falta de render DOCX/PDF. Los candidatos M7-IMG-006/007/008 deben verificarse primero contra el HTML fuente; no se consideran omisiones definitivas hasta completar ese cotejo.
 - No se modificó código ni contenido productivo. No se declara M7 cerrado.
+
+
+### BLK-012 — mutación GitHub multiarchivo mediante create_tree (PARCIAL, 2026-12-08)
+- Operación: crear un commit multiarchivo en `redesign/manual-ux-2026-11-30` mediante `create_blob` + `create_tree` + `create_commit` + `update_ref`.
+- Síntoma: `create_blob` respondió correctamente; `create_tree` devolvió `GithubGraphQLAPIError: Something went wrong while executing your query` (código de referencia `CD8B:11B2B2:13F98CE:38CD687:6B183C33`). Se repitió con un conjunto de archivos menor y volvió a fallar.
+- Causa comprobada: fallo interno del endpoint GraphQL del conector durante `create_tree`; no hay evidencia de rechazo de permisos ni conflicto de SHA.
+- Alternativa prevista: GitHub Contents REST mediante `create_file`/`update_file` en la rama autorizada, verificando el commit SHA y el HEAD después de cada escritura. No utilizar force push ni tocar `main`.
+- Estado: PARCIAL hasta confirmar una escritura REST y la verificación posterior de la referencia.
