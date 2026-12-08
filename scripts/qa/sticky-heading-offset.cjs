@@ -53,15 +53,26 @@ const results = [];
               const image = document.querySelector('img[src*="st907_referencia_arnes2"]');
               const figure = image?.closest('figure');
               const caption = figure?.querySelector('figcaption')?.textContent?.trim() || '';
-              const row = Array.from(document.querySelectorAll('tr')).find(item => item.cells[0]?.textContent?.trim() === '87a');
+              const rowForPin = pin => Array.from(document.querySelectorAll('tr')).find(item => item.cells[0]?.textContent?.trim() === pin);
+              const row85 = rowForPin('85');
+              const row30 = rowForPin('30');
+              const row87a = rowForPin('87a');
               return {
                 caption,
-                pin87aColor: row?.cells[1]?.textContent?.trim() || null,
+                pin85Function: row85?.cells[2]?.textContent?.trim() || null,
+                pin30Function: row30?.cells[2]?.textContent?.trim() || null,
+                pin87aColor: row87a?.cells[1]?.textContent?.trim() || null,
+                pin87aFunction: row87a?.cells[2]?.textContent?.trim() || null,
                 hasLiteralSlashN: document.body.textContent.includes(String.fromCharCode(92) + 'n')
               };
             });
             if (!st907Evidence.caption.toLowerCase().includes('pin 87a') ||
+                st907Evidence.pin85Function?.toLowerCase().includes('gnd') !== true ||
+                st907Evidence.pin85Function.toLowerCase().includes('no se utiliza') ||
+                !st907Evidence.pin30Function?.toLowerCase().includes('no se utiliza') ||
                 st907Evidence.pin87aColor !== 'Azul' ||
+                !st907Evidence.pin87aFunction?.toLowerCase().includes('pdf') ||
+                !st907Evidence.pin87aFunction?.toLowerCase().includes('word') ||
                 st907Evidence.hasLiteralSlashN) {
               failures.push(`M11/${width}px: evidencia ST-907 incompleta (${JSON.stringify(st907Evidence)})`);
             }

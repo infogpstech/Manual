@@ -72,3 +72,15 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - Pendiente: la fotografía frontal/posterior adicional del equipo presente en Word fuente continúa sin representarse. No usar sustitutos.
 - Respaldo del HTML previo: 0e46d95da44336d60bf895eec4092595822f8d45. QA visual M11 y sticky-offset posterior a este cambio: pendiente.
 - Estado: figura del arnés IMPLEMENTADA; M11 sigue PARCIAL por fotografía frontal/posterior.
+
+
+## MAN-M11-SOURCE-003 — cotejo definitivo Word/PDF y corrección de pinout (2026-12-08)
+
+- Evidencia: artifact qa-visual-render-m11-st907-32. Word p.1 y PDF p.1 muestran una sola vista del dispositivo y el diagrama del arnés; Word p.2 está en blanco; Word p.3 y PDF p.2 muestran el formulario de orden de trabajo.
+- Corrección del hallazgo anterior: la afirmación de que la fuente contenía una fotografía frontal/posterior adicional era incorrecta. No existe esa imagen adicional en las páginas fuente revisadas. Se cierra como NO APLICA; no incorporar st907_dispositivo_interno.jpeg como sustituto.
+- Correspondencia visual actual: el HTML contiene la vista del dispositivo, el arnés (imagen st907_referencia_arnes2.png) y el formulario. Coincide con los recursos de Word/PDF.
+- Pinout corregido: pin 85 negro = negativo GND; pin 86 rojo = +12 V constante; pin 30 verde = no se utiliza. El PDF presenta pin 87a azul junto a «No se utiliza», mientras que la página Word consultada no incluye esa línea. La discrepancia se conserva explícita y no se asigna otra función.
+- Se corrigió la tabla y la advertencia del HTML para no marcar pin 85 como no utilizado y para identificar pin 30 como no utilizado. Pin 87a queda señalado como discrepancia PDF/Word.
+- QA render M11 run 48154587113: PASS en cuatro viewports (360, 390, 768 y 1366 px), cuatro imágenes cargadas, cero rotas, cero overflow y cero errores de página/consola.
+- Privacidad: st907_orden_trabajo.webp muestra un formulario rellenado con datos de vehículo e identificadores (motor/chasis/series, además de fecha/número de orden). No se reproducen valores. No se ha confirmado que sean ficticios y el recurso original está accesible en el repositorio público. Hallazgo abierto hasta confirmar datos de prueba o preparar una copia anonimizada y resolver el acceso al original.
+- Estado: paridad visual de imágenes COMPLETA; pinout corregido con discrepancia documentada; privacidad PENDIENTE.

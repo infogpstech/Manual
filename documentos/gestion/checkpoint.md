@@ -1649,3 +1649,14 @@
 - M11: figura del arnés ST-907 integrada en commit ecdd06d; QA de render/sticky en curso.
 - M12: prueba estructural corregida para el icono decorativo; el SVG enmascara campos, pero el original permanece público y el riesgo de privacidad sigue abierto.
 - La modificación del filtro debe disparar un nuevo run con los scripts actualizados; no declarar PASS hasta revisar resultados.
+
+
+## Checkpoint MAN-IMPL-M1-M12-007A — cotejo definitivo M11 — 2026-12-08
+
+- HEAD de inicio: b8a49e93a5a33b2df1873c90fa7f9e1752c326e1. Rama redesign/manual-ux-2026-11-30; main protegida.
+- M11: Word/PDF cotejados mediante páginas renderizadas del artefacto qa-visual-render-m11-st907-32. Las fuentes contienen una vista del dispositivo y un diagrama de arnés en p.1, y el formulario en Word p.3/PDF p.2. Word p.2 está en blanco.
+- Se corrigió la tabla: pin85 negro = GND (no «no se utiliza»); pin86 rojo = +12 V; pin30 verde = no se utiliza. PDF sitúa pin87a azul junto a «No se utiliza», pero Word no incluye esa línea; discrepancia documentada, sin inferir función.
+- Se retiró el falso pendiente de una foto frontal/posterior adicional: no existe en la fuente. La web ya contiene los tres recursos fuente: dispositivo, arnés y formulario.
+- QA render M11 run 48154587113: PASS, cuatro viewports, cuatro imágenes cargadas, cero rotas/overflow/errores.
+- Privacidad M11 pendiente: formulario rellenado con identificadores de vehículo/dispositivo y orden; autenticidad no confirmada y recurso original público.
+- No se modificaron los documentos fuente ni main.

@@ -71,7 +71,7 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Estado: IMPLEMENTADO; QA posterior pendiente.
 - Se integró imagen st907_referencia_arnes2.png en el acordeón 11.2, después de la tabla de pines. Alt y pie identifican el pin 87a en azul.
 - No se asigna función a los pines 30/87a; se conserva la advertencia de verificar la variante exacta.
-- Pendiente: foto frontal/posterior original del equipo ST-907 en Word fuente. No sustituir con st907_dispositivo_interno.jpeg sin confirmar correspondencia.
+- Cotejo Word/PDF: no existe fotografía frontal/posterior adicional; se cierra ese pendiente como no aplicable. La web contiene la vista del dispositivo, el arnés y el formulario fuente.
 
 
 ## MAN-QA-EXPECTATIONS-002 — conteo de acordeones por módulo (2026-12-08)
@@ -79,3 +79,11 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Run 48153543327: M7 tiene cinco acordeones y M10 tres; la prueba corregida anterior aplicó el valor 3 a ambos módulos.
 - Se ajustó navigation-manual.cjs a expectativas específicas: M6=7, M7=5 y M10=3. No se modificó el HTML de los acordeones ni sus relaciones ARIA.
 - Re-ejecución automática pendiente; el run anterior no se declara PASS.
+
+
+## MAN-IMPL-M11-SOURCE-003 — cierre de paridad visual y pinout (2026-12-08)
+
+- Estado: paridad visual de imágenes COMPLETA; QA render PASS en cuatro viewports (run 48154587113).
+- La fuente Word/PDF contiene una vista del dispositivo, una imagen del arnés y el formulario; no existe foto frontal/posterior adicional. Se cierra el pendiente anterior como no aplicable.
+- Pinout corregido: pin85 negro GND; pin86 rojo +12 V; pin30 verde no se utiliza. PDF presenta pin87a azul junto a «No se utiliza»; Word no incluye esa línea. Discrepancia registrada.
+- Privacidad de st907_orden_trabajo.webp abierta: formulario rellenado con datos de vehículo e identificadores; autenticidad no confirmada y archivo original público. Confirmar datos ficticios o anonimizar y resolver acceso al original.

@@ -46,18 +46,18 @@
         <button class="accordion" type="button">11.2. Alimentación y asignación de pines</button>
         <div class="panel" id="m11-conexiones">
           <div class="text-block">
-            <p>La fuente ST-907 identifica el pin 86 como alimentación constante (+12 V) y el pin 85 como negativo (GND) no utilizado. Los pines 30 y 87a se identifican por color, pero la documentación consultada no especifica su función; confirme el pinout de la variante exacta antes de intervenir.</p>
+            <p>La fuente identifica el pin 86 (rojo) como alimentación constante (+12 V) y el pin 85 (negro) como negativo (GND). El pin 30 (verde) aparece como no utilizado. El PDF presenta el pin 87a (azul) junto a la indicación «No se utiliza», pero la página Word consultada no incluye esa línea; confirme la variante exacta antes de intervenir.</p>
             <div class="table-scroll" role="region" aria-label="Asignación de pines del ST-907" tabindex="0">
-              <!-- MAN-M11-PINOUT-001: cotejado con GPS Tracker ST.pdf p.1 y GPS Tracker ST.docx. Solo el pin 85 (negro, GND) aparece como no utilizado; la fuente identifica los pines 30 (verde) y 87a (azul), pero no especifica su función. -->
+              <!-- MAN-M11-PINOUT-001: PDF p.1 y Word p.1: pin 85 negro GND, pin 86 rojo +12 V, pin 30 verde no se utiliza; el PDF presenta pin 87a azul junto a «No se utiliza», pero Word no incluye esa línea. -->
               <table class="control-table" id="st907-pinout">
                 <thead>
                   <tr><th>Pin</th><th>Color indicado</th><th>Función / condición</th></tr>
                 </thead>
                 <tbody>
                   <tr><td>86</td><td>Rojo</td><td>Alimentación constante positiva de +12 V.</td></tr>
-                  <tr><td>85</td><td>Negro</td><td>Negativo (GND). <strong>No se utiliza.</strong></td></tr>
-                  <tr><td>30</td><td>Verde</td><td>Conductor identificado por la fuente; función no especificada.</td></tr>
-                  <tr><td>87a</td><td>Azul</td><td>Conductor identificado por la fuente; función no especificada.</td></tr>
+                  <tr><td>85</td><td>Negro</td><td>Negativo (GND).</td></tr>
+                  <tr><td>30</td><td>Verde</td><td>No se utiliza según la fuente.</td></tr>
+                  <tr><td>87a</td><td>Azul</td><td>El PDF lo presenta junto a «No se utiliza»; la página Word consultada no incluye esa línea. Confirmar la versión aplicable.</td></tr>
                 </tbody>
               </table>
             </div>
@@ -68,7 +68,7 @@
               <img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/>
               <div>
                 <strong>Precaución sobre los pines</strong>
-                <p>La fuente identifica el pin 85 (negro, GND) como no utilizado. No conecte este conductor. La función de los pines 30 (verde) y 87a (azul) no está especificada en la documentación consultada; no les asigne una función ni realice conexiones por suposición.</p>
+                <p>El pin 85 (negro) corresponde al negativo (GND) y no debe marcarse como no utilizado. La fuente identifica el pin 30 (verde) como no utilizado. El PDF presenta el pin 87a (azul) junto a esa indicación, pero la página Word consultada no incluye esa línea; confirme la variante exacta antes de intervenir.</p>
               </div>
             </div>
             </div>

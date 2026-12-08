@@ -51,3 +51,9 @@
 ## 2026-12-08 — MAN-QA-EXPECTATIONS-002
 - El workflow qa-visual-manual.yml ahora incluye scripts/qa/** en sus rutas de activación, para ejecutar las pruebas cuando se modifiquen scripts de QA.
 - Se mantiene el conteo ARIA por módulo M6=7, M7=5 y M10=3.
+
+
+## 2026-12-08 — MAN-IMPL-M11-SOURCE-003
+- Se cotejaron las páginas fuente Word/PDF de ST-907: una vista del dispositivo, una imagen del arnés y un formulario. Se cerró como no aplicable el falso pendiente de una fotografía frontal/posterior adicional.
+- Se corrigió el pinout: 85 negro GND, 86 rojo +12 V, 30 verde no se utiliza; discrepancia PDF/Word para pin87a azul documentada.
+- QA render M11 PASS en cuatro viewports. La privacidad del formulario rellenado permanece pendiente por exposición del recurso original público.
