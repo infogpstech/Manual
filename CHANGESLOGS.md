@@ -205,3 +205,8 @@
 ## 2026-12-08 — diagnóstico MAN-QA-EXPECTATIONS-002
 - Run global 48162724041: 57 incidencias. Se separan expectativas probablemente obsoletas (M3/M6 y dos aserciones M7), un defecto real de composición M7 y un indicador pendiente M10.
 - Error `compute-pressure` de YouTube registrado como externo. No se redujeron umbrales ni se modificó el manual.
+
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-002 / M10
+- Se verificó la incidencia global M10/390: la prueba exigía un indicador horizontal sin existir tablas ni contenedores desplazables.
+- Captura y reporte confirman tres acordeones, cero tablas/imágenes y cero overflow. Se registra como expectativa obsoleta; sin cambios productivos.

@@ -132,3 +132,11 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - Se descarta como evidencia de paridad M10 el artifact anterior 16212423284 (13 páginas 66–73/94–98): mezclaba secciones de M7/M3.
 - Resultado visual: PASS para la presentación actual de M10 y para el mapeo de páginas contextuales. Trazabilidad editorial: PARCIAL; Toyota/Lexus, Mini y Seat no se localizaron en el texto fuente, y BMW/VAG aparecen en contextos de otros módulos. Requiere decisión del responsable antes de retirar o ampliar contenido.
 - No se modificaron `modulos/modulo10.html`, CSS, JS ni recursos productivos.
+
+
+## MAN-QA-EXPECTATIONS-002 — aserción de scroll M10 obsoleta (2026-12-08)
+
+- El run global `48162724041` reportó una incidencia en M10/390: falta una indicación visible de desplazamiento horizontal.
+- La inspección del HTML productivo y del resultado del mismo run confirma que M10 tiene tres acordeones (VAG, Toyota/Lexus y BMW/Mini), cero imágenes y cero tablas; `tables=[]` y `tableScrollHints=[]`. No existe un bloque desplazable que requiera indicación.
+- La captura `production-module-m10-390.png` muestra los tres acordeones completos, sin overflow horizontal y sin contenido recortado.
+- Clasificación: expectativa de QA obsoleta; el indicador solo debe exigirse cuando exista una tabla o contenedor desplazable. No se requiere modificación productiva de M10.

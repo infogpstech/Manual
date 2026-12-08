@@ -1900,3 +1900,9 @@
 - MAN-M7-IMG-002 abierto para corregir composición desktop y eliminar scroll horizontal, preservando orden.
 - Run global 48162724041: 149 ejecuciones, 57 fallos. M3 24 por tres expectativas repetidas de límites/selectores (posiblemente obsoletas); M6 8 por expectativa fija de 260 px en dos imágenes panorámicas; M7 24 (dos expectativas antiguas de inventario/grupos y un defecto real de composición GV58LAU); M10 1 por hint de desplazamiento ausente. Error externo YouTube `compute-pressure` registrado.
 - M5 continúa abierto por orden p.35, grupos horizontales e iconografía p.36. M6 composición/triángulos cotejados y cerrados. Próximo módulo en revisión secuencial: M7.
+
+
+## Checkpoint MAN-QA-EXPECTATIONS-002 — cierre de incidencia M10 (2026-12-08)
+
+- Run global `48162724041` registró una incidencia M10/390 por falta de hint horizontal. Se inspeccionó el reporte y la captura `production-module-m10-390.png`: tres acordeones, cero imágenes, cero tablas, cero overflow. No existe elemento desplazable que requiera hint.
+- La incidencia M10 se clasifica como aserción obsoleta del QA global; no requiere cambio productivo. M10 mantiene el resultado previo de paridad visual PASS y trazabilidad editorial PARCIAL.

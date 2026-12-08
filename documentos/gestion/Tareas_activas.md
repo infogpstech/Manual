@@ -79,10 +79,10 @@
 - Estado: completado. Artifact `qa-m9-visual-436` (`16199049382`); PASS en siete viewports, cinco acordeones expandidos, tres iconos visibles de proporción natural y cero overflow.
 ## MAN-M10-VISUAL-001 — cotejo de páginas fuente y M10 web
 - Estado: auditoría iniciada; mapa de figuras pendiente.
-- M10 web tiene cuatro acordeones y cero imágenes. La prueba de renderizado incluye páginas fuente 66–73 y 94–98, con material de fusileras, relés, QR, conectores y arneses.
+- M10 web vigente tiene tres acordeones (VAG, Toyota/Lexus y BMW/Mini), cero imágenes y cero tablas. Las páginas 66–73 y 94–98 se descartaron como fuentes exclusivas de M10; pertenecen a M7/M3.
 - La pertenencia de esas figuras a M10 no está confirmada; varias pueden corresponder a M6/M7. No insertar ni duplicar hasta verificar el contexto.
 - Auditoría: `Auditoria_MAN-M10-VISUAL-001.md`; plan: `Plan_MAN-M10-VISUAL-001.md`.
-- Próximo paso: revisar artifact `qa-visual-render-m10` tras el push y mapear páginas a secciones.
+- Cotejo visual cerrado sin omisiones gráficas demostrables. La aserción global de scroll-hint en M10/390 es obsoleta porque no hay tabla ni contenedor desplazable; el screenshot confirma tres acordeones completos y cero overflow.
 ## MAN-M11-VISUAL-001 — clasificar figuras ST-907
 - Estado: PARCIAL. El QA anterior corresponde a una versión previa y queda invalidado por la corrección del pinout y el retiro del diagrama web. Repetir revisión visual del HTML actualizado. La fotografía frontal/posterior presente en el Word fuente todavía no está integrada.
 
@@ -290,3 +290,8 @@
 - M10 (1 incidencia): falta la indicación visible de desplazamiento horizontal; pendiente inspección visual del bloque y de su tabla a 390 px.
 - Error externo YouTube `compute-pressure` documentado como diagnóstico externo, no como excepción de JavaScript local.
 - No modificar el manual ni relajar umbrales; actualizar solo las expectativas comprobadas como obsoletas, con respaldo y revisión del script.
+
+
+## MAN-QA-EXPECTATIONS-002 — M10/390 (2026-12-08)
+- El único fallo global de M10 exige un indicador de desplazamiento horizontal, pero el HTML actual tiene tres acordeones, cero imágenes y cero tablas; el reporte confirma `tables=[]`, `tableScrollHints=[]`, `horizontalOverflow=false`.
+- La captura `production-module-m10-390.png` muestra el contenido completo sin scroll horizontal. Clasificación: aserción obsoleta; no modificar M10 productivo.
