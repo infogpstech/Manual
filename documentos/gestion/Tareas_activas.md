@@ -200,11 +200,12 @@
 - Verificación: revisión manual focalizada de código y recursos, comparación con respaldo exacto, diff y Code Review manual. Evitar suites largas y no depender de Actions para avanzar.
 
 ### M2 — MAN-M2-PERIF-QA-001 / ubicación del micrófono
-- Estado: BLOQUEADO POR VALIDACIÓN OEM Y CRITERIO OPERATIVO.
+- Estado: BLOQUEADO PARA UBICACIÓN ESPECÍFICA; revisión de fuente completada.
 - Las dos imágenes de ubicación están presentes; no se modifica su posición ni se convierten en instrucciones universales sin confirmar las zonas de despliegue de airbags por modelo/variante.
-- Para implementar se requiere fuente OEM aplicable y criterio aprobado sobre ubicación del micrófono y tratamiento del audio/aviso de privacidad.
+- Se revisó `Manual Borrador_parte VI.docx`: documenta el cableado del micrófono (rojo +12 V, negro GND y blanco audio), pero no establece una ubicación de montaje. No se encontró un criterio OEM de ubicación en esa fuente.
+- La advertencia web vigente mantiene las ubicaciones como referencias y exige validación OEM del punto y recorrido frente a airbags.
+- Para cerrar el pendiente se requiere una guía OEM aplicable al vehículo/variante y criterio aprobado sobre ubicación del micrófono y tratamiento del audio/aviso de privacidad.
 - No se detectó otra omisión de imágenes ni defecto actual de orden en las siete galerías/18 figuras.
-
 ### M3 — MAN-M3-VIS-005 / recepción
 - Estado: BLOQUEADO HASTA CONTRASTAR WORD PARTE III.
 - La página 23 del PDF presenta dos fotografías independientes y la web usa una infografía vertical. No sustituir ni eliminar elementos hasta verificar si Word Parte III amplía o conserva esa composición.
