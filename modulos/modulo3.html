@@ -297,31 +297,20 @@
        </div>
       </div>
      </div>
-     <div class="img-container">
-      <img src="../assets/images/m1_inspeccion_de_vehiculo_16.png" alt="Vista del interior del vehículo desde la puerta abierta, con asiento, alfombra y paneles de cabina."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m1_inspeccion_de_vehiculo_17.png" alt="Vista del tablero y la consola central de una camioneta, con volante, pantalla y controles."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m1_inspeccion_de_vehiculo_18.png" alt="Vista general de los asientos y el habitáculo interior de un vehículo."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m1_inspeccion_de_vehiculo_19.png" alt="Diagrama de un asiento de vehículo y una lámina numerada de herramientas relacionadas con su ajuste o desmontaje."/>
+     <div class="m3-interior-gallery" role="group" aria-label="Vistas y recursos de inspección interior">
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_16.png" alt="Vista del interior del vehículo desde la puerta abierta, con asiento, alfombra y paneles de cabina."/></figure>
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_17.png" alt="Vista del tablero y la consola central de una camioneta, con volante, pantalla y controles."/></figure>
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_18.png" alt="Vista general de los asientos y el habitáculo interior de un vehículo."/></figure>
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_19.png" alt="Diagrama de un asiento de vehículo y una lámina numerada de herramientas relacionadas con su ajuste o desmontaje."/></figure>
      </div>
      <div class="text-block">
       <h2  id="m3-inspeccion-exterior-vehiculo" data-toc-label="9. Inspección exterior">3.1.9. Inspección exterior</h2>
       <h3>3.1.9.1. Revisión de la carrocería:</h3>
      </div>
-     <div class="inspection-image-pair" role="region" aria-label="Imágenes de inspección exterior" aria-describedby="inspection-image-pair-hint" tabindex="0">
-      <div class="img-container">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_21.png" alt="Vista frontal y lateral de una camioneta con etiquetas para revisar parabrisas, VIN, faros, insignia, defensas, retrovisores, paneles de carrocería, guardafango, neumáticos y copas."/>
-      </div>
-      <div class="img-container">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_22.png" alt="Vista posterior y lateral de una camioneta con etiquetas para revisar parabrisas trasero, insignia, faro de freno, defensa trasera, luz de reversa y paneles de carrocería."/>
-      </div>
+     <div class="inspection-image-stack" role="group" aria-label="Vistas de inspección exterior según la fuente">
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_21.png" alt="Vista frontal y lateral de una camioneta con etiquetas para revisar parabrisas, VIN, faros, insignia, defensas, retrovisores, paneles de carrocería, guardafango, neumáticos y copas."/></figure>
+      <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_22.png" alt="Vista posterior y lateral de una camioneta con etiquetas para revisar parabrisas trasero, insignia, faro de freno, defensa trasera, luz de reversa y paneles de carrocería."/></figure>
      </div>
-     <p class="inspection-image-pair-hint" id="inspection-image-pair-hint">Desliza horizontalmente para ver la segunda imagen.</p>
      <div class="text-block">
       <h3>Elementos exteriores que deben revisarse</h3>
       <ul>
@@ -366,13 +355,9 @@
   <figcaption>Conexión en paralelo: 12 V y 400 Ah.</figcaption>
  </figure>
 </div>
-<figure class="img-container m3-battery-photo-crop m3-battery-photo-crop--series">
- <img src="../assets/images/m1_inspeccion_de_vehiculo_8.png" alt="Fotografía de dos baterías instaladas y conectadas en serie." loading="lazy" decoding="async"/>
- <figcaption>Instalación real: baterías conectadas en serie.</figcaption>
-</figure>
-<figure class="img-container m3-battery-photo-crop m3-battery-photo-crop--parallel">
- <img src="../assets/images/m1_inspeccion_de_vehiculo_8.png" alt="Fotografía de dos baterías instaladas y conectadas en paralelo." loading="lazy" decoding="async"/>
- <figcaption>Instalación real: baterías conectadas en paralelo.</figcaption>
+<figure class="img-container m3-battery-photo-composite">
+ <img src="../assets/images/m1_inspeccion_de_vehiculo_8.png" alt="Composición de dos fotografías de baterías instaladas: una conexión en serie y otra en paralelo." loading="lazy" decoding="async"/>
+ <figcaption>Ejemplos de instalación real de baterías en serie y en paralelo.</figcaption>
 </figure>     <div class="text-block">
       <h4>Conexión en serie y en paralelo</h4>
       <p>Es importante observar la cantidad de baterías y cómo están conectadas, ya que esta configuración determina la tensión y la capacidad del conjunto. En serie, las tensiones se suman y, cuando las baterías son equivalentes, la capacidad nominal en Ah se mantiene como la de una batería individual. En paralelo, la tensión se mantiene y la capacidad total en Ah aumenta. Los diagramas siguientes ilustran ambas configuraciones.</p>
@@ -383,7 +368,21 @@
        <li><strong>Toma de corriente:</strong> mida la tensión disponible con un multímetro. Tenga en cuenta que este circuito puede estar conmutado y no representa por sí solo la tensión nominal del sistema.</li>
        <li><strong>Brillo del probador de línea:</strong> observe la intensidad de la luz como referencia aproximada. Un brillo más tenue podría indicar un voltaje inferior, mientras que uno más intenso podría indicar un voltaje mayor; esta observación ayuda a seleccionar el relé, pero no sustituye la medición ni la verificación del circuito.</li>
       </ul>
-      <div class="m3-tester-photo-pair">
+
+      <div class="m3-voltage-visuals" role="group" aria-label="Referencias visuales para identificar el voltaje del vehículo">
+       <figure class="img-container m3-voltage-dashboard">
+        <img src="../assets/images/m3_indicador_voltaje_tablero_fuente.png" alt="Panel de instrumentos con un indicador de voltaje independiente." loading="lazy" decoding="async"/>
+        <figcaption>Tablero con indicador de voltaje.</figcaption>
+       </figure>
+       <figure class="img-container">
+        <img src="../assets/images/m3_accesorio_toma_12_24v_fuente.png" alt="Accesorio de encendedor marcado para uso de 12 V y 24 V." loading="lazy" decoding="async"/>
+        <figcaption>Adaptador marcado para uso de 12/24 V.</figcaption>
+       </figure>
+       <figure class="img-container">
+        <img src="../assets/images/m3_toma_encendedor_fuente.jpeg" alt="Toma de corriente de 12 V instalada en el interior de un vehículo." loading="lazy" decoding="async"/>
+        <figcaption>Toma de corriente del vehículo; mida la tensión disponible.</figcaption>
+       </figure>
+       <div class="m3-tester-photo-pair">
        <figure class="m3-tester-photo">
         <svg viewBox="50 908 410 218" role="img" aria-label="Fotografía de un probador de línea encendido con luz tenue, como referencia visual de un voltaje menor.">
          <image href="../documentos/fuentes/manual/manual034.png" x="0" y="0" width="918" height="1188"></image>
@@ -394,23 +393,12 @@
          <image href="../documentos/fuentes/manual/manual034.png" x="0" y="0" width="918" height="1188"></image>
         </svg>
        </figure>
+       </div>
       </div>
       <h4>Selección del relé adecuado</h4>
       <p>Una vez identificado el voltaje operativo del vehículo, seleccione un relé cuya bobina y especificaciones sean compatibles con ese sistema y con la aplicación autorizada. Un relé incorrecto puede no funcionar adecuadamente o causar fallas. Compruebe la referencia y las características del componente antes de instalarlo; no seleccione el relé únicamente por su apariencia.</p>
      </div>
-<!-- MAN-PARTE-III-MEDIA-001: voltage indicator and 12/24V socket source figures -->
-<figure class="img-container">
- <img src="../assets/images/m3_indicador_voltaje_tablero_fuente.png" alt="Panel de instrumentos con un indicador de voltaje independiente." loading="lazy" decoding="async"/>
- <figcaption>Ejemplo de tablero con indicador de voltaje. Utilice la lectura solo como referencia y confírmela con un multímetro.</figcaption>
-</figure>
-<figure class="img-container">
- <img src="../assets/images/m3_toma_encendedor_fuente.jpeg" alt="Toma de corriente de 12 V instalada en el interior de un vehículo." loading="lazy" decoding="async"/>
- <figcaption>Ejemplo de toma de corriente del vehículo. Mida la tensión con multímetro; el circuito puede estar conmutado.</figcaption>
-</figure>
-<figure class="img-container">
- <img src="../assets/images/m3_accesorio_toma_12_24v_fuente.png" alt="Accesorio de encendedor marcado para uso de 12 V y 24 V." loading="lazy" decoding="async"/>
- <figcaption>Accesorio de referencia para una toma de 12/24 V. Su marcado no sustituye la medición ni confirma el voltaje nominal del vehículo.</figcaption>
-</figure>
+
      <div class="img-container">
       <img src="../assets/images/m1_inspeccion_de_vehiculo_10.png" alt="Dos relés automotrices de 24 voltios con sus diagramas y numeración de terminales."/>
      </div>
