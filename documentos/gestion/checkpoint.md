@@ -1506,3 +1506,37 @@
 - M12: cotejo OEM cerrado; privacidad del formulario pendiente.
 - No se ejecutaron suites automatizadas nuevas; revisión estática no equivale a PASS visual.
 - Registros: `Tareas_activas.md`, `Tareas_activas_3.md`, `Tareas_activas_4.md`, auditorías M2/M3/M10/M11/M12, `Registro_bloqueos_y_metodos_resolucion.md`, implementación y changelog actualizados.
+
+
+## Checkpoint MAN-IMPL-M1-M12-005 — actualización de bloqueos y fuentes — 2026-12-08
+
+- Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
+- Comparación con `main`: diverged, 3,640 commits ahead y 4 behind.
+- Head antes de este checkpoint: `301245edee8b8aa78fd6dfaaeac858d02bdb0817`.
+
+### Actualizaciones desde MAN-IMPL-M1-M12-004
+- M2: se completó la auditoría con Partes VI/VII; imágenes de ubicación coinciden con las originales; tarea cerrada. Auditoría `Auditoria_MAN-M2-PERIF-001.md`.
+- M3: VIS-009 cerrado; se corrigió la redacción de brillo del probador y se recuperaron dos fotos de PDF p.34. QA de los cuatro recortes SVG de p.23/p.34 pendiente.
+- M10: trazabilidad ampliada. Parte V: Audi/VW/Mercedes/BMW; Parte VI: BMW/Mercedes/Porsche. Toyota/Lexus y Mini no aparecen en el texto de Partes I–VII; mantener apartados como advertencias generales hasta confirmar aprobación.
+- M11: fuente ST-907 localizada; pinout corregido y advertencia roja añadida. La foto frontal/posterior del equipo presente en Word no está representada; tarea visual parcial y QA previo invalidado.
+- M12: fuente OEM JC371 verificada. La figura de limpiaparabrisas es parte de la fuente; el diagrama rotulado JC450 también está en la guía JC371; la advertencia se ajustó. Privacidad de la orden de trabajo sigue abierta.
+- M7: nuevos intentos base64 del PNG Ford: bloques individuales de hasta 18,000 líneas se leen, pero la concatenación completa excede el límite RPC. No se obtuvo imagen verificable; no modificar ni sustituir PNG/WEBP. Auditoría y BLK-017 actualizados.
+
+### Registros y commits recientes
+- M3 HTML: `896eef681d7eb57bce037af85e8b7c3d8c945c2a`.
+- M3 CSS: `c175b59325192a674cf1c9d27d1147dd5caaa003`.
+- M11 trazabilidad de pinout: `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+- Auditoría M2 creada y enlazada en tareas.
+- Auditoría M7 y registro de bloqueos actualizados: `4c62f53801603d11495bc1d23fbdc7f5e12ffe4f`, `b14ce96dd5668155f7df54b2c2182cd25e167b91`.
+- Implementación y changelog: `b5219695711c987b0d7460c4d2a001828cd65438`, `04bd8d24e6beef25b1066a7ae2e81adc5db2e728`.
+- Tareas_activas_3 actualizada: `301245edee8b8aa78fd6dfaaeac858d02bdb0817`.
+
+### Pendientes reales
+1. M3: QA renderizado escritorio/móvil de recortes SVG.
+2. M6: QA renderizado escritorio/móvil de las figuras reubicadas.
+3. M7: inspección completa del PNG Ford frente al WebP.
+4. M10: confirmar aprobación de Toyota/Lexus y Mini.
+5. M11: incorporar fotografía frontal/posterior original ST-907 y repetir QA visual.
+6. M12: confirmar si los datos de la orden de trabajo son ficticios o publicar una copia anonimizada.
+- No se ejecutaron suites automatizadas nuevas; las verificaciones estáticas no equivalen a PASS visual.
+- No se modificó `main`.
