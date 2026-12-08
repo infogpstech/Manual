@@ -205,6 +205,7 @@
 - Las dos imágenes web coinciden con las imágenes originales de Part VII y mantienen su orden. El texto web recoge los criterios de captación, ocultamiento, fijación, solicitud del cliente y confidencialidad.
 - Se conserva la advertencia de que son ubicaciones de referencia: verificar la marca/modelo/año y las zonas de despliegue de airbags antes de instalar.
 - No se requieren cambios adicionales en las siete galerías/18 figuras.
+- Auditoría: `Auditoria_MAN-M2-PERIF-001.md`.
 ### M3 — MAN-M3-VIS-005 / recepción
 - Estado: IMPLEMENTACIÓN APLICADA; QA renderizado pendiente.
 - PDF p.23 y Word Parte III confirman dos fotografías independientes; se recuperaron mediante recortes SVG y se alineó el texto a los dos pasos fuente.
