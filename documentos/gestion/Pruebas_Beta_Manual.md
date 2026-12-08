@@ -1748,3 +1748,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Confirmar causa CSS común: scroll-margin-top no alcanza h2/h3/h4 sin ID.
 - [ ] Extender el offset responsive a todos los encabezados h2/h3/h4 dentro de main.
 - [ ] Verificar geometría Chromium de todos los encabezados afectados en 390/768 px; conservar C08 M2 PASS.
+
+
+## M1–M12 — MAN-CORR-C09, implementación del offset sticky común
+- [x] Extender scroll-margin-top de 4.5rem a h2/h3/h4 dentro de main en el breakpoint móvil/tablet.
+- [x] Conservar el ID de M2 y retirar la regla CSS específica redundante.
+- [x] Añadir prueba Chromium que recorre encabezados de M3/M4/M7/M8/M9/M11 a 390/768 px.
+- [ ] Obtener resultado Chromium; todos los encabezados deben mantener gap ≥8 px frente al botón sticky.

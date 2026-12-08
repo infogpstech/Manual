@@ -43,3 +43,7 @@ Hallazgo confirmado y causa identificada. La implementación se limita al alcanc
 - En 1024/1440 px el botón móvil permanece oculto; las galerías, figuras, imágenes/alt, overflow y errores JS/consola mantienen los criterios aprobados.
 - HTML5 run `47981590769` SUCCESS; CSS conformance run `47981590624` PASS; navegación job PASS 230/230; axe job SUCCESS y M2 sin violaciones.
 - Capturas móvil/escritorio revisadas desde el artifact. C08 queda COMPLETADA.
+
+
+## 8. Consolidación común posterior
+El offset específico de M2 se consolidó en MAN-CORR-C09 dentro del selector compartido para h2/h3/h4. El ID `m2-sensores-temperatura-nivel` permanece estable; C08 ya está verificada con gap de 31–32 px y no depende de una regla CSS exclusiva.

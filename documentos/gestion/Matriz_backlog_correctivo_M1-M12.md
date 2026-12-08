@@ -81,3 +81,8 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### Adenda — continuidad sticky MAN-CORR-C08/C09
 - C08: QA-VIS-070 M2 completado; gap 31–32 px en 320/360/390/430/768/850 px.
 - C09: causa común confirmada por inspección CSS/HTML en M3/M4/M7/M8/M9/M11; pendiente implementación global y prueba geométrica por módulo.
+
+
+### Estado MAN-CORR-C09
+- La regla CSS común ya cubre encabezados h2/h3/h4 sin ID en móvil/tablet.
+- QA geométrico por módulo/viewport pendiente para QA-VIS-071/073/076/077/078/080.

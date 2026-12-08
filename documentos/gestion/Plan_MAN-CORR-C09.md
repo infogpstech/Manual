@@ -23,3 +23,10 @@ Corregir de forma común los solapamientos del botón sticky «Contenido» con e
 - El cambio solo afecta el breakpoint móvil/tablet; no altera escritorio, contenido ni navegación.
 - Cero errores JS/consola en el test focalizado.
 - Cerrar los hallazgos sticky solo con evidencia por módulo y viewport.
+
+
+## Implementación registrada
+- CSS previo respaldado: `18e130267b020ed6efdc3723b0b3714b22f022b7`.
+- Selector responsive común ampliado a h2/h3/h4 y offset 4.5rem.
+- Script `scripts/qa/sticky-heading-offset.cjs` creado; `node --check` PASS.
+- Job `sticky-heading-offset` agregado a QA visual. Pendiente resultado Chromium.

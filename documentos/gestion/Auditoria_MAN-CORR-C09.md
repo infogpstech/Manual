@@ -36,9 +36,16 @@ Extender la regla responsive existente para incluir `.manual-layout main h2`, `.
 - Mantener pruebas de overflow y recursos en sus tareas existentes; C09 no reabre galerías ni contenido técnico.
 
 ## 5. Respaldos y alcance
-- CSS actual: blob SHA `5c` (consultar HEAD antes de editar y registrar SHA exacto en plan de implementación).
+- CSS previo a la implementación: blob SHA `18e130267b020ed6efdc3723b0b3714b22f022b7`.
 - Los HTML de los seis módulos se inspeccionaron sin modificar.
 - La implementación prevista afecta únicamente una regla CSS compartida y añade un script de QA. No se modifican fuentes DOCX/PDF, texto del manual ni `main`.
 
 ## 6. Estado
 Auditoría completada; implementación pendiente. El cambio global se autoriza solo dentro del breakpoint móvil/tablet y con prueba geométrica por módulo. C08 permanece cerrada; C07 permanece bloqueada por aprobación técnica independiente.
+
+
+## 7. Implementación — 2026-12-08
+- Se amplió el selector móvil para incluir h2/h3/h4 en `main` y se unificó el offset en 4.5rem.
+- Se retiró la regla específica M2 redundante; el ID M2 permanece como ancla.
+- Se añadió `scripts/qa/sticky-heading-offset.cjs` y un job Chromium que mide todos los encabezados en M3/M4/M7/M8/M9/M11 a 390/768 px.
+- `node --check`: PASS. Resultado Chromium posterior al commit pendiente.

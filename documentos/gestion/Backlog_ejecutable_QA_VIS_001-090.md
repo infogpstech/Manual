@@ -440,3 +440,8 @@ Un paquete se cierra solo cuando:
 - QA-VIS-070 (M2) corregido y verificado por MAN-CORR-C08.
 - QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9) y QA-VIS-080 (M11) comparten un patrón probable: el selector móvil de scroll-margin-top no cubre encabezados h2/h3/h4 sin ID.
 - Auditoría de HTML confirma encabezados sin ID en los seis módulos; implementar regla responsive común solo dentro de main y verificar geometría en 390/768 px antes de cerrar los hallazgos.
+
+
+### Implementación C09
+- Selector compartido implementado; el offset móvil cubre h2/h3/h4 sin ID.
+- QA geométrico por encabezado en M3/M4/M7/M8/M9/M11 pendiente; no cerrar hallazgos hasta PASS.

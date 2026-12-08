@@ -476,3 +476,14 @@
 - **C07:** permanece bloqueada por aprobación técnica; no se modificó el bloque estándar.
 - **BLK-005:** extracción con [parity-only] run 47981590648 SUCCESS; los integradores ajenos se omitieron. El archivo de auditoría ST-907 ausente sigue siendo una dependencia de esa tarea.
 - **Siguiente paso:** implementar selector responsive compartido y test geométrico para C09; no tocar contenido técnico.
+
+
+## MAN-CP-MAN-CORR-C09-IMPLEMENTACION-155 (2026-12-08)
+- **HEAD anterior:** e81af4978c106db37d4387679bc4fe0371dca00a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C09:** selector móvil compartido ampliado a h2/h3/h4 en main con scroll-margin-top 4.5rem; se retiró la regla específica M2 redundante y se conserva el ID estable.
+- **QA:** creado scripts/qa/sticky-heading-offset.cjs y job Chromium sticky-heading-offset para M3/M4/M7/M8/M9/M11 a 390/768 px; recorre cada h2/h3/h4, mide gap mínimo 8 px y registra errores JS/consola. node --check PASS; resultado CI pendiente.
+- **Respaldo CSS previo:** 18e130267b020ed6efdc3723b0b3714b22f022b7.
+- **C08:** permanece COMPLETADA; gap 31–32 px en seis viewports móviles/tablet, QA artifact 16132737052.
+- **C07:** bloqueada por aprobación técnica; bloque estándar sin cambios.
+- **BLK-005:** commits [parity-only] omiten integradores de extracción no relacionados; run 47981590648 SUCCESS.
+- **Siguiente paso:** revisar artifact QA sticky; si PASS, cerrar C09 y continuar siguiente hallazgo P3 no bloqueado.

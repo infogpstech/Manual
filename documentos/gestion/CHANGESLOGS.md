@@ -2797,3 +2797,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — Cierre MAN-CORR-C08 y auditoría MAN-CORR-C09
 - C08: encabezado M2 2.3.6 protegido frente al botón sticky; QA PASS 8/8, gap 31–32 px en seis anchos móviles/tablet, control oculto en escritorio.
 - C09: auditoría detecta causa común de sticky en M3/M4/M7/M8/M9/M11: h2/h3/h4 sin ID no reciben scroll-margin-top. Plan de selector responsive común y QA geométrico en preparación.
+
+
+## 2026-12-08 — MAN-CORR-C09: offset sticky compartido
+- assets/css/style.css: scroll-margin-top de 4.5rem aplicado a h2/h3/h4 dentro de main en móvil/tablet, además de IDs y acordeones.
+- El offset M2 específico queda integrado en la regla común; se conserva su ID estable.
+- scripts/qa/sticky-heading-offset.cjs y job Chromium añadido para M3/M4/M7/M8/M9/M11 en 390/768 px. Resultado pendiente.

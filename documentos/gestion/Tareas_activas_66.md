@@ -111,7 +111,7 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Fecha: 2026-12-08.
 - Fase: 3 — responsive/navegación M1–M12.
 - Prioridad: media.
-- Estado: AUDITORÍA COMPLETADA; IMPLEMENTACIÓN PENDIENTE.
+- Estado: IMPLEMENTACIÓN COMPARTIDA COMMITED; QA Chromium focalizado pendiente.
 - Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11). M2 se resolvió en C08.
 - Auditoría: Auditoria_MAN-CORR-C09.md.
 - Plan: Plan_MAN-CORR-C09.md.
@@ -124,3 +124,9 @@ Extender el offset a todos los encabezados h2/h3/h4 dentro de main, solo en el b
 
 ### Siguiente paso
 Implementar el selector compartido, añadir scripts/qa/sticky-heading-offset.cjs y el job de Chromium específico; revisar todas las mediciones antes de cerrar QA-VIS-071/073/076/077/078/080.
+
+
+### Implementación MAN-CORR-C09 — commit pendiente de QA
+- CSS responsive extiende scroll-margin-top de 4.5rem a todos los h2/h3/h4 de main; el offset específico de M2 queda absorbido por el selector común.
+- Script scripts/qa/sticky-heading-offset.cjs recorre encabezados en M3/M4/M7/M8/M9/M11 a 390/768 px y mide gap mínimo de 8 px.
+- Job Chromium sticky-heading-offset añadido al workflow visual.
