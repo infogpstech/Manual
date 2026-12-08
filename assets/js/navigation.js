@@ -122,6 +122,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const rememberedLink = state.lastLinkHref
       ? tocLinks.find(link => new URL(link.href, window.location.href).href === state.lastLinkHref)
       : (state.lastLinkText ? tocLinks.find(link => link.textContent.trim() === state.lastLinkText) : null);
+    if (rememberedLink) setActiveLink(rememberedLink);
     const firstControl = searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput;
     requestAnimationFrame(() => {
       if (typeof state.scrollTop === "number") sidebar.scrollTop = state.scrollTop;
