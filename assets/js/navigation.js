@@ -119,9 +119,16 @@ document.addEventListener("DOMContentLoaded", () => {
     updateToggleState(true);
     const state = readSidebarState();
     const tocLinks = Array.from(sidebar.querySelectorAll(".toc-list a[href]"));
-    const rememberedLink = state.lastLinkHref
-      ? tocLinks.find(link => new URL(link.href, window.location.href).href === state.lastLinkHref)
-      : (state.lastLinkText ? tocLinks.find(link => link.textContent.trim() === state.lastLinkText) : null);
+    const currentHashLink = location.hash
+      ? tocLinks.find(link => {
+          const url = new URL(link.href, window.location.href);
+          return url.pathname === window.location.pathname && url.hash === location.hash;
+        })
+      : null;
+    const rememberedLink = currentHashLink
+      || (state.lastLinkHref ? tocLinks.find(link => new URL(link.href, window.location.href).href === state.lastLinkHref) : null)
+      || (state.lastSectionId ? tocLinks.find(link => new URL(link.href, window.location.href).hash === "#" + state.lastSectionId) : null)
+      || (state.lastLinkText ? tocLinks.find(link => link.textContent.trim() === state.lastLinkText) : null);
     if (rememberedLink) setActiveLink(rememberedLink);
     const firstControl = searchInput.disabled ? sidebar.querySelector("a[href]") : searchInput;
     requestAnimationFrame(() => {
