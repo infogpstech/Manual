@@ -35,7 +35,9 @@ const failures=[],results=[];
      const voltageVisuals=document.querySelector('.m3-voltage-visuals');
      const voltageOrder=voltageVisuals?Array.from(voltageVisuals.querySelectorAll(':scope > figure img')).map(img=>(img.getAttribute('src')||'').split('/').pop()):[];
      const voltageGridColumns=voltageVisuals?getComputedStyle(voltageVisuals).gridTemplateColumns.split(' ').filter(Boolean).length:0;
-     const testerWithinVoltage=!!(voltageVisuals&&voltageVisuals.querySelector('.m3-tester-photo-pair'));
+     const testerGrid=voltageVisuals?.querySelector('.m3-tester-photo-pair');
+     const testerWithinVoltage=!!testerGrid;
+     const testerGridColumns=testerGrid?getComputedStyle(testerGrid).gridTemplateColumns.split(' ').filter(Boolean).length:0;
      const after=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));
      const columns=pair?getComputedStyle(pair).gridTemplateColumns.split(' ').filter(Boolean).length:0;
      const flow=document.querySelector('.m3-process-flow');
@@ -63,19 +65,19 @@ const failures=[],results=[];
       photoCompositeCount,photoCompositeSourceCount,photoCompositeLoaded:!!photoComposite&&photoComposite.complete&&photoComposite.naturalWidth>0,compositeCaption,
       interiorImageCount:interiorImages.length,interiorColumns:interiorGallery?getComputedStyle(interiorGallery).gridTemplateColumns.split(' ').filter(Boolean).length:0,
       exteriorFigureCount:exteriorFigures.length,exteriorOrder,exteriorVertical,exteriorHintCount:document.querySelectorAll('.inspection-image-pair-hint').length,
-      voltageOrder,voltageGridColumns,testerWithinVoltage,
+      voltageOrder,voltageGridColumns,testerWithinVoltage,testerGridColumns,
       flowStepCount:flowSteps.length,flowBadges,flowColumns,flowBadgeOverflow,procedureColumns,ignitionImages,preinstallAfter,keyRows,
       imageCount:images.length,brokenImages:images.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
       missingAlt:images.filter(x=>{const alt=x.getAttribute('alt');const decorative=alt===''&&x.classList.contains('warning-icon');return !x.hasAttribute('alt')||(!decorative&&!alt.trim());}).map(x=>x.getAttribute('src')),
       overflow:document.documentElement.scrollWidth>innerWidth,documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth};
     });
     if(m.pairCount!==1||!m.pairContainsBoth||m.figureCount!==2||!m.seriesFirst||!m.parallelBeforePhotos)failures.push(`${width}px: orden/agrupación incorrectos`);
-    if(m.pairColumns!==(width<=850?1:2))failures.push(`${width}px: distribución incorrecta de diagramas de batería (${m.pairColumns} columnas)`);
+    if(m.pairColumns!==2)failures.push(`${width}px: diagramas de batería no están en dos columnas (${m.pairColumns})`);
     if(m.photoCompositeCount!==1||m.photoCompositeSourceCount!==1||!m.photoCompositeLoaded||!m.parallelBeforePhotos||
        !m.compositeCaption.includes('serie')||!m.compositeCaption.includes('paralelo'))failures.push(`${width}px: composición de fotos de baterías ausente/duplicada o fuera de orden ${JSON.stringify({count:m.photoCompositeCount,sourceCount:m.photoCompositeSourceCount,loaded:m.photoCompositeLoaded,caption:m.compositeCaption})}`);
     if(m.interiorImageCount!==4||m.interiorColumns!==2)failures.push(`${width}px: galería interior no conserva cuatro recursos en 2 columnas`);
     if(m.exteriorFigureCount!==2||!m.exteriorVertical||m.exteriorHintCount!==0||!m.exteriorOrder[0]?.includes('m1_inspeccion_de_vehiculo_21.png')||!m.exteriorOrder[1]?.includes('m1_inspeccion_de_vehiculo_22.png'))failures.push(`${width}px: vistas exteriores no coinciden con el orden vertical de la fuente`);
-    if(JSON.stringify(m.voltageOrder)!==JSON.stringify(['m3_indicador_voltaje_tablero_fuente.png','m3_accesorio_toma_12_24v_fuente.png','m3_toma_encendedor_fuente.jpeg'])||!m.testerWithinVoltage||m.voltageGridColumns!==(width<=850?1:2))failures.push(`${width}px: secuencia de voltaje incorrecta ${JSON.stringify({order:m.voltageOrder,columns:m.voltageGridColumns,tester:m.testerWithinVoltage})}`);
+    if(JSON.stringify(m.voltageOrder)!==JSON.stringify(['m3_indicador_voltaje_tablero_fuente.png','m3_accesorio_toma_12_24v_fuente.png','m3_toma_encendedor_fuente.jpeg'])||!m.testerWithinVoltage||m.voltageGridColumns!==2||m.testerGridColumns!==2)failures.push(`${width}px: secuencia de voltaje incorrecta ${JSON.stringify({order:m.voltageOrder,columns:m.voltageGridColumns,tester:m.testerWithinVoltage})}`);
     const expectedFlow=['INICIO','01','02','03','04','05','06','FIN'];
     if(m.flowStepCount!==8||JSON.stringify(m.flowBadges)!==JSON.stringify(expectedFlow))failures.push(`${width}px: mapa conceptual incompleto o fuera de orden ${JSON.stringify(m.flowBadges)}`);
     if(m.flowColumns!==(width>1100?8:1))failures.push(`${width}px: distribución incorrecta del mapa (${m.flowColumns} columnas)`);
