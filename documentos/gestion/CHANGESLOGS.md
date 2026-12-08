@@ -12139,3 +12139,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA visual renderizado M3 y M11 pendiente; no se declara PASS tras los cambios recientes. M7 Ford PNG/WEBP sigue abierto.
 - Auditorías y tareas actualizadas; checkpoint siguiente: `MAN-IMPL-M1-M12-004`.
 - `main` permanece intacta.
+
+
+## 2026-12-08 — M7 recuperación segmentada de PNG
+
+- Se intentó recuperar `ford-territory-2025-fusilera-fisica.png` por rangos base64. Los bloques individuales se leen, pero la concatenación completa excede el límite RPC.
+- No se modificó el PNG ni se reemplazó por el WebP; ambos recursos se conservan.
+- Auditoría y registro de bloqueos actualizados (BLK-017). Comparación visual pendiente.
