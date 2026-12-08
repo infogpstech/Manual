@@ -11558,3 +11558,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 
 
+
+
+## 2026-12-08 — MAN-UX-CONT-089: completar criterios de vehículos especiales en M9
+- Fuente: `documentos/fuentes/manual/manual.html`, sección 6.5.6, páginas 75–76.
+- `modulos/modulo9.html`: se incorporaron los límites de bloqueo para sistemas de accesorios superiores a 36 V, la evaluación separada de ubicación GPS con circuito compatible 12–36 V, las cautelas para arquitecturas de alta gama y encendido avanzado.
+- Se exige validar ficha del GPS y procedimiento OEM; el rango de tensión no implica compatibilidad automática. Sin pinouts ni conexiones universales.
+- Auditoría y plan: `Auditoria_MAN-UX-CONT-089_M9.md` y `Plan_MAN-UX-CONT-089_M9.md`.
+- Revisión estática realizada; QA visual/responsive no ejecutado y permanece para la fase posterior. Checkpoint incluido en el commit.

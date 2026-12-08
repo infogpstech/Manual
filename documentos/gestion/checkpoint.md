@@ -198,3 +198,14 @@
 - **Respaldo de producción previo a la edición:** `modulos/modulo9.html`, blob SHA `7f52b43672d498732fcb455256e4c277bb566302`. No se ha modificado aún el archivo productivo en este checkpoint.
 - **Alcance excluido en esta fase:** capturas, QA visual comparativo, ajustes de imagen y cierre de M7. Se retomarán después de completar contenido y las tareas de implementación priorizadas.
 - **Próximo paso inmediato:** completar la cobertura textual M9 con los criterios omitidos de las páginas 75–76, registrar la auditoría de contenido, el plan y el changelog en el mismo commit de implementación; después continuar el cotejo fuente de M6/M8/M10.
+
+
+## MAN-UX-CONT-089 — implementación de contenido M9 (2026-12-08)
+
+- Se completó el cotejo textual de M9 §9.1 con `documentos/fuentes/manual/manual.html`, sección fuente 6.5.6, páginas 75–76.
+- Se incorporaron las restricciones para bloqueo remoto en sistemas de accesorios superiores a 36 V, el criterio condicionado de ubicación GPS con circuito compatible de 12–36 V, las cautelas para arquitecturas de alta gama y el límite de no asumir una línea de ignición aparente como punto de bloqueo.
+- Se añadió validación explícita de la ficha del GPS y del procedimiento OEM; el rango 12–36 V no se presenta como compatibilidad automática y no se recomienda conexión directa genérica a batería.
+- Archivos: `modulos/modulo9.html`, `documentos/gestion/Auditoria_MAN-UX-CONT-089_M9.md`, `documentos/gestion/Plan_MAN-UX-CONT-089_M9.md`, `documentos/gestion/CHANGESLOGS.md`.
+- Revisión estática del contenido y del bloque HTML; sin ejecución de navegador ni QA responsive. No se realizó auditoría visual.
+- **Siguiente bloque:** cotejar cobertura de M6, M8 y M10 con sus fuentes, continuar incorporando omisiones confirmadas y posponer auditoría visual global hasta concluir contenido y las tareas de implementación priorizadas.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` intacta.
