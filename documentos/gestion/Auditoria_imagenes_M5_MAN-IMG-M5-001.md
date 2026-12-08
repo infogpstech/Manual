@@ -84,3 +84,11 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Estado: ABIERTO. No se modificó HTML, CSS, JavaScript ni recursos durante esta auditoría.
 - Observación de QA: las cinco advertencias de M5 ya utilizan `.warning-icon--m5m6`; CSS global `.warning-icon` fija ancho 34 px y `height:auto`, por lo que la proporción natural 1798×1963 se conserva. El workflow general `48130173808` tiene el job `chromium-responsive` fallido (149 ejecuciones/84 incidencias), así que no se declara aprobado el QA responsive actual de M5 basándose en ese run.
 - Inventario M5: 29 elementos img / 26 rutas únicas; el informe previo indica que todas las rutas existen, 0 alt ausentes y no se identificaron QR ni iframes. La auditoría de inventario y correspondencia de herramientas/cable coaxial-fibra está completada; el cierre global queda condicionado al hallazgo textual y QA posterior.
+
+## Aclaración de MAN-M5-CONT-001 — equivalencia textual en M6 (2026-12-08)
+
+- Se precisa el hallazgo para evitar una conclusión incompleta: aunque M6 no reproduce literalmente los encabezados y frases 1.1–1.6 de la fuente, sí contiene una versión reorganizada de los mismos conceptos en 6.1 «Herramientas de Desmontaje» y 6.2 «Procedimiento General de Desmonte» (inspección de tornillos/clips, uso de herramientas plásticas, fuerza uniforme, desconexión segura y fotografías para el reensamble).
+- Por tanto, no se considera que M6 carezca del contenido conceptual. El problema confirmado es que M5 conserva además el bloque original 1.1–1.6, mientras M6 ya presenta una adaptación equivalente y tiene las figuras de procedimiento. Esto puede generar duplicación y una frontera editorial inconsistente entre módulos.
+- Acción propuesta: decidir si se elimina de M5 el bloque redundante de páginas 38–39, conservando la versión adaptada en M6; no trasladarlo nuevamente ni duplicarlo.
+- Hallazgo editorial adicional: M5 línea 266 comienza «Este manual no recomienda…». La instrucción de seguridad debe conservarse, pero la referencia al propio manual es metatexto; reformular en modo directo en la futura fase de corrección.
+- Estado: abierto para fase de corrección autorizada. Sin cambios en contenido productivo.
