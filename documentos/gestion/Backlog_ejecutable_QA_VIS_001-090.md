@@ -87,11 +87,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: cotejar PDF y DOCX I–VII, clasificar cada afirmación como respaldada, parcial o ampliación sin fuente. Registrar por separado Ley de Ohm/P=V×I, 0–12V, PWM, Add-a-Fuse, batería, alternador, relés y ubicaciones. No modificar contenido hasta aprobación técnica.
 - Aceptación: matriz por subsección con referencias exactas; no se presenta una ampliación como fuente directa; riesgos universales quedan bloqueados y visibles.
 
-**MAN-CORR-B05 — Resolver prevalencia PDF/DOCX de alternador**
+**MAN-CORR-B05 — Resolver cobertura del alternador PDF/DOCX (BLOQUEADA)**
 - QA: 025, 043.
-- Archivo: `modulos/modulo1.html`.
-- Acción: documentar cuál versión prevalece o si ambas deben conservarse con alcance diferenciado.
-- Aceptación: contenido del sistema de carga refleja la decisión y conserva los detalles pertinentes de ambas fuentes cuando corresponda.
+- Archivo: `modulos/modulo1.html`; fuentes PDF consolidado y DOCX Parte VII.
+- Acción: no editar hasta decidir si DOCX VII prevalece para el tema alternador o si la web debe esperar a una actualización del PDF. DOCX VII ¶1266–1291 respalda la síntesis web; el PDF no contiene el tema.
+- Aceptación: decisión escrita sobre fuente vigente y alcance de la síntesis; cambios solo después de aprobación. Siguiente tarea independiente: MAN-CORR-C04.
 
 ### Paquete C — M2: modelos, pinout, periféricos e imágenes
 

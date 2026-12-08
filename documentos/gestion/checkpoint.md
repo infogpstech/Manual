@@ -26,13 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M10-CIERRE-M11-INICIO-102 (2026-12-07)
-- M10 cerrado mediante QA-VIS-079; workflow 47945151004 completado. Evidencia PDF/HTML contextual índices66–73 y94–98 (13 páginas) y web a 360/390/768/1366.
-- M10: cinco acordeones, cero imágenes, cero overflow y cero errores JS/consola. Sticky se solapa en móvil/tablet; glosario 10.4 es extenso y genera paneles de 4466/4044 px en 360/390.
-- No se identificó fuente directa para 10.1–10.5; índices PDF renderizados pertenecen a contenido M7. M10 cerrado con limitación documental explícita.
-- M11 abierto con fuentes GPS Tracker ST.docx y GPS Tracker ST.pdf; comparar unidad de respaldo ST-907, pines, cableado, independencia, imágenes y pruebas.
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M11-CIERRE-M12-INICIO-103 (2026-12-07)
 - M11 cerrado mediante QA-VIS-080; workflow 47945668846 completado. Artefacto 16116104021 (SHA-256 91026bdfda8f54b2bcf1bed03733af82ff76abb54b24368303391958a79edf63).
 - PDF ST-907: 2 páginas; Word: 3 páginas renderizadas, página 2 en blanco. Web M11: 3 acordeones, 3 imágenes, 4 viewports, cero imágenes rotas, overflow o errores JS/consola.
@@ -329,4 +322,16 @@
 - **Código:** no se modificó. La sección 1.2 queda provisional; la auditoría/matriz se completó, no la aprobación técnica del contenido.
 - **Siguiente tarea:** MAN-CORR-B05 — resolver la diferencia de cobertura del alternador entre PDF consolidado y DOCX Parte VII; determinar fuente prevalente o alcance diferenciado sin editar hasta decisión.
 - **HEAD anterior:** b5959e6b9c28af7fa63e9a6c1df1292d74a82520. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B05-BLOQUEO-133 (2026-12-07)
+- **Tarea evaluada:** MAN-CORR-B05 — discrepancia de cobertura del alternador entre PDF consolidado y DOCX Parte VII.
+- **PDF consolidado:** búsqueda de texto completo en Manual Borrador.pdf.txt; no se localizó «alternador», «regulador» ni «sistema de carga».
+- **DOCX Parte VII:** párrafos 1266–1291 desarrollan diagnóstico del sistema de carga/alternador, causas, regulador, correa, conexiones, terminales, carga inteligente y criterios de medición. 
+- **Web:** M1 1.2.5 resume conversión de energía mecánica, rectificación, regulador, correa/cableado y carga inteligente; no incluye valores universales y remite diagnóstico detallado al módulo.
+- **Normas:** NORMAS_DESARROLLO.md § Conservación del contenido fuente establece que Word y PDF originales son fuente de verdad; no define precedencia entre PDF consolidado y DOCX por partes.
+- **Conclusión:** la web tiene respaldo directo sustantivo en DOCX Parte VII, pero no en PDF consolidado. No se puede declarar obsoleto el PDF ni prevalente el DOCX sin decisión del responsable.
+- **Propuesta:** autorizar DOCX Parte VII como fuente vigente para el tema alternador y mantener 1.2.5 como síntesis introductoria; registrar que el PDF consolidado no contiene esa sección y programar su actualización. Alternativa: mantener el alcance del PDF y retener la ampliación web hasta que se actualice la fuente consolidada.
+- **Estado:** BLOQUEADA por decisión editorial/técnica sobre prevalencia de fuentes. No se modifica HTML ni PDF/DOCX.
+- **Siguiente tarea ejecutable:** MAN-CORR-C04 — orden y jerarquía de tablas/figuras del M2, tarea editorial independiente.
+- **HEAD anterior:** 9d2745589148022baeeff0e87f45fb69ea564754. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

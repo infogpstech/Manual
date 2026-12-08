@@ -2672,3 +2672,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se documentó como riesgo prioritario «Use siempre Add-a-Fuse», además de PWM, 0–12V, Ley de Ohm y P=V×I sin respaldo directo.
 - Se aclaró que el panel 1.2 contiene una tabla y dos avisos; la segunda tabla de M1 es el glosario 1.4.
 - No se modificó código productivo. Próximo: MAN-CORR-B05, cobertura de alternador PDF/DOCX.
+
+## 2026-12-07 — MAN-CORR-B05: cobertura del alternador PDF/DOCX
+- Se verificó que el PDF consolidado no contiene alternador/regulador/sistema de carga y que DOCX Parte VII ¶1266–1291 sí desarrolla el tema.
+- La web M1 1.2.5 es una síntesis conceptual compatible con DOCX VII; las normas no definen precedencia entre PDF y DOCX cuando difieren.
+- Se creó Decision_Alternador_B05.md y la tarea queda BLOQUEADA hasta decisión del responsable. No se modificó código ni fuentes.
+- Siguiente tarea independiente: MAN-CORR-C04 — orden y jerarquía de tablas/figuras M2.

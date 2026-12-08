@@ -587,3 +587,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - M9: cinco acordeones, tres iconos decorativos cargados, cero imágenes rotas, cero overflow y cero errores JS/consola. Sticky se superpone a «Evaluación previa» en 360/390/768.
 - Hallazgos: 9.2 contiene solo el enunciado de interferencia por parabrisas térmico, sin desarrollo; 9.3 coincide con la lista de modelos fuente; 9.4/9.5 amplían M6 sin duplicación completa; falta en web el paso explícito de seguir el cable del botón de pánico hasta el arnés GPS descrito en Word Parte VII pp.22–23.
 - M9 cerrado en fase observacional; no se modificó contenido productivo. M10 abierto para fabricantes, glosario y control documental.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M10-CIERRE-M11-INICIO-102 (2026-12-07)
+- M10 cerrado mediante QA-VIS-079; workflow 47945151004 completado. Evidencia PDF/HTML contextual índices66–73 y94–98 (13 páginas) y web a 360/390/768/1366.
+- M10: cinco acordeones, cero imágenes, cero overflow y cero errores JS/consola. Sticky se solapa en móvil/tablet; glosario 10.4 es extenso y genera paneles de 4466/4044 px en 360/390.
+- No se identificó fuente directa para 10.1–10.5; índices PDF renderizados pertenecen a contenido M7. M10 cerrado con limitación documental explícita.
+- M11 abierto con fuentes GPS Tracker ST.docx y GPS Tracker ST.pdf; comparar unidad de respaldo ST-907, pines, cableado, independencia, imágenes y pruebas.
