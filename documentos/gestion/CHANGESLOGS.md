@@ -2600,3 +2600,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cuatro párrafos de propósito y siete competencias permanecen intactos; Code Review PASS.
 - Mockup Playwright/Chromium en 390×844 y 1440×1000: justificación correcta y sin overflow; sitio completo no disponible por red.
 - Próxima tarea: MAN-CORR-A05.
+
+## 2026-12-07 — Inicio MAN-CORR-A05: clasificación de avisos M1/M2
+- Se clasificaron por consecuencia cinco avisos: M1 ubicación no universal (rojo); M1 Add-a-Fuse (pendiente de validación); M2 rango GV300, secuencia GV58LAU y conector GV75W (rojos).
+- Se identificó diferencia dimensional de M2: icono fijo 34 px frente a 75–80 px en página fuente; se definió modifier exclusivo M2 de 34–80 px.
+- Se crearon Auditoria_MAN-CORR-A05.md, Plan_MAN-CORR-A05.md, Tareas_activas_57.md; maestro y backlog actualizados.
+- No se modificaron archivos productivos en este commit. Próximo: respaldos exactos y cambios puntuales.

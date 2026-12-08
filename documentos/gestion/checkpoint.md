@@ -26,19 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-INICIO-092 (2026-12-07)
-- Siguiente etapa iniciada: M5, seguridad y herramientas. Tarea activa: Tareas_activas_43.md.
-- Fuentes: HTML/PDF pp.14–20, Word Parte II párrs.1–151; web modulos/modulo5.html.
-- Revalidar QA-VIS-016/017/018 y revisar duplicación de cable coaxial/fibra óptica con M4 y desmontaje con M6.
-- No modificar código ni recursos productivos durante la fase observacional.
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-CIERRE-093 (2026-12-07)
 - M5 queda CERRADO mediante QA-VIS-074. Evidencia: PDF/HTML pp.14–20, Word Parte II párrs.1–151 y web 360/390/768/1366.
 - Resultados: 4 acordeones, 33 imágenes cargadas, 0 rotas, 0 alt ausentes, 5 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
@@ -311,4 +298,17 @@
 - **Limitación:** el mockup no es render del sitio completo; validación integrada pendiente por falta de red del navegador local.
 - **Siguiente tarea:** MAN-CORR-A05 — revisar clasificación visual de avisos amarillos/rojos en M1/M2, sin recolorear globalmente y respetando la semántica técnica.
 - **HEAD anterior:** ffd5d7ad55daee65654186e904b3f43a21892345. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A05-INICIO-123 (2026-12-07)
+- **Tarea:** MAN-CORR-A05 — clasificar iconos de avisos por consecuencia técnica y corregir la presentación de M1/M2.
+- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgos:** QA-VIS-032, 041, 044 y 063; criterio semántico QA-VIS-036.
+- **Archivos auditados:** modulos/modulo1.html (avisos en líneas 234–244 y 303–305); modulos/modulo2.html (avisos en líneas 108, 229–235 y 291–299); assets/css/style.css (warning-box y warning-icon, icono fijo 34×34 px).
+- **Clasificación confirmada:** M1 «Importante: la ubicación no es universal» debe ser rojo: omitir la comprobación del diagrama antes de intervenir puede dañar el sistema eléctrico. M1 «REGLA DE FUSIBLES / Use siempre Add-a-Fuse» permanece sin clasificación final y con icono actual sin cambios, porque QA-VIS-024 no valida la recomendación universal ni su consecuencia técnica.
+- **Clasificación M2:** aviso de rango de alimentación GV300, secuencia de conexión GV58LAU y conector dañado GV75W se mantienen rojos: el incumplimiento puede provocar conexión incorrecta, cortocircuito, falso contacto o daño del equipo/circuito. La palabra PRECAUCIÓN no determina el color; se aplica la consecuencia descrita.
+- **Diferencia fuente-web:** PDF M2 pp.12–13 muestra triángulo amarillo y web usa el recurso rojo warning_icon1.png. La regla semántica vigente del responsable prioriza riesgo de daño; no copiar color de fuente cuando el contenido web actualizado exige advertencia roja. No cambiar el contenido técnico.
+- **Escala M2:** fuente ocupa aproximadamente 75–80 px de página de 918 px; web fija todos los marcadores en 34 px. Se propone modifier exclusivo M2 con clamp(34px, 8vw, 80px), sin alterar tamaño de otros módulos.
+- **Tarea realizada en este commit:** auditoría semántica por bloque y checkpoint de inicio; aún no se modifican iconos ni CSS.
+- **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html, modulo2.html y style.css; cambiar solo el icono del aviso de ubicación a warning_icon1.png y añadir escala proporcional a los tres iconos M2. Mantener Add-a-Fuse sin cambio.
+- **HEAD anterior:** 107c991fe17beb42d9fa84c09e6d5f1596f17c74. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

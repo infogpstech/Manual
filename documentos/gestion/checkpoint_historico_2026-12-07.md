@@ -505,3 +505,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Hallazgos: sticky cubre el encabezado de tendido en móvil/tablet; periféricos 4.5 sin imágenes/pinouts/ubicación; soldadura micrófono contradice fuente; Western Union se denomina norma sin referencia; relé general 12/24 V no localizado.
 - Evidencia web: artefacto 16112996856, SHA-256 ac0c7ac883d41cb19ad25010f69c97d49ad98f0c96d476d544f50e2ef0054cab. Word: 16113161667, SHA-256 9464d7a3688fd0e7ff8704b1bbe52e2558fa81c157d9dca63588db0e4ee08e33.
 - M4 queda cerrado en fase observacional; no se modificó código productivo.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-INICIO-092 (2026-12-07)
+- Siguiente etapa iniciada: M5, seguridad y herramientas. Tarea activa: Tareas_activas_43.md.
+- Fuentes: HTML/PDF pp.14–20, Word Parte II párrs.1–151; web modulos/modulo5.html.
+- Revalidar QA-VIS-016/017/018 y revisar duplicación de cable coaxial/fibra óptica con M4 y desmontaje con M6.
+- No modificar código ni recursos productivos durante la fase observacional.

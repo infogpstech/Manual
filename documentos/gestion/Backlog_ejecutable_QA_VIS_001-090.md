@@ -49,11 +49,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: cambiar `#m1-introduccion` a texto justificado (la excepción izquierda no fue aprobada); acortar 1.3 a «Conocimientos y habilidades básicas»; conservar la referencia a módulos concretos y retirar solo la segunda oración metatextual de 1.3; conservar título/introducción útil de 1.4 y retirar la frase final genérica.
 - Aceptación: cuatro párrafos del propósito y siete competencias intactos; alineación justificada; referencias útiles conservadas; metatexto redundante retirado.
 
-**MAN-CORR-A05 — Clasificar iconos de avisos por consecuencia**
-- QA: 032, 041, 044, 063; criterio normativo de QA-VIS-035.
-- Archivos: `modulos/modulo1.html`, `modulos/modulo2.html`, `assets/css/style.css` y recursos existentes solo si el cotejo lo exige.
-- Acción: revisar cada aviso individualmente; amarillo para nota importante cuya omisión no daña por sí misma el sistema eléctrico; rojo para advertencia cuyo incumplimiento puede dañarlo. No aplicar color global indiscriminadamente.
-- Aceptación: semántica validada por bloque; recurso correcto, tamaño/alineación legibles y consistente con fuente y norma.
+**MAN-CORR-A05 — Clasificar iconos de avisos por consecuencia y corregir escala M2**
+- QA: 032, 041, 044, 063; criterio semántico QA-VIS-036.
+- Archivos: `modulos/modulo1.html`, `modulos/modulo2.html`, `assets/css/style.css`.
+- Acción: M1 ubicación no universal pasa a rojo; Add-a-Fuse queda pendiente por QA-VIS-024 y no se recolorea. M2 avisos de rango GV300, secuencia GV58LAU y conector GV75W se mantienen rojos; añadir modifier responsive `warning-icon--m2` (34–80 px) para aproximar la escala fuente sin tocar el estilo global.
+- Aceptación: color según consecuencia, escala M2 proporcional, Add-a-Fuse sin decisión asumida, otros módulos sin cambios.
 
 **MAN-CORR-A06 — Revisar presentación de galerías y video M7**
 - QA: 022, 076.
