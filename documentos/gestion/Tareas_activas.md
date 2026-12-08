@@ -2,7 +2,7 @@
 
 El registro vigente de tareas es [Tareas_activas_66.md](Tareas_activas_66.md).
 
-- Tareas_activas_66.md contiene MAN-CORR-C06: fidelidad de periféricos M2 y revisión de afirmaciones CAN/BCM; auditoría y plan completados, implementación pendiente.
+- Tareas_activas_66.md contiene MAN-CORR-C06: fidelidad de periféricos M2 y QA focalizado pendiente; MAN-CORR-C07: auditoría de fuentes completada, cambios bloqueados hasta aprobación técnica.
 - Tareas_activas_65.md conserva MAN-CORR-C05: 14 figuras originales incorporadas; QA M2 8 viewports PASS, accesibilidad 230/230 PASS; tarea cerrada.
 - Tareas_activas_64.md conserva MAN-CORR-C04: orden y jerarquía de figuras/tablas M2.
 - Tareas_activas_63.md conserva MAN-CORR-B05: alternador PDF/DOCX bloqueado por decisión de fuente.

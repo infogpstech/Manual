@@ -447,3 +447,13 @@
 - **Decisión provisional C07:** no eliminar ni reescribir «Configuración de instalación estándar» por inferencia. Mantener el bloque y solicitar aprobación/fuente técnica para cada instrucción; registrar como parcialmente coincidente/no trazado. No se modificó HTML en esta auditoría.
 - **Siguiente paso inmediato:** completar registro formal de MAN-CORR-C07 (auditoría, plan y tarea) y mantener C06 abierta para QA visual focalizado M2. README.md no existe en la raíz de la rama; el registro vigente es documentos/gestion/Tareas_activas.md → Tareas_activas_66.md.
 - **Tarea realizada en este commit:** checkpoint de QA C06 y resultado de búsqueda de fuentes C07; sin cambios productivos.
+
+
+## MAN-CP-MAN-CORR-C07-REGISTRO-152 (2026-12-08)
+- **HEAD anterior:** 3f99a3e91aae2f0f995206a78207fa01663435e2. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C06:** se corrigió el pie de `m2_sensor_temperatura.jpeg` para que indique «requiere el módulo adicional», en línea con Parte VII ¶118–120. Respaldo previo del HTML: blob `bd44aa3b6b157d362ed56039f0df0114736b3015`.
+- **QA M2 focalizado:** nuevo script `scripts/qa/m2-peripherals.cjs` y job `m2-peripherals-focused`; ocho anchos 320/360/390/430/768/850/1024/1440, cuatro acordeones, seis galerías, 14 figuras, carga/alt, overflow, leyenda y errores JS/consola. `node --check` PASS; Playwright no está instalado localmente; resultado CI pendiente.
+- **C07:** auditoría y plan creados. Parte IV ¶155 se limita al botón de pánico; Parte I ¶318 respalda aislar conductores no utilizados, no cortarlos diagonalmente; Parte III ¶213/220 respalda dimensionar longitud suficiente/adicional según el recorrido, no reserva para futuras expansiones. El bloque estándar permanece intacto hasta aprobación.
+- **Registros actualizados:** Tareas_activas.md, Tareas_activas_66.md, Auditoria/Plan C06, Auditoria/Plan C07, Pruebas_Beta_Manual.md, CHANGESLOGS.md y backlog QA-VIS.
+- **Siguiente paso:** revisar job Chromium focalizado de M2; si PASS, cerrar C06. C07 queda bloqueada por aprobación. Continuar con siguiente tarea independiente de fase 3.
+- **README:** la raíz contiene `README.txt`, no `README.md`; se leyó el documento disponible. Normas vigentes consultadas completas. No se modificó `main`.

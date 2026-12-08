@@ -421,3 +421,9 @@ Un paquete se cierra solo cuando:
 - las pruebas manuales requeridas tienen evidencia;
 - changelog y checkpoint identifican la tarea terminada y la siguiente.
 
+
+
+## 6. Continuidad MAN-CORR-C06/C07 — 2026-12-08
+- QA-VIS-064/069 quedan asociados a MAN-CORR-C07: el cotejo de fuentes se completó, pero las tres instrucciones del bloque estándar no tienen respaldo íntegro. Conservar el contenido hasta aprobación; no reabrir IDs ni duplicar hallazgos.
+- MAN-CORR-C06 incorpora una corrección puntual del pie de temperatura y QA Chromium focalizado M2 en ocho anchos. No confundir el FAIL global de 99 incidencias con fallos M2; revisar el job focalizado y la evidencia de cada viewport.
+- C07 permanece bloqueada para cambios productivos por dependencia de aprobación técnica. Continuar con la siguiente tarea independiente no bloqueada.

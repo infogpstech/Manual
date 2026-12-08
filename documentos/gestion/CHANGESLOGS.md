@@ -2775,3 +2775,14 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldo exacto: 52cec5da21dc9757650ee648d23d7509460f5d6d.
 - Se conservaron seis galerías, 14 figuras, buzzer, sensor de nivel y CAN/LIN/BCM sin cambios.
 - Verificación estática PASS; QA HTML5/responsive/accesibilidad pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C06: consistencia de leyenda de temperatura y QA focalizado
+- modulos/modulo2.html: el pie de m2_sensor_temperatura.jpeg ahora indica que la integración requiere el módulo adicional, en concordancia con el párrafo principal y Parte VII ¶118–120.
+- Se conservan imagen, alt, posición, galería y los demás textos.
+- Se añadió scripts/qa/m2-peripherals.cjs y un job específico al workflow QA visual para revisar M2 en ocho anchos, con cuatro acordeones, seis galerías y 14 figuras.
+- Resultado del job Chromium: pendiente de ejecución tras el commit.
+
+## 2026-12-08 — MAN-CORR-C07: auditoría de trazabilidad de configuración estándar
+- Se documentaron tres instrucciones y sus coincidencias parciales en Parte IV ¶155, Parte I ¶318 y Parte III ¶213/220.
+- El bloque se conserva sin cambios; la implementación queda bloqueada hasta fuente técnica o aprobación escrita.

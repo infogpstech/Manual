@@ -17,7 +17,7 @@ Completar la fidelidad textual de los periféricos M2 con datos explícitos de l
 6. 2.3.6: cambiar «puede requerir» por «requiere» módulo adicional en temperatura y conservar configuración/asociación; no inventar conexión del arnés ni calibración.
 7. 2.4: mantener en estado pendiente las afirmaciones CAN/LIN/BCM sin trazabilidad directa; no modificarlas hasta aprobación escrita.
 8. Comparar diff contra respaldo; verificar que imágenes/galerías y 14 recursos se conservan; Code Review de texto, etiquetas y estructura. **Verificación estática PASS:** seis galerías, 14 figuras intactas; contenido actualizado solo en bloques definidos.
-9. Ejecutar QA HTML5, visual responsive M2 y accesibilidad; validar 320/360/390/430/768/850/1024/1440. **Pendiente tras commit.**
+9. Ejecutar QA focalizado de M2 en Chromium a 320/360/390/430/768/850/1024/1440 px; comprobar cuatro acordeones, seis galerías, 14 figuras, carga/alt, overflow y coherencia del pie de temperatura. La validación automatizada es evidencia complementaria; inspección visual móvil/escritorio y revisión del diff siguen siendo obligatorias.
 10. Actualizar auditoría, tarea, backlog, changelog y checkpoint en el commit final; limpiar respaldo.
 
 ## Aceptación

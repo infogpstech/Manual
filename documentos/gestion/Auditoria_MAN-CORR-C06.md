@@ -68,3 +68,11 @@
 - Buzzer, sensor de nivel, CAN/LIN/BCM y todos los recursos permanecen intactos.
 - Verificación estática: seis galerías, 14 figuras y 0 iframes en M2; no se alteraron imágenes ni referencias.
 - QA HTML5/responsive/accesibilidad pendiente tras el commit.
+
+
+## 5. Revisión posterior a implementación — 2026-12-08
+- **Hallazgo puntual:** en 2.3.6, el párrafo principal indica que la integración del sensor de temperatura requiere un módulo adicional (Parte VII DOCX ¶118–120), pero el pie de `m2_sensor_temperatura.jpeg` decía «puede requerir». La leyenda debilitaba el requisito fuente y contradecía el párrafo inmediatamente anterior.
+- **Corrección acotada:** el pie ahora dice «la integración requiere el módulo adicional indicado por el fabricante». No se modificó la fotografía, el alt, el orden ni la galería.
+- **Respaldo exacto previo:** `modulos/modulo2.html` blob SHA `bd44aa3b6b157d362ed56039f0df0114736b3015`; el workflow de QA previo tiene blob SHA `3bcbc85eb438ffc269665a1c621bd54e60690463`.
+- **QA focalizado:** se incorporó una verificación Chromium independiente para ocho anchos (320, 360, 390, 430, 768, 850, 1024 y 1440 px). Comprueba cuatro acordeones expandidos, seis galerías, 14 figuras, carga y texto alternativo, ausencia de overflow, consistencia del pie y errores JavaScript/consola. Resultado CI pendiente al crear este checkpoint.
+- **Limitación:** Playwright no está instalado en el entorno local; se validó la sintaxis del script con `node --check`. La ejecución Chromium se realiza en el job dedicado de GitHub Actions, sin sustituir la inspección visual ni depender del resultado para continuar tareas independientes.

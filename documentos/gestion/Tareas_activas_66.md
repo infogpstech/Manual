@@ -7,7 +7,7 @@
 - Prioridad: media.
 - Rama: redesign/manual-ux-2026-11-30.
 - Base protegida: main — NO MODIFICAR.
-- Estado: IMPLEMENTACIÓN TEXTUAL COMPLETADA; QA HTML5, responsive y accesibilidad pendientes.
+- Estado: IMPLEMENTACIÓN TEXTUAL COMPLETADA; pie de temperatura armonizado con la fuente; QA focalizado responsive M2 pendiente de resultado Chromium.
 - Checkpoint de inicio: MAN-CP-MAN-CORR-C06-INICIO-149.
 
 ### Requisitos iniciales
@@ -49,3 +49,34 @@
 
 ### Siguiente tarea
 MAN-CORR-C06: ejecutar QA HTML5, visual responsive y accesibilidad M2; corregir solo fallos atribuibles a estos cambios. Después continuar MAN-CORR-C07 — rastrear fuente/aprobación del bloque de configuración estándar sin fuente localizada.
+
+
+## MAN-CORR-C07 — rastrear fuente y aprobación de «Configuración de instalación estándar»
+- Fecha: 2026-12-08.
+- Fase: 3 — M2: modelos, pinout, periféricos e imágenes.
+- Prioridad: media.
+- Rama: redesign/manual-ux-2026-11-30.
+- Base protegida: main — NO MODIFICAR.
+- Estado: AUDITORÍA DE FUENTES COMPLETADA; BLOQUEADA PARA CAMBIOS PRODUCTIVOS HASTA RECIBIR APROBACIÓN TÉCNICA.
+- Checkpoints: MAN-CP-MAN-CORR-C06-QA-C07-AUDITORIA-151 y MAN-CP-MAN-CORR-C07-REGISTRO-152.
+- Auditoría: Auditoria_MAN-CORR-C07.md.
+- Plan: Plan_MAN-CORR-C07.md.
+
+### Alcance
+Evaluar la trazabilidad de las tres instrucciones del bloque «Configuración de instalación estándar» situado al final de 2.3.1 en modulos/modulo2.html. No reescribir, eliminar ni ampliar el bloque sin una fuente directa o aprobación escrita del responsable.
+
+### Requisitos derivados de la revisión de fuentes
+1. Medir la ubicación donde quedará oculto el dispositivo antes de cortar cables: no se localizó respaldo literal en las siete partes DOCX ni en el HTML fuente convertido.
+2. Cortar en diagonal los conductores no utilizados: no se localizó respaldo; Parte I ¶318 ordena identificar las funciones requeridas y aislar correctamente los conductores no utilizados.
+3. Mantener longitud de reserva para futuras expansiones o mantenimientos: no se localizó ese propósito; Parte III ¶213 exige calcular longitud suficiente según ubicación y recorrido, y ¶220 menciona longitud adicional considerando puntos definidos y funciones del arnés.
+4. Parte IV ¶155 solo respalda seleccionar cuidadosamente la ubicación del botón de pánico antes de cortar o ajustar su cable; no debe generalizarse a la ubicación oculta del GPS.
+
+### Criterios de aceptación y bloqueo
+- Conservar íntegro el bloque mientras no exista decisión aprobada; no borrar contenido por ausencia de fuente.
+- Obtener aprobación escrita o fuente técnica identificable para cada instrucción sin respaldo.
+- Si se autoriza corrección, delimitarla a la instrucción aprobada, respaldar HTML, auditar diff y revisar el resultado.
+- No declarar validación técnica de las tres instrucciones con la evidencia disponible.
+- Registrar la decisión y su referencia en auditoría, changelog, Beta y checkpoint.
+
+### Siguiente paso
+Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabrir C07 únicamente cuando se reciba aprobación o fuente verificable.

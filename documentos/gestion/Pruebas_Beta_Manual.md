@@ -1703,3 +1703,18 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] No validar ni marcar como aceptada una ubicación final mientras persista la contradicción fuente QA-VIS-090.
 - [ ] Obtener decisión técnica/OEM sobre parte inferior central frente a parte superior central detrás del retrovisor.
 - [ ] Después de resolverla, verificar instalación real, visibilidad de cámaras y ausencia de obstrucción del retrovisor/cámara 2 en el vehículo autorizado.
+
+
+## M2 — MAN-CORR-C06, verificación focalizada posterior a la corrección textual
+- [x] Cotejar el pie de la figura de temperatura con Parte VII DOCX ¶118–120: el requisito es «requiere un módulo adicional».
+- [x] Corregir la leyenda para que no contradiga el párrafo de 2.3.6.
+- [ ] Ejecutar job Chromium focalizado en 320/360/390/430/768/850/1024/1440 px; comprobar cuatro acordeones, seis galerías, 14 figuras, carga/alt, overflow, consistencia del pie y errores JS/consola.
+- **Evidencia:** workflow QA visual del commit que incorpora `scripts/qa/m2-peripherals.cjs`; resultado pendiente al crear este registro.
+- **Alcance:** el QA visual global previo terminó FAIL con 99 incidencias en 149 ejecuciones y no permite atribuirlas a M2 desde el log resumido. El job focalizado aporta aislamiento; no reemplaza la revisión visual ni declara PASS antes de su ejecución.
+
+## M2 — MAN-CORR-C07, trazabilidad de configuración estándar
+- [x] Revisar las siete partes DOCX y el HTML fuente convertido.
+- [x] Delimitar coincidencias parciales: Parte IV ¶155 (solo botón de pánico), Parte I ¶318 (aislar conductores no utilizados), Parte III ¶213/220 (dimensionar longitud suficiente/adicional para el recorrido y conexiones definidas).
+- [x] Registrar las tres instrucciones sin respaldo directo en `Auditoria_MAN-CORR-C07.md`.
+- [x] Conservar el bloque sin cambios; no se recibió aprobación técnica.
+- [ ] Obtener fuente técnica o aprobación escrita antes de modificar las instrucciones.

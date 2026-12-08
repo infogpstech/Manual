@@ -118,3 +118,36 @@ jobs:
             /tmp/manual-http.log
           if-no-files-found: warn
           retention-days: 14
+
+  m2-peripherals-focused:
+    name: Chromium · QA focalizado de periféricos M2
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright
+        run: npm install --no-save --no-package-lock playwright
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP local
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/manual-m2-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/manual-m2-http.log
+          exit 1
+      - name: Verificar M2 en ocho anchos
+        run: node scripts/qa/m2-peripherals.cjs
+      - name: Publicar evidencia focalizada
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-m2-peripherals-${{ github.run_number }}
+          path: resultados-qa-m2/
+          if-no-files-found: error
+          retention-days: 14
