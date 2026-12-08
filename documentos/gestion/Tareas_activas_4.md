@@ -203,3 +203,15 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ## MAN-QA-EXPECTATIONS-003 — M12 acordeón adicional
 - Tras mover el glosario al final de M12, el script dedicado esperaba 19 acordeones y encontró 20 en cuatro viewports. El job de estructura/figuras M12 pasó y las capturas muestran la tabla final sin overflow.
 - Clasificación: expectativa obsoleta; ajustar el conteo en fase autorizada de herramientas, sin revertir el glosario.
+
+
+## MAN-IMG-LAYOUT-004 — algoritmo común de distribución responsive
+- Fecha: 2026-12-08. Fase: implementación focalizada transversal iniciada desde el cotejo M2.
+- Estado: IMPLEMENTACIÓN EN RAMA; revisión renderizada pendiente.
+- Requisito: calcular el ancho útil desde el contenedor real del contenido (ya descontados panel lateral, márgenes, padding y gaps del layout); no utilizar el ancho bruto del viewport.
+- Regla: si el ancho de presentación natural supera 65% del espacio útil, centrar la imagen al 80%; si supera 50% y no excede 65%, limitarla al 50%; si ocupa 50% o menos, conservar su escala y distribuir las imágenes consecutivas en filas cuyo ancho total no supere 95%, incluidos los gaps.
+- Infografías, formularios/órdenes de trabajo y órdenes de instalación: permitir altura máxima de 90vh y conservar proporción.
+- Eliminar el desplazamiento horizontal interno de galerías de imágenes; no eliminar, sustituir ni reordenar recursos.
+- Archivos: assets/js/image-layout.js y assets/css/style.css. Respaldos exactos registrados como blobs Git en checkpoint.
+- Inspección M2: siete galerías/18 figuras según QA previo; no se acreditó paridad completa con la fuente en esta sesión. Se utiliza M2 como primer módulo afectado por la regla común. Revisar también M5 y M7, donde existen mediciones históricas de galerías desbordadas.
+- QA pendiente: previsualización Chromium en 320/390/768/1024/1440 px; revisar distribución, centrado, altura de infografías, cero scroll horizontal del documento y de las galerías, orden y proporción de cada figura. No declarar PASS hasta inspección de capturas.

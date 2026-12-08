@@ -236,3 +236,10 @@
 ## 2026-12-08 — MAN-M8-EDIT-002 / MAN-M9-EDIT-002
 - Se detectan cuatro referencias metatextuales residuales en M8 y una en M9 que no aparecen en los Word de fuente. Se mantienen los datos técnicos y advertencias; la corrección deberá eliminar las referencias a «este manual»/«la fuente» sin inventar información.
 - Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-IMG-LAYOUT-004: distribución responsive de imágenes
+- Se modificó `assets/js/image-layout.js` para medir el ancho útil del contenedor de contenido y clasificar imágenes según umbrales del 50% y 65%; se centra al 80% la figura que supera 65%, se limita al 50% la que supera 50%, y se mantiene escala natural para figuras menores.
+- Se modificó `assets/css/style.css` para permitir filas flexibles y eliminar el scroll horizontal de `.image-sequence` y `.inspection-image-pair`; los recursos conservan su orden.
+- Infografías y formularios/órdenes identificados admiten altura máxima de 90vh.
+- Estado QA: pendiente inspección visual Chromium; este registro no declara PASS.

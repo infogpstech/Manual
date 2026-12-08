@@ -1941,3 +1941,15 @@
 - M8 actual: cuatro referencias editoriales web-only en líneas aprox. 169, 248, 283 y 306. Conservar la configuración técnica, valores nominales por modelo, lectura puntual 180/35/145 mA y advertencia de medición en banco; retirar «este manual»/«la fuente» en fase autorizada.
 - M9 actual: una referencia web-only en línea 146 «la fuente disponible no define un formato completo de mensaje». Sustituir por instrucción directa al procedimiento interno vigente.
 - Las frases no se localizaron en Word Parte V–VII. M8/M9 mantienen QA visual PASS; se registran hallazgos editoriales, sin cambios productivos.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004 — algoritmo responsive común (2026-12-08)
+
+- HEAD de inicio: `49ff38672de77fa0c437b3fcdb882aab8f831fe4`; rama `redesign/manual-ux-2026-11-30`. Rama protegida `main` sin cambios.
+- Auditoría de código: `assets/js/image-layout.js` agrupaba contenedores consecutivos en `.image-sequence`; `assets/css/style.css` imponía `flex-wrap:nowrap`, overflow horizontal y altura fija de 260 px. Esta combinación explica el scroll interno observado en M5 y M7 aunque el documento no siempre reporte overflow global.
+- M2: referencia histórica de QA confirma 7 galerías/18 figuras y 0 overflow global, pero no descarta scroll dentro de galerías. Se registra como primer módulo para verificar el nuevo algoritmo; contenido fuente y posiciones deben preservarse.
+- Respaldos exactos previos a edición: JS blob `2fc58795e0204a577d10562bf5078134e5cfbd01`; CSS blob `bf519e938f471e180a2143c9f63bdebed7e2f092`.
+- Implementación: se reemplaza el layout de secuencias por flex-wrap, medición del ancho útil del contenedor y cálculo por umbrales 50%/65%/80%; se contempla altura de hasta 90vh para infografías y formularios/órdenes identificados. ResizeObserver recalcula el tamaño cuando cambia el ancho.
+- No se modifican HTML de módulos ni recursos gráficos. Se conservan secuencia DOM y textos alternativos.
+- Validación realizada en esta etapa: revisión estática de reglas y lógica. No se ejecutó Chromium ni se inspeccionaron capturas nuevas; no declarar corrección visual aprobada.
+- Próximo paso: ejecutar previsualización focalizada M2 en 320/390/768/1024/1440 px; después revisar M5 y M7 con sus grupos históricos y continuar módulo por módulo.

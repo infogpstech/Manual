@@ -658,3 +658,65 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   margin:18px auto
  }
 }
+
+
+/* MAN-IMG-LAYOUT-004 — distribución adaptativa sin galerías con scroll horizontal */
+.image-sequence,
+.image-sequence.image-sequence--m7,
+.inspection-image-pair{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  justify-content:center;
+  gap:16px;
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  overflow:visible;
+  overflow-x:visible;
+  overflow-y:visible;
+  padding-bottom:0;
+  scroll-snap-type:none;
+}
+.image-sequence>.img-container,
+.inspection-image-pair>.img-container{
+  float:none;
+  min-width:0;
+  max-width:100%;
+  margin:0 auto;
+  scroll-snap-align:none;
+}
+.image-sequence>.img-container img,
+.inspection-image-pair>.img-container img,
+.img-container.figure-layout-large img,
+.img-container.figure-layout-medium img,
+.img-container.figure-layout-small img{
+  display:block;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  margin:0 auto;
+}
+.image-sequence-hint,
+.inspection-image-pair-hint{display:none!important}
+.img-container.figure-layout-large{float:none;clear:both;width:100%;max-width:100%;margin:18px auto;text-align:center}
+.img-container.figure-layout-large img{width:80%!important;max-height:90vh!important}
+.img-container.figure-layout-medium{float:none;max-width:50%;margin:16px auto;text-align:center}
+.img-container.figure-layout-medium img{width:100%!important;max-height:260px}
+.img-container.figure-layout-small{float:none;margin:12px auto;text-align:center}
+.img-container.figure-layout-small img{max-height:260px}
+.img-container.img-area-aseguramiento img,
+.img-container.img-procedimiento-recepcion img,
+.img-container.img-protocolo-inspeccion-visual img,
+.img-container.img-identificacion-vehiculo img,
+.img-container.img-formulario-orden img,
+.img-container.img-formato-orden-trabajo img,
+.img-container.img-paso-inspeccion img{
+  max-height:90vh;
+}
+@media(max-width:850px){
+  .image-sequence,.image-sequence.image-sequence--m7,.inspection-image-pair{gap:12px}
+  .image-sequence-hint,.inspection-image-pair-hint{display:none!important}
+  .img-container.figure-layout-large img{width:80%!important;max-height:90vh!important}
+  .img-container.figure-layout-medium{max-width:50%}
+}
