@@ -1237,3 +1237,9 @@
 
 - Añadidas `MAN-M12-SOURCE-001`, `MAN-M12-IMG-001` y `MAN-M12-IMG-002` a tareas activas.
 - Commit de tareas: `687638ed3782884c641321df8f2596c84e504af6`.
+
+## Registro changelog M12 (2026-12-08)
+
+- Auditoría M12 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `8e862bf875db0e8d6b4551fe28fa0af81284ed2b`.
+- Sin cambios productivos ni modificaciones a `main`.
