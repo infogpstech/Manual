@@ -1330,3 +1330,11 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - **M4/M5 QA-VIS-016:** se retiró la etiqueta normativa universal de Western Union y las medidas de cubos sin respaldo.
 - **Pendientes de fuente OEM:** antena GPS, periféricos (buzzer, sensores, parlante/micrófono) y fabricantes M10. No publicar pinouts ni especificaciones no verificadas.
 - Evidencias: auditorías/planes MAN-SRC-097 M4 checklist, M4-M5 circuitos, M6, M8, M9 y QA-VIS-016 M4/M5.
+
+
+## MAN-SRC-097 — antena GNSS/GPS en M2 (actualización 2026-12-08)
+
+- M2 §2.3.2 ya contiene orientación general, obstáculos metálicos, fijación y cuidado del cable.
+- Se corrigió la asociación incorrecta entre cobertura móvil 2G y recepción GNSS; se retiraron afirmaciones universales sobre antena obligatoria en GV310LAU/GV300W y el conector tipo F no verificado.
+- La compatibilidad y el conector quedan sujetos a ficha OEM de la variante/revisión exactas. No añadir longitudes ni ubicaciones concretas sin esa fuente.
+- Auditoría: `Auditoria_MAN-SRC-097_M2-ANTENA.md`; matriz UX035 actualizada.

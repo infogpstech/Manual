@@ -410,3 +410,13 @@
 - Se sincronizaron `Registro_maestro_tareas_planes.md` y `Matriz_requisitos_instalacion_UX035.md` con las implementaciones M4 checklist 8.8, M4/M5 tierra-empalmes-seguridad, M6 localización/reactivación, M8 fallas de relé/corto a tierra, M9 vehículos especiales y QA-VIS-016 M4/M5.
 - MAN-SRC-097 no se declara completamente cerrado: quedan antena GPS y accesorios/periféricos sujetos a documentación OEM verificable. M10 permanece sin ampliación específica de fabricantes por ausencia de fuentes OEM.
 - El orden se mantiene contenido/implementación primero y auditoría visual global al final.
+
+
+## MAN-SRC-097 — corrección de antena GNSS/GPS en M2 (2026-12-08)
+
+- M2 §2.3.2: se eliminó la asociación entre baja cobertura 2G y necesidad de antena GPS externa; GNSS y comunicación móvil se explican como subsistemas distintos.
+- Se retiró la afirmación universal de antena obligatoria para GV310LAU, la recomendación general para GV300W y el conector tipo F sin ficha OEM visible.
+- Se mantiene orientación general, obstáculos metálicos, fijación y preservación del cable; compatibilidad/conector quedan condicionados a ficha OEM exacta.
+- Auditoría: `Auditoria_MAN-SRC-097_M2-ANTENA.md`; plan: `Plan_MAN-SRC-097_M2-ANTENA.md`.
+- Revisión estática; sin navegador ni QA visual.
+- **Siguiente bloque:** revisar los accesorios/periféricos M2 y determinar qué contenido puede respaldarse con fuentes disponibles; lo que requiera pinout OEM queda bloqueado.

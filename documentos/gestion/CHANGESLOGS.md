@@ -11679,3 +11679,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M5: criterios de suspensión ante falta de diagrama, circuito desconocido, método no autorizado o riesgo de intervenir redes/sistemas críticos/alta tensión.
 - Auditoría y plan: `Auditoria_MAN-SRC-097_M4-M5-CIRCUITOS.md`, `Plan_MAN-SRC-097_M4-M5-CIRCUITOS.md`.
 - Revisión estática; sin QA visual. Checkpoint incluido en el commit.
+
+
+## 2026-12-08 — MAN-SRC-097: corregir contenido de antena GPS en M2
+- Se distinguió recepción GNSS de comunicación móvil y se retiró la asociación de red 2G con necesidad de antena GPS externa.
+- Se condicionó compatibilidad/obligatoriedad y conector a ficha OEM exacta; se mantienen criterios generales de recepción y cuidado del cable.
+- Auditoría y plan: `Auditoria_MAN-SRC-097_M2-ANTENA.md`, `Plan_MAN-SRC-097_M2-ANTENA.md`.
+- Matriz y registro maestro actualizados; sin QA visual. Checkpoint incluido.
