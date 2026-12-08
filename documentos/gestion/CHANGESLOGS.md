@@ -11889,3 +11889,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Chromium detectó que `image-layout.js` convertía las secuencias de imágenes consecutivas en galerías horizontales, anulando el apilado solicitado en M3.
 - Incorporado `data-image-layout="static"` como exclusión explícita del agrupamiento automático; aplicado a imágenes 1–3 y 14–15.
 - EPC ya pasaba y no se detectó overflow horizontal. Re-test focalizado pendiente.
+
+## 2026-12-08 — cierre MAN-M2-M3-IMG-001
+
+- Corregida la agrupación automática en `image-layout.js` mediante el opt-out `data-image-layout="static"` para las cinco imágenes M3 solicitadas.
+- Chromium M3 PASS en siete anchos: materiales 1–3 apilados, figuras 14–15 a ancho completo en filas separadas, EPC inline; cero overflow, imágenes rotas, alt ausentes o errores JS/consola.
+- Chromium M2 PASS en ocho anchos: siete galerías, 18 figuras, cero overflow.
+- Capturas móvil 390 px y escritorio 1440 px revisadas.
+- HTML5 conformance y GitHub Pages deployment PASS.

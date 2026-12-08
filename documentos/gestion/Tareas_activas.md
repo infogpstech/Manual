@@ -32,7 +32,7 @@
 
 ## MAN-M2-M3-IMG-001 — corrección responsive de imágenes M2/M3
 - Fase: auditoría registrada; implementación visual M3.
-- Estado: correcciones de M3 implementadas; revisión estructural completada; captura visual Chromium responsive pendiente.
+- Estado: corrección responsive de imágenes M3 completada y verificada con Chromium (PASS); QA focalizado M2 también PASS. No quedan pendientes dentro de MAN-M2-M3-IMG-001. La auditoría visual general de M3 continúa por MAN-M3-VISUAL-001.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: continuar revisión visual módulo por módulo; eliminar desbordamiento horizontal y mantener imágenes en la posición y proporción correctas.
 - Requisitos derivados: M3 imágenes `m1_inspeccion_de_vehiculo_1.png`, `_2.png`, `_3.png` apiladas, altura compacta y ancho automático; `EPC_CHECK.png` inline en el texto, sin contenedor y no más alta que la línea; imágenes `_14.png` y `_15.png` en filas separadas a ancho completo. Revisar que el CSS específico no altere M2.
@@ -40,4 +40,4 @@
 - Plan: `Plan_MAN-M2-M3-IMG-001.md`.
 - Respaldos Git: módulo3 blob `987c66e9287149325077c7cd6f786e280efae248`; CSS blob `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
 - Estado de M2: inventario previo de 36 imágenes/33 rutas y siete galerías/18 figuras conservado; sin nueva causa de overflow confirmada en esta inspección.
-- Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó que image-layout.js convertía automáticamente los cinco contenedores en una galería horizontal. Se agregó la opción data-image-layout="static" para excluirlos del agrupamiento; el job focalizado se repetirá.
+- Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó que image-layout.js convertía automáticamente los cinco contenedores en una galería horizontal. Se agregó data-image-layout="static" para excluirlos del agrupamiento. Re-test PASS en siete anchos; sin overflow, imágenes rotas ni alt ausentes. M2 PASS en ocho anchos, con siete galerías y 18 figuras.

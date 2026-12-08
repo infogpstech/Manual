@@ -46,3 +46,11 @@
 
 - Añadida exclusión `data-image-layout="static"` en los cinco contenedores objetivo y en el algoritmo de agrupamiento de `image-layout.js`.
 - La secuencia de materiales y las figuras 14–15 quedan fuera de `.image-sequence`; re-test pendiente.
+
+
+## Cierre — 2026-12-08
+
+- Implementación, revisión estructural, causa raíz y verificación visual responsive completadas.
+- Chromium M3 PASS en siete anchos; Chromium M2 PASS en ocho anchos.
+- Capturas 390 px y 1440 px inspeccionadas; HTML5 y despliegue PASS.
+- Criterios de aceptación cumplidos. MAN-M2-M3-IMG-001 cerrada.

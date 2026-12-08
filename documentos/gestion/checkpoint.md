@@ -909,3 +909,14 @@
 - Causa raíz: agrupamiento automático de cualquier secuencia de dos o más `.img-container` dentro de paneles.
 - Solución: se agregó el atributo `data-image-layout="static"` a los cinco contenedores M3 solicitados y se actualizó el script para excluir explícitamente esos elementos de la creación de galerías.
 - EPC continuó pasando; no hubo overflow horizontal ni imágenes rotas. Repetir QA focalizado para verificar apilado y filas independientes.
+
+## MAN-M2-M3-IMG-001 — cierre técnico y visual (2026-12-08)
+
+- Commit de corrección: `80c19f7f4b839467ca447f1eb878eb733225b00f`.
+- QA específico M3: PASS en 320, 360, 390, 430, 768, 1024 y 1440 px; artifact `qa-m3-image-layout-427` (ID `16196508265`).
+- Resultados M3: 3 materiales apilados (altura ≤140 px); figuras 14 y 15 en filas independientes y ancho del contenedor; EPC inline, 16 px frente a line-height 26.4 px; 0 overflow horizontal, 0 imágenes rotas, 0 atributos alt ausentes, 0 errores JS/consola.
+- Inspección de capturas: revisadas las capturas móviles (390 px) y escritorio (1440 px); las cinco figuras se presentan verticalmente y EPC se mantiene en línea con el texto.
+- QA focalizado M2: PASS en 320, 360, 390, 430, 768, 850, 1024 y 1440 px; artifact `qa-m2-peripherals-427` (ID `16196108823`). Se mantienen 7 galerías/18 figuras y cero overflow horizontal.
+- QA de secuencia de baterías M3: PASS en el job Chromium correspondiente.
+- Validación HTML5: PASS; despliegue GitHub Pages: PASS.
+- La tarea específica de imágenes responsive M2/M3 queda cerrada. La auditoría general de M3 y otros pendientes registrados continúan por separado.

@@ -83,3 +83,17 @@
 - Solución: los cinco contenedores objetivo llevan `data-image-layout="static"`; el algoritmo ahora omite esos elementos al formar grupos y los deja en el flujo vertical normal.
 - El CSS ya había confirmado cero overflow de documento en los siete viewports. EPC pasó en todos: cargado, dentro del párrafo, sin wrapper y 16 px de alto frente a line-height de 26.4 px.
 - Re-test Chromium pendiente para verificar que el opt-out mantenga cada figura en su propia fila.
+
+
+## Resultado final de verificación — PASS
+
+- Commit probado: `80c19f7f4b839467ca447f1eb878eb733225b00f`.
+- M3 Chromium: 7 viewports (320, 360, 390, 430, 768, 1024, 1440), PASS; artifact `qa-m3-image-layout-427`, ID `16196508265`.
+- Materiales 1–3: apilados en orden; alturas medidas entre 76 y 140 px según la proporción de cada recurso; ancho automático y sin ocupar artificialmente toda la fila.
+- EPC: cargado y dentro del párrafo; altura 16 px, line-height 26.4 px; sin contenedor.
+- Figuras 14–15: filas independientes; ancho igual al contenedor disponible, proporción preservada.
+- Cero overflow horizontal en los siete anchos; cero imágenes rotas; cero atributos alt ausentes; cero errores JS/consola.
+- M2 Chromium: PASS en 8 viewports; artifact `qa-m2-peripherals-427`, ID `16196108823`; 7 galerías, 18 figuras y cero overflow.
+- Capturas inspeccionadas manualmente en móvil (390 px) y escritorio (1440 px).
+- HTML5 conformance PASS y GitHub Pages deployment PASS.
+- Estado de la tarea: cerrada. Esto no cierra la auditoría visual general de M3 ni los pendientes técnicos independientes del módulo.
