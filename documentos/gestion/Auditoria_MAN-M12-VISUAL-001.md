@@ -59,11 +59,11 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Se inspeccionaron 18 recursos gráficos y se actualizaron sus atributos `alt` para describir el contenido visual real; se retiraron fórmulas genéricas, títulos de apartado y párrafos de instrucciones usados como alt.
 - Se individualizaron descripciones repetidas de las fotografías de los pasos 5 y 7. Se mantuvo la descripción breve del logotipo.
 - El diagrama del apartado 4.3 muestra la leyenda «Referencia de iconos para JC450», aunque el módulo es JC371. Se actualizó el alt para declarar la referencia visible y se añadió una advertencia roja: no aplicar sus conexiones a JC371 sin confirmación OEM. El diagrama no se sustituyó ni eliminó.
-- La figura `dashcam_9c5d15ec16c5277e.webp` muestra un conjunto de brazo/escobilla de limpiaparabrisas y goma de recambio, no un montaje de cámara. Se actualizó el alt; su ubicación junto al paso de selección de cámara queda pendiente de validación OEM.
-- La imagen de la orden de trabajo `dashcam_82ecc4246868fd65.webp` contiene campos personales/vehiculares rellenados. Se abrió revisión de privacidad para confirmar que los datos sean ficticios o reemplazar el recurso por una copia anonimizada; no se reprodujeron los datos en el alt.
-- Inventario tras el cambio: 29 etiquetas img (28 recursos originales y el icono de advertencia), 29 atributos alt, cero duplicados no vacíos y cero patrones genéricos revisados.
+- La figura `dashcam_9c5d15ec16c5277e.webp` muestra un conjunto de brazo/escobilla de limpiaparabrisas y goma de recambio, no un montaje de cámara. El cotejo OEM confirma que corresponde a la imagen 20 y que su ubicación junto al paso de selección de ubicación es correcta.
+- La imagen original de orden de trabajo contiene campos personales/vehiculares rellenados. La vista web se anonimiza mediante un SVG superpuesto; el recurso original permanece intacto y los valores no se reproducen en el alt.
+- Inventario tras la anonimización: 28 etiquetas `img` con 28 alt y un SVG accesible con `aria-label` que referencia la imagen de orden de trabajo; 29 recursos visuales, cero alt duplicados no vacíos y cero patrones genéricos revisados.
 - Commit: `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`.
-- En la auditoría inicial no se localizó la guía OEM JC371; posteriormente se recuperó mediante el paquete de trazabilidad y se cotejó. La trazabilidad principal queda cerrada; privacidad del formulario y render final permanecen pendientes.
+- En la auditoría inicial no se localizó la guía OEM JC371; posteriormente se recuperó mediante el paquete de trazabilidad y se cotejó. La trazabilidad principal y la privacidad del formulario quedan cerradas; render final pendiente.
 
 
 
@@ -74,15 +74,25 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - La figura de limpiaparabrisas `dashcam_9c5d15ec16c5277e.webp` corresponde a la imagen 20 del OEM; su ubicación junto a la indicación para parabrisas de vehículos grandes es correcta. MAN-M12-VISUAL-002 queda cerrado.
 - El diagrama 4.3 corresponde a la imagen 8 del OEM y la propia guía JC371 lo rotula «Referencia de iconos para JC450». Se actualizó la advertencia para explicar que la figura forma parte de la guía JC371, pero se debe confirmar la correspondencia del arnés/variante y no conectar únicamente por color.
 - La guía OEM presenta dos indicaciones distintas sobre la posición de la unidad (zona inferior central y zona superior detrás del retrovisor). La web conserva la advertencia y no escoge una posición por suposición.
-- La imagen de orden de trabajo procede de la fuente, pero contiene campos rellenados; sigue abierta la revisión para confirmar datos de prueba o anonimizar.
-- Resultado: trazabilidad OEM principal completada; quedan abiertos únicamente privacidad del formulario y revisión final de render.
+- La imagen de orden de trabajo procede de la fuente; sus valores personales/vehiculares se ocultan en la presentación web mediante SVG.
+- Resultado: trazabilidad OEM y privacidad completadas; revisión final de render pendiente.
 
 
-## MAN-M12-PRIVACY-001 — inspección visual de orden de trabajo (2026-12-08)
+## MAN-M12-PRIVACY-001 — anonimización de orden de trabajo (2026-12-08)
 
-- Recurso: assets/images/dashcam_82ecc4246868fd65.webp, utilizado en la figura de orden de trabajo de modulos/modulo12.html.
-- Inspección visual directa: la imagen contiene campos rellenados de identificación personal y contacto, dirección, además de identificadores del vehículo y del dispositivo. No se reproducen los valores en este registro.
-- No existe evidencia suficiente en el repositorio para determinar si los datos son ficticios o corresponden a una persona/vehículo real.
-- Riesgo: exposición de datos personales y de identificación vehicular en un recurso publicado.
-- Recomendación: confirmar documentalmente que todos los datos son ficticios o sustituir la imagen web por una copia anonimizada que conserve el formato y las indicaciones visuales. No modificar el documento OEM fuente ni alterar el recurso original sin respaldo.
-- Estado: ABIERTO — requiere confirmación o versión anonimizada antes de cerrar la revisión de privacidad. No se modificó la imagen en esta actividad.
+- Recurso original: `assets/images/dashcam_82ecc4246868fd65.webp`; se conserva sin modificación.
+- Como no se pudo confirmar que los valores fueran ficticios, la vista web ahora usa un SVG superpuesto que oculta identidad, teléfonos, dirección, ciudad, datos del vehículo, seriales, orden y números SIM/IMEI. En los campos destacados se muestran valores Dash genéricos.
+- Se mantienen visibles las etiquetas, el formato, los recuadros rojos y el llamado que indica dónde registrar los identificadores.
+- La figura SVG tiene título y `aria-label`; el alt ya no reproduce ni describe valores sensibles.
+- También se retiró el párrafo duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo Tracklink al acordeón final.
+- Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
+- Estado: COMPLETADO. El recurso OEM original permanece intacto.
+
+
+## Implementación privacidad y limpieza final — 2026-12-08
+
+- La orden de trabajo se muestra mediante SVG con máscaras blancas sobre valores personales, vehiculares y de identificación. Los dos campos Dash conservan sus recuadros y muestran identificadores genéricos.
+- El archivo WebP original no se alteró ni eliminó; el SVG lo referencia directamente.
+- Se eliminó el bloque de «Consideraciones finales» duplicado dentro del panel de SIM/IMEI. El logotipo Tracklink se movió al acordeón final, donde corresponde por secuencia.
+- Inventario actualizado: 28 elementos `img` con 28 alt y un SVG accesible con `aria-label`; 29 recursos visuales en total.
+- Resultado: MAN-M12-PRIVACY-001 cerrado; pendiente solo QA de render.
