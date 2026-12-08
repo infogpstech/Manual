@@ -532,11 +532,12 @@ document.addEventListener("DOMContentLoaded", () => {
               const subitem = document.createElement("li");
               const sublink = document.createElement("a");
               if (topic.classList.contains("accordion")) {
-                const nestedId = `tema-m3-sub-${topicIndex + 1}`;
-                topic.id = nestedId;
+                const nestedPanel = topic.nextElementSibling;
+                const nestedId = nestedPanel && nestedPanel.classList.contains("panel") && nestedPanel.id
+                  ? nestedPanel.id
+                  : topic.id;
                 sublink.href = `${link.href.split("#")[0]}#${nestedId}`;
                 sublink.textContent = topic.textContent.trim().replace(/\s+/g, " ");
-                const nestedPanel = topic.nextElementSibling;
                 addSearchRecord(3, sublink.textContent, nestedPanel && nestedPanel.classList.contains("panel") ? nestedPanel.textContent : "", `${modulePath}#${nestedId}`);
               } else {
                 sublink.href = `${link.href.split("#")[0]}#${topic.id}`;

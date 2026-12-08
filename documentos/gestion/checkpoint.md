@@ -388,3 +388,9 @@
 - Se conservan pies y textos alternativos individuales para distinguir cada instalación real. Los diagramas eléctricos siguen apilados en una sola columna antes de las fotografías.
 - No se alteró el archivo de imagen original; la separación se realiza en presentación para mantener trazabilidad con el recurso fuente.
 - Revisión estática; falta validar el recorte y el comportamiento responsive con Chromium.
+
+
+## Corrección de destino de enlaces M3 — 2026-12-08
+
+- Los enlaces del índice a formularios y Orden de Trabajo apuntan ahora al ID real de su panel (m3-formularios-recepcion / m3-registro-orden-trabajo), no a IDs generados solo en la copia de análisis del HTML.
+- El destino se resuelve al panel hermano del botón; los encabezados de secciones continúan usando sus IDs estables.

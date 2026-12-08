@@ -11668,3 +11668,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La composición de dos fotografías (serie/paralelo) se dividió visualmente en dos figuras mediante recorte CSS de la imagen original, presentadas una encima de la otra y con alt/caption específicos.
 - Los diagramas de conexión se mantienen en una columna.
 - Pendiente comprobar que los recortes incluyan completamente cada batería y su etiqueta en los viewports responsive.
+
+
+## 2026-12-08 — Destinos reales de enlaces del índice M3
+- Los enlaces a acordeones anidados utilizan el ID del panel real, evitando hashes que solo existían en la copia DOMParser usada para construir el índice.
