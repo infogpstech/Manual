@@ -26,20 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-CIERRE-091 (2026-12-07)
-- M4 queda CERRADO mediante QA-VIS-073. Evidencia: HTML/PDF índices 10–12, 35–50 y 84–90 (26 páginas), Word Parte III párrs.194–236 y Parte IV párrs.21–138 (14 páginas), web 360/390/768/1366.
-- Resultados: 5 acordeones, 24 imágenes cargadas, 0 rotas, 0 alt ausentes, 4 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
-- Hallazgos: sticky cubre el encabezado de tendido en móvil/tablet; periféricos 4.5 sin imágenes/pinouts/ubicación; soldadura micrófono contradice fuente; Western Union se denomina norma sin referencia; relé general 12/24 V no localizado.
-- Evidencia web: artefacto 16112996856, SHA-256 ac0c7ac883d41cb19ad25010f69c97d49ad98f0c96d476d544f50e2ef0054cab. Word: 16113161667, SHA-256 9464d7a3688fd0e7ff8704b1bbe52e2558fa81c157d9dca63588db0e4ee08e33.
-- M4 queda cerrado en fase observacional; no se modificó código productivo.
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M5-INICIO-092 (2026-12-07)
 - Siguiente etapa iniciada: M5, seguridad y herramientas. Tarea activa: Tareas_activas_43.md.
 - Fuentes: HTML/PDF pp.14–20, Word Parte II párrs.1–151; web modulos/modulo5.html.
@@ -313,4 +299,16 @@
 - **Tarea realizada en este commit:** auditoría focalizada, confirmación de ausencia de aprobación y checkpoint de inicio; aún no se modifica HTML/CSS.
 - **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html y style.css; cambiar únicamente la alineación y las frases/título indicados; previsualizar 390 y 1440 px.
 - **HEAD anterior:** 34366738b2f62a4f64219da719ad0936a8a4d28a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A04-IMPLEMENTACION-122 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A04 — alineación del propósito y economía editorial M1.
+- **Archivos:** modulos/modulo1.html y assets/css/style.css.
+- **Respaldos exactos:** modulo1.html SHA `7fc4a477d16c1226cf6201041f414b2a82ab8208`; style.css SHA `280911fcd324d01654477f3e0ff58c43c55da2fe`.
+- **Cambios:** #m1-introduccion usa text-align:justify; título 1.3 se acortó a «Conocimientos y habilidades básicas»; se mantuvo la referencia concreta a módulos y se retiró la segunda oración metatextual; se eliminó la frase final genérica de 1.4.
+- **Fidelidad:** cuatro párrafos del propósito y siete competencias intactos; título y explicación útil del glosario conservados; ninguna definición modificada.
+- **Code Review estático:** PASS; cambios acotados a dos archivos.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390×844 y 1440×1000; alineación justificada, título conciso y sin overflow horizontal; capturas inspeccionadas.
+- **Limitación:** el mockup no es render del sitio completo; validación integrada pendiente por falta de red del navegador local.
+- **Siguiente tarea:** MAN-CORR-A05 — revisar clasificación visual de avisos amarillos/rojos en M1/M2, sin recolorear globalmente y respetando la semántica técnica.
+- **HEAD anterior:** ffd5d7ad55daee65654186e904b3f43a21892345. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

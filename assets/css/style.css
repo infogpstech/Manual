@@ -159,7 +159,7 @@
 .table-scroll:focus-visible{outline:2px solid #60666c;outline-offset:2px}
 
 /* MAN-UX-INTRO-IMG-001: legibilidad de la introducción */
-#m1-introduccion{max-width:90ch;margin:18px auto 24px;text-align:left}
+#m1-introduccion{max-width:90ch;margin:18px auto 24px;text-align:justify}
 #m1-introduccion p{line-height:1.7;margin:0 0 1rem}
 #m1-introduccion p:last-child{margin-bottom:0}
 

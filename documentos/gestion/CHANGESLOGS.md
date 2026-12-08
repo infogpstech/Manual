@@ -2592,3 +2592,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se delimitaron cambios editoriales: título 1.3 más breve, conservar referencia a módulos concretos, retirar segunda oración metatextual de 1.3 y frase final genérica de 1.4; conservar contenido técnico y cuatro párrafos del propósito.
 - Se crearon Auditoria_MAN-CORR-A04.md, Plan_MAN-CORR-A04.md y Tareas_activas_56.md; se actualizó el backlog y registro maestro.
 - No se modificó código productivo en este commit. Próximo: respaldos exactos e implementación focalizada.
+
+## 2026-12-07 — MAN-CORR-A04: alineación y economía editorial M1
+- modulos/modulo1.html: título 1.3 acortado; referencia concreta a módulos conservada; metatexto redundante de 1.3 y frase final genérica de 1.4 retirados.
+- assets/css/style.css: #m1-introduccion ahora usa text-align:justify, según la norma y sin excepción local no aprobada.
+- Respaldos exactos: modulo1.html 7fc4a477d16c1226cf6201041f414b2a82ab8208; style.css 280911fcd324d01654477f3e0ff58c43c55da2fe.
+- Cuatro párrafos de propósito y siete competencias permanecen intactos; Code Review PASS.
+- Mockup Playwright/Chromium en 390×844 y 1440×1000: justificación correcta y sin overflow; sitio completo no disponible por red.
+- Próxima tarea: MAN-CORR-A05.

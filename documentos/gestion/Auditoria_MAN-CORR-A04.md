@@ -30,3 +30,14 @@ Se compararon los cuatro párrafos actuales en 390 y 1440 px, con alineación iz
 
 ## Estado
 Auditoría completada; implementación autorizada. No se modificó código durante la auditoría.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldos exactos:** modulos/modulo1.html SHA `7fc4a477d16c1226cf6201041f414b2a82ab8208`; assets/css/style.css SHA `280911fcd324d01654477f3e0ff58c43c55da2fe`.
+- **HTML:** título 1.3 acortado a «Conocimientos y habilidades básicas»; la frase concreta de referencia a módulos se conserva; retirada únicamente la segunda oración metatextual de 1.3; retirada la frase final genérica de 1.4. Título y primer párrafo del glosario conservados.
+- **CSS:** #m1-introduccion pasa de text-align:left a text-align:justify conforme a la norma; no se añade una excepción móvil.
+- **Comparación con respaldo:** cuatro párrafos de propósito y siete competencias permanecen idénticos; definiciones y filas del glosario sin cambios.
+- **Code Review estático:** PASS; dos archivos, tres cambios de contenido puntuales y una propiedad CSS.
+- **Previsualización:** Playwright 1.57.0 / Chromium 144.0.7559.96 a 390×844 y 1440×1000. Computed text-align=justify; cuatro párrafos del propósito; título 1.3 breve; documentElement.scrollWidth coincide con viewport. Capturas inspeccionadas.
+- **Limitación:** mockup focalizado PASS; la página completa del repositorio no pudo cargarse por falta de red. Integración visual real pendiente.

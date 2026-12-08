@@ -7,7 +7,7 @@
 - **Prioridad:** baja-media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** EN IMPLEMENTACIÓN — auditoría completada.
+- **Estado:** IMPLEMENTACIÓN Y PREVISUALIZACIÓN LOCAL COMPLETADAS; integración del sitio completo pendiente de red.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-A04-INICIO-121.
 
 ### Requisitos iniciales
@@ -34,6 +34,14 @@
 4. Se elimina el metatexto redundante de 1.3 y 1.4.
 5. No se pierde contenido técnico ni se altera el glosario.
 6. Respaldo exacto, diff acotado, Code Review y mockup registrados.
+
+### Resultado de implementación y previsualización
+- Respaldos exactos: modulo1.html SHA 7fc4a477d16c1226cf6201041f414b2a82ab8208; style.css SHA 280911fcd324d01654477f3e0ff58c43c55da2fe.
+- Cambios: #m1-introduccion pasa a text-align:justify; título 1.3 queda «Conocimientos y habilidades básicas»; se conserva la referencia concreta a los cuatro módulos y se retira solo la segunda oración metatextual; se elimina la frase final genérica de 1.4.
+- Comparación: los cuatro párrafos del propósito y las siete competencias permanecen intactos; el título/introducción útil del glosario se conserva.
+- Code Review estático: PASS; solo se cambiaron las líneas autorizadas, sin alterar conceptos ni definiciones.
+- Mockup Playwright 1.57.0 / Chromium 144.0.7559.96: 390×844 y 1440×1000; alineación computed=justify, cuatro párrafos del propósito, título breve, sin overflow horizontal. Capturas revisadas.
+- La página completa del repositorio no pudo cargarse por falta de red; validación integrada pendiente.
 
 ### Siguiente tarea
 MAN-CORR-A05 — revisar la clasificación visual de avisos amarillos/rojos en M1/M2, respetando la semántica técnica y sin recolorear globalmente.

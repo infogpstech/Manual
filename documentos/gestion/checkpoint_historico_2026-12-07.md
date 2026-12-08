@@ -496,3 +496,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Fuentes previstas para render: HTML/PDF índices 10–12, 35–50 y 84–90; Word Parte III párrs.194–236 y Parte IV párrs.21–138.
 - Web: modulos/modulo4.html. Viewports 360, 390, 768 y 1366 px; revalidar QA-VIS-014–016 y revisar imágenes, periféricos, responsive y pruebas.
 - No modificar código ni recursos productivos durante la fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M4-CIERRE-091 (2026-12-07)
+- M4 queda CERRADO mediante QA-VIS-073. Evidencia: HTML/PDF índices 10–12, 35–50 y 84–90 (26 páginas), Word Parte III párrs.194–236 y Parte IV párrs.21–138 (14 páginas), web 360/390/768/1366.
+- Resultados: 5 acordeones, 24 imágenes cargadas, 0 rotas, 0 alt ausentes, 4 alt vacíos decorativos, 0 overflow y 0 errores JS/consola.
+- Hallazgos: sticky cubre el encabezado de tendido en móvil/tablet; periféricos 4.5 sin imágenes/pinouts/ubicación; soldadura micrófono contradice fuente; Western Union se denomina norma sin referencia; relé general 12/24 V no localizado.
+- Evidencia web: artefacto 16112996856, SHA-256 ac0c7ac883d41cb19ad25010f69c97d49ad98f0c96d476d544f50e2ef0054cab. Word: 16113161667, SHA-256 9464d7a3688fd0e7ff8704b1bbe52e2558fa81c157d9dca63588db0e4ee08e33.
+- M4 queda cerrado en fase observacional; no se modificó código productivo.
