@@ -7,3 +7,9 @@
 5. Cerrar si hay tres iconos cargados, proporción natural, cero overflow y cero errores.
 
 No agregar figuras de relleno ni inventar contenido para el rectángulo vacío de la fuente.
+
+
+## Ajuste de QA — 2026-12-08
+
+- La primera ejecución midió los iconos en paneles cerrados y no es válida para evaluar dimensiones.
+- Se añadió expansión explícita de los cuatro acordeones y aserciones de ancho/alto visibles; re-test pendiente.

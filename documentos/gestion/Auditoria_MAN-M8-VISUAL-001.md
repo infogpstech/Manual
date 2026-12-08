@@ -18,3 +18,10 @@ Cotejo visual de las páginas fuente 109–115 (`manual109.png` a `manual115.png
 - Se añade Chromium focalizado en siete viewports (320, 360, 390, 430, 768, 1024 y 1440 px).
 - Criterios: tres advertencias y tres iconos; recursos cargados; alt presente; proporción natural; cero overflow horizontal y errores JS/consola.
 - Resultado pendiente de workflow.
+
+
+## Corrección de la prueba — 2026-12-08
+
+- El primer artifact `qa-m8-visual-434` se descarta como evidencia de geometría porque el script midió los tres iconos dentro de paneles de acordeón cerrados (rectángulos 0×0).
+- Se corrigió `m8-visual-layout.cjs` para expandir los cuatro acordeones antes de medir y exigir dimensiones visibles mayores que cero, además de confirmar el estado expandido.
+- Se requiere repetir Chromium en siete viewports antes de cerrar MAN-M8-VISUAL-001.

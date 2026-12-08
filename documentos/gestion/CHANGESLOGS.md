@@ -11965,3 +11965,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Revisadas visualmente las páginas fuente 109–115 y el HTML de M8.
 - Confirmados tres bloques de advertencia; no se replica el rectángulo azul vacío de la fuente.
 - Se añadió QA Chromium en siete viewports para validar iconos, proporción, carga y overflow.
+
+## 2026-12-08 — corrección QA M8
+
+- Se corrigió el script M8 para expandir los cuatro acordeones antes de medir iconos; el artifact previo no se acepta como prueba visual porque registraba dimensiones 0×0.

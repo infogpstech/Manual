@@ -1019,3 +1019,9 @@
 - M8 contiene tres bloques de advertencia. Se conserva icono rojo por el riesgo de daño eléctrico/instrumental, siguiendo la norma de iconografía.
 - Se añadió QA Chromium focalizado en siete viewports con verificación de proporción, carga, alt y overflow.
 - Estado: revisión visual estática completada; QA pendiente.
+
+## MAN-M8-VISUAL-001 — corrección de QA (2026-12-08)
+
+- Artifact inicial `qa-m8-visual-434` descartado para evaluación de tamaño: los iconos estaban dentro de cuatro acordeones cerrados y se midieron 0×0.
+- Actualizado el script para expandir los cuatro paneles y exigir dimensiones visibles, proporción natural y cero overflow.
+- Re-test Chromium pendiente.
