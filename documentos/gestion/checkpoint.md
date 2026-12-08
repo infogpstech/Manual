@@ -2228,3 +2228,5 @@
 - El grupo de modelos obsoletos ahora usa cuatro columnas equivalentes (la primera figura ocupa dos columnas) para respetar el orden fuente y mantener una sola fila.
 - QA pendiente tras estos commits: Chromium debe verificar crops, carga, proporción, visibilidad y ausencia de overflow en 320/360/390/430/768/850/1024/1440 px. El PASS anterior de M2 corresponde al commit anterior y no valida este cambio nuevo.
 - M2 sigue abierto hasta inspeccionar las nuevas capturas y terminar el cotejo integral de imágenes del módulo.
+
+- Auditoría ampliada a páginas fuente 9–13 y discrepancias de presentación registradas en commit `f5daacb69c301e2fa6bebcf3329452dd0f699628`; M2 continúa abierto.
