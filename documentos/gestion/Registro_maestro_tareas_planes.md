@@ -454,3 +454,123 @@ Antes de eliminarlas, trasladar sus hallazgos, requisitos únicos, restricciones
 ## Criterio de mantenimiento
 
 Toda nueva tarea o cambio de alcance se incorpora en este documento. Las fuentes anteriores dejan de ser listas operativas independientes una vez que sus requisitos hayan sido incorporados y verificados dentro de las fichas unificadas.
+
+
+## Fichas unificadas — primer conjunto de convergencia
+
+### MAN-M2-PERIFÉRICOS-001 — fidelidad, contenido e imágenes de periféricos
+
+**Fuentes integradas:** MAN-CORR-C05, MAN-CORR-C06 y planes asociados; requisitos de extracción y cotejo de imágenes de M2.
+
+**Objetivo:** reunir en una sola línea de trabajo la precisión textual, las asignaciones explícitas de periféricos y la correspondencia de las figuras originales en M2.
+
+**Requisitos consolidados**
+- Botón de pánico: conservar la secuencia fuente de cuatro figuras —pulsador redondo, pulsador rectangular, empalme/cableado y ubicación instalada— y mantener cada recurso con su texto alternativo y contexto.
+- Antena: identificar la compatibilidad documentada GV310LAU y la recomendación condicionada GV300W; describir conector tipo F roscado, cuidado del cable y separación física entre antena y GPS, sin generalizar a modelos no documentados.
+- Micrófono: conservar la correspondencia documentada rojo→pin 1 MICP y dorado→pin 2 AGND (cable gris con línea negra), conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada.
+- Privacidad del micrófono: limitar las afirmaciones a lo que respalda la fuente; no añadir representantes autorizados ni referencias normativas que no aparezcan en el material fuente.
+- Parlante: conservar rojo positivo, negro GND, señales blanco→pin 9 morado y azul→pin 10 morado/línea negra; documentar la alimentación desde el arnés GPS como recomendación y la fijación en soporte metálico fijo.
+- Buzzer y nivel de combustible: conservar el contenido documentado sin inventar pines, calibraciones o procedimientos.
+- Temperatura: indicar que requiere módulo adicional y que el módulo/sensor deben configurarse y asociarse al GPS; no inventar conexiones que la fuente no especifica.
+- Figuras ausentes: extraer únicamente medios originales desde las fuentes, verificar hash, dimensiones y contexto OOXML, inspeccionarlos visualmente y cotejarlos con los recursos ya disponibles. No recrear figuras ni insertar páginas completas.
+- Conservar galerías, orden, proporciones, pies y textos alternativos; no duplicar recursos equivalentes.
+
+**Dependencias y consultas**
+- Las afirmaciones CAN/LIN/BCM requieren fuente técnica directa o aprobación del responsable antes de redactarse como instrucciones generales.
+- Cualquier asignación de cable, pin o calibración que no esté explícita en la fuente debe quedar fuera del contenido prescriptivo hasta obtener documentación aplicable.
+
+**Criterios de aceptación**
+- Cada asignación técnica está vinculada a una fuente y a un modelo/variante cuando corresponda.
+- Ningún pinout, procedimiento ni compatibilidad se deduce por analogía.
+- Cada figura coincide con su contexto, secuencia y recurso original.
+- No hay duplicados, pérdida de figuras ni afirmaciones de privacidad añadidas sin respaldo.
+
+### MAN-UX-RESPONSIVE-001 — comportamiento adaptable y prevención de solapamientos
+
+**Fuentes integradas:** MAN-UX-RESP-098, MAN-CORR-C08, MAN-CORR-C09 y planes de QA responsive/offset sticky relacionados.
+
+**Objetivo:** unificar los requisitos de presentación adaptable y navegación por encabezados para que controles sticky no oculten el contenido y las verificaciones cubran tamaños móviles, tablet y escritorio.
+
+**Requisitos consolidados**
+- La matriz de anchos productivos documentada incluye 320, 360, 390, 430, 768, 850, 1024 y 1440 px. Las matrices históricas de siete anchos y 136 ejecuciones se conservan como antecedentes, no como sustituto de la matriz ampliada.
+- El botón sticky «Contenido» no debe cubrir el encabezado de sensores 2.3.6 ni otros encabezados alcanzados mediante navegación.
+- El offset debe cubrir los encabezados h1–h4 pertinentes en los módulos afectados y mantener una separación visual medible; los planes describen 4.5rem de margen y un umbral de separación de 8 px como parámetros de prueba.
+- La verificación debe medir geometría real y recorrer los encabezados relevantes, no limitarse a comprobar que exista una regla CSS.
+- Conservar texto, orden, imágenes, galerías, navegación, foco y comportamiento de teclado al tratar problemas de offset.
+- Los resultados de un módulo o suite focalizada no deben presentarse como aceptación global del manual.
+
+**Criterios de aceptación**
+- No hay solapamiento entre controles sticky y encabezados en los anchos cubiertos.
+- La medición registra los encabezados realmente probados, sus viewports y la separación resultante.
+- Se conserva la navegación por hash, teclado y controles manuales.
+
+### MAN-ELECTRICAL-CONTENT-102 — paridad técnica y migración documental de Partes I–VII
+
+**Fuentes integradas:** Plan_MAN-ELECTRICAL-CONTENT-102 y planes de lotes asociados; MAN-PARIDAD y MAN-CONTENT-PARITY relacionados.
+
+**Objetivo:** organizar en una sola iniciativa la comparación documental de las fuentes Word/PDF, la identificación de brechas y la incorporación de contenido técnico respaldado en los módulos correspondientes.
+
+**Requisitos consolidados**
+- Clasificar cada bloque fuente como cubierto, cubierto parcialmente, omisión, duplicado, contradictorio, específico de modelo/variante o no aplicable.
+- Mapear cada requisito al apartado temático correcto y evitar duplicar explicaciones ya presentes.
+- Cubrir fundamentos eléctricos: corriente continua, polaridad, voltaje, corriente, resistencia, batería, bornes, fusibles, fusileras, relés, alimentación constante, ACC, ignición, masa/chasis, alternador y sistema de carga.
+- Explicar funciones y ubicaciones solo como orientativas; confirmar particularidades por marca, modelo, año, variante y diagrama aplicable.
+- Separar los procedimientos de ignición, bomba/combustible, Smart Key, pulso negativo, motocicletas y otros métodos; no extrapolar colores, pines, ubicaciones ni configuraciones entre vehículos.
+- Dimensionar fusibles y conductores según especificaciones del equipo, capacidad del conductor y documentación del fabricante; los valores de una fuente no se convierten en valores universales.
+- Mantener los requisitos de protección, compatibilidad, integridad de los sistemas y validación de la configuración exacta.
+- Conservar diagramas e imágenes originales con su orden, proporción, contexto, pie y texto alternativo. Verificar procedencia y permisos de uso antes de publicar.
+- Mantener separadas las instrucciones generales, los ejemplos de vehículos y las configuraciones específicas de equipos.
+- Documentar los requisitos operativos de comunicación, registro de anomalías, puesta en marcha y evidencia de servicio cuando la fuente correspondiente los respalde.
+
+**Consultas de decisión**
+- Las asignaciones de relé 30/85/87/87a, pinouts, colores y procedimientos de corte que no tengan respaldo inequívoco para el modelo, arnés y variante concretos deben elevarse a consulta técnica antes de formular una instrucción.
+- Las discrepancias entre PDF, DOCX y contenido editorial se deben resolver con referencia precisa a cada fuente; no se decide por mayoría de documentos ni por antigüedad.
+
+**Criterios de aceptación**
+- Cada requisito migrado tiene referencia de fuente localizable.
+- Las omisiones reales se incorporan una sola vez en el módulo apropiado.
+- Los contenidos específicos o dudosos conservan sus límites y no se convierten en reglas universales.
+- Los medios visuales mantienen procedencia, contexto y correspondencia con el texto.
+
+## Consultas de decisión identificadas en las fuentes
+
+### CONS-001 — «Configuración de instalación estándar» en M2
+
+**Fuentes:** MAN-CORR-C07 y su plan asociado; Parte I ¶318, Parte III ¶213 y ¶220, Parte IV ¶155, según la revisión documentada en la tarea fuente.
+
+**Diferencia:** el bloque propone medir la ubicación oculta del GPS antes de cortar, cortar en diagonal conductores no utilizados y reservar longitud para futuras expansiones. La revisión citada no localiza respaldo para esas formulaciones generales. La fuente sí indica identificar funciones y aislar conductores no utilizados, calcular longitud suficiente según ubicación/recorrido y considerar puntos y funciones definidos. La referencia de Parte IV trata la ubicación del botón de pánico, no la ubicación del GPS.
+
+**Decisión requerida:** definir si se retiran, reformulan con alcance limitado o se conservan las tres instrucciones, y aportar fuente técnica o aprobación expresa para cada una. No extender el ejemplo del botón de pánico a la instalación del GPS.
+
+### CONS-002 — uso del pin 87a en el arnés ST-907
+
+**Fuentes:** MAN-CORR-C10, Plan_MAN-CORR-C10 y GPS Tracker ST.pdf p.1, según los registros.
+
+**Diferencia:** la fuente identificada respalda describir el pin 87a como cable azul, pero no confirma que el pin no se utilice. Los registros de la tarea indican que la tabla y la advertencia sobre «no utilizar 87a» no cuentan con respaldo en esa fuente.
+
+**Decisión requerida:** obtener ficha OEM del arnés/relé exacto o aprobación técnica escrita para definir la función de 87a. La identificación del color no resuelve por sí sola el uso funcional del terminal.
+
+### CONS-003 — terminología GNSS en M1
+
+**Fuentes:** MAN-CORR-B03, Plan_MAN-CORR-B03 y Decision_GNSS_B03.
+
+**Diferencia:** las fuentes registran una discrepancia entre la terminología propuesta y el respaldo documental/normativo citado. No hay base suficiente en el registro resumido para escoger una formulación final.
+
+**Decisión requerida:** responsable técnico/editorial debe aprobar la terminología exacta y su fuente de referencia antes de modificar el texto.
+
+### CONS-004 — trazabilidad de M1 §1.2
+
+**Fuentes:** MAN-CORR-B04 y Plan_MAN-CORR-B04.
+
+**Diferencia:** el criterio de aprobación de la matriz de trazabilidad no queda definido de forma coincidente en los documentos resumidos.
+
+**Decisión requerida:** aprobar el criterio de trazabilidad y qué evidencia se considera suficiente para cada afirmación.
+
+### CONS-005 — criterio de alternador
+
+**Fuentes:** MAN-CORR-B05, Plan_MAN-CORR-B05 y Decision_Alternador_B05.
+
+**Diferencia:** los materiales PDF/DOCX no permiten establecer una formulación técnica única para el criterio del alternador.
+
+**Decisión requerida:** definir la formulación con fuente técnica identificable y alcance de aplicación antes de editar.
+
