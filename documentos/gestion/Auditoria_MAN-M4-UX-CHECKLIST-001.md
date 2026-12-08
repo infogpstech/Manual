@@ -18,3 +18,15 @@ Cambio estático aplicado en `modulos/modulo4.html`; QA Chromium pendiente.
 - Se agregó una referencia explícita al procedimiento específico de micrófono de M2 §2.3.3: conductores esmaltados con puntas estañadas, soldadura recomendada, aislamiento individual y cola de rata como alternativa condicionada.
 - La excepción se limita a ese periférico/procedimiento; no constituye método universal ni contradice las recomendaciones generales de vibración del arnés.
 - QA pendiente.
+
+## Implementación MAN-M4-EDIT-001 — 2026-12-08
+
+- Estado: IMPLEMENTADO.
+- Se retiraron las referencias metatextuales a «la fuente», «el manual» y «referencia visual» en los bloques identificados, sin eliminar requisitos técnicos.
+- Se cambió la redacción sobre calibre 16/22 a instrucciones directas y se actualizó el alt/pie de la figura sin modificar el recurso ni su ubicación.
+- Se sustituyó «El manual recomienda no desconectar…» por una instrucción directa, conservando la condición de seguir el procedimiento OEM cuando sea necesario aislar un circuito.
+- Se eliminaron las menciones «la fuente técnica contempla» de parlante, sensor de nivel de combustible y procedimiento específico del micrófono; se conservaron modelos, variantes y limitaciones.
+- Se aclaró que los componentes deben quedar discretos y protegidos, pero con acceso previsto para mantenimiento y diagnóstico.
+- Verificación manual: 27 imágenes antes/después; no quedan las seis expresiones metatextuales auditadas. No se movieron figuras.
+- Commit: `71905757058015822ca736404d8ed2ff4b0d2a73`.
+- Registro global: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
