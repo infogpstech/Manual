@@ -11528,3 +11528,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M7-IMG-007: fotografía de fusilera con varios relés presente en HTML fuente p.68 y no representada en M7.
 - M7-IMG-008: figura compuesta de bobina de alta Italika Z125 presente en HTML fuente p.74 y no representada en M7; la imagen DM150/ahogador no es equivalente.
 - Los tres hallazgos pasan de candidatos pendientes de DOCX a brechas fuente confirmadas mediante el HTML. Sin cambios productivos.
+
+
+## 2026-12-08 — ampliación de auditoría semántica M7 (solo documentación)
+
+- **Archivo:** `documentos/gestion/Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- **Cambio:** se precisó el contexto de destino para M7-IMG-006 y M7-IMG-007; M7-IMG-008 se amplió como brecha de contenido e imagen al confirmarse que falta la subsección independiente de corte a la alimentación de la bobina de alta de p.74. Se añadió verificación estática de iconos locks/unlocks, testigo de motor y ausencia del recurso EPC independiente.
+- **Archivo:** `documentos/gestion/checkpoint.md`.
+- **Cambio:** se registró el avance y el siguiente paso de cotejo integral M7.
+- **Alcance:** únicamente registros de gestión. Sin cambios en `modulos/modulo7.html`, CSS, JS ni recursos productivos.

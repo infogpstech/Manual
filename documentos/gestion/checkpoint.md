@@ -74,3 +74,13 @@
 - No se identifican Volvo ni Z125 entre las imágenes/contenido del M7 web; las imágenes de otras marcas/modelos no son equivalentes. La imagen de Italika DM150/ahogador no sustituye la Z125.
 - Estos tres hallazgos dejan de estar pendientes de cotejo DOCX y pasan a ser brechas fuente confirmadas. La ubicación final y cobertura textual deben registrarse al completar la matriz de migración.
 - M7 permanece en auditoría; no se realizaron cambios de código, imágenes ni contenido productivo.
+
+
+## Continuidad M7 — cotejo semántico de páginas 63–74 (2026-12-08)
+
+- **Fuente prioritaria:** `documentos/fuentes/manual/manual.html`; se inspeccionó el texto extraído de las páginas 63, 68 y 74 y se contrastó con el bloque actual de `modulos/modulo7.html`.
+- **M7-IMG-006:** contexto funcional precisado en 7.5, corte a bomba de combustible / localización del fusible o relé. Las dos figuras Volvo de p.63 siguen ausentes; revisar selección histórica antes de migrar.
+- **M7-IMG-007:** contexto funcional precisado en corte de ignición, comparación «Relay vs Fusible» y bobina del relé. La fotografía vertical de fusilera de p.68 sigue ausente.
+- **M7-IMG-008:** se confirma brecha de texto además de imagen. La fuente p.74 incluye una subsección independiente «Corte a la alimentación de la bobina de alta»; M7 solo contiene una mención general a señal AC dentro del bloque de ahogador (Shock), sin conservar todo el procedimiento ni la figura Italika Z125. Registrar como brecha de migración de texto e imagen.
+- **Iconografía:** locks/unlocks y testigo de motor sí tienen referencias gráficas; EPC solo aparece como texto y no tiene imagen independiente entre las 52 referencias.
+- **Estado:** auditoría en curso; no se modificó código, contenido productivo ni recursos. Próximo paso: cotejar el resto de las figuras y los contenidos de las páginas fuente restantes de M7, después validar presentación responsive.

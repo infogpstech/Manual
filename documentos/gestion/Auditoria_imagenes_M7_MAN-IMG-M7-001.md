@@ -271,3 +271,37 @@ Se inspeccionaron directamente las imágenes de página que utiliza el HTML fuen
 ### Estado actualizado de los tres hallazgos
 
 M7-IMG-006, M7-IMG-007 y M7-IMG-008 dejan de ser candidatos pendientes de cotejo DOCX: el HTML fuente ya permite confirmar que las figuras existen en la fuente y no están representadas en el inventario actual de imágenes de M7. Queda pendiente revisar la cobertura textual exacta y registrar la ubicación final de migración en la matriz correspondiente. No se realizaron cambios productivos ni se declara M7 cerrado.
+
+
+## Cotejo semántico complementario — contexto de figuras e iconografía (2026-12-08)
+
+### M7-IMG-006 — ubicación contextual precisada
+
+El texto extraído de la página 63 enlaza la zona de identificación de la línea de la bomba de combustible con la consulta del diagrama de la caja de fusibles. Las dos figuras Volvo observadas en la zona inferior de esa página deben revisarse como ejemplos de identificación de fusibles/relés dentro de ese contexto. En M7, el bloque funcional equivalente se encuentra en **7.5, «Métodos de Apagado Remoto: Criterios y Restricciones»**, subsección **«Corte a la bomba de combustible / Cómo localizar el fusible o relé de la bomba»**. No se debe insertar automáticamente sin confirmar primero si el ejemplo Volvo corresponde a la misma versión fuente y si existe una decisión histórica de selección de imágenes.
+
+### M7-IMG-007 — ubicación contextual precisada
+
+El texto de la página 68 corresponde al apartado de corte de ignición, específicamente a la comparación **«Relay vs Fusible»** y a los aspectos importantes de intervención sobre la bobina del relé. La fotografía vertical de la fusilera con varios componentes señalados acompaña la explicación de cómo identificar el relé/fusible y acceder a los conductores. En M7, el destino funcional equivalente está dentro de **«Corte de ignición / Cómo reconocer el fusible o relé de ignición / Consideraciones sobre la bobina del relé de ignición»**. La fotografía de Ford Territory de otra página y los diagramas genéricos no representan la misma evidencia visual.
+
+### M7-IMG-008 — brecha de contenido y figura en bobina de alta
+
+El cotejo del texto completo de la página 74 y del bloque «Motocicletas» de M7 confirma una brecha adicional, además de la figura ausente:
+
+- **Fuente:** subsección «III. Corte a la alimentación de la bobina de alta». Describe el uso en motocicletas de muy baja cilindrada, la señal AC pulsante entre CDI y bobina, la variación de frecuencia con las revoluciones, la alimentación independiente de la bobina del relé (pines 85 y 86), la ubicación posible de intervención a lo largo del conductor CDI–bobina y la identificación de los tramos hacia ambos componentes.
+- **Web:** M7 incluye una advertencia general de que el conductor CDI–bobina puede transportar señal AC pulsante, pero no presenta la subsección como método separado ni conserva todos los pasos/contextos de la fuente. El texto se encuentra mezclado dentro del bloque de ahogador (Shock), que no debe confundirse con el corte específico a la alimentación de la bobina de alta.
+- **Figura fuente:** composición «Corte de bobina de alta Italika Z125», con vista general, detalle del arnés y señalamiento del punto de corte. No aparece entre las 52 referencias de imagen de M7.
+- **Destino funcional:** subsección independiente dentro de «Apagado remoto en motocicletas», separada de «Señal al ahogador (Shock)». Mantener el modelo Z125 como contexto de la figura, sin extrapolarlo a otros modelos.
+- **Estado:** brecha de texto e imagen confirmada en el cotejo actual; pendiente de migración posterior. No corregir durante la auditoría.
+
+### Iconografía inline — confirmación estática adicional
+
+La inspección de las 52 referencias `img` de M7 y de sus menciones textuales confirma:
+
+- Los iconos de apertura y cierre de seguros están presentes en `m7_sleep_mode_unlocks.png` y `m7_sleep_mode_locks.png`, usados junto a las instrucciones de Sleep Mode.
+- El símbolo de testigo de motor está presente en `m7_testigo_motor.webp`.
+- El texto del módulo menciona «EPC», pero no se encontró un recurso gráfico EPC independiente entre las 52 referencias `img`. Se mantiene la brecha M7-IMG-003 ya registrada; no se debe asumir que el texto «EPC» sustituye al icono fuente.
+- Esta revisión es estática del HTML; no acredita dimensiones, posición ni apariencia renderizada en navegador.
+
+### Límite de esta revisión
+
+Las ubicaciones anteriores identifican el contexto funcional para la futura migración, pero no cierran la auditoría completa de M7. Siguen pendientes el mapeo integral de las figuras restantes, la validación visual del DOM en escritorio/móvil y el cotejo de la totalidad del contenido de las páginas fuente. No se modificó `modulos/modulo7.html` ni ningún recurso productivo.
