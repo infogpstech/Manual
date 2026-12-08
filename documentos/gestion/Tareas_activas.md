@@ -207,3 +207,13 @@
 - MAN-M3-VIS-009 permanece BLOQUEADO por contradicción técnica del probador de línea con M5. No insertar las dos fotografías ni cambiar el criterio hasta decisión técnica aprobada.
 - Los hallazgos visuales principales MAN-M3-VIS-001–004 ya están implementados y documentados; no repetir cambios ni alterar la secuencia ya corregida.
 
+
+## Implementación productiva MAN-IMPL-M2-M3-001 — 2026-12-08
+
+- Estado: IMPLEMENTADO / verificación manual de código realizada.
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M2-M3-001.md`.
+- M2: `modulos/modulo2.html`, §2.3.3. Se añadió advertencia de seguridad para no universalizar las ubicaciones de micrófono y exigir validación OEM de zona y recorrido frente a airbags. Se conservaron seis figuras de la galería y su orden. Commit `50e0cb5f33cc95a709a8c61f95ea39f1907babe8`.
+- M3: `modulos/modulo3.html`, §3.1.7. Se explicitó la comprobación de testigos en posición de ignición antes de arrancar; Smart Key continúa condicionado al manual OEM de variante exacta y se conserva el registro posterior de testigos. Commit `e5589b846747cef739171e12287e8e6087763524`.
+- Verificación manual: M2 nota antes de galería; dos imágenes de ubicación permanecen en orden; 18 figuras M2. M3 comprobación → arranque → registro posterior; diagramas de batería serie antes de paralelo. Sin suite larga; no se declara PASS automatizado nuevo.
+- Pendientes abiertos: aprobación OEM de la ubicación concreta del micrófono; decisión técnica sobre probador de línea M3/M5; contraste Word Parte III para composición de recepción.
+- Siguiente: continuar con revisión e implementación M4, sin omitir M2/M3 pendientes bloqueados.
