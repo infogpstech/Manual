@@ -16,3 +16,11 @@ Criterios: mapa página→sección documentado; ninguna imagen insertada sin cor
 - Se comprobó que el conjunto 66–73/94–98 contiene material de M4/M6/M7, por lo que no debe asignarse automáticamente a M10.
 - El HTML M10 es texto-only y responsive; falta determinar las páginas fuente exactas para VAG, Toyota/Lexus y BMW/Mini.
 - No se añaden imágenes hasta tener una correspondencia inequívoca.
+
+
+## MAN-M10-TRACE-002 — localizar páginas fuente correctas (2026-12-08)
+
+- El render run 48156605800 confirmó que las páginas 66–73 corresponden a contenido de M7 (combustible, ignición, relés y motocicletas) y las páginas 94–98 a pruebas/documentación de M3; no son fuentes de M10.
+- M10 web es texto-only, con tres acordeones; el render pasó en 360/390/768/1366 px, sin overflow, imágenes rotas ni errores.
+- Se amplía scripts/extraer_texto_fuentes.py para generar source_index.json y source_index.md con páginas PDF, métodos OCR, párrafos/tablas DOCX, medios, hashes y archivos de texto.
+- Se ejecutará la extracción con marcador [parity-only] para evitar integradores de imágenes y obtener el índice de las fuentes completas. No añadir imágenes ni pinouts a M10 hasta confirmar página y correspondencia semántica.

@@ -2,7 +2,7 @@
 """Extrae texto PDF/DOCX en orden; los medios DOCX se guardan por separado."""
 # MAN-SRC-090: mantener trazabilidad de párrafos, tablas y medios para cotejar la cobertura fuente antes de cerrar la migración.
 from __future__ import annotations
-import csv,hashlib,io,os,re,shutil,zipfile,sys,tempfile
+import csv,hashlib,io,json,os,re,shutil,zipfile,sys,tempfile
 from pathlib import Path
 import fitz,pytesseract
 from PIL import Image
@@ -120,6 +120,29 @@ def main():
   try:shutil.copy2(src,dest/n);rows.append("\t".join((n,str(src.stat().st_size),hashlib.sha256(src.read_bytes()).hexdigest(),"COPIADA")))
   except Exception as e:rows.append("\t".join((n,"0","-","ERROR "+str(e))))
  (OUT/"web_assets_manifest.tsv").write_text("archivo\ttamano_bytes\tsha256\testado\n"+"\n".join(rows),encoding="utf-8")
+ index=[]
+ for p in sorted(ROOT.rglob("*")):
+  if not p.is_file() or p.suffix.lower() not in {".pdf",".docx"}:continue
+  key=relative_key(p);tp=text_path(p);raw=tp.read_text(encoding="utf-8") if tp.exists() else ""
+  entry={"source_file":key,"type":p.suffix.lower().lstrip("."),"source_size_bytes":p.stat().st_size,"source_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"text_file":tp.name if tp.exists() else None,"text_characters":len(raw),"text_sha256":hashlib.sha256(raw.encode("utf-8")).hexdigest()}
+  if p.suffix.lower()==".pdf":
+   pages=[r for r in report if r["documento"]==key]
+   entry["page_count"]=len(pages)
+   entry["pages_by_method"]={method:sum(1 for row in pages if row["metodo"]==method) for method in sorted({row["metodo"] for row in pages})}
+   entry["ocr_pages"]=[row["pagina"] for row in pages if row["metodo"]=="OCR"]
+  else:
+   md=media_path(p);media_files=sorted(x.name for x in md.iterdir() if x.is_file()) if md.exists() else []
+   entry["paragraph_count"]=len(re.findall(r"^\[PARRAFO \d+\]",raw,re.M))
+   entry["table_count"]=len(re.findall(r"^\[TABLA \d+\]",raw,re.M))
+   entry["media_count"]=len(media_files);entry["media_files"]=media_files
+  index.append(entry)
+ (OUT/"source_index.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ rows_md=["| Fuente | Tipo | Páginas PDF | Párrafos DOCX | Tablas | Medios | Texto extraído |","|---|---:|---:|---:|---:|---:|---:|"]
+ for e in index:
+  name=e["source_file"].replace("|","\\|")
+  rows_md.append("| "+name+" | "+e["type"]+" | "+str(e.get("page_count","—"))+" | "+str(e.get("paragraph_count","—"))+" | "+str(e.get("table_count","—"))+" | "+str(e.get("media_count","—"))+" | "+str(e["text_characters"])+" |")
+ (OUT/"source_index.md").write_text("# Índice de extracción de fuentes\n\n"+str(len(index))+" documentos indexados. El índice facilita localizar texto y medios por fuente; no sustituye el cotejo visual.\n\n"+"\n".join(rows_md)+"\n",encoding="utf-8")
+
 if __name__=="__main__":
  if "--self-test" in sys.argv:self_test()
  else:main()

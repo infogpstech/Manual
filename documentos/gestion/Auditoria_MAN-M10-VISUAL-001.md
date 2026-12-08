@@ -99,3 +99,12 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - El módulo M10 vigente contiene tres acordeones y cero elementos <table>/<td>. La auditoría de contraste esperaba diez celdas en una tabla que ya no existe; produjo dos falsos bloqueos (390 y 1366 px).
 - Se retiró únicamente la expectativa de celdas para M10. Se mantiene la comprobación de contraste de las tablas reales M8/M12 y el escaneo axe-core de M10.
 - Run 48155733631: 28 escaneos, cero violaciones axe-core; dos bloqueos de expectativa M10 corregidos. Las reglas incomplete color-contrast y frame-tested siguen requiriendo revisión manual.
+
+
+## MAN-M10-SOURCE-004 — páginas 66–73 y 94–98 descartadas como fuentes M10 (2026-12-08)
+
+- Artefacto qa-visual-render-m10-12: las páginas 66–73 son apartados de combustible/ignición/relés/motocicletas de M7; las páginas 94–98 contienen pruebas manuales, automáticas, documentación y monitoreo de M3.
+- Por tanto, la selección anterior de 13 páginas no acredita contenido de M10 y no debe utilizarse para mover ni duplicar figuras.
+- M10 web: tres acordeones (VAG, Toyota/Lexus, BMW/Mini), sin imágenes ni tablas. Render en cuatro viewports PASS, cero overflow/roturas/errores.
+- Siguiente método: extraer texto de todos los Word/PDF fuente y generar índice con número de página, método de OCR, tablas y medios. Buscar términos de fabricante y cotejar página antes de cambiar M10.
+- Estado: fuente exacta M10 NO LOCALIZADA; sin cambios de contenido hasta obtener evidencia.

@@ -14630,3 +14630,10 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - Run 48155733631: 28 escaneos, cero violaciones axe-core. Dos bloqueos eran falsos positivos de la comprobación manual: el script esperaba 10 celdas en M10, pero el módulo contiene tres acordeones y ninguna tabla.
 - Se corrigió accessibility-manual.cjs para no exigir tabla en M10; la validación de contraste sigue activa para tablas reales M8/M12 y leyendas M2.
 - Reglas incomplete pendientes de revisión manual: color-contrast (M1, M12, M2, M3, M4, M8 y maqueta editorial) y frame-tested (M7). No se declara conformidad WCAG completa.
+
+
+## M10 — render y trazabilidad de fuentes (2026-12-08)
+
+- QA render run 48156605800: cuatro viewports, cero imágenes rotas, cero overflow, cero errores; M10 tiene tres acordeones y no contiene imágenes/tablas.
+- Las páginas fuente 66–73 pertenecen a M7 y 94–98 a M3; no acreditan contenido M10.
+- Se implementó un índice de extracción JSON/Markdown para localizar las páginas reales de fabricantes en las fuentes Word/PDF. Ejecución [parity-only] pendiente.

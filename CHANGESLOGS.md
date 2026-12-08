@@ -67,3 +67,9 @@
 ## 2026-12-08 — MAN-QA-ACCESSIBILITY-003
 - Se eliminó de la prueba de contraste M10 una expectativa obsoleta de diez celdas; el módulo no contiene tablas.
 - axe-core registró cero violaciones; incomplete color-contrast/frame-tested permanece para revisión manual.
+
+
+## 2026-12-08 — MAN-M10-TRACE-002
+- Se amplió el extractor de fuentes con un índice JSON/Markdown de documentos, páginas PDF/OCR, párrafos/tablas DOCX, medios y hashes.
+- Se confirmó que las páginas 66–73 son M7 y 94–98 M3; no utilizarlas para M10.
+- La extracción [parity-only] queda pendiente para ubicar las fuentes exactas de VAG, Toyota/Lexus y BMW/Mini.

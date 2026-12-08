@@ -94,3 +94,11 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - M10 no contiene tablas; conserva tres acordeones. Se eliminó la expectativa obsoleta de diez celdas en la prueba de contraste.
 - El escaneo axe-core registró cero violaciones en 28 exploraciones. Permanecen incomplete color-contrast y frame-tested para revisión manual.
 - Estado: corrección implementada; re-ejecución pendiente.
+
+
+## MAN-M10-TRACE-002 — índice de fuentes y búsqueda de trazabilidad (2026-12-08)
+
+- Estado: EN CURSO.
+- Se confirmó que el conjunto de páginas 66–73 pertenece a M7 y 94–98 a M3; no utilizarlo como fuente M10.
+- Se amplió el extractor para crear source_index.json/md con hashes, páginas PDF, métodos OCR, párrafos/tablas DOCX y medios.
+- Próximo paso: ejecutar extracción [parity-only], buscar VAG/Audi/VW/Seat, Toyota/Lexus y BMW/Mini en todos los textos y registrar página exacta. No añadir recursos por inferencia.

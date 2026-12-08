@@ -1681,3 +1681,14 @@
 - Revisión manual pendiente: incomplete color-contrast en M1/M12/M2/M3/M4/M8/maqueta editorial y frame-tested en M7. No declarar conformidad WCAG completa.
 - M11: render visual y sticky-offset aprobados; paridad de imágenes completa; privacidad del formulario sigue pendiente.
 - Re-ejecución QA pendiente.
+
+
+## Checkpoint MAN-IMPL-M1-M12-008A — trazabilidad M10 — 2026-12-08
+
+- HEAD de inicio: b32e3eb01ab69d94a56695047564e3221b73c3d6. Rama redesign/manual-ux-2026-11-30; main protegida.
+- M10 render run 48156605800: 13 páginas fuente capturadas y cuatro viewports web; 0 fallos, 0 overflow, 0 imágenes rotas. Sin embargo, páginas 66–73 son M7 y 94–98 son M3; selección no válida para M10.
+- Se amplió scripts/extraer_texto_fuentes.py para generar source_index.json y source_index.md, con hashes y recuentos de páginas/OCR/párrafos/tablas/medios.
+- El commit se marca [parity-only] para activar extracción documental sin ejecutar integradores de imágenes.
+- M10 mantiene tres acordeones y sin imágenes/tablas; fuente exacta de VAG/Toyota-Lexus/BMW-Mini pendiente. No añadir contenido no sustentado.
+- M11 paridad visual y sticky aprobados; privacidad del formulario sigue abierta.
+- M12 visualmente enmascarado; recurso original público, privacidad abierta.
