@@ -44,3 +44,11 @@
 
 - Run inicial 48122172036: PASS automatizado en 390/768/1366; la inspección de las capturas detectó wrap en badge INICIO y dos columnas en tarjetas de encendido a 390 px.
 - Corregidos ambos defectos y ampliadas las aserciones para detectar regresiones. Re-test pendiente.
+
+
+## Re-test y Code Review — 2026-12-08
+
+- QA Chromium de batería/flujo: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores.
+- Capturas del commit productivo revisadas; se reconcilia la procedencia de las figuras.
+- Code Review del alcance implementado: PASS; no se alteraron HTML de M1/M2 ni documentos fuente. La exclusión `data-image-layout="static"` se comprobó sin regresión en M2 (8 viewports).
+- Pendientes fuera del alcance implementado: MAN-M3-VIS-005 (contraste Word Parte III) y MAN-M3-VIS-009 (decisión técnica probador de línea).

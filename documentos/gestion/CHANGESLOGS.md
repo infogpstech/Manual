@@ -11897,3 +11897,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Chromium M2 PASS en ocho anchos: siete galerías, 18 figuras, cero overflow.
 - Capturas móvil 390 px y escritorio 1440 px revisadas.
 - HTML5 conformance y GitHub Pages deployment PASS.
+
+## 2026-12-08 — MAN-NAV-REG-001 / corrección de aserciones Chromium
+
+- Actualizado el test del sub-TOC M3 para aceptar los 14 encabezados fuente etiquetados y los dos acordeones actuales, sin fijar un conteo obsoleto.
+- Corregida la sincronización de la prueba de reapertura del drawer: espera TOC listo, buscador habilitado y foco aplicado tras requestAnimationFrame.
+- No se modifica el comportamiento productivo de `navigation.js`; re-test pendiente.

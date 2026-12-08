@@ -155,3 +155,13 @@
 
 - La captura Chromium confirmó el flujo de ocho nodos y la presencia de las siete figuras; el badge INICIO se partía en dos líneas y los pasos de encendido permanecían en dos columnas en 390 px por una regla CSS posterior.
 - Ambos defectos se corrigieron en el CSS: badge de 44 px y pasos en una columna móvil. La prueba ahora incluye aserciones explícitas para ambos aspectos; pendiente re-ejecución.
+
+
+## QA productivo reconciliado y Code Review — 2026-12-08
+
+- Re-test de flujo y baterías: PASS en 390, 768 y 1366 px; artifact `qa-m3-battery-sequence-427`, ID `16197344574`, commit probado `80c19f7f4b839467ca447f1eb878eb733225b00f`.
+- Reporte: 39 imágenes en la página, cero imágenes rotas, cero alt ausentes, cero overflow y cero errores JS/consola. Las siete figuras de encendido aparecen una vez, cargan y conservan alt descriptivo; el flujo contiene INICIO→01–06→FIN; los pasos se apilan a una columna en móvil; preinstalación sigue después del inicio de instalación.
+- Las capturas del artefacto se generan desde el checkout del commit indicado y muestran los recursos que el HTML productivo referencia. La discrepancia de procedencia del artefacto antiguo `16193502192` queda reconciliada para la revisión actual; no se reutiliza como evidencia del HEAD presente.
+- Revisión de código: cambios productivos limitados a M3, CSS específico y opt-out acotado de `image-layout.js`; M2 HTML no cambió. El cambio de agrupamiento se verificó con M2 Chromium PASS en ocho anchos y siete galerías/18 figuras.
+- HTML5 conformance PASS y GitHub Pages build/deploy PASS.
+- Hallazgos residuales: MAN-M3-VIS-005 requiere contraste de la composición de recepción con Word Parte III; MAN-M3-VIS-009 conserva la discrepancia técnica del probador de línea y no se modifica sin decisión técnica. La auditoría general no se declara cerrada.

@@ -31,9 +31,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     const accordionSubData=m3SubData.filter(item=>!sourceIds.has(item.id));
     const uniqueM3Ids=new Set(m3SubData.map(item=>item.id));
     const m3SubMatches=headingSubData.length===m3SourceData.length&&headingSubData.every((item,index)=>item.id===m3SourceData[index].id&&item.label===m3SourceData[index].label);
-    record('Sub-TOC M3 genera 15 enlaces: 13 encabezados y 2 acordeones',m3SubData.length===15&&accordionSubData.length===2,'enlaces='+m3SubData.length+', encabezados='+headingSubData.length+', acordeones='+accordionSubData.length);
-    record('Sub-TOC M3 conserva IDs únicos, orden y etiquetas fuente',m3SubMatches&&uniqueM3Ids.size===12,JSON.stringify({ids:uniqueM3Ids.size,source:m3SourceData.length,headings:headingSubData.length}));
-    const selectedM3Index=width===360?0:14;
+    record('Sub-TOC M3 genera encabezados fuente y 2 acordeones',m3SubData.length===m3SourceData.length+2&&accordionSubData.length===2,'enlaces='+m3SubData.length+', encabezados='+headingSubData.length+', acordeones='+accordionSubData.length);
+    record('Sub-TOC M3 conserva IDs únicos, orden y etiquetas fuente',m3SubMatches&&uniqueM3Ids.size===m3SubData.length,JSON.stringify({ids:uniqueM3Ids.size,source:m3SourceData.length,headings:headingSubData.length}));
+    const selectedM3Index=width===360?0:m3SubData.length-1;
     const selectedM3=m3SubData[selectedM3Index];
     if(selectedM3){
      await m3SubLinks.nth(selectedM3Index).click();
@@ -204,10 +204,11 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   record('Adelante restaura hash y foco',new URL(deepPage.url()).hash==='#m3-inicio-procedimiento-instalacion'&&await deepPage.locator('#m3-inicio-procedimiento-instalacion').evaluate(el=>el===document.activeElement));
   const persistedBeforeOpen=await deepPage.evaluate(()=>JSON.parse(sessionStorage.getItem('manual-sidebar-context-v1')||'{}'));
   record('El tema activo se persiste por href y hash',persistedBeforeOpen.lastLinkHref?.endsWith('/modulo3.html#m3-inicio-procedimiento-instalacion')&&persistedBeforeOpen.lastSectionId==='m3-inicio-procedimiento-instalacion',JSON.stringify(persistedBeforeOpen));
+  await deepPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false'&&document.querySelector('#manual-search-input')?.disabled===false,{timeout:30000});
   await deepPage.locator('#manual-nav-toggle').click();
-  await deepPage.waitForFunction(()=>document.querySelector('#manual-sidebar')?.classList.contains('is-open')&&document.querySelector('#manual-toc a[aria-current="location"]')?.getAttribute('href')?.endsWith('#m3-inicio-procedimiento-instalacion'),{timeout:10000});
-  const restoredContext=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),active=sidebar?.querySelector('a[aria-current="location"]'),r=active?.getBoundingClientRect(),s=sidebar?.getBoundingClientRect();return {href:active?.getAttribute('href')||'',focused:document.activeElement===active,visible:!!r&&!!s&&r.top>=s.top-1&&r.bottom<=s.bottom+1,scrollTop:sidebar?.scrollTop||0};});
-  record('Reabrir panel restaura y destaca el tema activo',restoredContext.visible&&restoredContext.href.endsWith('#m3-inicio-procedimiento-instalacion')&&await deepPage.locator('#manual-search-input').evaluate(el=>el===document.activeElement),JSON.stringify(restoredContext));
+  await deepPage.waitForFunction(()=>document.querySelector('#manual-sidebar')?.classList.contains('is-open')&&document.querySelector('#manual-toc a[aria-current="location"]')?.getAttribute('href')?.endsWith('#m3-inicio-procedimiento-instalacion')&&document.activeElement?.id==='manual-search-input',{timeout:10000});
+  const restoredContext=await deepPage.evaluate(()=>{const sidebar=document.querySelector('#manual-sidebar'),active=sidebar?.querySelector('a[aria-current="location"]'),search=document.querySelector('#manual-search-input'),r=active?.getBoundingClientRect(),s=sidebar?.getBoundingClientRect();return {href:active?.getAttribute('href')||'',activeLinkFocused:document.activeElement===active,searchInputFocused:document.activeElement===search,searchInputDisabled:search?.disabled??null,visible:!!r&&!!s&&r.top>=s.top-1&&r.bottom<=s.bottom+1,scrollTop:sidebar?.scrollTop||0};});
+  record('Reabrir panel restaura y destaca el tema activo',restoredContext.visible&&restoredContext.href.endsWith('#m3-inicio-procedimiento-instalacion')&&restoredContext.searchInputFocused,JSON.stringify(restoredContext));
   await deepPage.reload({waitUntil:'networkidle'});
   await deepPage.waitForFunction(()=>document.querySelector('#manual-toc')?.getAttribute('aria-busy')==='false',{timeout:30000});
   await deepPage.locator('#manual-nav-toggle').click();

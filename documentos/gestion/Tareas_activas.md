@@ -2,13 +2,13 @@
 
 ## MAN-M3-VISUAL-001 — Auditoría visual y corrección de M3
 - Fase: implementación posterior a auditoría registrada.
-- Estado: implementación y refinamiento responsive aplicados; re-test Chromium y Code Review pendientes.
+- Estado: hallazgos implementables 001–004 aplicados; QA Chromium PASS y Code Review completado. Pendiente contraste de recepción con Word Parte III (VIS-005) y decisión técnica del probador (VIS-009), registrados por separado.
 - Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
 - Requisitos iniciales: comparar el módulo con `documentos/fuentes/manual/manual.html` y sus páginas PNG; mantener correspondencia de contenido, figuras, textos dentro de imágenes, tamaño, proporción, alineación, orden y contexto; convertir QR a reproductores YouTube en el módulo donde existan; conservar el glosario al final.
 - Requisitos derivados: flujo conceptual con Inicio y Fin; integrar figuras de encendido de la página 27; ordenar consideraciones de preinstalación después del inicio de instalación; corregir numeración interna; no resolver sin decisión la discrepancia de probador de línea.
 - Auditoría: `Auditoria_MAN-M3-VISUAL-001.md`.
 - Plan: `Plan_MAN-M3-VISUAL-001.md`.
-- Implementado: MAN-M3-VIS-001 a 004. Próximo paso: ejecutar QA focalizado, revisar capturas del DOM productivo y aprobar Code Review.
+- Implementado: MAN-M3-VIS-001 a 004. QA: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores. Capturas del commit productivo revisadas; procedencia reconciliada.
 
 ## MAN-M3-VOLTAGE-CONFLICT-001 — discrepancia de probador de línea
 - Fase: consulta técnica pendiente.
@@ -18,14 +18,16 @@
 
 ## MAN-M3-QA-PROVENANCE-001 — reconciliar capturas Chromium
 - Fase: QA.
-- Estado: abierto.
-- Evidencia: artifact `16193502192`, run `48117230975`; el reporte focalizado de baterías pasa, pero la captura muestra recursos de encendido que no están en el HTML productivo del SHA probado.
-- Siguiente paso: repetir prueba después de la implementación y confirmar que las capturas reflejan el DOM de `modulos/modulo3.html` del commit exacto.
+- Estado: cerrado para la revisión actual.
+- Evidencia anterior: artifact `16193502192` no se acepta como prueba del DOM actual.
+- Evidencia vigente: artifact `16197344574`, run `48126781714`, commit `80c19f7f4b839467ca447f1eb878eb733225b00f`; PASS, 39 imágenes, siete figuras de encendido únicas/cargadas, cero rotas, alt ausentes, overflow o errores JS/consola.
+- Criterio de cierre: las capturas y el reporte corresponden al checkout exacto del commit probado.
 
 ## MAN-NAV-REG-001 — regresión del índice lateral
 - Fase: diagnóstico visual/funcional.
-- Estado: abierto; no se encontró causa reproducible mediante inspección estática.
-- Siguiente paso: reproducir en navegador, registrar consola y solicitudes fallidas, y corregir solo con evidencia.
+- Estado: diagnóstico activo; el último Chromium registró 228/233 PASS y cinco fallos concentrados en dos aserciones M3 desactualizadas y una lectura de foco antes de completar requestAnimationFrame.
+- Evidencia: artifact `16196833934`, run `48126781714`.
+- Corrección: actualizar expectativas del sub-TOC según encabezados reales y sincronizar el test con TOC listo/foco del buscador. No se ha modificado navigation.js; re-test pendiente.
 
 ## Siguiente módulo
 - M4: iniciar auditoría visual después de cerrar los hallazgos corregibles de M3, sin rehacer M1/M2.

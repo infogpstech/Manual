@@ -1519,3 +1519,17 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Run 48122172036 pasó las aserciones iniciales en 390/768/1366; inspección visual detectó badge INICIO dividido y tarjetas de encendido en dos columnas en móvil.
 - Ajustados badge, conectores y breakpoint; ampliada la prueba para detectar ambos defectos.
 - Estado: re-test Chromium y Code Review pendientes.
+
+
+### MAN-NAV-REG-001 — corrección de QA de índice lateral (2026-12-08)
+
+- Evidencia: run `48126781714`, artifact `16196833934`, 228/233 PASS.
+- Los fallos correspondían a conteos estáticos obsoletos del sub-TOC M3 (14 encabezados fuente + 2 acordeones) y a una lectura de foco anterior al requestAnimationFrame de apertura.
+- Actualizado `scripts/qa/navigation-manual.cjs` para derivar el conteo desde el HTML y esperar el foco del buscador con el TOC listo.
+- No se modifica `assets/js/navigation.js`; re-test Chromium pendiente.
+
+### MAN-M3-VISUAL-001 — re-test y revisión de implementación (2026-12-08)
+
+- Artifact `qa-m3-battery-sequence-427`, ID `16197344574`, commit probado `80c19f7f4b839467ca447f1eb878eb733225b00f`: PASS en 390/768/1366; 39 imágenes, cero rotas/alt ausentes/overflow/errores JS.
+- Capturas reconciliadas con el DOM productivo del commit exacto. Code Review del alcance implementado PASS; M2 sin cambios HTML y sus pruebas responsive PASS.
+- Pendientes independientes: VIS-005 (Word Parte III) y VIS-009 (decisión técnica probador).

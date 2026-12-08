@@ -920,3 +920,10 @@
 - QA de secuencia de baterías M3: PASS en el job Chromium correspondiente.
 - Validación HTML5: PASS; despliegue GitHub Pages: PASS.
 - La tarea específica de imágenes responsive M2/M3 queda cerrada. La auditoría general de M3 y otros pendientes registrados continúan por separado.
+
+## MAN-NAV-REG-001 — diagnóstico Chromium y corrección de QA (2026-12-08)
+
+- Run: `48126781714`; artifact `qa-navigation-manual-427`, ID `16196833934`; 228/233 PASS.
+- Cinco fallos: las aserciones M3 esperaban 13 encabezados/15 enlaces, pero el HTML actual contiene 14 encabezados etiquetados y dos acordeones (16 enlaces); además, la prueba medía el foco antes de esperar el TOC listo y el `requestAnimationFrame` de `openMenu()`.
+- El resto de navegación, deep links, teclado, búsqueda, drawer, retorno al índice y controles de módulos pasó.
+- Se actualizó `scripts/qa/navigation-manual.cjs` para derivar conteos del HTML fuente y esperar estado/foco antes de evaluar la reapertura. No se cambia `navigation.js`; el re-test queda pendiente.

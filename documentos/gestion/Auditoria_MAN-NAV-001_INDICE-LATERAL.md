@@ -47,3 +47,14 @@ Investigar la regresión del índice de contenidos del panel lateral, con énfas
 
 ## Evidencia y límites
 Auditoría estática de HTML M3, `main.js`, `navigation.js`, CSS compartido, README.txt y normas del repositorio. El README.md solicitado no existe; el registro BLK-003 ya documenta que la fuente disponible es README.txt. No se encontró `Lista_pruebas_Beta.md` ni `Pruebas_Beta.md` en las rutas consultadas. No se ejecutó navegador ni prueba responsive.
+
+
+## MAN-NAV-REG-001 — revisión del índice lateral tras cambios M3 (2026-12-08)
+
+- Evidencia: Chromium run `48126781714`, artifact `qa-navigation-manual-427`, ID `16196833934`; 228/233 comprobaciones PASS.
+- Los cinco fallos se reducen a dos causas de QA, no a una regresión de carga general:
+  1. El sub-TOC M3 contiene 14 encabezados etiquetados y dos acordeones (16 enlaces). La aserción heredada esperaba 13 encabezados/15 enlaces y tamaño de IDs 12; los encabezados adicionales proceden de la sección de preinstalación y están presentes en el HTML fuente.
+  2. La prueba de reapertura leía el foco inmediatamente después de que `openMenu()` programara el foco mediante `requestAnimationFrame`; no esperaba que el TOC terminara de cargar ni que el buscador quedara habilitado. Se observó el enlace activo visible y el href correcto.
+- El resto de navegación, deep links, retorno al índice, teclado, búsqueda y drawer pasó en las resoluciones probadas.
+- Corrección de QA: derivar el número esperado de encabezados del HTML fuente + dos acordeones; comprobar unicidad sobre todos los enlaces; esperar TOC listo y foco del buscador antes de medir la reapertura.
+- No se modifica `navigation.js` ni el comportamiento productivo. Repetir Chromium antes de cerrar el hallazgo.
