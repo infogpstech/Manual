@@ -49,9 +49,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 ## MAN-M12-PRIVACY-001 — datos visibles en formulario de orden de trabajo
 
-- Estado: COMPLETADO.
-- No se pudo confirmar que los datos rellenados fueran ficticios; por prevención, la vista web ahora usa un SVG que oculta identidad, teléfonos, dirección, datos del vehículo, seriales y números SIM/IMEI, y muestra valores Dash genéricos.
-- El archivo original `dashcam_82ecc4246868fd65.webp` permanece intacto en assets; la figura conserva etiquetas, formato y recuadros de registro. El logotipo se trasladó a «Consideraciones finales» y se eliminó texto duplicado.
+- Estado: PARCIAL — vista web enmascarada; archivo original aún accesible en assets.
+- El SVG oculta identidad, teléfonos, dirección, ciudad, datos del vehículo, seriales y SIM/IMEI; conserva etiquetas y campos. El original `dashcam_82ecc4246868fd65.webp` permanece intacto por preservación, por lo que la ruta directa sigue exponiendo los valores.
+- Cierre requerido: reemplazar/retirar el recurso público mediante una vía binaria segura o confirmar documentalmente que los datos son ficticios. Bloqueo: BLK-018.
 
 ## MAN-M7-VISUAL-001 — cotejo de fotografías Ford
 
