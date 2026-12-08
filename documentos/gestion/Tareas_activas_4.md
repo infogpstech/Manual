@@ -109,3 +109,14 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Estado: IMPLEMENTADO; inspección visual post-cambio pendiente.
 - Las figuras del dispositivo y arnés se agruparon en una disposición de dos columnas antes del texto, como en Word/PDF p.1; en móvil se apilan sin scroll horizontal.
 - Verificar visualmente tamaño relativo, proporción, orden y alineación en 390 y 1366 px antes de cerrar.
+
+
+## MAN-M11-LAYOUT-005 — restituir composición visual de la fuente (2026-12-08)
+
+- Objetivo: corregir la disposición introducida por MAN-M11-LAYOUT-004 tras comprobar que la interpretación «dos columnas lado a lado» no coincide con PDF/Word p.1.
+- Fuente: `GPS Tracker ST.pdf` p.1 y `GPS Tracker ST.docx` p.1; artifact de cotejo 16213143111.
+- Requisito: mostrar la vista del dispositivo junto al texto introductorio/recomendaciones; colocar el diagrama del arnés debajo de ese bloque, centrado y con sus etiquetas. Mantener los recursos originales, sus proporciones, alt y pies informativos.
+- Responsive: escritorio permite ajuste de texto sin reducir excesivamente el dispositivo; móvil apila en el orden fuente sin anteponer el arnés al texto. Evitar overflow y cajas de altura forzada.
+- Restricciones: no alterar el pinout, la tabla, los textos de seguridad ni la discrepancia documental PDF/Word del pin 87a. No editar los documentos fuente.
+- Criterios de aceptación: comparación lado a lado con renders PDF/Word y web a 390/768/1366 px; posición y orden fuente reproducidos; tamaño relativo razonable; ambas imágenes cargan una vez; alt presente; cero overflow/errores; inspección manual de capturas. Code Review y QA posterior obligatorios.
+- Respaldo previo obligatorio: conservar blobs exactos del HTML y CSS antes de modificar. El respaldo de la implementación actual es el HEAD auditado `b358f0354809364ba13e4d6968cb2b957048deec`; no reutilizar el backup anterior a MAN-M11-LAYOUT-004 como sustituto de la versión actual.

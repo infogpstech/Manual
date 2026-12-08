@@ -1701,3 +1701,14 @@
 - Se movieron las dos figuras al inicio del contenido y se creó `.m11-source-image-pair`: dos columnas en escritorio (máximo 760 px), una columna en móvil (≤850 px), sin carrusel ni scroll horizontal.
 - Respaldo exacto pre-cambio (Git blob): modulos/modulo11.html 338f212bd92b5e031b5f70875fcf37906c723f0e; assets/css/style.css e36c07dd86da5860873a6a9b305d6328a3c9453b. Copias temporales no versionadas, conforme a Normas_repositorio.md.
 - La modificación se limita a la posición de las figuras y CSS específico M11. Inspección visual post-cambio pendiente; no cerrar paridad hasta comparar 390/1366 px.
+
+
+## Checkpoint MAN-M11-LAYOUT-004-AUDIT — cotejo posterior a cambio y corrección de criterio (2026-12-08)
+
+- HEAD auditado: `b358f0354809364ba13e4d6968cb2b957048deec`; rama `redesign/manual-ux-2026-11-30`. La rama `main` no se modificó.
+- Workflow M11 render: run 48158146488, job 147803067279 SUCCESS, artifact 16213143111. Fuentes PDF p.1/Word p.1 renderizadas; capturas web 360/390/768/1366 disponibles.
+- Inspección visual directa: la ficha anterior decía que la fuente colocaba dispositivo y arnés lado a lado; esa lectura era incorrecta. En la fuente, dispositivo + texto introductorio/recomendaciones forman el primer bloque y el arnés aparece debajo, centrado. La web actual coloca ambas imágenes juntas antes del texto, con tamaño relativo distinto.
+- Resultado: MAN-M11-LAYOUT-004 no se acepta como paridad visual. Se registra MAN-M11-LAYOUT-005 para corregir el orden y la composición. No se modificó código productivo en este commit documental.
+- QA técnico: 4 imágenes, 0 rotas, 0 overflow, 0 errores JS/consola; no acredita fidelidad de composición. M11 mantiene pendiente privacidad del formulario rellenado.
+- Evidencia: artifact `qa-visual-render-m11-st907-34`, ID `16213143111`; SHA-256 `02c9b2f484aaf5f66d2bc52333612152835d5bfed4f45c7aa21e87975666d731`.
+- Próximo paso inmediato: auditar HTML/CSS afectados, crear respaldo exacto y ejecutar MAN-M11-LAYOUT-005 en la rama de trabajo.

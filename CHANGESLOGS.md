@@ -78,3 +78,10 @@
 ## 2026-12-08 — MAN-M11-LAYOUT-004
 - Se alineó la disposición de las figuras ST-907 con la fuente: dispositivo y arnés lado a lado en escritorio, apilados en móvil, sin carrusel ni scroll horizontal.
 - Inspección visual post-cambio pendiente.
+
+
+## 2026-12-08 — MAN-M11-LAYOUT-004-AUDIT
+- Se inspeccionaron renders PDF/Word p.1 y capturas web M11 del run 48158146488 (artifact 16213143111).
+- Se corrigió el criterio de la auditoría: la fuente no presenta dispositivo y arnés lado a lado; el dispositivo acompaña al texto introductorio y el arnés aparece debajo. La composición web actual no conserva ese orden ni escala relativa.
+- Se registró MAN-M11-LAYOUT-005 para restaurar el flujo fuente. Sin cambios productivos en este commit.
+- QA técnico PASS en carga/overflow/errores; fidelidad visual NO PASS. Privacidad del formulario sigue abierta.

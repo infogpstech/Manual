@@ -101,3 +101,17 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - Implementación: mover ambas figuras a un contenedor común antes del texto introductorio/11.1, con dos columnas en escritorio (ancho máximo 760 px) y una columna en móvil (≤850 px). Las figuras siguen siendo independientes, con alt y pies propios; no se usa carrusel ni scroll horizontal.
 - Respaldo exacto pre-cambio: modulos/modulo11.html blob 338f212bd92b5e031b5f70875fcf37906c723f0e; assets/css/style.css blob e36c07dd86da5860873a6a9b305d6328a3c9453b.
 - Estado: implementación aplicada; cotejo visual post-cambio pendiente. No marcar fidelidad de disposición como aprobada hasta revisar escritorio y móvil.
+
+
+## MAN-M11-LAYOUT-004 — cotejo visual posterior a implementación (2026-12-08)
+
+- Evidencia: workflow «QA visual renderizado M11 ST-907», run 48158146488, artifact 16213143111, generado desde HEAD `b358f0354809364ba13e4d6968cb2b957048deec`. Se inspeccionaron las páginas renderizadas PDF p.1 y Word p.1, y las capturas web mobile 390 px, tablet 768 px y desktop 1366 px.
+- Corrección de la premisa de la ficha anterior: la fuente **no** presenta dispositivo y arnés lado a lado. En PDF p.1 y Word p.1, el dispositivo aparece junto al texto introductorio/recomendaciones en la zona superior; el diagrama del arnés aparece después, debajo del texto, centrado y con sus llamadas laterales. La ficha anterior interpretó incorrectamente la composición fuente.
+- Estado web observado: `.m11-source-image-pair` presenta ambas imágenes antes del texto, en dos columnas en escritorio y apiladas en móvil. En 1366 px el dispositivo ocupa un bloque visual desproporcionado frente al tamaño relativo de la fuente; el arnés queda reducido en la columna contigua. En 390 px la imagen del dispositivo precede inmediatamente al arnés y ambos desplazan el texto introductorio hacia abajo. En 768 px los contenedores de imagen conservan una caja alta y la composición no reproduce el flujo de la fuente.
+- Medidas DOM reportadas (ancho×alto): dispositivo 372×630 px (desktop), 334×566 px (390), 710×768 px (768); arnés 372×250 px (desktop), 334×225 px (390), 710×478 px (768). Son cajas renderizadas, no dimensiones intrínsecas; no inferir deformación a partir de ellas sin inspeccionar object-fit. Los recursos cargan y no hay overflow.
+- Clasificación: composición/posición/escala relativa y orden de lectura.
+- Impacto: el lector ve primero dos figuras paralelas, mientras que la fuente integra el dispositivo con la explicación y reserva el diagrama del arnés para el bloque siguiente. La posición y jerarquía visual cambian en móvil y escritorio.
+- Recomendación: restaurar una composición equivalente a la fuente: vista del dispositivo junto al texto introductorio/recomendaciones (ajuste de texto controlado en escritorio y apilado natural en móvil); diagrama del arnés centrado debajo de ese bloque, conservando sus etiquetas y proporción. Mantener ambas figuras originales, alt y pies útiles. No modificar la tabla ni inferir funciones de pines. La discrepancia PDF/Word del pin 87a permanece separada.
+- QA técnico del artefacto: cuatro viewports (360/390/768/1366), cuatro imágenes cargadas, cero rotas, cero overflow, cero errores JS/consola; heading sin solapamiento. Estos resultados confirman estabilidad de carga, no fidelidad de composición.
+- Privacidad pendiente independiente: `st907_orden_trabajo.webp` continúa exponiendo el formulario fuente con identificadores; no se declara resuelto.
+
