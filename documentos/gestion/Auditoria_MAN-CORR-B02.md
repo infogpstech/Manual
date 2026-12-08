@@ -42,3 +42,15 @@ La tabla incluye GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID. La au
 
 ## Estado
 Auditoría de contenido completada; implementación autorizada. No se modificó código durante esta auditoría.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldo exacto:** modulos/modulo1.html SHA `445240b1d1557297855a0a066de01fd8778be8c5`.
+- **Archivo actualizado:** SHA `4960333488d81084d8ddc3d23bafcb2032ca8fb8`.
+- **Contenido:** 14 definiciones fuente completas y en orden; «Ubicación (Pooling)» restituido; GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID permanecen como siete entradas complementarias.
+- **Aclaraciones:** compatibilidad/autorización, procedimiento, alimentación/señales, observaciones y verificación permanecen como complemento, sin sustituir fuente.
+- **Responsive:** wrapper del glosario ahora incluye table-scroll--wide, reutilizando min-width 520px existente; no se modifica CSS/JS.
+- **Code Review estático:** PASS; 21 filas, orden 14+7, sin pérdida de complementos ni alteración de otras secciones.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390/768/1366 px. A 390: tabla 520px, wrapper 332px, scroll interno activo e indicación visible; a 768/1366 no se requiere scroll. documentElement.scrollWidth coincide con viewport.
+- **Limitación:** mockup focalizado PASS; render integrado del sitio completo pendiente por falta de red.

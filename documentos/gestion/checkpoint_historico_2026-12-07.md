@@ -563,3 +563,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Alcance: diagnóstico inicial, fallas comunes, GPS sin ubicación, reportes retrasados, reclamos, batería, relé, bloqueo, botón de pánico y derivación técnica.
 - Fuente Word específica no identificada; renderizar HTML/PDF índices109–115 como contexto y reutilizar evidencias M6/M7 para referencias cruzadas. No atribuir fuente inexistente.
 - No modificar código productivo durante la fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-CIERRE-099 (2026-12-07)
+- M8 CERRADO por QA-VIS-077. Evidencia: PDF/HTML índices109–115 (7 páginas), web 360/390/768/1366.
+- Web: 4 acordeones, 3 tablas, 3 iconos de advertencia, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola. Tabla principal con scroll horizontal y aviso visible en móvil.
+- Sticky se solapa con 8.1.1 en 360/390/768. M8 corresponde al capítulo X «Revisión por falla»; no se identificó DOCX específico.
+- Web artefacto 16115617635 SHA-256 514988e50e75fccfbf49d2ce07013c39cb550139dc26de1c45297c89593d5b5a.

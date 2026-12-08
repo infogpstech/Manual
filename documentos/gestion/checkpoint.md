@@ -26,15 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-CIERRE-099 (2026-12-07)
-- M8 CERRADO por QA-VIS-077. Evidencia: PDF/HTML índices109–115 (7 páginas), web 360/390/768/1366.
-- Web: 4 acordeones, 3 tablas, 3 iconos de advertencia, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola. Tabla principal con scroll horizontal y aviso visible en móvil.
-- Sticky se solapa con 8.1.1 en 360/390/768. M8 corresponde al capítulo X «Revisión por falla»; no se identificó DOCX específico.
-- Web artefacto 16115617635 SHA-256 514988e50e75fccfbf49d2ce07013c39cb550139dc26de1c45297c89593d5b5a.
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M9-INICIO-100 (2026-12-07)
 - M9 iniciado; tarea activa Tareas_activas_47.md. Web modulos/modulo9.html.
 - Fuentes: Word Parte VI párrs.23–75 (casos especiales/modelos restringidos); Word Parte VII párrs.555–721 y PDF M6 pp.100–108 (desinstalación/reactivación).
@@ -318,4 +309,18 @@
 - **Tarea realizada en este commit:** cotejo directo PDF/DOCX y auditoría de la tabla web; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; restaurar definiciones completas y cambiar el término; comprobar scroll horizontal y legibilidad de tabla a 390/768/1366 px.
 - **HEAD anterior:** 17179b5be0debf0306a8b82be7a5ad96fe735767. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B02-IMPLEMENTACION-130 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-B02 — restituir glosario y terminología fuente M1.
+- **Archivo:** modulos/modulo1.html, tabla 1.4.
+- **Respaldo exacto:** SHA `445240b1d1557297855a0a066de01fd8778be8c5`.
+- **Archivo actualizado:** SHA `4960333488d81084d8ddc3d23bafcb2032ca8fb8`.
+- **Contenido:** 14 definiciones fuente completas en orden; «Ubicación (Pooling)» restituido. GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID permanecen como siete términos complementarios.
+- **Responsive:** wrapper añade table-scroll--wide y reutiliza min-width 520 px existente; a 390 px scroll interno activo e hint visible; 768/1366 px sin necesidad de scroll. Sin overflow de página.
+- **Code Review estático:** PASS; 21 filas, 14+7, precauciones actuales conservadas, otras secciones intactas.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390/768/1366; capturas inspeccionadas.
+- **Fuentes:** PDF SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; DOCX I SHA `49f85292df0ae2eabe6e7ec538f9025ef462ce84`. Fuentes no modificadas.
+- **Limitación:** render integrado del sitio completo pendiente por falta de red; mockup focalizado PASS.
+- **Siguiente tarea:** MAN-CORR-B03 — resolver terminología GNSS («Triangulación»/«Trilateración») mediante decisión técnica documentada.
+- **HEAD anterior:** 1d088e19858d5de7cc1589c5a28667b1e2e79131. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

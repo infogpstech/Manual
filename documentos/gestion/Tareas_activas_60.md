@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** EN IMPLEMENTACIÓN — fuentes cotejadas y auditoría completada.
+- **Estado:** IMPLEMENTACIÓN Y PREVISUALIZACIÓN LOCAL COMPLETADAS; integración del sitio completo pendiente de red.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-B02-INICIO-129.
 
 ### Fuentes
@@ -50,6 +50,14 @@ Conservar después de las 14 entradas fuente: GNSS, Trilateración, A-GPS, TTFF,
 - Archivo: modulos/modulo1.html, tabla de 1.4 Glosario.
 - No modificar CSS/JS, otras tablas, fuentes PDF/DOCX ni otros módulos.
 - Mantener wrapper .table-scroll, role=region, tabindex=0 y aviso de desplazamiento.
+
+### Resultado de implementación y previsualización
+- Respaldo exacto: modulos/modulo1.html SHA 445240b1d1557297855a0a066de01fd8778be8c5; archivo actualizado SHA 4960333488d81084d8ddc3d23bafcb2032ca8fb8.
+- Se restauraron los atributos fuente en las 14 filas originales y el término «Ubicación (Pooling)». Las siete entradas complementarias permanecen en el orden original después de las 14.
+- Se añadió la clase table-scroll--wide al wrapper del glosario para activar el min-width existente de 520 px; no se modificó CSS/JS.
+- Code Review estático: PASS; 21 filas, 14 términos fuente primero y 7 complementarios después. Las definiciones contienen todos los atributos de PDF p.8/DOCX p.9 y conservan precauciones actuales.
+- Mockup Playwright 1.57.0 / Chromium 144.0.7559.96: 390/768/1366 px. A 390, tabla 520 px dentro de wrapper 332 px, scroll interno activo e hint visible; a 768/1366 no requiere scroll; documentElement.scrollWidth coincide con viewport en todos los tamaños. Capturas revisadas.
+- PDF/DOCX fuente no modificados; el resto del módulo permanece intacto.
 
 ### Criterios de aceptación
 1. Los 14 términos fuente y todos sus atributos están completos y en orden.

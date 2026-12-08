@@ -2652,3 +2652,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se definió restaurar las 14 entradas fuente y conservar GNSS, Trilateración, A-GPS, TTFF, GSM/LTE, IMEI e ICCID como complementarias.
 - Se crearon Auditoria_MAN-CORR-B02.md, Plan_MAN-CORR-B02.md y Tareas_activas_60.md; backlog y maestro actualizados.
 - No se modificó código productivo en este commit. Próximo: respaldo exacto y edición de la tabla.
+
+## 2026-12-07 — MAN-CORR-B02: restaurar glosario M1
+- modulos/modulo1.html: restituidos los atributos fuente de las 14 definiciones y «Ubicación (Pooling)»; siete términos GNSS/telemática complementarios conservados al final.
+- Se añadió table-scroll--wide al wrapper existente para activar el desplazamiento interno en móvil; no se modificó CSS/JS.
+- Respaldo 445240b1d1557297855a0a066de01fd8778be8c5; archivo actualizado 4960333488d81084d8ddc3d23bafcb2032ca8fb8.
+- Code Review PASS; mockup 390/768/1366 PASS, sin overflow de página; hint visible solo cuando hay scroll.
+- Próxima tarea: MAN-CORR-B03 — resolver «Triangulación»/«Trilateración».
