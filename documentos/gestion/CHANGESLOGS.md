@@ -12010,3 +12010,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Registrado MAN-M5-CONT-001: texto de desmontaje de páginas 38–39 permanece en M5 mientras las imágenes de procedimiento fueron reubicadas en M6; el texto no se encontró en M6.
 - QA responsive general falló en workflow 48130173808 (149 ejecuciones, 84 incidencias); no se declara cierre de QA M5.
 - Actualizados auditoría M5, tareas activas y checkpoint. No se modificó contenido productivo.
+
+## 2026-12-08 — auditoría visual M5/M6
+
+- M5: inventario visual revisado; se precisó que el bloque de desmontaje en M5 duplica conceptualmente la versión reorganizada en M6. Se registró además metatexto «Este manual no recomienda…».
+- M6: revisión directa de manual038.png y manual039.png; cinco figuras de desmontaje en orden lógico. Se registró diferencia entre la composición escalonada de la fuente y la disposición apilada web, además de ausencia del triángulo amarillo junto a la nota de daños accidentales en §6.5.
+- Se mantiene el icono rojo de §6.6 por riesgo eléctrico. QA técnico M6 MAN-M6-VISUAL-001 PASS; auditoría visual general sigue abierta.
+- Actualizados registros de auditoría, tareas activas y checkpoint. Sin cambios productivos.
