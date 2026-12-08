@@ -2034,3 +2034,16 @@
 - Artifact `qa-rendered-m7-487` ID `16220583360`: wrapping y ausencia de scroll interno PASS; ancho Volvo 432 px natural respetado en desktop, pero 320–430 px generaban overflow porque la imagen conservaba 432 px.
 - CSS actualizado: contenedor `max-width:432px`, imagen `width:auto!important; max-width:100%!important`; desktop conserva 432 px naturales y móvil se ajusta al ancho disponible.
 - Re-test M7/global pendiente.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — M1 (2026-12-08)
+
+- HEAD auditado: \`c8d2d2af027a67b8946101ac6fe81efb067ccc39\`; rama de trabajo \`redesign/manual-ux-2026-11-30\`.
+- Base \`main\` observada: \`9371492ebe968f9b4f6913d1d6f5e319c5e063e9\`. No se realizaron escrituras en \`main\`.
+- Se verificó el README disponible: \`README.txt\`; no existe \`README.md\` en la raíz de esta rama.
+- Se revisaron las normas vigentes \`NORMAS_DESARROLLO.md\` y \`Normas_repositorio.md\`, el plan rector, tareas activas, registro maestro, checkpoint y lista Beta. La norma visual requiere evidencia renderizada y no permite declarar paridad por inspección de código.
+- M1: fuente HTML p.5–8 mapeada; las imágenes de página tienen SHA común \`86198cf2377bcb49ce9d61f5cdf5984548e822bf\` y no contienen figuras técnicas independientes. M1 web tiene tres iconos de aviso, proporción CSS intrínseca y tabla con scroll interno intencional.
+- Se amplía el workflow \`.github/workflows/qa-source-visual-m1.yml\` para producir renders de fuentes y capturas web de M1 a 390/1366 px, con manifiesto de dimensiones, carga, proporción y overflow. Respaldo previo del workflow: \`41061be74b71229d101439ae823673af5bc253db\`.
+- No se modificaron módulos HTML, CSS/JS productivos, imágenes ni documentos fuente. No se declara M1 cerrado: falta inspeccionar manualmente las capturas PDF/Word/web generadas por Actions.
+- Siguiente paso: revisar los artefactos focalizados de M1; corregir únicamente diferencias visuales confirmadas y completar M1 antes de iniciar M2.
+- \`main\` permanece sin cambios.

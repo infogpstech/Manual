@@ -94,3 +94,17 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 
 - Se amplía MAN-M3-EDIT-001: duplicación de numeración en 3.1.2 y 3.1.3. El Word Parte III usa secciones 9–12, por lo que la jerarquía web debe reconstruirse por correspondencia temática; no copiar números sin cotejo.
 - Se registra MAN-M3-EDIT-002: el texto web «Para evitar duplicar esa lista… indicados en la fuente» es metatexto de edición y no se encontró en Word Parte III. Mantener el contenido técnico y retirar la referencia a la fuente en fase autorizada.
+
+
+## Reinicio de auditoría M1 — cotejo de fuentes y evidencia visual (2026-12-08)
+
+- Rama auditada: \`redesign/manual-ux-2026-11-30\`; HEAD de inicio \`c8d2d2af027a67b8946101ac6fe81efb067ccc39\`.
+- Fuentes: \`documentos/fuentes/manual/manual.html\`, páginas 5–8; PDF consolidado y Word Parte I como referencias complementarias.
+- El HTML fuente sitúa la introducción en p.5, presaberes en p.6, conocimientos/habilidades en p.7 y términos/glosario en p.8. El glosario se conserva al final del Manual web, después de M12, como adaptación estructural autorizada.
+- Las imágenes de página \`manual005.png\`–\`manual008.png\` comparten SHA \`86198cf2377bcb49ce9d61f5cdf5984548e822bf\` (4,946 bytes cada una). La inspección directa de p.6 muestra un fondo prácticamente blanco con dos marcas azules; el texto de la página está posicionado como capas HTML. Estas imágenes no aportan figuras técnicas independientes para migrar.
+- M1 web actual (\`modulos/modulo1.html\`, blob \`2c7d407de1311f8c44a5849c3a411febe73e3d14\`) contiene tres imágenes: dos \`warning_icon.png\` amarillas y una \`warning_icon1.png\` roja. Las tres están dentro de sus bloques \`.warning-box\`; no se identifican fotografías, diagramas ni capturas técnicas fuente omitidas en las páginas 5–8.
+- Las tres señales son iconografía de advertencia añadida al diseño web, no sustitutos de figuras del documento fuente. CSS global: ancho 34 px, altura automática y \`object-fit:contain\`; el PNG intrínseco es 1798×1963 (proporción aproximada 0.916:1). La medición renderizada final queda sujeta al manifiesto y capturas Chromium.
+- La tabla de ubicación de componentes está contenida en \`.table-scroll--wide\`; su desplazamiento interno es intencional para conservar lectura de columnas y no debe confundirse con overflow horizontal de la página.
+- No se aplica una corrección productiva por ahora: el cotejo estático no demuestra una omisión de figuras fuente. Se amplió \`.github/workflows/qa-source-visual-m1.yml\` para renderizar PDF/Word y capturar M1 web a 1366 y 390 px, midiendo carga, ubicación de iconos, proporción, paneles y overflow.
+- Estado M1: auditoría de inventario y contexto de figuras fuente completada; comparación renderizada PDF/Word/web pendiente de inspección manual de los artefactos. No declarar paridad visual ni avanzar a M2 hasta revisar esas capturas.
+- Respaldo exacto del workflow previo: blob \`41061be74b71229d101439ae823673af5bc253db\`. No se modificó HTML/CSS/JS productivo ni los documentos fuente.

@@ -67,3 +67,12 @@ El texto «Use siempre Add-a-Fuse» en el bloque de fusibles no aparece localiza
 - HTML vigente M1 (`modulos/modulo1.html`, blob `2c7d407de1311f8c44a5849c3a411febe73e3d14`): tres iconos de aviso (dos amarillos y uno rojo), una tabla de ubicación de componentes; no contiene el glosario. El glosario se trasladó a M12 mediante commit `1c2b5c803a5ce01f260e4c75f6bac60733f55faf`.
 - QA global run `48164736819` (commit del traslado): no se reportan fallos M1; el workflow general falla por incidencias M3/M6/M7/M10. La revisión anterior `48162724041` midió los tres iconos a 34×37 px (proporción natural 1798×1963), cero imágenes rotas/alt ausentes, cero overflow de página y cero errores JS. No hubo cambios CSS en el commit de traslado.
 - Resultado: inventario/semántica/proporción de iconos M1 CERRADOS; el cotejo textual integral sigue PARCIAL por la limitación de páginas renderizadas, aunque el Word aporta el contenido fuente. La afirmación «Use siempre Add-a-Fuse» continúa abierta para decisión técnica/editorial.
+
+
+## Reinicio MAN-AUDIT-M1-M12-RESTART-001 — inventario de fuente y geometría (2026-12-08)
+
+- La referencia prioritaria \`documentos/fuentes/manual/manual.html\` enlaza una imagen de página por cada página 5–8; los cuatro PNG comparten SHA \`86198cf2377bcb49ce9d61f5cdf5984548e822bf\`. No se identifican fotografías, diagramas o figuras técnicas independientes en esas páginas.
+- El texto fuente se distribuye en p.5 (introducción), p.6 (presaberes), p.7 (conocimientos y habilidades) y p.8 (términos/glosario). El glosario permanece trasladado al final de M12; no debe reinsertarse en M1.
+- Inventario web vigente: tres iconos de aviso, dos amarillos y uno rojo, todos dentro de \`.warning-box\`. Recursos de 1798×1963 px; CSS de 34 px de ancho con altura automática, sin deformación por regla estática.
+- No se confirma ninguna imagen fuente omitida ni fuera de contexto en M1. La validación de tamaño, alineación y flujo responsive queda pendiente de capturas comparativas PDF/Word/web.
+- Se incorpora captura web focalizada en el workflow existente; manifiesto de geometría y capturas de 390/1366 px pendientes de ejecución e inspección.

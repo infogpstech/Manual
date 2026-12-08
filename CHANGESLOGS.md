@@ -290,3 +290,10 @@
 ## 2026-12-08 — MAN-IMG-LAYOUT-004G / overflow móvil M7
 - La imagen Volvo conserva el límite natural de 432 px en escritorio, pero se ajusta a `max-width:100%` en móvil para evitar overflow a 320–430 px.
 - Backup CSS blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`; re-test pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · evidencia visual focalizada M1
+- Archivo: \`.github/workflows/qa-source-visual-m1.yml\`.
+- Se añadió el disparador documental de la auditoría M1 y un job Chromium que captura el módulo en escritorio (1366 px) y móvil (390 px).
+- El manifiesto comprueba tres iconos de aviso, carga, pertenencia a sus bloques, proporción intrínseca, paneles expandidos, ausencia de overflow de página y errores de consola.
+- No se modificó contenido productivo ni las fuentes. Inspección manual de capturas pendiente.

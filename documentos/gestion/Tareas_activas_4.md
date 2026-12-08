@@ -251,3 +251,12 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ## MAN-IMG-LAYOUT-004G — corrección de overflow M7 móvil
 - QA M7 run 48170247150: 320/360/390/430 px presentaban overflow por mantener la imagen Volvo a 432 px aunque el viewport era menor. Se conserva el límite de 432 px en el contenedor y se establece `max-width:100%` en la imagen para que reduzca en móvil.
 - Backup CSS blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`; re-test pendiente.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — avance M1 (2026-12-08)
+
+- Estado: AUDITORÍA DE FUENTES PARCIAL; comparación renderizada pendiente.
+- Se confirmó el mapa fuente p.5 introducción, p.6 presaberes, p.7 conocimientos/habilidades y p.8 términos/glosario. El glosario sigue al final de M12.
+- M1 web contiene tres iconos de aviso dentro de sus bloques; no hay figuras técnicas independientes en el contenido fuente HTML p.5–8. No se modificó contenido productivo.
+- Se amplió \`.github/workflows/qa-source-visual-m1.yml\` para generar renders PDF/Word y capturas web M1 escritorio/móvil con métricas de imagen y overflow.
+- Próximo paso: revisar visualmente los artefactos de fuente y web; registrar cualquier diferencia demostrada, implementar solo las correcciones necesarias y cerrar M1 antes de pasar a M2.
