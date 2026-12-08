@@ -34,3 +34,17 @@ Cotejo visual de las páginas fuente 109–115 (`manual109.png` a `manual115.png
 - Tres iconos visibles de 34×37.11 px, proporción natural preservada; tres bloques de advertencia, cero imágenes rotas/alt ausentes y cero overflow.
 - El artifact anterior `qa-m8-visual-434` se mantiene descartado porque medía paneles cerrados.
 - MAN-M8-VISUAL-001 completada.
+
+## MAN-M8-EDIT-001 — referencias al manual y a la fuente (2026-12-08)
+
+- Archivo actual: `modulos/modulo8.html`, blob `d7ebe7034e8948f3f6dbe89558d811ecd534a87d`.
+- Línea 169 aprox.: «En la configuración descrita en este manual…». La indicación debe describir directamente la configuración y aclarar que no es universal, sin referirse al manual.
+- Línea 258 aprox.: «La fuente documenta una lectura puntual de 0,58 mA…». Mantener el valor como ejemplo puntual y no como especificación universal, pero retirar la referencia editorial a la fuente; describirlo como «Se registró una lectura puntual…» si el dato está validado.
+- El resto de las menciones a manual del vehículo, documentación técnica OEM y ficha técnica vigente son referencias técnicas necesarias para la seguridad y no se clasifican como metatexto editorial.
+- Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML/CSS/JS ni recursos.
+
+## QA vigente de M8 — confirmación del run 48134449441
+
+- El job «Chromium · auditoría visual M8» y el job general `chromium-responsive` terminaron en success.
+- La evidencia focalizada válida sigue siendo `qa-m8-visual-436`, ID `16201048154`: cuatro acordeones expandidos, tres iconos visibles a 34×37.11 px, proporción natural preservada, cero imágenes rotas, cero alt ausentes y cero overflow en siete viewports.
+- MAN-M8-VISUAL-001 queda completada para el alcance de figuras/advertencias y responsive. MAN-M8-EDIT-001 permanece abierta como observación editorial separada.
