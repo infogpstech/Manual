@@ -394,3 +394,13 @@
 
 - Los enlaces del índice a formularios y Orden de Trabajo apuntan ahora al ID real de su panel (m3-formularios-recepcion / m3-registro-orden-trabajo), no a IDs generados solo en la copia de análisis del HTML.
 - El destino se resuelve al panel hermano del botón; los encabezados de secciones continúan usando sus IDs estables.
+
+
+## MAN-SRC-097 — completar criterios de tierra, empalmes y seguridad (2026-12-08)
+
+- M4: se añadió selección de punto de tierra aprobado, superficie conductora limpia y libre de pintura/óxido/grasa/aislantes, fijación firme y ausencia de tensión mecánica.
+- M4: se explicitó aislamiento individual de empalmes, ausencia de filamentos expuestos y prevención de contacto accidental con otros conductores/chasis.
+- M5: se añadieron criterios de suspensión ante falta de diagrama, señal desconocida, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión.
+- Auditoría: `Auditoria_MAN-SRC-097_M4-M5-CIRCUITOS.md`; plan: `Plan_MAN-SRC-097_M4-M5-CIRCUITOS.md`.
+- Revisión estática; sin navegador ni QA visual. Sin valores, pinouts ni procedimientos OEM universales.
+- **Siguiente bloque:** actualizar matriz/registro maestro y continuar con las brechas de antena/periféricos sujetas a fuentes OEM.

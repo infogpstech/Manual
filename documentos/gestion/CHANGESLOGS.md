@@ -11672,3 +11672,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-08 — Destinos reales de enlaces del índice M3
 - Los enlaces a acordeones anidados utilizan el ID del panel real, evitando hashes que solo existían en la copia DOMParser usada para construir el índice.
+
+
+## 2026-12-08 — MAN-SRC-097: completar criterios eléctricos generales M4/M5
+- M4: punto de tierra aprobado, superficie limpia/conductora, firmeza y sin tensión mecánica; aislamiento individual de empalmes y prevención de contacto accidental.
+- M5: criterios de suspensión ante falta de diagrama, circuito desconocido, método no autorizado o riesgo de intervenir redes/sistemas críticos/alta tensión.
+- Auditoría y plan: `Auditoria_MAN-SRC-097_M4-M5-CIRCUITOS.md`, `Plan_MAN-SRC-097_M4-M5-CIRCUITOS.md`.
+- Revisión estática; sin QA visual. Checkpoint incluido en el commit.
