@@ -545,3 +545,13 @@
 - No se añadieron restricciones para conductores/usuarios, representantes autorizados, normas ni interpretaciones legales no documentadas.
 - Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`; commit de auditoría `e9360eda60c5dbcdf66f6db953d5412088032ef6`.
 - QA M2 posterior al cambio pendiente.
+
+
+## MAN-NAV-002 — subíndice M3 omite encabezados anidados (2026-12-08)
+
+- Run `48101974746`, job `147603423719`: la prueba de navegación avanzó hasta buscar `m3-inicio-procedimiento-instalacion` en `.toc-sublist` y falló por timeout.
+- Causa: `navigation.js` filtra los encabezados M3 a los que tienen como panel más cercano el panel raíz, excluyendo encabezados dentro de paneles secundarios.
+- El índice general sí aparece; falta parte del subíndice M3. Se corregirá el generador para incluir todos los `h2[id^='m3-']` descendientes del panel raíz, manteniendo acordeones y orden documental.
+- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`.
+- Respaldo `navigation.js`: blob `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`.
+- Estado: auditoría/plan; implementación y QA Chromium pendientes.

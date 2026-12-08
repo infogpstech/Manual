@@ -1402,3 +1402,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - MAN-M2-PERIF-QA-001 queda cerrada con PASS en run `48101768219`, job `147602692231`, artefacto `16185722213`: 8/8 viewports, 3 acordeones, 7 galerías, 18 figuras con alt, cero overflow/errores y offset sticky correcto.
 - Siguiente bloque: `MAN-M2-PRIVACY-001`, ajustar el alcance del párrafo de privacidad del micrófono a la fuente HTML p.87. Auditoría/plan: `Auditoria_Plan_MAN-M2-PRIVACY-001.md`.
 - No cerrar MAN-M2-PERIFÉRICOS-001 completa mientras compatibilidad/conector de antena y ubicación de micrófono dependan de ficha OEM o validación del vehículo.
+
+
+### MAN-NAV-002 — recuperar encabezados M3 en el subíndice lateral
+- Hallazgo: el filtro del constructor TOC omite encabezados `h2[id^='m3-']` anidados dentro de paneles secundarios; la prueba no encuentra `m3-inicio-procedimiento-instalacion`.
+- Acción: incluir todos los encabezados M3 descendientes del panel raíz, conservando acordeones y orden documental.
+- Auditoría/plan: `Auditoria_Plan_MAN-NAV-002.md`.
+- Estado: auditoría/plan registrados; implementación y Chromium pendientes.
