@@ -622,3 +622,11 @@
 - Se actualizó `scripts/qa/visual-manual.cjs` para verificar 3 grupos, layout responsive M7 (fila en escritorio, columna en móvil), inventario Ford y semántica de color.
 - Respaldos: M7 HTML `dd3170f227c27d091edf7bc314ff52ee61f77d06`; QA `18f5f18f814bae3ba3a5378caf6227c8cb18be54`.
 - Captura M7 posterior y QA responsive pendientes.
+
+
+## Rectificación M7-IMG-010 y reparación del QA visual (2026-12-08)
+
+- La revisión del HTML vigente confirma que la semántica de advertencias ya es correcta: la precaución eléctrica utiliza `warning_icon1.png` rojo y la variación de configuración de motocicletas utiliza `m7_advertencia_circuito.png` amarillo. No se cambia ninguno.
+- El HTML contiene dos recursos físicos con extensiones distintas (`ford-territory-2025-fusilera-fisica.png` y `ford-territory-2025-fusilera-fisica.webp`); no se elimina ninguno hasta cotejar sus bytes/figuras fuente. La composición combinada RY02/F29 está integrada y las WEBP antiguas RY02/F29 no se referencian.
+- La implementación M7 de tres grupos accesibles se mantiene. Se corrigió el cierre sintáctico del objeto de métricas en `scripts/qa/visual-manual.cjs` y el split de clases para reconocer `image-sequence--m7`.
+- El QA Chromium posterior a este ajuste determinará la aceptación; la auditoría visual global M7 sigue abierta.
