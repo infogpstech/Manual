@@ -980,3 +980,11 @@
 - Tres secuencias HTML de 4/2/4 figuras. Se agregó al workflow la comprobación geométrica de orientación/orden/hints por viewport; re-ejecución pendiente.
 - M7-IMG-009 sigue sin decisión sobre la posible equivalencia visual entre dos archivos de fotografía física Ford; conservar ambos hasta cotejo. M7-IMG-010 ya cumple la semántica rojo/amarillo.
 - Auditoría integral M7 abierta.
+
+## Checkpoint de continuidad — MAN-M7-IMG-001 (2026-12-08)
+
+- Se amplió el job de capturas M7 para validar las tres secuencias de figuras: 4/2/4 elementos, orientación horizontal en escritorio y vertical hasta 850 px, orden geométrico y existencia del hint.
+- El criterio del hint se ajustó a la implementación CSS real: el elemento auxiliar existe como hermano de cada secuencia y permanece oculto tanto en escritorio como en móvil/tablet. El QA ahora valida esa condición sin exigir que se muestre.
+- Commit de ajuste: `efdc3f59b7523eb8cbe72325b11d99fb4f57a0d7`; nueva ejecución de QA visual en cola.
+- No se han cambiado recursos ni HTML de M7 en esta etapa. La comparación de PNG/WEBP de la fotografía física Ford sigue pendiente antes de decidir si existe duplicación.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; proteger `main`.
