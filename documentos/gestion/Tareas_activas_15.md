@@ -2,7 +2,6 @@
 
 ## MAN-UX110/111-M3-CHROMIUM-01 — completar maqueta visual y validación de composición
 - Fecha: 2026-12-03.
-- Estado: AUDITORÍA COMPLETADA; IMPLEMENTACIÓN EN CURSO.
 - Rama: `redesign/manual-ux-2026-11-30`.
 - Contexto: MAN-UX110/111 está implementada en M3 y QA responsive previo pasó, pero la revisión visual global M1–M10 sigue abierta. El mockup M3 existe en `documentos/gestion/mockups/mockup_editorial_m3.html`.
 - Hallazgos confirmados comparando `modulos/modulo3.html` con el mockup:
@@ -37,7 +36,6 @@
 - Repetir workflow completo para aprobar el cambio de QA.
 
 ### Cierre MAN-UX110/111-M3-CHROMIUM-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit de implementación: 76aa17974c84425e8a79d4d11fba68e690365d4a.
 - QA final: run 47103048251 SUCCESS en los tres jobs (Chromium responsive, navegación/teclado y axe-core); Pages run 47103045431 SUCCESS.
 - Responsive: 63 ejecuciones, 0 fallos; 40 mockups M1–M10 en 360/390/768/1366, 20 páginas productivas M1–M10 y 3 pruebas adicionales M5.
@@ -49,7 +47,6 @@
 
 
 ### Cierre MAN-UX-AUD-128-M5-COAXIAL-FIGURE-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit de implementación productiva: 708a80b1c80b12c096aa446690338fdb9e354862.
 - Commit de mockup/QA: b212d4235b010193bb72d89ed4d2509634afdebf.
 - QA Chromium run 47107004183 SUCCESS: responsive 63 ejecuciones/0 fallos, axe-core SUCCESS y navegación/teclado SUCCESS.
