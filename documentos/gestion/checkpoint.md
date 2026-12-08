@@ -2286,3 +2286,5 @@
 - Página 34: secuencia DOM corregida a tablero → adaptador 12/24 V → toma de corriente → probador (luz tenue/intensa); tablero ocupa fila completa, adaptador/toma comparten fila y el probador se presenta como pareja. El relé permanece bajo su encabezado propio.
 - Se corrigió `scripts/integrar_infografia_m3.py` en commit `512203920cf30989f407cbc295bfc3b500a42d7e`: ahora acepta las tres capas CSS existentes (base, móvil y límite global) sin bloquear por conteo legítimo. La extracción de fuentes está ejecutándose en run `48190565031`; etapa de auditoría DOCX/PDF en curso.
 - QA responsive M3 pendiente después de estos cambios; M3 no está cerrado. Las dos fotografías de recepción p.23 y el par de probador p.34 siguen usando recortes SVG de páginas fuente hasta recuperar/confirmar medios originales.
+
+- Registro de tareas M3 y changelog actualizados en commits `d220a508a6bd059a5ae4d73df995155aede55791` y `1078027863052ad2d6b233670646f2267b57d961`.
