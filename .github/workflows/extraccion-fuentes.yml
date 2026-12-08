@@ -659,6 +659,59 @@ jobs:
           path: extraccion/seleccionada/main-pdf-m4-m7-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Prepare PDF media for M3 source pages 23-35
+        if: ${{ contains(github.event.head_commit.message, '[m3-pdf-media]') }}
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+          from shutil import copy2
+
+          inventory = Path("extraccion/inventario_medios_fuentes.tsv")
+          output = Path("extraccion/seleccionada/main-pdf-m3-media")
+          output.mkdir(parents=True, exist_ok=True)
+          wanted_pages = {str(n) for n in range(23, 36)}
+          selected = []
+          copied = 0
+          seen = set()
+          with inventory.open(encoding="utf-8", newline="") as f:
+              for row in csv.DictReader(f, delimiter=chr(9)):
+                  if row["documento"] != "Manual Borrador.pdf" or row["pagina"] not in wanted_pages:
+                      continue
+                  published = ""
+                  if row["tipo"] == "PDF_EMBEDDED" and row["medio"]:
+                      source = Path(row["medio"])
+                      if source.is_file():
+                          key = source.resolve().as_posix()
+                          if key not in seen:
+                              seen.add(key)
+                              target_name = f"p{row['pagina'].zfill(3)}__{len(seen):02d}__{source.name}"
+                              copy2(source, output / target_name)
+                              published = target_name
+                              copied += 1
+                          else:
+                              published = "duplicate-of-earlier-row"
+                  selected.append({**row, "archivo_publicado": published})
+          if not selected:
+              raise SystemExit("No PDF inventory rows found for source pages 23-35")
+          with (output / "indice.tsv").open("w", encoding="utf-8", newline="") as f:
+              writer = csv.DictWriter(f, fieldnames=list(selected[0]), delimiter=chr(9))
+              writer.writeheader()
+              writer.writerows(selected)
+          print(
+              f"PASS: M3 PDF source index has {len(selected)} rows; "
+              f"{copied} unique embedded media files copied from pages 23-35"
+          )
+          PY
+      - name: Publish PDF media for M3 source pages 23-35
+        if: ${{ contains(github.event.head_commit.message, '[m3-pdf-media]') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: main-pdf-m3-media
+          path: extraccion/seleccionada/main-pdf-m3-media/
+          if-no-files-found: error
+          retention-days: 5
+
       - name: Integrate verified image16 and image17 into M3
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_infografia_m3.py

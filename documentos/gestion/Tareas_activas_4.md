@@ -346,3 +346,13 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - [ ] Eliminar la repetición de \`m1_inspeccion_de_vehiculo_8.png\`; mostrar el compuesto una sola vez y conservar juntos los diagramas de baterías.
 - [ ] Reordenar p.34: tablero, toma/adaptador y después probador; separar la imagen de relé bajo su encabezado.
 - [ ] Ajustar QA global del par exterior p.31 para validar disposición vertical conforme a fuente.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — implementación M3 preparada
+
+- [ ] Inspeccionar artifact \`main-pdf-m3-media\` para localizar fotos independientes p.23 y originales p.34.
+- [ ] Reemplazar recortes p.23/p.34 por medios originales disponibles.
+- [ ] Convertir grupo p.30 a layout estático con los cuatro recursos visibles.
+- [ ] Corregir batería p.33: dos diagramas en fila y compuesto fotográfico una sola vez.
+- [ ] Reordenar p.34 y separar relé p.35.
+- [ ] Mantener par exterior p.31 vertical y actualizar QA global para reflejar fuente.

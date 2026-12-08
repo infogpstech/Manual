@@ -373,3 +373,9 @@
 - Se documentan diferencias confirmadas: grupo 3.1.8 con cuatro imágenes en secuencia, foto compuesta de baterías duplicada, orden incorrecto del bloque p.34 y cuatro SVG recortados de páginas fuente.
 - El par exterior p.31 se mantiene vertical por coincidencia con la fuente; se corregirá la expectativa errónea del QA global.
 - QA responsive global 48175178327 falló con 181 incidencias en varios módulos; QA focalizado M2 sigue PASS.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · detalle M3 p.23–35
+- Se identifica que la versión Word Parte II usa un infográfico de cuatro pasos en p.23, distinto de las dos fotos PDF/HTML; se prioriza PDF/HTML y se extraen medios embebidos PDF.
+- Hallazgos confirmados: secuencia horizontal incompleta p.30; imagen compuesta de baterías repetida p.33; orden incorrecto p.34; recortes SVG de p.23/p.34; par exterior p.31 vertical conforme a fuente.
+- Se añade publicación selectiva de medios PDF M3 p.23–35.

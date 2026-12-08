@@ -2155,3 +2155,14 @@
 - QA responsive global \`48175178327\` terminó con failure (181 incidencias en varios módulos; artifact \`16226320694\`). M2 focalizado sigue PASS. En M3 se confirman visualmente: grupo 3.1.8 incompleto por secuencia horizontal, imagen compuesta de baterías duplicada, orden incorrecto del bloque p.34 y cuatro recortes de páginas fuente.
 - La pareja exterior p.31 se conserva vertical por correspondencia con la fuente; actualizar el test global que espera una fila horizontal.
 - Próximo paso: repetir extracción Parte II; localizar originales p.23; luego implementar de inmediato en M3: reemplazar recortes, corregir grupo 3.1.8, batería y orden p.34; actualizar QA según fuente.
+
+
+## Checkpoint M3 — alcance visual confirmado (2026-12-08)
+
+- Artefacto Word Parte II: run \`48178903017\`, artifact \`16225628971\`; extracción PASS, workflow falló después en \`integrar_infografia_m3.py\` por selector CSS con 3 reglas, no por la extracción.
+- Word Parte II p.23 contiene un infográfico de cuatro pasos, distinto de las dos fotos independientes de PDF/HTML. Se prioriza PDF/HTML para conservar el orden visual actual y se extraen los medios embebidos PDF de páginas 23–35 en artifact \`main-pdf-m3-media\`.
+- M3 p.30: 4 recursos en secuencia horizontal; deben quedar visibles en layout estático.
+- M3 p.31: dos vistas exteriores verticales; la fuente confirma el orden vertical, por lo que se retira la expectativa errónea del QA de fila horizontal.
+- M3 p.33: diagramas serie/paralelo deben ir juntos; \`m1_inspeccion_de_vehiculo_8.png\` es un compuesto de dos fotos y debe usarse una sola vez.
+- M3 p.34: reordenar tablero → adaptador → toma → probador bajo/intenso. Sustituir recortes por Word Parte III image19/image18. Relé queda bajo su propio encabezado p.35.
+- Próximo paso: inspeccionar artifact PDF M3 y ejecutar implementación visual de todos estos hallazgos en una sola etapa M3.

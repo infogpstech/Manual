@@ -267,3 +267,31 @@
   - El bloque de p.34 coloca primero las fotos del probador y después tablero/toma/adaptador; la fuente presenta tablero, toma/adaptador y luego probador. Además, las dos fotos del probador son SVG recortados.
   - El par exterior \`_21/_22\` se mantiene vertical porque así aparece en la fuente p.31; la expectativa global de fila horizontal/scroll es incorrecta y debe ajustarse en QA, no en el contenido.
   - Las fotos de recepción p.23 también son SVG recortados de la página completa; falta localizar los originales de Word Parte II.
+
+
+## M3 — correspondencia visual detallada p.23–35 (2026-12-08)
+
+### Fuente p.23
+- El HTML/PDF presenta dos fotografías independientes de recepción. La versión Word Parte II contiene un infográfico de cuatro pasos (\`image14.png\`), no las mismas dos fotografías; por eso no se usará como sustituto.
+- Las dos figuras web actuales son recortes SVG de \`manual023.png\`. Se requiere inspeccionar los medios embebidos del PDF para localizar originales independientes. Se añade artefacto \`main-pdf-m3-media\` para páginas 23–35.
+
+### Fuente p.30
+- La fuente muestra tres fotografías de inspección interior y un bloque de dos diagramas. La web contiene cuatro recursos, pero los cuatro se agrupan como secuencia horizontal y no quedan visibles simultáneamente.
+- Deben pasar a una disposición estática que muestre los cuatro recursos, sin carrusel, scroll ni hint; mantener orden y contexto de la fuente.
+
+### Fuente p.31
+- La fuente muestra dos vistas exteriores en columna: frontal y trasera. La disposición vertical de la web es correcta. Retirar la semántica/hint de scroll horizontal y corregir la expectativa del test global que exige una fila.
+
+### Fuente p.33
+- La fuente muestra dos diagramas de conexión (serie/paralelo) en una misma fila y, debajo, una imagen compuesta con dos fotografías.
+- La web muestra los diagramas en una sola columna y repite dos veces \`m1_inspeccion_de_vehiculo_8.png\`, que ya contiene ambas fotografías. Corregir a dos diagramas en grid de dos columnas y una sola referencia al compuesto fotográfico, sin recortar.
+
+### Fuente p.34–35
+- Orden fuente p.34: tablero/indicador, accesorio adaptador, toma, probador de brillo tenue y probador de brillo intenso.
+- La web presenta primero los recortes del probador y después tablero/toma/adaptador; reordenar y reemplazar los recortes por los originales Word Parte III \`image19.png\` (tenue/izquierda) y \`image18.png\` (intenso/derecha).
+- La fotografía de relé se mantiene bajo «Selección del relé adecuado» en p.35; separar del bloque de medición de voltaje de p.34.
+- Los diagramas de cable coaxial/fibra óptica corresponden al módulo M5, donde se encuentra el recurso \`m5_cable_coaxial_fibra_optica.webp\`; no duplicarlos en M3.
+
+### Evidencia de extracción
+- Word Parte II completo: run \`48178903017\`, artifact \`16225628971\`. Contiene \`image14.png\` (infográfico de cuatro pasos) y \`image15.png\` (identificación del vehículo); no contiene las dos fotografías independientes del PDF p.23.
+- El workflow terminó en failure después de publicar artefactos, por un guard de integración previo: \`integrar_infografia_m3.py\` detectó tres reglas para \`.img-container.img-area-aseguramiento img\` donde esperaba una. No afectó la publicación de \`parte-ii-media-full\`.
