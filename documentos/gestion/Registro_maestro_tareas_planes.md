@@ -1370,3 +1370,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-M2-PERIF-QA-001 — implementación:** se actualizaron las expectativas del test focalizado a 7 galerías/18 figuras mediante constantes reutilizadas en espera y aserciones. Se conservaron todas las validaciones restantes. Auditoría/plan registrados; el PASS final queda condicionado al nuevo run Chromium.
+
+
+### MAN-M3-BATTERY-QA-001 — alinear test con composición vertical
+- El test Chromium esperaba dos columnas en tablet/escritorio, aunque CSS y checkpoint exigen una columna en todos los tamaños. También exigía que un único pie fotográfico mencionara ambas conexiones, pese a existir dos pies separados.
+- Acción: cambiar expectativa a una columna y validar captions de las dos fotografías por separado. No cambiar HTML/CSS/medios.
+- Auditoría/plan: `Auditoria_MAN-M3-BATTERY-QA-001.md`, `Plan_MAN-M3-BATTERY-QA-001.md`.
+- Estado: auditoría y plan registrados; implementación y nueva prueba pendientes.

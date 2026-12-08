@@ -472,3 +472,13 @@
 - Comparación de alcance: únicamente las expectativas 14/6 fueron sustituidas por constantes 18/7; HTML, CSS, imágenes y contenido productivo permanecen intactos.
 - Commit de auditoría/plan/inicio: `636735f96491ef1ac12bb2e81ba56089cad5d576`.
 - Estado: implementación preparada; pendiente resultado del workflow Chromium sobre este commit.
+
+
+## MAN-M3-BATTERY-QA-001 — inicio de ajuste del test de baterías (2026-12-08)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD verificado: `c8e409b2c04a1fc357b11d4b850d2cdd9ccd8f41`; `main` intacta.
+- Run Chromium: `48100545365`, job `147598373178`, artefacto `16186176009`; FAIL 3 viewports/5 incidencias.
+- Hallazgos: test esperaba dos columnas en escritorio aunque CSS y checkpoint definen una sola columna; además consultaba solo el pie de la primera foto y exigía que mencionara serie y paralelo simultáneamente, aunque son dos figuras con pies independientes.
+- Auditoría: `Auditoria_MAN-M3-BATTERY-QA-001.md`; plan: `Plan_MAN-M3-BATTERY-QA-001.md`.
+- Respaldo script: blob `eff3e26ffe881c61b52bbe429991046a8e0cf8c4`; HTML `7bc6cb89d16ebc6ed863a6eb09df991509408684`; CSS `b8187d691c058d5a66ed10a11e4c361c6622385e`.
+- Fase: auditoría y plan; pendiente implementación del test y nueva ejecución Chromium. No se modifica diseño productivo.
