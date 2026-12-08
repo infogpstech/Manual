@@ -49,8 +49,8 @@ def main():
     html = html_path.read_text(encoding="utf-8")
     pattern = re.compile(r'     <div class="m2-models-overview" aria-label="Modelos GPS de referencia">.*?     </div>', re.S)
     replacement = (
-        '     <figure class="m2-models-source-composition">\\n'
-        f'      <img src="../assets/images/{TARGET_NAME}" alt="Composición de unidades GPS descontinuadas: GV55 y GV100; GV300, GV300N y GV300L; GMT100; y CalAmp, con sus arneses." loading="lazy" decoding="async"/>\\n'
+        '     <figure class="m2-models-source-composition">\n'
+        f'      <img src="../assets/images/{TARGET_NAME}" alt="Composición de unidades GPS descontinuadas: GV55 y GV100; GV300, GV300N y GV300L; GMT100; y CalAmp, con sus arneses." loading="lazy" decoding="async"/>\n'
         '     </figure>'
     )
     updated, count = pattern.subn(replacement, html, count=1)
