@@ -96,3 +96,9 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 
 ### Cobertura de QA por cambios de recursos
 - Se amplió el disparador de QA visual y HTML5 para incluir assets/images/**. Las modificaciones de imágenes ahora ejecutan las pruebas junto con los cambios de HTML/CSS.
+
+
+### Ajuste de lint para validar APIs del navegador
+- El run HTML5/ESLint detectó ResizeObserver como no definido en main.js. Es una API nativa del navegador y el código la utiliza correctamente.
+- Se añadió ResizeObserver como global readonly en scripts/qa/eslint-manual.config.cjs. No se modifica JavaScript de producción.
+- El workflow HTML5 se vuelve a ejecutar por el cambio del archivo de configuración.

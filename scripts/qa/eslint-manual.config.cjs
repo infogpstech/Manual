@@ -24,6 +24,7 @@ module.exports = [
         Node: "readonly",
         HTMLElement: "readonly",
         MutationObserver: "readonly",
+        ResizeObserver: "readonly",
         IntersectionObserver: "readonly",
         CustomEvent: "readonly",
         Event: "readonly",

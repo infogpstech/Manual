@@ -2749,3 +2749,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - qa-visual-manual.yml y qa-html5-manual.yml ahora ejecutan sus verificaciones también cuando cambian assets/images/**.
 - Se evita que nuevas figuras o reemplazos de recursos queden sin validación automatizada.
 - Próximo: revisar el run responsive/HTML5 sobre la integración de M2.
+
+## 2026-12-08 — MAN-CORR-C05: ajuste de configuración ESLint
+- Se registró ResizeObserver como global readonly en eslint-manual.config.cjs para reconocer la API nativa usada por main.js.
+- No se modificó JavaScript productivo; se corrige un falso positivo del linter para poder evaluar HTML5/JS.
+- Próximo: revisar el run HTML5 y QA visual responsive.

@@ -700,3 +700,14 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - **Tarea realizada en este commit:** auditoría focalizada, diagnóstico de causa y checkpoint de inicio; todavía no se modifica código.
 - **Siguiente paso inmediato:** crear respaldo exacto de `style.css`, aplicar regla de `scroll-margin-top` solo a destinos internos del contenido de módulos en ≤850 px, comparar el diff y realizar Code Review.
 - **HEAD anterior:** c132b9b42874f5989eb90efdb8c3e513fec2554d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-CORR-A02-IMPLEMENTACION-115 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A02 — se implementó una corrección CSS focalizada para el solapamiento sticky/encabezados en móvil/tablet.
+- **Archivo:** `assets/css/style.css`; se añadió una única regla dentro de `@media(max-width:850px)`: `.manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem}`.
+- **Respaldo exacto:** SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`; comparación PASS, 376→377 líneas y ninguna otra diferencia.
+- **Code Review estático:** PASS; targets cubiertos incluyen encabezado, IDs de contenido y acordeones dinámicos. No se modificó JS, HTML, portada ni estilos de escritorio.
+- **Limitación:** inspección visual real en navegador pendiente por falta de navegador/previsualizador integrado. No declarar aceptación visual ni PASS en 360/390/768/1366 hasta verificar.
+- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, después de completar la inspección visual pendiente de A02. Mantener A02 abierto solo para esa verificación visual.
+- **HEAD anterior:** 12394a0dab8e7690df21f28bce0fd899d0deccaf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).

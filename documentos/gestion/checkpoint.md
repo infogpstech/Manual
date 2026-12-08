@@ -26,15 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-CORR-A02-IMPLEMENTACION-115 (2026-12-07)
-- **Tarea realizada:** MAN-CORR-A02 — se implementó una corrección CSS focalizada para el solapamiento sticky/encabezados en móvil/tablet.
-- **Archivo:** `assets/css/style.css`; se añadió una única regla dentro de `@media(max-width:850px)`: `.manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem}`.
-- **Respaldo exacto:** SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`; comparación PASS, 376→377 líneas y ninguna otra diferencia.
-- **Code Review estático:** PASS; targets cubiertos incluyen encabezado, IDs de contenido y acordeones dinámicos. No se modificó JS, HTML, portada ni estilos de escritorio.
-- **Limitación:** inspección visual real en navegador pendiente por falta de navegador/previsualizador integrado. No declarar aceptación visual ni PASS en 360/390/768/1366 hasta verificar.
-- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, después de completar la inspección visual pendiente de A02. Mantener A02 abierto solo para esa verificación visual.
-- **HEAD anterior:** 12394a0dab8e7690df21f28bce0fd899d0deccaf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
-
 ## MAN-CP-MAN-CORR-A02-PREVIEW-116 (2026-12-07)
 - **Ajuste de precisión:** el offset CSS se afinó de 4.5rem a 3.5rem porque el documento ya aporta `scroll-padding-top:1rem`; el offset combinado queda en 4.5rem (72 px), evitando espacio superior excesivo.
 - **Previsualización:** mockup local con estructura y reglas CSS relevantes, Playwright 1.57.0 / Chromium 144.0.7559.96.
@@ -364,4 +355,11 @@
 - **Tarea realizada:** ampliar triggers; no se cambia código productivo ni contenido del manual.
 - **Siguiente paso:** revisar resultados de QA sobre las 14 figuras M2 y corregir los fallos atribuibles a esta tarea.
 - **HEAD anterior:** 8b6eae42c3929e5f226905c5e04ded61b1d8f586. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C05-LINT-146 (2026-12-08)
+- **Tarea:** MAN-CORR-C05 — eliminar falso positivo del control HTML5/ESLint.
+- **Hallazgo:** ESLint marcaba ResizeObserver como no definido en assets/js/main.js:22, aunque es una API nativa del navegador.
+- **Corrección:** scripts/qa/eslint-manual.config.cjs declara ResizeObserver como global readonly. No se modifica JavaScript de producción.
+- **Siguiente paso:** revisar el nuevo run HTML5 y completar QA responsive/accesibilidad M2.
+- **HEAD anterior:** 5e07f1c850b7540c93bba0533ae7de8e1c3d8313. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
