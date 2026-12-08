@@ -26,10 +26,13 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     const m3SubLinks=page.locator('#manual-toc .toc-sublist a[href]');
     const m3SubData=await m3SubLinks.evaluateAll(links=>links.map(a=>({href:a.getAttribute('href'),id:new URL(a.href,location.href).hash.slice(1),label:a.textContent.trim()})));
     const m3SourceData=await page.evaluate(async()=>{const response=await fetch('/modulos/modulo3.html');const html=await response.text();const doc=new DOMParser().parseFromString(html,'text/html');return [...doc.querySelectorAll('.panel h2[id][data-toc-label],.panel h3[id][data-toc-label],.panel h4[id][data-toc-label]')].map(h=>({id:h.id,label:h.dataset.tocLabel}));});
+    const sourceIds=new Set(m3SourceData.map(item=>item.id));
+    const headingSubData=m3SubData.filter(item=>sourceIds.has(item.id));
+    const accordionSubData=m3SubData.filter(item=>!sourceIds.has(item.id));
     const uniqueM3Ids=new Set(m3SubData.map(item=>item.id));
-    const m3SubMatches=m3SubData.length===m3SourceData.length&&m3SubData.every((item,index)=>item.id===m3SourceData[index].id&&item.label===m3SourceData[index].label);
-    record('Sub-TOC M3 genera los 12 enlaces esperados',m3SubData.length===12,'enlaces='+m3SubData.length);
-    record('Sub-TOC M3 conserva IDs únicos, orden y etiquetas fuente',m3SubMatches&&uniqueM3Ids.size===12,JSON.stringify({ids:uniqueM3Ids.size,source:m3SourceData.length}));
+    const m3SubMatches=headingSubData.length===m3SourceData.length&&headingSubData.every((item,index)=>item.id===m3SourceData[index].id&&item.label===m3SourceData[index].label);
+    record('Sub-TOC M3 genera 12 enlaces: 10 encabezados y 2 acordeones',m3SubData.length===12&&accordionSubData.length===2,'enlaces='+m3SubData.length+', encabezados='+headingSubData.length+', acordeones='+accordionSubData.length);
+    record('Sub-TOC M3 conserva IDs únicos, orden y etiquetas fuente',m3SubMatches&&uniqueM3Ids.size===12,JSON.stringify({ids:uniqueM3Ids.size,source:m3SourceData.length,headings:headingSubData.length}));
     const selectedM3Index=width===360?0:11;
     const selectedM3=m3SubData[selectedM3Index];
     if(selectedM3){
@@ -45,6 +48,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     }
     record('Menú móvil abre y expone estado ARIA',await toggle.getAttribute('aria-expanded')==='true'&&await page.locator('#manual-sidebar').getAttribute('aria-hidden')==='false');
     const searchInput=page.locator('#manual-search-input');
+    await page.waitForFunction(()=>document.querySelector('#manual-search-input')?.disabled===false&&document.activeElement?.id==='manual-search-input',{timeout:5000});
     record('Buscador es el primer foco del menú',await searchInput.evaluate(el=>el===document.activeElement));
     record('Foco inicial permanece dentro del menú',await page.evaluate(()=>document.activeElement?.closest('#manual-sidebar')!==null));
     const first=searchInput,last=page.locator('#manual-sidebar a[href]').last();

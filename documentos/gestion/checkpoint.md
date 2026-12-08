@@ -582,3 +582,14 @@
 - Se detectaron dos problemas de foco: `aria-busy=false` se publica antes de habilitar el buscador, y el cierre por backdrop no siempre devuelve foco al toggle.
 - Auditoría/plan actualizados: `Auditoria_Plan_MAN-NAV-002.md`.
 - Próximo paso: implementar los tres ajustes (encabezados/etiquetas, estado listo del buscador, foco del backdrop) y repetir Chromium. No modificar HTML ni CSS.
+
+
+## MAN-NAV-002 — implementación completa de TOC y foco (2026-12-08)
+
+- Se modificaron `assets/js/navigation.js` y `scripts/qa/navigation-manual.cjs`; respaldo nav `82aa6e56d8cee2272ddb4aeefcaacd12980b8c79`, respaldo test `5cccde37b58e2f40580be214ad526856e2c5eec2`.
+- El subíndice M3 incluye ahora h2/h3/h4 con ID `m3-*` y `data-toc-label`, más los dos acordeones internos; las etiquetas usan `data-toc-label`.
+- La prueba compara los 10 encabezados contra la fuente por separado de los dos enlaces de acordeón (12 entradas únicas en total).
+- El buscador se habilita antes de marcar el TOC como listo (`aria-busy=false`).
+- El clic en backdrop restaura foco al toggle; clic en control externo dirige foco a ese control.
+- Auditoría ampliada: `Auditoria_Plan_MAN-NAV-002.md`; commit audit `2fbf19d0f5a5263ffd2bafb5a13d8b9427aa11c8`.
+- Chromium navegación/teclado posterior pendiente.

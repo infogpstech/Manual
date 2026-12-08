@@ -291,24 +291,11 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("resize", updateFromScroll, { passive: true });
     updateFromScroll();
   }
-  let focusWasInsideSidebarBeforeOutsideClick = false;
-  layout.addEventListener("pointerdown", event => {
-    focusWasInsideSidebarBeforeOutsideClick =
-      layout.classList.contains("nav-open") &&
-      !sidebar.contains(event.target) &&
-      !toggle.contains(event.target) &&
-      sidebar.contains(document.activeElement);
-  });
   layout.addEventListener("click", event => {
     if (layout.classList.contains("nav-open") && !sidebar.contains(event.target) && !toggle.contains(event.target)) {
       const clickedControl = event.target.closest('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
-      const focusWasInsideSidebar = sidebar.contains(document.activeElement) || focusWasInsideSidebarBeforeOutsideClick;
-      focusWasInsideSidebarBeforeOutsideClick = false;
-      closeMenu();
+      closeMenu(!clickedControl);
       if (clickedControl) focusElement(clickedControl);
-      else if (focusWasInsideSidebar) toggle.focus();
-    } else {
-      focusWasInsideSidebarBeforeOutsideClick = false;
     }
   });
   document.addEventListener("keydown", event => {
@@ -523,7 +510,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (number === 3 && panel === m3RootPanel) {
           const nestedTopics = [
             ...Array.from(m3RootPanel.querySelectorAll(".accordion")),
-            ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-']"))
+            ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-'][data-toc-label], h3[id^='m3-'][data-toc-label], h4[id^='m3-'][data-toc-label]"))
           ].sort((a, b) => a.compareDocumentPosition(b) & 4 ? -1 : 1);
           if (nestedTopics.length) {
             const sublist = document.createElement("ul");
@@ -541,8 +528,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 addSearchRecord(3, sublink.textContent, nestedPanel && nestedPanel.classList.contains("panel") ? nestedPanel.textContent : "", `${modulePath}#${nestedId}`);
               } else {
                 sublink.href = `${link.href.split("#")[0]}#${topic.id}`;
-                sublink.textContent = topic.textContent.trim().replace(/\s+/g, " ");
-                addSearchRecord(3, sublink.textContent, topic.parentElement?.textContent || "", `${modulePath}#${topic.id}`);
+                const topicLabel = topic.dataset.tocLabel || topic.textContent.trim().replace(/\s+/g, " ");
+                sublink.textContent = topicLabel;
+                addSearchRecord(3, topicLabel, topic.parentElement?.textContent || "", `${modulePath}#${topic.id}`);
               }
               subitem.appendChild(sublink);
               sublist.appendChild(subitem);
@@ -560,8 +548,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }));
 
     loadingNotice.remove();
-    toc.setAttribute("aria-busy", "false");
     searchInput.disabled = false;
+    toc.setAttribute("aria-busy", "false");
     initializeScrollTracking();
     const savedSidebarState = readSidebarState();
     if (typeof savedSidebarState.scrollTop === "number") sidebar.scrollTop = savedSidebarState.scrollTop;
