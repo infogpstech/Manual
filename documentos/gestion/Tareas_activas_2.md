@@ -123,3 +123,11 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 ## MAN-M2-SOURCE-VIS-004 — depuración de figuras no presentes en PDF/HTML
 - Implementado en `c36df390910c19597d04a1cf4c27bedffd921fd0`: retiradas dos fotos suplementarias de arnés GV58LAU y su párrafo, ausentes de la página 12 de la fuente PDF/HTML. Se conserva _8 y la advertencia queda después de la figura.
 - Repetir QA M2 en ocho viewports tras el cambio. No cerrar módulo hasta PASS.
+
+
+## CIERRE MAN-M2 — COMPLETADO (2026-12-08)
+- Auditoría visual fuente páginas 9–13 cerrada; orden de modelos obsoletos corregido, modelos actuales en fila horizontal, conectores/pinout y advertencias ubicados junto a su contenido.
+- Retiradas dos imágenes suplementarias y texto asociados que no aparecen en la fuente; no se reemplazaron imágenes.
+- QA Chromium focalizado PASS en 8 viewports, 34/34 imágenes cargadas, 0 overflow horizontal, 7 galerías/18 figuras. Run `48189679494`, artifact `qa-m2-peripherals-503`.
+- Auditoría final: `d3064b17cde7d875392f231a2ed4ea34fe6fd219`.
+- Siguiente: continuar M3 con los pendientes de composición de recepción, orden de figuras, imágenes de inspección y comparación con Word/PDF.
