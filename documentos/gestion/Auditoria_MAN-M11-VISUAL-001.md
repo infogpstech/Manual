@@ -139,3 +139,12 @@ Cotejo de las figuras de `modulos/modulo11.html` con las imágenes ST-907 y vali
 - Fuente Word repite la misma imagen2 en dos párrafos; se debe confirmar si corresponde a una repetición editorial o a dos posiciones didácticas antes de decidir cuántas apariciones conservar. No insertar duplicados por suposición.
 - Capturas web actuales del run 48162724041: `production-module-m11-390.png` y `production-module-m11-1440.png`; cuatro imágenes cargadas, cero rotas, cero alt ausentes y cero overflow. El QA confirma carga, no equivalencia de las fotografías.
 - Clasificación: omisión/sustitución de imagen fuente, composición y posición. Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML/CSS/assets.
+
+
+## MAN-M11-IMG-002 — recuperación de fotografía Word (implementación 2026-12-08)
+
+- Backup exacto previo de `modulos/modulo11.html`: blob `5d028464557f6e45ca16f10a2675da4a00f9760f`.
+- Se añadió una sola aparición de `assets/images/st907_referencia_arnes.webp` inmediatamente después de la introducción y antes de 11.1. El recurso coincide visualmente con la imagen2 del Word (500×500 px), que muestra el dispositivo y el arnés en una composición combinada.
+- La imagen2 aparece dos veces en el Word; se conserva una sola aparición web para evitar duplicar la misma fotografía, mientras se mantiene el diagrama de pines `imagen st907_referencia_arnes2.png` como recurso técnico separado y la vista interna actual como vista complementaria.
+- No se modificó ni reemplazó la fotografía interna actual, el diagrama de pines ni el formulario de orden. El PDF p.1 también contiene dos fotos separadas; la imagen Word compuesta se eligió como representación de esa fuente.
+- QA visual y comprobación de carga pendientes. La privacidad del formulario de orden continúa abierta.

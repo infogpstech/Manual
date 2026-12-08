@@ -264,3 +264,8 @@
 - Se corrigió el orden de herramientas, foto de arnés/diagrama coaxial y cables trenzados/conectores conforme a Word Parte II/III.
 - Se corrigió la atribución errónea de `manual020.png`, que pertenece a M3. El texto técnico permanece íntegro; comparación de tokens normalizados sin diferencias.
 - QA visual pendiente; sin cambios de iconografía.
+
+
+## 2026-12-08 — MAN-M11-IMG-002 / recuperación de fotografía fuente
+- Se añadió la fotografía combinada del dispositivo ST-907 y su arnés (`st907_referencia_arnes.webp`) después de la introducción.
+- Se mantiene el diagrama de pines y la vista interna como recursos distintos; no se duplicó la misma foto repetida en Word. QA visual pendiente.

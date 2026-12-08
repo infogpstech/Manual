@@ -332,3 +332,10 @@
 - Reordenada la pinza de corte diagonal antes de la composición de herramientas (Word Parte II image4→image5); foto de arnés antes del diagrama coaxial/fibra, y diagrama después de estructura/conector/color; cables trenzados antes de conectores amarillos (Word Parte III image21→image22 e image24→image25).
 - El texto se conserva: multiconjunto de tokens normalizados idéntico. QA visual pendiente.
 - `manual020.png` se retira como evidencia M5: es el formulario de M3. Fuentes válidas: Word Parte II/III, artifacts `16214736516` y `16213456590`.
+
+
+## MAN-M11-IMG-002 — fotografía fuente añadida (2026-12-08)
+- Backup `modulos/modulo11.html`: blob `5d028464557f6e45ca16f10a2675da4a00f9760f`.
+- Se añadió `st907_referencia_arnes.webp` (composición Word dispositivo+arnés) después de la introducción y antes de 11.1. La imagen fuente Word estaba repetida dos veces; se muestra una sola vez en web para evitar duplicación.
+- Se conserva la vista interna adicional y el diagrama de pines; no se sustituyen entre sí. QA visual pendiente.
+- La exposición pública del formulario de orden de trabajo sigue pendiente de anonimización/decisión.

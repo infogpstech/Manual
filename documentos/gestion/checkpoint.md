@@ -1994,3 +1994,11 @@
 - Texto conservado: multiconjunto de tokens normalizados idéntico; solo cambió la ubicación de figuras y el caption se movió con su diagrama.
 - CSS responsive sin scroll ya aplicado en `342366e`; JS sintaxis corregida en `64460a9`. QA global 48168123100 en curso; QA M5 posterior a este commit pendiente.
 - Icono amarillo fuente/rojo web continúa abierto; no se cambió.
+
+
+## Checkpoint MAN-M11-IMG-002 — foto fuente recuperada (2026-12-08)
+
+- HEAD previo: `bc6dd6fe043633e8a6adc422da877b04343b12bf`; backup exacto `modulos/modulo11.html` blob `5d028464557f6e45ca16f10a2675da4a00f9760f`.
+- Se añadió `assets/images/st907_referencia_arnes.webp` después de la introducción y antes de 11.1. Corresponde visualmente a la imagen2 de Word (500×500 px), con dispositivo y arnés en una composición. El Word la repite dos veces; se incluye una sola vez en web.
+- Se mantienen la vista interna `st907_dispositivo_interno.png` y el diagrama de pines `imagen st907_referencia_arnes2.png` como recursos distintos. No se altera el formulario de orden.
+- QA visual en 390/1440 px y carga de imagen pendiente. MAN-M11-PRIVACY-001 permanece abierto.
