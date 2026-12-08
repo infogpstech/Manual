@@ -9,7 +9,6 @@ Base protegida: main (NO MODIFICAR).
 - La image8 de Parte V es una fotografía de caja de fusibles/conector y conductores, no un esquema de relé. Se asigna a M7 bomba/fusilera en MAN-UX-PARTV-IMG-006D, pendiente OEM/derechos; no publicar como pinout universal.
 
 ## MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — activar extracción de nuevas fuentes
-- Estado: implementación del trigger y artefacto de texto realizada; ejecución Actions pendiente.
 - Los documentos Dashcam JC371 Manual v2 y GPS Tracker ST (DOCX/PDF) se añadieron en commit 8279f285, pero el workflow `.github/workflows/extraccion-fuentes.yml` no se ejecutó porque `documentos/fuentes/**` no está en `on.push.paths`.
 - Cambio previsto: añadir `documentos/fuentes/**` al trigger.
 - Añadir artefacto `fuentes-texto-trazabilidad` con `*.txt` y `*.tsv`, manteniendo `fuentes-extraidas` completo.
@@ -24,7 +23,6 @@ Base protegida: main (NO MODIFICAR).
 - La ejecución del workflow y la comprobación de idempotencia quedan pendientes.
 
 ### Incidencia de QA — 2026-12-03
-- Estado: EN CORRECCIÓN; extracción correcta, workflow bloqueado por falso negativo del integrador.
 - Run: 47127959034. DOCX/PDF, mapeo e inventario completados; 296 referencias DOCX, 645 filas, 0 errores. Artefactos no publicados por fallo posterior.
 - Hallazgo completo: documentos/gestion/Auditoria_MAN-UX-SOURCE-EXTRACT-TRIGGER-001.md.
 - Respaldo del integrador: blob 7665a85d91621a108dc42854449b86d27defd14b.
@@ -34,7 +32,6 @@ Base protegida: main (NO MODIFICAR).
 
 
 ### Corrección del integrador — 2026-12-03
-- Estado: CORRECCIÓN IMPLEMENTADA; QA de repetición pendiente.
 - Se actualiza scripts/integrar_infografia_m3.py para reconocer el estado actual de M3, comprobar los assets y selectores CSS únicos, y omitir la integración duplicada.
 - Se evita anexar reglas CSS duplicadas; la comparación inversa elimina todas las reglas nuevas de la ejecución y verifica igualdad exacta del resto.
 - Respaldo: blob 7665a85d91621a108dc42854449b86d27defd14b.
@@ -49,7 +46,6 @@ Base protegida: main (NO MODIFICAR).
 
 
 ### Incidencia adicional — integrador de recepción/identidad M3 — 2026-12-03
-- Estado: EN CORRECCIÓN.
 - Run 47128863827: extracción y mapeo PASS; inventario 645 filas/0 errores; image16/image17 PASS; falla image14/image15 por comparación inversa HTML.
 - Auditoría detallada: documentos/gestion/Auditoria_MAN-UX-RECEPTION-IMG-009C-INTEGRATOR.md.
 - Respaldo del script: blob a08f828742611520ece101683ff01b07e1219dc0.
@@ -59,7 +55,6 @@ Base protegida: main (NO MODIFICAR).
 
 
 ### Corrección del integrador image14/image15 — 2026-12-03
-- Estado: IMPLEMENTADA; QA por push pendiente.
 - El integrador ahora compara inversamente solo inserciones HTML nuevas, preservando las que ya pertenecen al archivo base.
 - Reconoce los dos assets WebP existentes con dimensiones esperadas y selectores CSS preexistentes. No duplica selectores ni altera reglas responsive/editoriales.
 - Respaldo exacto: blob a08f828742611520ece101683ff01b07e1219dc0.
@@ -106,7 +101,6 @@ Base protegida: main (NO MODIFICAR).
 
 
 ### Incidencia del integrador de herramientas M5 — 2026-12-03
-- Estado: CORRECCIÓN IMPLEMENTADA; QA de repetición pendiente.
 - Run 47131638220: extracción/mapeo/inventario PASS; integradores M3 hasta formulario PASS; M5 falla por condición antigua de integración parcial.
 - M5 ya contiene cutter, pelacables, crimpadora y otras herramientas en secciones actuales. Se sustituye la inserción por auditor idempotente de fuente, WebP, referencias, alt y encabezados.
 - Respaldo: blob 455a7d37a73fa51bc92f863d1fe994572e3c927d.
@@ -115,7 +109,6 @@ Base protegida: main (NO MODIFICAR).
 
 
 ### Incidencia del integrador M7 Sleep Mode — 2026-12-03
-- Estado: corrección implementada; QA por push pendiente.
 - El integrador anterior intentaba regenerar el WebP compuesto de candados que ya fue retirado por indicación del usuario.
 - M7 usa los dos PNG individuales lock/unlock inline y m7_testigo_motor.webp; se preservan sin cambios.
 - El script se convierte en auditor idempotente que valida fuente image14, PNG/WebP, referencias únicas, alt, IDs y ausencia del WebP compuesto.
@@ -131,7 +124,7 @@ Base protegida: main (NO MODIFICAR).
 
 
 
-### MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — CERRADA — 2026-12-03
+### MAN-UX-SOURCE-EXTRACT-TRIGGER-001 — 2026-12-03
 - Run 47132772301 SUCCESS y dynamic 47132768904 SUCCESS.
 - Prueba local del extractor PASS: 645 referencias, 524 archivos únicos, 97 referencias duplicadas reutilizadas.
 - Extracción DOCX/PDF y mapa de imágenes PASS: 296 referencias DOCX.
