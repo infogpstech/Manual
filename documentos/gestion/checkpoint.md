@@ -1906,3 +1906,13 @@
 
 - Run global `48162724041` registró una incidencia M10/390 por falta de hint horizontal. Se inspeccionó el reporte y la captura `production-module-m10-390.png`: tres acordeones, cero imágenes, cero tablas, cero overflow. No existe elemento desplazable que requiera hint.
 - La incidencia M10 se clasifica como aserción obsoleta del QA global; no requiere cambio productivo. M10 mantiene el resultado previo de paridad visual PASS y trazabilidad editorial PARCIAL.
+
+
+## Checkpoint MAN-M11-IMG-002 — recuperación de fuente ST-907 y hallazgo de fotografía omitida (2026-12-08)
+
+- HEAD previo: `10c019bfa9d57a9349e294d2a7312b10607bd4a4`; rama `redesign/manual-ux-2026-11-30`.
+- Se inspeccionaron los medios Word/PDF extraídos en artifacts `device-docx-media` (ID `16213391642`) y `device-pdf-unique-media` (ID `16214976077`), además de las capturas web M11 390/1440 del artifact global `16218987177`.
+- Word: imagen2 JPEG 500×500 con dispositivo y arnés combinados, repetida en párrafos 6 y14. PDF p.1: foto del dispositivo 330×196 y foto del arnés 462×225.
+- HTML actual usa `st907_dispositivo_interno.png` (189×320 natural) y `imagen st907_referencia_arnes2.png` (diagrama de pines 2155×1450); no muestra las fotografías originales. `st907_dispositivo_interno.jpeg` y `st907_referencia_arnes.webp` están en assets sin referencia. Se abre MAN-M11-IMG-002 y se corrige la conclusión previa de paridad de imágenes completa.
+- El QA de M11 confirma cuatro imágenes cargadas, cero rotas/alt ausentes/overflow, pero no paridad de fuente. No se modificó contenido productivo.
+- Pendientes M11: recuperar fotografía de dispositivo/arnés original; preservar diagrama de pines; decidir duplicación de Word image2; privacidad del formulario de orden de trabajo sigue abierta.

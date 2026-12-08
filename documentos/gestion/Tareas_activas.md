@@ -295,3 +295,12 @@
 ## MAN-QA-EXPECTATIONS-002 — M10/390 (2026-12-08)
 - El único fallo global de M10 exige un indicador de desplazamiento horizontal, pero el HTML actual tiene tres acordeones, cero imágenes y cero tablas; el reporte confirma `tables=[]`, `tableScrollHints=[]`, `horizontalOverflow=false`.
 - La captura `production-module-m10-390.png` muestra el contenido completo sin scroll horizontal. Clasificación: aserción obsoleta; no modificar M10 productivo.
+
+
+## MAN-M11-IMG-002 — fotografía original de dispositivo/arnés no representada (2026-12-08)
+
+- Estado: ABIERTO para fase de corrección autorizada; se corrige el cierre anterior de paridad visual completa.
+- Word `GPS Tracker ST.docx`: imagen2 (500×500 px) muestra el dispositivo y el arnés en una composición combinada; está repetida en párrafos 6 y 14. PDF p.1: dos fotografías separadas, dispositivo 330×196 px y arnés 462×225 px.
+- Web M11 usa `st907_dispositivo_interno.png` (189×320 natural) y `imagen st907_referencia_arnes2.png` (diagrama de pines 2155×1450), no las fotografías originales. `st907_dispositivo_interno.jpeg` y `st907_referencia_arnes.webp` existen en assets pero no están referenciados; verificar identidad y ubicación antes de implementar.
+- Capturas `production-module-m11-390.png` y `production-module-m11-1440.png`, artifact 16218987177. Cuatro imágenes cargadas, cero rotas/alt ausentes/overflow; no certifica equivalencia visual.
+- No sustituir la foto del arnés por el diagrama ni eliminar el diagrama: conservar la función técnica del diagrama y recuperar la fotografía fuente correspondiente. Confirmar si la repetición Word de imagen2 debe mantenerse una o dos veces.

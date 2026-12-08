@@ -210,3 +210,9 @@
 ## 2026-12-08 — MAN-QA-EXPECTATIONS-002 / M10
 - Se verificó la incidencia global M10/390: la prueba exigía un indicador horizontal sin existir tablas ni contenedores desplazables.
 - Captura y reporte confirman tres acordeones, cero tablas/imágenes y cero overflow. Se registra como expectativa obsoleta; sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M11-IMG-002 / fotografías ST-907
+- Se inspeccionaron medios extraídos de Word/PDF. Word image2 (500×500) combina dispositivo y arnés; PDF p.1 contiene foto de dispositivo (330×196) y foto de arnés (462×225).
+- La web utiliza una vista distinta del dispositivo y un diagrama de pines; no referencia las fotografías fuente. Se registra omisión/sustitución y se corrige la conclusión previa de paridad visual completa.
+- Recursos candidatos presentes en assets (`st907_dispositivo_interno.jpeg`, `st907_referencia_arnes.webp`) quedan pendientes de cotejo/ubicación. Sin cambios productivos.
