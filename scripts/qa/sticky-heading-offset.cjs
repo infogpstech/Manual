@@ -17,9 +17,19 @@ const results = [];
         const page = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: 1 });
         const pageErrors = [];
         const consoleErrors = [];
+        const externalWarnings = [];
         page.on('pageerror', error => pageErrors.push(error.message));
         page.on('console', message => {
-          if (message.type() === 'error') consoleErrors.push(message.text());
+          if (message.type() !== 'error') return;
+          const text = message.text();
+          const isYouTubeComputePressureNotice =
+            text.includes('Permissions policy violation: compute-pressure is not allowed in this document.') &&
+            page.frames().some(frame => /youtube-nocookie\\.com|youtube\\.com/.test(frame.url()));
+          if (isYouTubeComputePressureNotice) {
+            externalWarnings.push({ text, source: message.location().url || 'YouTube iframe' });
+          } else {
+            consoleErrors.push(text);
+          }
         });
         try {
           const response = await page.goto(`http://127.0.0.1:4173/modulos/modulo${moduleNumber}.html`, {
@@ -68,7 +78,7 @@ const results = [];
           }
           if (pageErrors.length) failures.push(`M${moduleNumber}/${width}px: errores JS ${pageErrors.join(' | ')}`);
           if (consoleErrors.length) failures.push(`M${moduleNumber}/${width}px: errores de consola ${consoleErrors.join(' | ')}`);
-          results.push({ module: moduleNumber, width, httpStatus: response?.status(), headingCount, minGap: Math.min(...headingResults.map(item => item.gap)), headings: headingResults, pageErrors, consoleErrors });
+          results.push({ module: moduleNumber, width, httpStatus: response?.status(), headingCount, minGap: Math.min(...headingResults.map(item => item.gap)), headings: headingResults, pageErrors, consoleErrors, externalWarnings });
         } catch (error) {
           failures.push(`M${moduleNumber}/${width}px: ${error.message}`);
           results.push({ module: moduleNumber, width, error: error.message, pageErrors, consoleErrors });
@@ -93,7 +103,7 @@ const results = [];
     results
   };
   fs.writeFileSync(path.join(OUTPUT, 'report.json'), JSON.stringify(report, null, 2));
-  console.log(`QA sticky ${report.status}: ${report.executions} páginas, ${report.headingsTested} encabezados, ${report.failures} incidencias.`);
+  console.log(`QA sticky ${report.status}: ${report.executions} páginas, ${report.headingsTested} encabezados, ${report.failures} incidencias, ${results.reduce((total, item) => total + (item.externalWarnings?.length || 0), 0)} avisos externos documentados.`);
   if (failures.length) process.exitCode = 1;
 })().catch(error => {
   console.error(error);

@@ -49,3 +49,10 @@ Auditoría completada; implementación pendiente. El cambio global se autoriza s
 - Se retiró la regla específica M2 redundante; el ID M2 permanece como ancla.
 - Se añadió `scripts/qa/sticky-heading-offset.cjs` y un job Chromium que mide todos los encabezados en M3/M4/M7/M8/M9/M11 a 390/768 px.
 - `node --check`: PASS. Resultado Chromium posterior al commit pendiente.
+
+
+## 8. Diagnóstico del primer QA Chromium — 2026-12-08
+- Run `47982220142`, job `147194005663`, artifact `16132679258`: 12 páginas, 284 encabezados recorridos; todos los gaps geométricos fueron ≥31 px en M3/M4/M7/M8/M9/M11 a 390/768 px.
+- El job quedó FAIL únicamente por dos avisos de consola `Permissions policy violation: compute-pressure is not allowed in this document` en M7, que contiene reproductores externos `youtube-nocookie.com`. No hubo encabezados solapados ni errores del código de navegación.
+- Se ajustó el test para clasificar ese mensaje solo cuando el origen corresponde a un iframe YouTube presente; cualquier otro error de consola o JS sigue siendo bloqueante. Los avisos externos se conservan en el informe y no se ocultan.
+- Se corrigió además la normalización de espacios en las etiquetas del reporte. QA focalizado de repetición pendiente.

@@ -30,3 +30,7 @@ Corregir de forma común los solapamientos del botón sticky «Contenido» con e
 - Selector responsive común ampliado a h2/h3/h4 y offset 4.5rem.
 - Script `scripts/qa/sticky-heading-offset.cjs` creado; `node --check` PASS.
 - Job `sticky-heading-offset` agregado a QA visual. Pendiente resultado Chromium.
+
+
+## Ajuste del test tras primera ejecución
+El primer recorrido midió 284 encabezados con gap mínimo de 31 px; las dos incidencias fueron avisos `compute-pressure` originados por iframes YouTube de M7. El script registra esos avisos como externos únicamente cuando existe un frame YouTube, manteniendo bloqueantes los errores de la página principal y cualquier otro error. Repetición Chromium pendiente.

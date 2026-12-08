@@ -487,3 +487,10 @@
 - **C07:** bloqueada por aprobación técnica; bloque estándar sin cambios.
 - **BLK-005:** commits [parity-only] omiten integradores de extracción no relacionados; run 47981590648 SUCCESS.
 - **Siguiente paso:** revisar artifact QA sticky; si PASS, cerrar C09 y continuar siguiente hallazgo P3 no bloqueado.
+
+
+## MAN-CP-MAN-CORR-C09-QA-REVISION-156 (2026-12-08)
+- **HEAD anterior:** fb84bc0e0ed14fc807d74b21c27af5f68423afde. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C09 primer QA:** run 47982220142/job 147194005663, artifact 16132679258. 12 páginas y 284 encabezados; todos los gaps geométricos ≥31 px. El job falló solo por dos avisos de política compute-pressure de iframes YouTube en M7.
+- **Ajuste de test:** registrar ese mensaje como aviso externo únicamente si hay iframe YouTube en la página; conservarlo en report.json. Cualquier otro error JS/consola sigue siendo fallo. Normalización de espacios corregida.
+- **Siguiente paso:** repetir job sticky-heading-offset y revisar el informe; no cambiar CSS salvo que aparezca una superposición geométrica real.

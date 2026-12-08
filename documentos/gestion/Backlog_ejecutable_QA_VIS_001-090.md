@@ -445,3 +445,8 @@ Un paquete se cierra solo cuando:
 ### Implementación C09
 - Selector compartido implementado; el offset móvil cubre h2/h3/h4 sin ID.
 - QA geométrico por encabezado en M3/M4/M7/M8/M9/M11 pendiente; no cerrar hallazgos hasta PASS.
+
+
+### QA C09 — diagnóstico
+- Primera ejecución: 284/284 encabezados con separación ≥31 px; dos avisos externos compute-pressure de YouTube en M7 provocaron FAIL del job.
+- El script registra esos avisos por separado y conserva el resto de errores como bloqueantes. Repetir QA antes de cerrar los hallazgos.

@@ -111,7 +111,7 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Fecha: 2026-12-08.
 - Fase: 3 — responsive/navegación M1–M12.
 - Prioridad: media.
-- Estado: IMPLEMENTACIÓN COMPARTIDA COMMITED; QA Chromium focalizado pendiente.
+- Estado: IMPLEMENTACIÓN COMPARTIDA COMMITED; geometría 284/284 encabezados PASS (gap mínimo 31 px); repetir job tras clasificar dos avisos conocidos de iframe YouTube.
 - Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11). M2 se resolvió en C08.
 - Auditoría: Auditoria_MAN-CORR-C09.md.
 - Plan: Plan_MAN-CORR-C09.md.

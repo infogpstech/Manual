@@ -1755,3 +1755,10 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Conservar el ID de M2 y retirar la regla CSS específica redundante.
 - [x] Añadir prueba Chromium que recorre encabezados de M3/M4/M7/M8/M9/M11 a 390/768 px.
 - [ ] Obtener resultado Chromium; todos los encabezados deben mantener gap ≥8 px frente al botón sticky.
+
+
+## MAN-CORR-C09 — resultado parcial y repetición de QA
+- [x] Recorrer 284 encabezados de M3/M4/M7/M8/M9/M11 en 390/768 px; todos con gap mínimo 31 px.
+- [x] Identificar dos avisos `compute-pressure` procedentes de reproductores YouTube en M7, ajenos a la página principal.
+- [x] Ajustar el reporte para conservarlos como avisos externos documentados; los demás errores siguen siendo bloqueantes.
+- [ ] Repetir Chromium y confirmar PASS sin incidencias de la página principal.

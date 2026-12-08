@@ -2803,3 +2803,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - assets/css/style.css: scroll-margin-top de 4.5rem aplicado a h2/h3/h4 dentro de main en móvil/tablet, además de IDs y acordeones.
 - El offset M2 específico queda integrado en la regla común; se conserva su ID estable.
 - scripts/qa/sticky-heading-offset.cjs y job Chromium añadido para M3/M4/M7/M8/M9/M11 en 390/768 px. Resultado pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C09: clasificación acotada de avisos externos
+- Primer QA recorrió 284 encabezados y midió gaps ≥31 px; falló por dos avisos compute-pressure de reproductores YouTube en M7.
+- El test registra esos avisos como externos solo si existe iframe YouTube; no se suprimen otros errores. Repetición pendiente.
