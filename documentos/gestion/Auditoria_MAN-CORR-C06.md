@@ -57,3 +57,14 @@
 - modulos/modulo2.html: bloques 2.3.2–2.3.6 y 2.4.
 - Fuentes extraídas: Parte VI y VII DOCX, Parte I DOCX y Parte V DOCX.
 - No se modificó código productivo durante esta auditoría.
+
+
+## 4. Implementación textual — 2026-12-08
+- Respaldo exacto: modulos/modulo2.html SHA `52cec5da21dc9757650ee648d23d7509460f5d6d`.
+- Antena: se restauró el detalle GV310LAU/GV300W, redes 2G, conector tipo F roscado, cuidado del cable y separación de ubicación antena/GPS.
+- Micrófono: se incorporó la asignación fuente rojo→pin 1 MICP y dorado→pin 2 AGND (gris/línea negra); se restituyeron conductores esmaltados/estañados, soldadura recomendada, aislamiento individual y cola de rata como alternativa. Se eliminó el lenguaje de representante autorizado y normativa no respaldada.
+- Parlante: se incorporaron alimentación roja positiva/negra GND, derivación recomendada desde el arnés GPS y soldadura recomendada de señales de audio; se mantienen señales blancas/azules a pines 9/10.
+- Temperatura: se corrigió «puede requerir» por «requiere» módulo adicional y se explicitó la configuración/asociación del módulo y sensor al GPS.
+- Buzzer, sensor de nivel, CAN/LIN/BCM y todos los recursos permanecen intactos.
+- Verificación estática: seis galerías, 14 figuras y 0 iframes en M2; no se alteraron imágenes ni referencias.
+- QA HTML5/responsive/accesibilidad pendiente tras el commit.

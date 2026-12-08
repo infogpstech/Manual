@@ -1,18 +1,3 @@
-## MAN-CP-MAN-CORR-A03-INICIO-119 (2026-12-07)
-- **Tarea:** MAN-CORR-A03 — corregir la legibilidad de la tabla eléctrica M1 y mostrar el aviso de desplazamiento solo cuando exista overflow real.
-- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua»).
-- **Hallazgos:** QA-VIS-033 y QA-VIS-054; M1 §1.2.10, tabla de tres columnas.
-- **Auditoría de archivos:** modulos/modulo1.html líneas 288–302 (tabla eléctrica y hint), líneas 339–369 (glosario); assets/css/style.css líneas 157–159 (wrapper y min-width 520px solo para .table-scroll--wide), 324–325 (hint visible incondicionalmente en ≤700 px); assets/js/main.js SHA e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55 (no contiene lógica de hints, pero se carga en los doce módulos).
-- **Causa:** el wrapper de la tabla eléctrica carece de .table-scroll--wide, por lo que no recibe min-width 520px y sus tres columnas se comprimen. El hint se muestra por breakpoint, no por overflow. La tabla de glosario (dos columnas) no desborda en 320/390 px, pero también muestra el hint.
-- **Dependencias:** M8, M10 y M11 también usan .table-scroll-hint; el ajuste global debe mostrar el aviso solo cuando el wrapper anterior tenga scrollWidth > clientWidth. Los doce módulos cargan main.js.
-- **Cambio mínimo planificado:** agregar .table-scroll--wide al wrapper de M1 §1.2.10; cambiar CSS para mostrar el hint mediante clase .is-visible; añadir en main.js medición de overflow con ResizeObserver, actualización al redimensionar y al abrir acordeones/hash. No cambiar textos técnicos ni las tablas de otros módulos.
-- **Previsualización preliminar:** con el wrapper wide, la tabla eléctrica tiene 520 px de ancho y desborda wrappers de 264 px (320 viewport) y 334 px (390 viewport); el glosario permanece ajustado al ancho y no desborda. El hint actual aparece en ambos por CSS, confirmando falso positivo en glosario.
-- **Tarea realizada en este commit:** auditoría focalizada y checkpoint de inicio; aún no se modifica código.
-- **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html, style.css y main.js; aplicar el cambio mínimo y verificar mockup en 320/390/575/576/768/1366 px.
-- **HEAD anterior:** ddb48bc205be79341c567549ab4289f0d8267eec. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
-
-
-
 ## MAN-CP-MAN-CORR-A03-IMPLEMENTACION-120 (2026-12-07)
 - **Tarea realizada:** MAN-CORR-A03 — tabla eléctrica M1 convertida en tabla ancha con desplazamiento interno; los hints ahora se muestran solo cuando hay overflow real.
 - **Archivos:** modulos/modulo1.html, assets/css/style.css, assets/js/main.js.
@@ -24,6 +9,8 @@
 - **Limitación:** mockup focalizado PASS; sitio completo no pudo cargarse por falta de red en navegador local. No se declara integración visual total.
 - **Siguiente tarea:** MAN-CORR-A04 — corregir alineación del propósito y economía editorial de títulos/metatexto M1, con auditoría y checkpoint propios.
 - **HEAD anterior:** 49fdcbf65efe4edbae7a50caf50e9a0b8af82df6. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -41,6 +28,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-A04-IMPLEMENTACION-122 (2026-12-07)
 - **Tarea realizada:** MAN-CORR-A04 — alineación del propósito y economía editorial M1.
 - **Archivos:** modulos/modulo1.html y assets/css/style.css.
@@ -52,6 +41,8 @@
 - **Limitación:** el mockup no es render del sitio completo; validación integrada pendiente por falta de red del navegador local.
 - **Siguiente tarea:** MAN-CORR-A05 — revisar clasificación visual de avisos amarillos/rojos en M1/M2, sin recolorear globalmente y respetando la semántica técnica.
 - **HEAD anterior:** ffd5d7ad55daee65654186e904b3f43a21892345. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -70,6 +61,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-A05-IMPLEMENTACION-124 (2026-12-07)
 - **Tarea realizada:** MAN-CORR-A05 — clasificación semántica y escala de iconos M1/M2.
 - **Archivos:** modulos/modulo1.html, modulos/modulo2.html, assets/css/style.css.
@@ -81,6 +74,8 @@
 - **Limitación:** mockup focalizado PASS; validación integrada del sitio completo pendiente por falta de red.
 - **Siguiente tarea:** MAN-CORR-A06 — revisar galerías y video M7, con auditoría y checkpoint propios.
 - **HEAD anterior:** af07c2780ff8c5f2e1b79cfae9f78c03e5f53503. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -100,6 +95,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-A06-IMPLEMENTACION-126 (2026-12-07)
 - **Tarea realizada:** MAN-CORR-A06 — galerías M7, figura Lock/Unlock duplicada y fallback de video.
 - **Archivos:** modulos/modulo7.html, assets/css/style.css, assets/js/image-layout.js.
@@ -115,6 +112,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-B01-INICIO-127 (2026-12-07)
 - **Tarea:** MAN-CORR-B01 — restituir las competencias de instalación M1 con trazabilidad a la fuente DOCX/PDF.
 - **Fase:** 2 — M1: contenido y trazabilidad didáctica. **Autorización:** continuidad aprobada por el responsable («continua»).
@@ -126,6 +125,8 @@
 - **Tarea realizada en este commit:** auditoría de contenido y cotejo directo PDF/DOCX; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; reconstruir las siete competencias desde la fuente y comparar línea por línea; mockup/lectura en 390 y 1366 px.
 - **HEAD anterior:** c54635651a8a5ae2fb945c8365ceed787b2bc85a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -144,6 +145,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-B02-INICIO-129 (2026-12-07)
 - **Tarea:** MAN-CORR-B02 — restituir definiciones del glosario y el término fuente «Ubicación (Pooling)» en M1.
 - **Fase:** 2 — M1: contenido y trazabilidad didáctica. **Autorización:** continuidad aprobada por el responsable («continua»).
@@ -154,6 +157,8 @@
 - **Tarea realizada en este commit:** cotejo directo PDF/DOCX y auditoría de la tabla web; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; restaurar definiciones completas y cambiar el término; comprobar scroll horizontal y legibilidad de tabla a 390/768/1366 px.
 - **HEAD anterior:** 17179b5be0debf0306a8b82be7a5ad96fe735767. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -173,6 +178,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-B03-BLOQUEO-131 (2026-12-07)
 - **Tarea evaluada:** MAN-CORR-B03 — diferencia terminológica GNSS «Triangulación» (fuente) / «Trilateración» (web).
 - **Hallazgo:** QA-VIS-004, corroborado visualmente por QA-VIS-049.
@@ -187,6 +194,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-B04-MATRIZ-132 (2026-12-07)
 - **Tarea realizada:** MAN-CORR-B04 — auditoría de trazabilidad de las diez subsecciones de M1 1.2 y clasificación de afirmaciones añadidas.
 - **Fuentes cotejadas:** PDF consolidado y DOCX Partes I–VII, artefacto textual run 47842603679 / artifact 16070121595. PDF SHA 2fb4f9e24421a53108803d5e1a4c140c560a8def; DOCX I–VII SHA registrados en QA-VIS-023.
@@ -197,6 +206,8 @@
 - **Código:** no se modificó. La sección 1.2 queda provisional; la auditoría/matriz se completó, no la aprobación técnica del contenido.
 - **Siguiente tarea:** MAN-CORR-B05 — resolver la diferencia de cobertura del alternador entre PDF consolidado y DOCX Parte VII; determinar fuente prevalente o alcance diferenciado sin editar hasta decisión.
 - **HEAD anterior:** b5959e6b9c28af7fa63e9a6c1df1292d74a82520. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -214,6 +225,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C04-INICIO-134 (2026-12-07)
 - **Tarea:** MAN-CORR-C04 — orden y jerarquía de tablas/figuras del M2.
 - **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes.
@@ -226,6 +239,8 @@
 - **Tarea realizada en este commit:** cotejo de la fuente, inventario de pinout/figuras y diseño de orden; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** respaldar modulos/modulo2.html y assets/css/style.css; implementar secuencia y jerarquía; mockup 390/768/1366.
 - **HEAD anterior:** 0b8b5e8f49e73e1d87c27c2c3c1f58baf3c4b15a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -245,6 +260,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-INICIO-136 (2026-12-07)
 - **Tarea:** MAN-CORR-C05 — ordenar imágenes del botón de pánico y restituir figuras fuente de periféricos M2.
 - **Fase:** 3 — M2: modelos, pinout, periféricos e imágenes. **Autorización:** continuidad aprobada por el responsable («continua»).
@@ -256,6 +273,8 @@
 - **Tarea realizada en este commit:** auditoría focalizada y checkpoint; no se modifica HTML/CSS ni recursos productivos.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulo2.html; reordenar los cuatro recursos del botón de pánico y dejar registrado el bloqueo de extracción de figuras individuales. Buscar método verificable de extracción sin modificar los documentos fuente.
 - **HEAD anterior:** 6d4a297845c1adc455a90d29afee19899385c63d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -271,6 +290,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-EXTRACCION-138 (2026-12-07)
 - **Tarea:** MAN-CORR-C05 — preparar extracción fiel de medios individuales desde DOCX/PDF.
 - **Método localizado:** scripts/extraer_medios_fuentes.py + workflow .github/workflows/extraccion-fuentes.yml; produce inventario, contexto y artefacto docx-media-verified (221 medios verificados por tamaño/hash).
@@ -279,6 +300,8 @@
 - **Tarea realizada en este commit:** trigger de extracción documentado y habilitado; aún no se incorporan figuras.
 - **Siguiente paso:** esperar el run de extracción, descargar artefacto, materializarlo, inspeccionar candidatos y mapear recursos.
 - **HEAD anterior:** 36db08e2b4425e6cfcb961d22ca24f01f79ce8be. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -294,6 +317,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-INTEGRADOR-141 (2026-12-08)
 - **Tarea:** MAN-CORR-C05 — ajuste final del integrador de figuras originales.
 - **Cambio:** se corrigió el selector de cierre de bloques para usar la indentación real de modulo2.html; así las galerías se insertan antes del cierre del apartado correcto.
@@ -304,12 +329,16 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-INTEGRADOR-142 (2026-12-08)
 - **Tarea:** MAN-CORR-C05 — corregir validación final del integrador.
 - **Resultado de run anterior:** extracción de fuentes PASS (752 filas, 0 errores); el integrador llegó a git diff --check y falló por una línea en blanco extra al final de CHANGESLOGS.md. No hubo commit ni assets publicados.
 - **Corrección:** el script ahora elimina espacios finales y deja una única nueva línea; se ordena la galería de micrófono como en la fuente (micrófono, conductores, conector 16 pines, tabla MICP/AGND, ubicaciones).
 - **Siguiente paso:** reejecutar workflow dedicado y comprobar commit, manifiesto, referencias y QA responsive.
 - **HEAD anterior:** 711091ba18a9f03c93373cbfba8aee30636460bd. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -327,6 +356,8 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-POSTINTEGRACION-144 (2026-12-08)
 - **Tarea:** MAN-CORR-C05 — incorporación de figuras originales de periféricos M2.
 - **Commit de implementación:** 42c8df0f606bd3361d59c279a7de3c5b55d7352b.
@@ -336,6 +367,8 @@
 - **Tarea realizada:** restituir figuras de antena, micrófono, parlante, buzzer y sensores; mantener orden del botón de pánico.
 - **Siguiente paso:** ejecutar QA visual integrado a 390/768/1366 px y corregir desajustes de galería/scroll/teclado antes de cerrar C05.
 - **HEAD anterior:** 42c8df0f606bd3361d59c279a7de3c5b55d7352b. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -349,12 +382,16 @@
 
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-LINT-146 (2026-12-08)
 - **Tarea:** MAN-CORR-C05 — eliminar falso positivo del control HTML5/ESLint.
 - **Hallazgo:** ESLint marcaba ResizeObserver como no definido en assets/js/main.js:22, aunque es una API nativa del navegador.
 - **Corrección:** scripts/qa/eslint-manual.config.cjs declara ResizeObserver como global readonly. No se modifica JavaScript de producción.
 - **Siguiente paso:** revisar el nuevo run HTML5 y completar QA responsive/accesibilidad M2.
 - **HEAD anterior:** 5e07f1c850b7540c93bba0533ae7de8e1c3d8313. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+
 
 
 
@@ -367,6 +404,8 @@
 - **HEAD anterior:** e1f25130bf4e024de5a2095ddd6e48d2623971c1. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
 
+
+
 ## MAN-CP-MAN-CORR-C05-CIERRE-148 (2026-12-08)
 - Tarea realizada: MAN-CORR-C05 — 14 figuras fuente originales en seis galerías M2 y orden del botón de pánico.
 - QA visual run 47973710823, commit probado 58b72ce6670fe94b2eeb0a94651e1dbbe69063e7. Producción M2: 320/360/390/430/768/850/1024/1440 px; HTTP 200, cero overflow, cero imágenes rotas, cero alt ausentes.
@@ -375,6 +414,8 @@
 - Alcance: M2 PASS. El workflow visual global sigue FAIL por incidencias en otros módulos (M1/M3–M7/M8–M11); no se declara QA global PASS. C05 queda cerrada porque no hay incidencias específicas de M2.
 - main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 - Siguiente tarea: MAN-CORR-C06 — fidelidad de contenido de periféricos M2 y revisión CAN/BCM.
+
+
 
 ## MAN-CP-MAN-CORR-C06-INICIO-149 (2026-12-08)
 - Tarea: MAN-CORR-C06 — completar fidelidad de contenido de periféricos M2 y revisar CAN/BCM.
@@ -385,3 +426,13 @@
 - Tarea realizada: auditoría y plan completados; no se modificó código productivo.
 - Siguiente paso: respaldo exacto y correcciones textuales acotadas en 2.3.2–2.3.4/2.3.6; buzzer, sensor nivel y 2.4 sin cambios.
 - HEAD anterior: 58b72ce6670fe94b2eeb0a94651e1dbbe69063e7. main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C06-IMPLEMENTACION-150 (2026-12-08)
+- Tarea realizada: MAN-CORR-C06 — actualización textual de antena, micrófono, parlante y sensor de temperatura M2.
+- Archivo: modulos/modulo2.html.
+- Respaldo exacto: SHA 52cec5da21dc9757650ee648d23d7509460f5d6d.
+- Cambios: antena GV310LAU/GV300W y conector tipo F; micrófono MICP/AGND, aislamiento individual y confidencialidad sin requisitos legales añadidos; alimentación y señal de parlante según fuente; módulo adicional obligatorio para temperatura.
+- Conservación: buzzer, sensor de nivel, bloque CAN/LIN/BCM, seis galerías y 14 figuras sin cambios.
+- Verificación estática: PASS para las frases/pines previstos y conteo de galerías/figuras. QA HTML5, visual y accesibilidad pendientes.
+- Siguiente paso: ejecutar workflows de QA sobre la rama y revisar resultados específicos de M2.
+- HEAD anterior: 928f6f9af2577d765423d1c2fbc3e9bc4d1baeb6. main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).

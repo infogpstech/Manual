@@ -2768,3 +2768,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cambios a implementar: detalles fuente de antena, micrófono MICP/AGND y aislamiento, alimentación/soldadura del parlante y módulo adicional del sensor de temperatura. Buzzer y sensor de nivel conformes.
 - Afirmaciones CAN/LIN/BCM no trazadas directamente quedan pendientes de aprobación; no se editarán por inferencia.
 - Próximo: respaldo exacto y edición acotada de modulo2.html.
+
+## 2026-12-08 — MAN-CORR-C06: fidelidad textual de periféricos M2
+- modulos/modulo2.html: restituida información fuente de antena (GV310LAU/GV300W, 2G, conector tipo F y cuidado del cable); micrófono (rojo MICP/pin 1, dorado AGND/pin 2, soldadura y aislamiento); parlante (rojo/negro alimentación, señales 9/10 y soldadura recomendada); temperatura (módulo adicional requerido).
+- Se retiró lenguaje no respaldado de representante formalmente autorizado y normativa aplicable en el bloque de micrófono.
+- Respaldo exacto: 52cec5da21dc9757650ee648d23d7509460f5d6d.
+- Se conservaron seis galerías, 14 figuras, buzzer, sensor de nivel y CAN/LIN/BCM sin cambios.
+- Verificación estática PASS; QA HTML5/responsive/accesibilidad pendiente.

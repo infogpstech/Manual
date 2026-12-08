@@ -7,7 +7,7 @@
 - Prioridad: media.
 - Rama: redesign/manual-ux-2026-11-30.
 - Base protegida: main — NO MODIFICAR.
-- Estado: AUDITORÍA Y PLAN COMPLETADOS; implementación pendiente.
+- Estado: IMPLEMENTACIÓN TEXTUAL COMPLETADA; QA HTML5, responsive y accesibilidad pendientes.
 - Checkpoint de inicio: MAN-CP-MAN-CORR-C06-INICIO-149.
 
 ### Requisitos iniciales
@@ -29,6 +29,16 @@
 - Auditoría: Auditoria_MAN-CORR-C06.md.
 - Plan: Plan_MAN-CORR-C06.md.
 
+### Resultado de implementación
+- Respaldo exacto de modulos/modulo2.html: SHA 52cec5da21dc9757650ee648d23d7509460f5d6d.
+- 2.3.2: restituida distinción GV310LAU/GV300W, condición 2G, conector tipo F roscado, cuidado del cable y restricción de no ocultar antena/GPS juntos.
+- 2.3.3: restituido rojo→pin 1 MICP y dorado→pin 2 AGND (gris/línea negra), conductores esmaltados/estañados, soldadura recomendada, aislamiento individual y cola de rata como alternativa. Se ajustó confidencialidad al texto fuente/norma; retirados «representante formalmente autorizado» y «normativa aplicable».
+- 2.3.4: incorporados rojo positivo, negro GND, recomendación de alimentación desde el arnés, soldadura de señales de audio y asignaciones fuente de pines 9/10.
+- 2.3.5 y 2.3.6 nivel combustible: sin cambios por conformidad. Temperatura ahora indica que requiere módulo adicional y asociación/configuración con GPS.
+- 2.4 CAN/LIN/BCM: sin cambios; sigue pendiente de aprobación/fuente directa.
+- Verificación estática previa: seis galerías y 14 figuras intactas; sin cambios de recursos ni iframes.
+- Diff limitado a texto de los cuatro bloques autorizados. QA integrada pendiente.
+
 ### Criterios de aceptación
 1. Cada afirmación corregida está trazada a los párrafos fuente indicados.
 2. No se modifican asignaciones fuera de las explícitas de fuente ni se inventan procedimientos.
@@ -38,4 +48,4 @@
 6. Diff acotado, respaldo exacto, Code Review y QA responsive M2 PASS.
 
 ### Siguiente tarea
-MAN-CORR-C07 — rastrear fuente/aprobación del bloque de configuración estándar sin fuente localizada.
+MAN-CORR-C06: ejecutar QA HTML5, visual responsive y accesibilidad M2; corregir solo fallos atribuibles a estos cambios. Después continuar MAN-CORR-C07 — rastrear fuente/aprobación del bloque de configuración estándar sin fuente localizada.
