@@ -2517,3 +2517,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-07 — MAN-QA-CORRECTIVO-001: lotes y dependencias definidos
 - Se documentaron lotes 0–4: decisiones técnicas; modelos/conexiones; contenido/medios; UX compartida; aceptación Beta.
 - Se actualizó Tareas_activas_51.md: matriz, lista atómica y lotes propuestos completados como planificación. La ejecución de cualquier lote sigue bloqueada hasta autorización expresa.
+
+## 2026-12-07 — QA-VIS-090 y reconciliación de tareas heredadas
+- Se documentó la contradicción de ubicación de montaje JC371 (QA-VIS-090) y se incorporó a matriz, lista atómica, plan y Beta.
+- Se reconciliaron planes previos: UX013/lector de pantalla, revisión manual de grupos de imágenes, privacidad de image11, estado de MAN-UX-EDT-141 y recursos OEM M10 pendientes.
+- Se confirmó como cerrada la corrección MAN-UX-SAFETY-011 mediante MAN-UX-IGN-SAFE-012 y la migración segura MAN-ELECTRICAL-CONTENT-102; no reabrir tareas completadas.
+- No se modificó producción.

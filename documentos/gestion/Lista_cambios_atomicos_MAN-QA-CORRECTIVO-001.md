@@ -38,3 +38,8 @@ La lista descompone los hallazgos en unidades pequeñas para una fase posterior.
 - Ninguna fila autoriza a editar ahora.
 - Antes de cada lote: auditoría específica, respaldo exacto, comparación de diff y Code Review.
 - Implementar solo después de autorización expresa del responsable.
+
+### Adenda — M12: ubicación final JC371
+- **Referencia:** QA-VIS-090; `modulos/modulo12.html`, acordeón 4.4; figuras `dashcam_554ef4ce0cbce7b7.webp` y `dashcam_9c5d15ec16c5277e.webp`.
+- **Cambio atómico propuesto:** armonizar el texto de ubicación únicamente después de una decisión técnica/OEM que resuelva «inferior central» frente a «superior central detrás del retrovisor». No cambiar las figuras ni elegir una posición por inferencia.
+- **Dependencia:** decisión escrita del responsable técnico; mientras tanto, conservar la discrepancia registrada.

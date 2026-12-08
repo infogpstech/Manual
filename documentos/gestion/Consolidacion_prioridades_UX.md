@@ -298,3 +298,12 @@ El workflow `extraccion-fuentes.yml` es el canal previsto para extraer texto y m
 - MAN-EDITORIAL-GPS-COMMANDS-001: COMPLETADA; M1–M10 sin comandos AT/SMS específicos; QA 115/115 navegación, 67/67 responsive, axe 0 violaciones; Pages SUCCESS.
 - Siguiente bloque: MAN-IMG-SIZE-ALIGN-001, MAN-IMG-FORM-REPLACE-001, MAN-IMG-HEIGHT-001, MAN-REMOTE-ICON-COPY-001 y MAN-IMG-PAIR-001; auditoría/plan creados antes de editar.
 - Las imágenes raster se conservarán sin recorte ni estiramiento; las imágenes de encendido ya comparten alturas CSS 120/100 px y solo requieren prueba.
+
+## Reconciliación de prioridades — 2026-12-07
+- La auditoría visual comparativa M1–M12 quedó cerrada observacionalmente en MAN-QA-VISUAL-FUNCIONAL-002; QA-VIS-081–090 se encuentra en la auditoría única. Esta etapa no sustituye la aceptación Beta ni las tareas UX/manuales.
+- **P1 añadido:** QA-VIS-090 registra la contradicción de ubicación de Dashcam JC371: texto PDF p.7/Word p.8 «parte inferior central» frente a diagrama de esa página y paso 6 PDF p.9/Word p.10 «parte superior central detrás del retrovisor». No elegir por inferencia; requiere decisión técnica/OEM.
+- La prioridad P0 MAN-UX-SAFETY-011 se considera atendida por `Plan_MAN-UX-IGN-SAFE-012.md` (cambio M7 §7.2.3 y QA/Pages SUCCESS); no reabrirla.
+- MAN-ELECTRICAL-CONTENT-102 cerró su migración documental segura el 2026-12-05. Las decisiones OEM/medios retenidos siguen como dependencias específicas, no como reapertura de toda la migración.
+- Pendientes paralelos que deben reconciliarse en MAN-QA-CORRECTIVO-001: revisión manual de grupos de imágenes (`Plan_MAN-IMG-GROUPS-AUDIT-003.md`); UX013/lector de pantalla y pruebas reales (`Plan_MAN-UX-TEST-086.md`, `Plan_MAN-UX-A11Y-105.md`); privacidad de image11 (`Plan_MAN-UX-RECEPTION-IMG-009-CIERRE-002.md)); estado de MAN-UX-EDT-141; recursos OEM M10 pendientes (`IMAGENES_FALTANTES_MODULOS.md`).
+- Los workflows de Pages, validadores HTML/CSS/JS y capturas headless no sustituyen las comprobaciones manuales de navegador, lector de pantalla, privacidad o hardware.
+- La priorización del 2026-12-03 se conserva como histórico; esta adenda reconcilia sus tareas contra los planes de cierre y la evidencia más reciente.

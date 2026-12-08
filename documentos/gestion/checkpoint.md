@@ -26,28 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-COMPARACION-080 (2026-12-07)
-- Segunda ejecución Chromium completada: run 47934861813; artefacto 16111052688, SHA-256 640d0cefe2466be7dce437fbe6ed9d11a84b4959a786523f8fa349c5b1c552ec.
-- Se corrigió la superposición de la barra fija del visor fuente ocultando `.toolbar` únicamente en la página de captura. Las 12 páginas fuente (índices 9–13 y 84–90) se renderizaron completas a 918×1188 px y ya permiten leer simultáneamente la imagen de fondo y el texto HTML posicionado.
-- M2 web se renderizó en 390×844, 768×1024 y 1366×900: 4 acordeones expandidos, 21 imágenes cargadas, sin imágenes rotas, sin overflow horizontal y sin errores JS/consola. La página mantiene el ancho del viewport en los tres tamaños.
-- Cotejo visual directo: fuente páginas impresas 9–13 y 9–15 (índices HTML 9–13 y 84–90) contra M2 2.1–2.4. Se revalidan diferencias de secuencia CalAmp/GMT100 (QA-VIS-068), representación de tablas de pines como imágenes/listas (QA-VIS-059) y ausencia en M2 2.3.2–2.3.6 de las figuras de antena, micrófono, parlante, buzzer y sensores ya inventariadas en QA-VIS-057/060/066. No se duplican IDs ni se cambian hallazgos previos.
-- La captura móvil muestra texto justificado con división silábica automática y separación irregular de palabras en líneas cortas; es un aspecto visual observable, sin modificación CSS en esta fase. Se añade comprobación puntual del botón sticky de navegación frente al encabezado 2.3.6 para evitar inferir solapamiento a partir de la captura full-page.
-- Sin cambios en HTML/CSS/JS productivo, contenido ni recursos. Próximo: revisar evidencia focalizada del encabezado 2.3.6, consolidar QA-VIS-070, actualizar tareas/Beta/changelog y checkpoint; decidir si M2 queda cerrado según el criterio de cobertura visual.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-FOCO-081 (2026-12-07)
 - Tercera ejecución Chromium: run 47935162914; artefacto 16112795168, SHA-256 462d0ee03b3f77c736a452f97a3373ef8f75aff7c49370b560ad41ae555d5bd4.
 - La captura focalizada de M2 §2.3.6 confirmó solapamiento del control sticky «Contenido» con el encabezado en móvil 390 px y tablet 768 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64 en móvil y x=49–719/y=16–40 en tablet. En escritorio 1366 px el control no se muestra y no hay solapamiento. Hallazgo visual nuevo para registrar en QA-VIS-070; no corregir durante auditoría.
@@ -389,4 +367,11 @@
 - `Tareas_activas_51.md` marca como preparados matriz, lista atómica y lotes propuestos. No se modificó producción.
 - Estado de salida de esta fase: backlog desambiguado y planificado; implementación bloqueada hasta autorización expresa y resolución de decisiones P1.
 - HEAD anterior: ab57b03c0431fdbc7944dcb71bf306278e28fe9c; main sin cambios.
+
+## MAN-CP-MAN-QA-CORRECTIVO-001-RECONCILIACION-110 (2026-12-07)
+- QA-VIS-090 registra una contradicción de fuente y web sobre ubicación de montaje JC371: «inferior central» en PDF p.7/Word p.8 frente a «superior central detrás del retrovisor» en diagrama y paso 6 PDF p.9/Word p.10.
+- Se añadió la decisión P1 a la matriz, lista atómica, plan y pruebas Beta. No seleccionar una ubicación por inferencia.
+- Se reconciliaron planes heredados: MAN-UX-TEST-086/UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10 pendientes. MAN-UX-SAFETY-011 y MAN-ELECTRICAL-CONTENT-102 están cerradas; no reabrir.
+- No se modificó producción. La fase sigue en análisis/planificación, pendiente de validación técnica y autorización expresa.
+- HEAD anterior: 0c1c5dded1995725b0557fd6e10047a0c55217cc; main permanece sin cambios.
 

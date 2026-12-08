@@ -55,3 +55,11 @@
 - No eliminar ni reescribir registros históricos.
 - No modificar documentos Word/PDF fuente.
 - No modificar `main`.
+
+### Adenda de alcance — QA-VIS-090 y tareas previas aún abiertas (2026-12-07)
+- [ ] Resolver con decisión técnica/OEM la ubicación de montaje JC371: inferior central frente a superior central detrás del retrovisor (QA-VIS-090).
+- [ ] Reconciliar el plan de grupos de imágenes `Plan_MAN-IMG-GROUPS-AUDIT-003.md` con la evidencia M1–M12: identificar qué grupos ya tienen cotejo visual suficiente y cuáles conservan revisión manual pendiente; no repetir lo ya cubierto.
+- [ ] Reconciliar UX013: `Plan_MAN-UX-TEST-086.md`, `Plan_MAN-UX-TEST-087.md` y `Plan_MAN-UX-A11Y-105.md`. Nu HTML Checker quedó completado, pero navegación/teclado real, lector de pantalla y nodos axe incomplete requieren estado individual y evidencia; no declararlos cerrados por CI.
+- [ ] Resolver privacidad del formulario/imagen image11 de Parte II según `Plan_MAN-UX-RECEPTION-IMG-009-CIERRE-002.md`; no redistribuir el original sin confirmación de datos ficticios o versión anonimizada autorizada.
+- [ ] Verificar el estado actual de MAN-UX-EDT-141 y de los recursos OEM pendientes M10 en `IMAGENES_FALTANTES_MODULOS.md`; mantener bloqueados los elementos sin fuente/licencia/validación.
+- **Tareas previas ya cerradas y no reabrir:** MAN-UX-SAFETY-011 / MAN-UX-IGN-SAFE-012 (corrección M7 §7.2.3), MAN-ELECTRICAL-CONTENT-102 (migración general segura), MAN-UX-EDITORIAL-MOCKUPS-001, MAN-UX-GLOBAL-IMG-009, MAN-IMG-GROUP-ORDER-004 y MAN-UX-IMG-FLOW-003.

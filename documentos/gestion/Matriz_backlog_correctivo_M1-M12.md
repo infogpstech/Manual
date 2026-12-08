@@ -72,3 +72,7 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 - [ ] Los cambios están divididos en tareas atómicas por archivo.
 - [ ] Se prepara un plan de implementación por lotes.
 - [ ] Se obtiene autorización expresa antes de modificar archivos productivos.
+
+### Adenda — hallazgo P1 de ubicación JC371 (QA-VIS-090)
+- Añadir a P1: resolver la contradicción de ubicación del equipo JC371: PDF p.7/Word p.8 indica parte inferior central; diagrama de esa página y paso 6 en PDF p.9/Word p.10 indican parte superior central detrás del retrovisor. La web conserva ambas indicaciones. No elegir una ubicación sin decisión técnica/OEM.
+- La decisión de montaje JC371 es una dependencia independiente de los defectos visuales de M12 (QA-VIS-081–087); no cerrar la aceptación de ubicación hasta resolverla.

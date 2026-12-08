@@ -1652,3 +1652,10 @@ No se debe volver a afirmar que los documentos fuente faltan del repositorio. Ma
 - No se eliminan ni reescriben registros históricos. Alias de desambiguación para referencias futuras: `QA-VIS-016-M4`, `QA-VIS-016-M5`; `QA-VIS-023-HALLAZGO`, `QA-VIS-023-EXTRACCION`, `QA-VIS-023-MATRIZ`; `QA-VIS-024-CONTENIDO`, `QA-VIS-024-OBSERVACIONES`; `QA-VIS-031-CAPTURAS`, `QA-VIS-031-METODOS`.
 - Continuar IDs nuevos desde QA-VIS-090 y verificar unicidad antes de agregarlos. La colisión es documental y no altera el estado técnico de los hallazgos.
 
+### QA-VIS-090 — M12, contradicción de ubicación de montaje entre descripción y paso 6 (2026-12-07)
+- **Fuentes:** Dashcam_JC371_Manual_v2.pdf p.7 y p.9; Word renderizado p.8 y p.10. **Web:** `modulos/modulo12.html`, acordeón «4.4 Instalación».
+- PDF p.7 / Word p.8: el párrafo bajo «4.4 Instalación» recomienda instalar la unidad en la parte **inferior central** del parabrisas; en la misma página, el diagrama marca la «Zona de instalación recomendada» en la parte **superior central**, junto al retrovisor.
+- PDF p.9 / Word p.10: el paso 6 recomienda explícitamente la parte **superior central, detrás del retrovisor**, y agrega que la cámara 2 no debe quedar bloqueada por el retrovisor de cabina.
+- El HTML conserva ambas indicaciones: «parte inferior central» antes de la figura `dashcam_554ef4ce0cbce7b7.webp` y «parte superior central, detrás del retrovisor» en el paso 6, con la figura `dashcam_9c5d15ec16c5277e.webp`.
+- La diferencia nace en los propios documentos fuente y se reproduce en la web; no es una omisión de migración. No elegir una ubicación por inferencia ni convertir una de las dos en regla definitiva.
+- **Clasificación:** contradicción técnica de ubicación; prioridad P1. Requiere decisión del responsable técnico y, si corresponde, validación OEM antes de cambiar el procedimiento. La ubicación final queda pendiente.

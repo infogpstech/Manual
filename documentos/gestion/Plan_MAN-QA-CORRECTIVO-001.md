@@ -51,3 +51,7 @@ Convertir los hallazgos de la auditoría visual M1–M12 en un backlog único, d
 - Si una fuente o decisión sigue pendiente, el lote correspondiente se mantiene bloqueado y se continúa con otro lote independiente.
 - El inicio de cualquier lote requiere autorización expresa; esta tabla es planificación, no autorización de ejecución.
 
+## Reconciliación de planes heredados y QA-VIS-090
+- Incorporar QA-VIS-090 como decisión técnica P1 de ubicación JC371.
+- Antes de cerrar el backlog, verificar los pendientes independientes documentados en UX013, revisión manual de grupos de imágenes, privacidad de image11, MAN-UX-EDT-141 y recursos OEM M10.
+- No reabrir MAN-UX-SAFETY-011 ni MAN-ELECTRICAL-CONTENT-102: sus planes documentan cierres satisfactorios. La revisión de esta fase debe centrarse en pendientes reales, no repetir lotes completados.

@@ -1699,3 +1699,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - **Artefacto:** 16116703377, `qa-visual-render-m12-dashcam-2`, SHA-256 43b9ffb68e5672e690fac6a5cd4d4a3918e83d4f2b1931bae10734bcad12e2b1.
 - La ampliación manual de imágenes, teclado/axe y aceptación en dispositivo físico continúan pendientes.
 
+## M12 — ubicación de montaje pendiente de decisión técnica (2026-12-07)
+- [ ] No validar ni marcar como aceptada una ubicación final mientras persista la contradicción fuente QA-VIS-090.
+- [ ] Obtener decisión técnica/OEM sobre parte inferior central frente a parte superior central detrás del retrovisor.
+- [ ] Después de resolverla, verificar instalación real, visibilidad de cámaras y ausencia de obstrucción del retrovisor/cámara 2 en el vehículo autorizado.
