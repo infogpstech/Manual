@@ -2254,3 +2254,11 @@
 - QA final focalizado de M2 tras reubicación de advertencias: PASS en 8 viewports; auditoría `0785c8de8ab1f1ae3329f99fced9c20bafbcffdd`, tareas `2d96b1ea6dee8c188fe94af6969fec1a547f38e0`. M2 mantiene pendiente solo la comprobación de los medios complementarios de arnés contra Word Parte II y la revisión visual integral final.
 
 - Se corrigió la trazabilidad de fuente: M2 corresponde a Word Parte I, no Parte II; auditoría `87b177febdd8d8762035d34e502869aa1412ccf6`, tareas `de253712437cfd85af24998635902030429e88f8`. Pendiente contrastar arneses complementarios GV58LAU con Parte I.
+
+
+## Checkpoint MAN-M2-SOURCE-VIS-004 — depuración de figuras fuera de la fuente (2026-12-08)
+- Cotejo de `manual012.png`: la página fuente termina el bloque GV58LAU con la composición existente _8 y la advertencia; no incluye las dos fotos adicionales de arnés ni el párrafo insertado entre ellas y GV75W.
+- Implementación: commit HTML `c36df390910c19597d04a1cf4c27bedffd921fd0`. Se retiraron únicamente los dos bloques suplementarios `m2_arnes_gv58lau_conector_fuente.jpeg` y `m2_arnes_gv58lau_fusible_fuente.png`, más el párrafo explicativo que los acompañaba, porque no aparecen en la estructura de las fuentes PDF/HTML de M2. Se conservó la imagen original _8 y se mantiene la advertencia inmediatamente después.
+- La advertencia GV75W continúa después de la composición _11, siguiendo la página 13.
+- QA focalizado previo al retiro de los dos elementos: PASS (run `48188779072`, artifact `qa-m2-peripherals-502`). Debe repetirse Chromium y actualizar expectativas geométricas tras la retirada.
+- M2 sigue abierto hasta que el nuevo QA pase y se termine el cotejo visual de todas las imágenes de páginas 9–13.
