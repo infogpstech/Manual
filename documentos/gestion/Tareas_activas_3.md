@@ -121,3 +121,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - HTML/CSS: `0d851abdcddc71ebb08cbee1dd1a6c14b3aee9c2`, `556a2391b9d6652488d362dd29d193aed8c45874`.
 - Extractor: commit `512203920cf30989f407cbc295bfc3b500a42d7e` permite las tres capas CSS previstas; workflow extracción run `48190565031` en curso.
 - Pendiente: QA Chromium ocho viewports, inspección capturas y recuperación de medios originales para reemplazar recortes SVG de p.23/p.34 si la extracción los proporciona.
+
+
+### Refinamiento MAN-M3-VIS-010 y extractor
+- Se añadió carga diferida/decodificación asíncrona a las seis figuras interiores/exteriores (_16–_19, _21/_22) en HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
+- Extractor corregido para permitir tres capas CSS y para validar el alt descriptivo que ya existe en image17: commits `512203920cf30989f407cbc295bfc3b500a42d7e` y `2260f82018fbce2219a2ac61facd39e2859b4400`.
+- Workflow de extracción nuevo: run `48190983497`; QA responsive nuevo: run `48190983531`. Pendientes resultados.
