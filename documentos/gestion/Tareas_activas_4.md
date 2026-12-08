@@ -52,6 +52,5 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - MAN-M3-EDIT-001: dos encabezados principales comparten numeración 3.1.3. Confirmar numeración exacta en Parte III antes de modificar.
 
 ### M12 — privacidad de orden de trabajo
-- Estado: COMPLETADO.
-- No se pudo confirmar que los valores fueran ficticios; la presentación web ahora los oculta mediante un SVG superpuesto, conserva etiquetas y campos y reemplaza los identificadores Dash por valores genéricos.
-- El recurso OEM original permanece intacto en assets; no se divulgaron valores personales ni identificadores.
+- Estado: PARCIAL — la presentación web está enmascarada, pero el recurso original permanece accesible en assets.
+- El SVG oculta identidad, contacto, vehículo, seriales y SIM/IMEI; conserva etiquetas y campos. Para cerrar privacidad se necesita reemplazar/retirar la copia pública del original mediante una vía binaria segura o confirmar que los datos son ficticios.
