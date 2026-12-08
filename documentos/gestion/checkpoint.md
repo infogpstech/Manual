@@ -1292,3 +1292,12 @@
 - No se ejecutaron pruebas largas; no se declara nuevo PASS automatizado.
 - Pendientes: M2 ubicación OEM por vehículo; M3 contradicción técnica del probador de línea y composición de recepción frente a Word Parte III.
 - Próximo módulo: M4.
+
+## Avance productivo de implementación M4–M6 — 2026-12-08
+
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M4-M6-001.md`.
+- M4 actualizado: metatexto retirado, instrucciones directas, aclaración de discreción/protección y acceso de mantenimiento; 27 imágenes preservadas. Commit `71905757058015822ca736404d8ed2ff4b0d2a73`.
+- M5 actualizado: se eliminó el bloque duplicado de procedimiento de desmontaje y se mantuvieron las imágenes de herramientas en orden; se consolidó la advertencia de batería y se retiró metatexto. 29 imágenes. Commit `f9006f5ce216500c87890d5e06c8efa640162d10`.
+- M6 actualizado: se completó el almacenamiento de piezas y el registro de orientación; se recuperó la nota de daño accidental con triángulo amarillo. Orden de figuras 13→15→16. 8 imágenes actuales. Commit `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
+- Revisión manual de HTML, conteos y secuencia de figuras completada. Sin suites largas; sin nuevo PASS automatizado.
+- Próximo módulo: M7.
