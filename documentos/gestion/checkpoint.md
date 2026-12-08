@@ -1130,3 +1130,11 @@
 - Auditoría M5/M6 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `fc29d86391f52b84e6267169960804e4e6f0a3ec`.
 - Rama protegida `main` sin modificaciones; no se cambiaron recursos ni archivos productivos.
+
+## Continuidad — auditoría M7 (2026-12-08)
+
+- Revisadas visualmente las páginas fuente 44–46; el inventario HTML actual de M7 es de 59 imágenes.
+- Hallazgo `MAN-M7-VISUAL-011`: las tres fotografías del arnés/relé GV58LAU están en orden inverso al de la página fuente 45 (web: vista inferior → lateral → conjunto; fuente: conjunto → lateral → inferior) y carecen de agrupación común. Acción futura: reordenar y agrupar manteniendo responsive accesible.
+- Hallazgo `MAN-M7-EDIT-001`: se detectaron captions y textos metatextuales como «la fuente muestra», «documentado en la fuente» y «referencia visual». Sustituir por descripciones directas, conservando advertencias técnicas.
+- QA M7 previo: captura focalizada y geométrica PASS en ocho viewports, 59 imágenes, cero rotas, cero alt ausentes y cero overflow. QR/videos siguen con prueba Beta de reproducción pendiente; el cotejo visual integral de M7 permanece abierto.
+- Commit de auditoría M7: `fa3106084ed68db7deeada2f63bf22c087c2f802`.
