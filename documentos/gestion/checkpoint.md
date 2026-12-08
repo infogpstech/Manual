@@ -1168,3 +1168,10 @@
 - Auditoría M8 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `2aba04c29f80d734db66a759b070b9a461fbe329`.
 - No se modificó HTML/CSS/JS/assets ni `main`.
+
+## Continuidad — M9 (2026-12-08)
+
+- M9 cotejado contra páginas fuente 75–76; ambas páginas están en blanco y no contienen figuras técnicas que trasladar. Se mantienen tres advertencias rojas, acordes con riesgos eléctricos/daños al equipo.
+- QA focalizado MAN-M9-VISUAL-001 PASS en siete viewports, cinco acordeones expandidos, iconos 34×37.11 px, cero rotas/alt ausentes/overflow/errores JS.
+- Nuevo hallazgo `MAN-M9-EDIT-001`: metatexto en líneas aprox. 145, 164 y 169 («la fuente disponible no define», «La fuente establece», «normas del manual»). Conservar los criterios validados, redactarlos directamente y referir el procedimiento operativo aplicable.
+- Commit de auditoría M9: `c66d0b24437710a7a0db73889f03980b50835fc8`.
