@@ -227,3 +227,15 @@
 - Revisión manual: metatexto M4 intervenido ausente; M5 sin bloque de procedimiento duplicado; M6 imágenes 13→15→16 y nota amarilla después de la secuencia.
 - No se ejecutaron suites largas ni se declara PASS automatizado nuevo.
 - Siguiente: M7.
+
+## Implementación productiva M7–M12 — MAN-IMPL-M7-M12-001 — 2026-12-08
+
+- Registro: `documentos/gestion/Implementacion_MAN-IMPL-M7-M12-001.md`.
+- M7: secuencia GV58LAU reordenada conjunto→lateral→inferior, agrupada y con captions descriptivos; 59 imágenes preservadas. Commit `20c3d95ef7651d9a2c0868ee0277187040d26b6f`.
+- M8: lectura puntual 0,58 mA redactada como medición registrada, sin metatexto. Commit `0e8131e23dc947ebc54bcccb323e4a87427f019d`.
+- M9: corregido cierre estructural de paneles y retirado metatexto de reactivación; estructura manual verificada 24/24 div. Commit `f464b2630bbd595e2eaf4b57cc10efb9410fdd9e`.
+- M10: historial editorial trasladado a `documentos/gestion/Historial_versiones_manual.md`; retirado acordeón 10.5 del módulo técnico. Commit M10 `9fad5aca2d5ed5e15ec29ffed88ba2530cb26bad`.
+- M11: alcance ST-907 redactado directamente; pruebas de Monitoreo limitadas a ubicación. Commit `a400b39a451a3c0868d189e1b40d6c3a6ddcf711`.
+- M12: alt del logotipo corregido y metatexto final reformulado; 28 imágenes preservadas. Commit final `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
+- Verificación manual estática de orden, conteos, atributos y estructura. Sin suites largas ni PASS automatizado nuevo.
+- Pendientes residuales: validación OEM de contenido JC371; cotejos integrales de figuras/orden que sigan abiertos en auditorías.
