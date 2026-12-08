@@ -27,6 +27,6 @@ Tarea: `MAN-M2-PERIF-QA-001`
 
 ## Resultado
 
-<badge>COMPLETADO</badge>
+Estado: COMPLETADO.
 
 No se requieren cambios de contenido ni de posición de las imágenes en M2. La redacción web recoge compatibilidad, cableado, ubicaciones, fijación y confidencialidad. No se detectaron imágenes faltantes ni inversión de secuencia en las siete galerías/18 figuras.
