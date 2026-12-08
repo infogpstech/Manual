@@ -164,3 +164,5 @@
 - Se depuró la auditoría M7 para conservar una sola sección «Implementación de brechas de fuente M7»; se eliminaron dos repeticiones generadas por la ejecución duplicada del job. Commit: `0c3a9391cc6fc78bc3e53f456dc6c1ac10dc47ba`.
 
 - Se depuró `documentos/gestion/CHANGESLOGS.md` para conservar una sola entrada de recuperación de figuras fuente y contenido M7. Commit: `dca91b2f4e81ee32acaef6eeaab615253b0cf0c5`.
+
+- **QA renderizado run 353:** móvil 390×844 y escritorio 1440×1000: HTTP 200, 57 imágenes cargadas, 0 rotas, 0 overflow horizontal, 0 galerías M7, triángulo rojo 34×37 px con error de proporción 0.00027, EPC 19×19 px y cargado, Ford composición única y sin WEBP antiguos, foto de fusilera 1 y Z125 1. El job falló por una expresión regular sobreescapada que reportó 0 figuras Volvo pese a que ambas rutas están en el DOM y cargan; se corrigió la expresión y se añadieron coordenadas/medidas por figura al informe. Commit: `f44d419f049b95a2733c3f231d8f8202e6c7c452`.
