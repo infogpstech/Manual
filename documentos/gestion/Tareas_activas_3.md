@@ -72,7 +72,7 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 ## MAN-IMPL-M1-M12-002 — estado tras esta continuación
 
 - M1: cotejo fuente completo, sin cambio productivo.
-- M2: pendiente OEM de ubicación de micrófono.
+- M2: Partes VI/VII verificadas; ubicaciones e imágenes coinciden con fuente, advertencia de airbags conservada. Tarea cerrada.
 - M3: VIS-005 y VIS-009 implementados; QA renderizado de recortes y responsive pendiente.
 - M4–M5: correcciones previas completadas.
 - M6: composición implementada; QA renderizado pendiente.
