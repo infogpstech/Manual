@@ -11468,3 +11468,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Inventario estático: 52 elementos img; 0 rutas inexistentes; identificados Lock/Unlock y recursos de indicadores.
 - Fuentes visuales: cuatro QR en páginas 65 (dos), 66 (uno) y 72 (uno). M7 contiene seis iframes con cuatro IDs únicos; dos IDs repetidos en contextos distintos. Decodificación individual pendiente.
 - Auditoría en curso; sin cambios de código. Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+
+
+## 2026-12-08 — rectificación del inventario QR de M7
+- Se corrigió el conteo preliminar: son cinco apariciones QR en cinco contextos, con cuatro IDs únicos; el sexto iframe es el reproductor Sleep Mode preexistente.
+- La auditoría histórica MAN-M7-QR-VIDEO-EMBED-001 documenta el cotejo de destinos y la conservación de duplicados contextuales. Reproducción real en Beta pendiente.
+- El test que espera cuatro iframes exactos no refleja el estado aceptado de seis reproductores; no se modifica código durante la auditoría.

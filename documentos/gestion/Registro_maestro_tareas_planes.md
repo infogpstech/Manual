@@ -1258,3 +1258,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Inventario: 52 elementos img; 0 rutas inexistentes; iconos Lock/Unlock identificados.
 - Cuatro QR fuente en páginas 65 (dos), 66 (uno) y 72 (uno). Seis embeds actuales, cuatro IDs únicos; dos IDs se reutilizan en dos contextos. Falta decodificación individual y verificación destino↔embed.
 - Estado PARCIAL; no se modificó código. Auditoría: `documentos/gestion/Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+
+
+## Rectificación MAN-IMG-M7-001 — conteo de QR y reproductores (2026-12-08)
+- Se rectifica el conteo preliminar: la auditoría histórica `MAN-M7-QR-VIDEO-EMBED-001` (commit `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`) documentó cinco apariciones QR en cinco contextos y cuatro IDs únicos.
+- Los seis iframes actuales son cinco reproductores que sustituyen los contextos QR más el video Sleep Mode preexistente. Se conservan duplicados de ID cuando aparecen en contextos diferentes.
+- Destinos/IDs cotejados en auditoría histórica; reproducción real Play/audio/video sigue pendiente Beta. El test que esperaba cuatro iframes exactos está obsoleto.

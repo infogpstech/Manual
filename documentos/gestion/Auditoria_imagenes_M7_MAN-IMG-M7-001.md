@@ -50,3 +50,12 @@ El registro maestro ya mantiene bloqueadas instrucciones de relés, L200, cortes
 - Decodificar y mapear los cuatro QR con evidencia de destino.
 - Verificar los seis reproductores existentes y decidir, con evidencia de fuente, si los dos duplicados contextuales son pertinentes.
 - QA responsive y comparación visual directa PDF/DOCX pendiente. Esta nota no declara M7 completado.
+
+
+## Rectificación del inventario QR — contraste con registro histórico (2026-12-08)
+
+Se rectifica el conteo preliminar de cuatro QR fuente indicado arriba. La auditoría histórica `MAN-M7-QR-VIDEO-EMBED-001` (commit `cb9b5c72c7b49560c8ba0ab49879c32238bfa085`) documentó **cinco apariciones QR**: bomba tradicional, bomba tipo ignición, alimentación temporizada, ejemplo Yamaha WR155 y métodos de apagado en motocicletas. Estas cinco apariciones corresponden a cuatro IDs únicos: `gukqmK_ywoU`, `Cn7qpCiL9WU`, `qtF-RcteLsk` e `IfSSr1jprfs`. El sexto iframe actual es el video Sleep Mode que ya existía antes de reemplazar los QR.
+
+Por tanto, los seis iframes actuales no representan seis QR: son cinco contextos de QR convertidos más un reproductor Sleep Mode preexistente. Se conservan reproductores separados cuando el mismo video se utiliza en dos contextos diferentes. El test del run 48062029944 que esperaba cuatro iframes exactos utiliza una expectativa obsoleta; no debe usarse para concluir que sobran reproductores.
+
+La auditoría histórica indica que los destinos/IDs fueron cotejados y que la implementación preservó los cinco contextos fuente. Aun así, la reproducción real no fue certificada: el registro previo marca `playbackVerified=false` y deja pendiente la prueba Beta de Play/audio/video. La asociación por página que se había inferido en esta revisión se retira como no confirmada; el mapeo por contexto de la auditoría histórica prevalece.
