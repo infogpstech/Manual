@@ -82,3 +82,12 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - No se agregó scroll horizontal, carrusel ni sustitución de imágenes. _5/_6 siguen lado a lado.
 - Pendiente: Chromium responsive en 320/360/390/430/600/768/850/1024/1440 px; confirmar cero overflow y legibilidad. Ajustar si las mediciones lo requieren.
 - M2 sigue abierto por el orden de página 9 y el cotejo visual completo de figuras con las fuentes.
+
+
+## MAN-M2-IMG-RESTART-001 — verificación automatizada y trabajo restante
+- Implementación CSS commit: `14ab878b743cfad5bd4774b1c981f6c18ebfa1d6`.
+- QA Chromium focalizado M2: PASS en 320/360/390/430/768/850/1024/1440 px; 0 overflow horizontal, 18/18 imágenes periféricas cargadas, proporciones conservadas. Artifact `qa-m2-peripherals-496`, run `48186720087`.
+- Capturas móviles 390 px inspeccionadas: grupos de modelos obsoletos y actuales quedan en filas horizontales; GV75W no se deforma.
+- Auditoría actualizada en `f01c8f708bb2554052576f47a29dfb83edd923c9`; checkpoint QA en `a34b57b330be25514a510adf933d3823f052c236`.
+- ABIERTO: diferencia de secuencia de la página 9 entre imagen compuesta web _1 + GMT100 _2 y Word Parte I image3 (GV55/GV100 → GV300 → GMT100 → CalAmp). Resolver con evidencia del recurso fuente; no duplicar/cortar la imagen sin verificar la composición exacta.
+- ABIERTO: completar cotejo de todas las imágenes de M2 con PDF/Word/HTML y QA visual integral; M2 no está cerrado.
