@@ -36,3 +36,7 @@ El primer escaneo M12 (run 47985648910, artifact 16135180521) encontró:
 - `color-contrast` seria: figcaption dentro del marco de teléfono heredaba gris oscuro sobre fondo oscuro. Se fija color claro #f9fafb.
 - `aria-prohibited-attr` quedó como incompleto, no violación: 13 patrones LED usaban aria-label en span genérico. Los patrones son decorativos porque color/estado ya están en celdas semánticas; se cambia a aria-hidden=true y se elimina aria-label.
 - Se oscurece el verde LED a #15803d para mantener contraste legible.
+
+
+## 7. Verificación de ancho de tabla LED
+El primer ajuste añadió min-width:760px, pero la primera versión del test no incluía las métricas de ancho en el objeto reportado. Se corrige la aserción para registrar ancho de tabla/wrapper y exigir scroll interno a 390/768 px; no basta con que la página no desborde.

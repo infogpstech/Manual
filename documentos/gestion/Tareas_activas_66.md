@@ -166,7 +166,7 @@ Obtener ficha OEM o aprobación escrita del responsable técnico antes de confir
 
 ## MAN-CORR-C11 — corregir estructura y figuras de M12 Dashcam JC371
 - Fecha: 2026-12-08. Fase 3 — M12. Prioridad P2.
-- Estado: IMPLEMENTACIÓN COMMITED; QA estructura PASS; tabla LED con scroll 760 px. Axe detectó heading-order y contraste caption; correcciones aplicadas, QA final pendiente.
+- Estado: IMPLEMENTACIÓN COMMITED; QA estructura PASS; accesibilidad heading/contraste corregida. Se añadió aserción explícita de ancho 760 px y scroll interno LED; QA final pendiente.
 - Auditoría: Auditoria_MAN-CORR-C11.md. Plan: Plan_MAN-CORR-C11.md.
 - Encabezados 01–06 y tabla de parámetros reubicados; tabla LED cromática; marcadores duplicados eliminados; pares fotográficos responsive; figura celular sin duplicado/OCR y captura limitada a 340 px; encabezado 4.7 después de 4.6.
 - QA Chromium 390/768/1366 pendiente.

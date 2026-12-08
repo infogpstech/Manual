@@ -61,7 +61,7 @@ const results = [];
           const imgs=Array.from(document.images);
           return {expected,idx,orderOk,parameterTableAfter03:after(h03,params),parameterTableBefore04:after(params,h04),
             h47After46:after(b46,h47),h47BeforeV1:after(h47,bV1),h05AfterV4:after(bV4,h05),h05Before51:after(h05,b51),
-            h06After52:after(b52,h06),h06Before61:after(h06,b61),ledRows,ledPatterns,ledAriaLabels,ledAriaHidden,duplicateMarkers,
+            h06After52:after(b52,h06),h06Before61:after(h06,b61),ledRows,ledPatterns,ledAriaLabels,ledAriaHidden,ledTableWidth,ledWrapperWidth,ledScrollable,duplicateMarkers,
             pairCount:pairs.length,pairFigures,pairColumns,cellularFigureCount:cellImgs.length,screenCount:screenImgs.length,
             deviceCount:deviceImgs.length,phoneNaturalWidth:phone?.naturalWidth||0,phoneRenderedWidth:Math.round(phoneWidth),
             cellularColumns:cellCols,badOcr,imageCount:imgs.length,
@@ -71,7 +71,7 @@ const results = [];
         });
         if(!metrics.orderOk)failures.push(`${width}px: encabezados 01–06 fuera de secuencia ${JSON.stringify(metrics.idx)}`);
         for(const key of ['parameterTableAfter03','parameterTableBefore04','h47After46','h47BeforeV1','h05AfterV4','h05Before51','h06After52','h06Before61'])if(!metrics[key])failures.push(`${width}px: orden/ubicación incorrecta ${key}`);
-        if(metrics.ledRows.join('|')!=='Rojo|Verde|Azul|Blanco'||metrics.ledPatterns.some(x=>x===0))failures.push(`${width}px: tabla LED incorrecta ${JSON.stringify(metrics.ledRows)}`);
+        if(metrics.ledRows.join('|')!=='Rojo|Verde|Azul|Blanco'||metrics.ledPatterns.some(x=>x===0)||metrics.ledTableWidth<760||(width<=768&&!metrics.ledScrollable))failures.push(`${width}px: tabla LED incorrecta ${JSON.stringify(metrics.ledRows)}`);
         if(metrics.duplicateMarkers)failures.push(`${width}px: marcadores duplicados`);
         if(metrics.pairCount!==2||metrics.pairFigures.some(x=>x!==2))failures.push(`${width}px: pares fotográficos incompletos`);
         const expectedCols=width<=640?1:2;

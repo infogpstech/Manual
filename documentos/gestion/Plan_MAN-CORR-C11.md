@@ -30,3 +30,7 @@ La inspección de la captura móvil detectó compresión excesiva de la tabla LE
 - Patrones LED decorativos usan aria-hidden=true, sin aria-label en span genérico; tabla aporta color y estado textual.
 - Verde ajustado a #15803d.
 - Repetir axe-core y QA Chromium tras commit.
+
+
+## Verificación específica de scroll
+El reporte de estructura debe incluir ledTableWidth, ledWrapperWidth y ledScrollable; exigir table ≥760 px y scroll interno en 390/768. Repetir QA después de corregir el reporte.

@@ -11374,3 +11374,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Secciones principales 01–06 elevadas a h2; caption del teléfono en color claro sobre fondo oscuro.
 - Patrones LED decorativos pasan a aria-hidden; se elimina aria-label no soportado en span genérico.
 - Verde LED ajustado para contraste; repetición axe/Chromium pendiente.
+
+
+## 2026-12-08 — MAN-CORR-C11: verificación explícita del scroll LED
+- Se incorpora al reporte el ancho real de tabla/wrapper y una aserción de scroll interno en 390/768 px; QA repetido pendiente.
