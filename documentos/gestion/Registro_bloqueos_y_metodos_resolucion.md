@@ -144,3 +144,12 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - **M3 — método alternativo resuelto en código:** las dos fotografías originales de recepción están incrustadas en la página fuente `manual023.png`, no como archivos independientes. Para conservar los píxeles originales sin recrearlas, se añadieron dos SVG inline con `viewBox` separados que recortan únicamente las regiones de las fotos. El método mantiene el archivo de página completo fuera de la vista y muestra solo cada fotografía; requiere revisión final del render para confirmar límites de recorte y responsive.
 - **M7 — bloqueo abierto:** el PNG `ford-territory-2025-fusilera-fisica.png` no pudo recuperarse en una sola respuesta base64 del conector. Se intentó lectura segmentada por rangos de línea; aunque se obtuvieron segmentos hasta más de 80,000 líneas, no se reconstruyó un PNG verificable. La versión WebP se inspeccionó, pero no sustituye la comparación con el PNG.
 - **Decisión:** no reemplazar, comprimir ni eliminar el PNG; no asumir que el WebP es equivalente. Próxima alternativa: obtener el archivo completo mediante una vía de descarga/materialización o un checkout local del repositorio y comparar dimensiones, encuadre y contenido.
+
+
+
+### BLK-016 — extracción selectiva de texto y medios OEM (2026-12-08)
+
+- **Método:** se descargó el paquete pequeño `fuentes-texto-trazabilidad.zip` para localizar y cotejar el texto de Word Part III/VI y las guías `GPS Tracker ST` y `Dashcam_JC371_Manual_v2`. Para imágenes críticas se utilizó una sola vez `fuentes-extraidas.zip` y se extrajeron únicamente los medios necesarios.
+- **Resultados:** se resolvió la discrepancia de brillo del probador M3 con Word Part III; se confirmó el pinout ST-907; se comprobó que el diagrama JC450 y la figura de limpiaparabrisas pertenecen a la guía OEM JC371.
+- **Límite:** el paquete de medios no ofrece una vía directa de escritura binaria al repositorio mediante las funciones Contents disponibles; la foto frontal/posterior ST-907 extraída no se pudo incorporar sin crear un árbol/blob Git seguro. No se incrustó base64 ni se usó un sustituto.
+- **Reutilización:** buscar primero en el paquete de texto; descargar el paquete grande solo cuando una imagen concreta sea crítica y extraer únicamente los medios requeridos. El uso del artefacto fue para recuperar fuentes, no para aceptar resultados de pruebas de Actions.
