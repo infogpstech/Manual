@@ -269,3 +269,8 @@
 ## 2026-12-08 — MAN-M11-IMG-002 / recuperación de fotografía fuente
 - Se añadió la fotografía combinada del dispositivo ST-907 y su arnés (`st907_referencia_arnes.webp`) después de la introducción.
 - Se mantiene el diagrama de pines y la vista interna como recursos distintos; no se duplicó la misma foto repetida en Word. QA visual pendiente.
+
+
+## 2026-12-08 — MAN-IMG-LAYOUT-004E / ancho natural Volvo M7
+- Se limita `m7_volvo_distribucion_fusibles_reles.png` a su ancho natural máximo de 432 px, evitando ampliación a 442 px en 1024 px tras el nuevo layout.
+- Backup CSS blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`; QA M7 pendiente.

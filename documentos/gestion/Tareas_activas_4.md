@@ -230,3 +230,8 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ## MAN-IMG-LAYOUT-004D — actualización de prueba de navegación
 - El único fallo de navegación 48168123100 fue una expectativa antigua que exigía scroll horizontal también en la secuencia de imágenes del mockup. La norma vigente permite scroll en tablas, no en grupos de imágenes.
 - La prueba ahora verifica `table=true` y `sequence=false`. Backup `scripts/qa/navigation-manual.cjs` blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`.
+
+
+## MAN-IMG-LAYOUT-004E — preservar ancho natural Volvo M7
+- QA M7 run 48169423135: el nuevo layout eliminó scroll y mantuvo la composición; el único fallo fue ampliar una figura de 432 px naturales a 442 px en 1024 px.
+- CSS específico añadido al final para limitar a 432 px (`width:auto!important; max-width:432px!important`). Backup CSS blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`; re-test pendiente.

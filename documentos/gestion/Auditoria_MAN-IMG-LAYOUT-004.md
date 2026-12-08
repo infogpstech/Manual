@@ -51,3 +51,11 @@ Se modifican únicamente `assets/js/image-layout.js` y `assets/css/style.css`. S
 - La nueva regla responsive elimina el scroll horizontal de las secuencias de imágenes y conserva scroll en tablas; este comportamiento es el requerido por las normas del proyecto. No es una regresión funcional.
 - Se actualiza la aserción del mockup para exigir `table=true` y `sequence=false`, manteniendo el resto de las 232 comprobaciones.
 - Backup exacto de `scripts/qa/navigation-manual.cjs`: blob `cea77ee2f582811ee2991d8c50ffc85d9519370e`. No se modifica el manual productivo en este ajuste.
+
+
+## MAN-IMG-LAYOUT-004E — límite natural de imagen Volvo M7 (2026-12-08)
+
+- QA M7 run `48169423135`, artifact `qa-rendered-m7-484` ID `16220807386`: el layout de secuencias pasó la verificación de wrapping y scroll interno en 8 viewports; el único incumplimiento restante fue que `m7_volvo_distribucion_fusibles_reles.png` (432 px naturales) se renderizó a 442 px en 1024 px.
+- Causa: las reglas genéricas `.figure-layout-medium img` y `.img-container img` posteriores prevalecían sobre la regla específica `.m7-volvo-distribution img` y permitían ampliar la imagen.
+- Corrección acotada: `width:auto!important; max-width:432px!important; height:auto` al final de `style.css`. Mantiene el tamaño natural máximo y no altera las otras figuras.
+- Backup exacto previo de `assets/css/style.css`: blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`. QA M7 posterior pendiente.

@@ -2002,3 +2002,11 @@
 - Se añadió `assets/images/st907_referencia_arnes.webp` después de la introducción y antes de 11.1. Corresponde visualmente a la imagen2 de Word (500×500 px), con dispositivo y arnés en una composición. El Word la repite dos veces; se incluye una sola vez en web.
 - Se mantienen la vista interna `st907_dispositivo_interno.png` y el diagrama de pines `imagen st907_referencia_arnes2.png` como recursos distintos. No se altera el formulario de orden.
 - QA visual en 390/1440 px y carga de imagen pendiente. MAN-M11-PRIVACY-001 permanece abierto.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004E — ancho natural Volvo M7 (2026-12-08)
+
+- HEAD previo: `a4c0386921b97f1f6652dfafeaabed8a4c4c7175`; backup exacto `assets/css/style.css` blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`.
+- Artifact M7 `qa-rendered-m7-484` ID `16220807386`: 8 viewports, 58 imágenes cargadas, cero rotas/alt ausentes, cero overflow, 4 secuencias 4/3/2/4 sin scroll interno; la secuencia GV58LAU conserva imagen general arriba y detalles debajo.
+- Único fallo: imagen de distribución Volvo con ancho natural 432 px se amplió a 442 px en 1024 px. Se añadió regla específica `width:auto!important; max-width:432px!important; height:auto` al final de CSS.
+- Re-test M7 pendiente; el test de secuencia ya se actualizó en `.github/workflows/qa-visual-manual.yml` para aceptar wrapping por filas y verificar `scrollWidth <= clientWidth`.

@@ -720,3 +720,11 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   .img-container.figure-layout-large img{width:80%!important;max-height:90vh!important}
   .img-container.figure-layout-medium{max-width:50%}
 }
+
+
+/* M7 — conservar el ancho natural de la tabla Volvo al aplicar el layout responsive */
+.img-container.m7-volvo-distribution img{
+  width:auto!important;
+  max-width:432px!important;
+  height:auto;
+}
