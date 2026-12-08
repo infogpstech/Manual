@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/qa-visual-manual.yml'
       - 'scripts/qa/visual-manual.cjs'
+      - 'scripts/qa/**'
       - 'scripts/qa/navigation-manual.cjs'
       - 'scripts/qa/accessibility-manual.cjs'
       - 'scripts/qa/m2-peripherals.cjs'

@@ -46,3 +46,8 @@
 ## 2026-12-08 — MAN-QA-EXPECTATIONS-002
 - Se corrigió el conteo de acordeones en navigation-manual.cjs para distinguir M6=7, M7=5 y M10=3. Sin cambios en HTML ni ARIA.
 - Re-ejecución pendiente.
+
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-002
+- El workflow qa-visual-manual.yml ahora incluye scripts/qa/** en sus rutas de activación, para ejecutar las pruebas cuando se modifiquen scripts de QA.
+- Se mantiene el conteo ARIA por módulo M6=7, M7=5 y M10=3.

@@ -1639,3 +1639,13 @@
 - M11: figura del arnés integrada; validación renderizada y sticky offset pendientes de confirmar en el run posterior.
 - M12: formulario enmascarado visualmente, pero recurso original público sigue accesible; riesgo de privacidad no cerrado.
 - Re-ejecución automática pendiente. No declarar PASS hasta revisar el nuevo resultado.
+
+
+## Checkpoint MAN-IMPL-M1-M12-006D — activación de QA al cambiar scripts — 2026-12-08
+
+- HEAD de inicio: 6578d725f175678e79b1c0a00133713e8c3bd8a7. Rama redesign/manual-ux-2026-11-30; main protegida.
+- navigation-manual.cjs ya distingue M6=7, M7=5 y M10=3 acordeones.
+- Se añadió el patrón scripts/qa/** al filtro de rutas del workflow qa-visual-manual.yml para que futuras correcciones de pruebas disparen la validación automática.
+- M11: figura del arnés ST-907 integrada en commit ecdd06d; QA de render/sticky en curso.
+- M12: prueba estructural corregida para el icono decorativo; el SVG enmascara campos, pero el original permanece público y el riesgo de privacidad sigue abierto.
+- La modificación del filtro debe disparar un nuevo run con los scripts actualizados; no declarar PASS hasta revisar resultados.
