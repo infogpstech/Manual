@@ -316,3 +316,13 @@
 - Se añadieron capturas móviles individuales para los tres bloques de advertencia y coordenadas de imagen/bloque en el manifiesto.
 - Evidencia base: run 48171276953; PDF/Word p.5–8 y web 1366/390. No se detectaron figuras fuente omitidas ni overflow de página.
 - No se modificó contenido productivo; inspección final de las capturas individuales pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · cierre M1
+- Comparación visual PDF p.5–8, Word Parte I p.6–9 y M1 web completada.
+- No hay figuras técnicas fuente omitidas en M1; tres iconos web visibles, con proporción correcta y dentro de sus advertencias.
+- Chromium 1366/390: cero overflow de página y cero errores de consola; scroll interno de tabla móvil validado.
+- Glosario al final de M12 verificado con 36 términos.
+- No se modificó código productivo de M1 por ausencia de discrepancias visuales.
+- Evidencia: run 48172180752; artefactos 16221484027 y 16220694440.
+- Siguiente etapa: M2, revisión de modelos GPS y sus imágenes.

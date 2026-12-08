@@ -130,3 +130,15 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - Hallazgo de herramienta: el job anterior \`render-electrical-source-pages\` no pertenece al alcance M1: PDF p.32–33 corresponde a consideraciones de preinstalación y el resto de fuentes son Partes III/VI/VII. Se retira de este workflow para evitar evidencia cruzada entre módulos.
 - La captura fullPage móvil coloca el control sticky de navegación sobre una advertencia durante el mosaico de captura; se añaden capturas de viewport independientes de cada bloque para comprobar visibilidad real de los iconos sin confundir el artefacto de captura con el render normal.
 - Estado M1: correspondencia de figuras fuente PASS; inspección focalizada final de los tres viewports de advertencia pendiente antes de cerrar el módulo.
+
+
+## Cierre M1 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- Run final: \`48172180752\`, conclusión \`success\`.
+- Artefactos revisados: PDF/Word \`16221484027\`; web \`16220694440\`.
+- PDF p.5–8 y Word Parte I p.6–9: no contienen imágenes técnicas, diagramas ni fotografías. No hay figura fuente omitida en el módulo web.
+- M1 web 1366/390 px: tres iconos cargados (2 amarillos y 1 rojo), dentro de sus advertencias; tamaño 34×37.11 px, proporción preservada (error 0.00029). Capturas individuales confirman que los tres se ven sin obstrucción.
+- Overflow de página: ninguno. Errores de consola: ninguno. La tabla conserva desplazamiento interno en móvil (520 px de contenido / 308 px visibles), sin desbordar el documento.
+- Glosario permanece como último acordeón de M12 y conserva 36 términos.
+- Implementación inmediata: no se modificó código productivo porque la comparación no mostró discrepancias de imágenes que corregir. M1 queda cerrado.
+- Siguiente módulo: M2, páginas fuente HTML 9–13 y Word Parte II/PDF correspondiente; atención especial a las figuras de modelos GPS y a cualquier repetición.

@@ -180,3 +180,10 @@ No es necesario generar ni utilizar un nuevo render de PDF o Word cuando la info
 El HTML fuente sirve como referencia documental; **no impone su estructura al Manual web**. El Manual web mantiene su propia arquitectura, navegación, animaciones, funciones y presentación. El cotejo debe verificar que el contenido aplicable esté presente y que las imágenes conserven identidad, contexto, orden y relación con el texto, no que ambos documentos compartan la misma maquetación.
 
 Esta aclaración concreta el método de las fases de inventario, migración y verificación de imágenes sin cambiar la secuencia ni las prioridades del plan rector.
+
+
+## Orden específico autorizado para MAN-AUDIT-M1-M12-RESTART-001 — 2026-12-08
+
+Por instrucción expresa del responsable del proyecto, esta tarea se ejecuta desde M1 y módulo por módulo: (1) comparar primero cada módulo con la fuente HTML prioritaria y contrastar PDF/Word cuando corresponda; (2) inventariar todas las figuras, iconos, posición, proporción, dimensiones, alineación y relación con el texto; (3) implementar inmediatamente después de la auditoría únicamente las diferencias demostradas; (4) ejecutar QA visual/responsive y cerrar el módulo antes de iniciar el siguiente.
+
+Esta secuencia específica prevalece para la tarea de reinicio sobre la secuencia general de migración y auditoría final del plan, sin modificar las normas normativas del repositorio. Se conserva el glosario al final de M12 y los QR como reproductores de video integrados.

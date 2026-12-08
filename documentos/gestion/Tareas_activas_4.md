@@ -272,3 +272,17 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Tres iconos web cargados y contextualizados; 34×37.11 px, proporción preservada, cero overflow de página en 1366/390 px. Scroll de tabla interno en móvil.
 - No se modifica HTML/CSS productivo por imágenes ausentes o fuera de lugar; pendiente revisar capturas individuales de los bloques de advertencia antes de cerrar M1.
 - Se retirará del workflow M1 el job que renderizaba PDF p.32–33 y Word Partes III/VI/VII por no corresponder a este módulo.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M1 CERRADO (2026-12-08)
+
+- [x] Comparar PDF páginas 5–8 y Word Parte I páginas 6–9 con M1 web.
+- [x] Inspeccionar todas las páginas fuente: no hay fotografías, diagramas ni figuras técnicas independientes que falten en M1 web.
+- [x] Verificar tres iconos web: dos amarillos y uno rojo; todos cargan, permanecen dentro de su bloque y conservan proporción (34×37.11 px; error 0.00029).
+- [x] Capturas Chromium escritorio 1366 px y móvil 390 px; cero overflow horizontal del documento y cero errores de consola.
+- [x] Capturas viewport individuales confirman visibilidad de los tres iconos; el control sticky no los cubre en la vista normal.
+- [x] Tabla móvil con scroll interno 520/308 px, sin overflow del documento.
+- [x] Confirmar glosario como último acordeón de M12, con 36 términos.
+- Resultado de implementación: no se modificó HTML/CSS/JS productivo porque no se demostró omisión ni desplazamiento de figuras fuente.
+- Evidencia final: run 48172180752; artefactos fuentes 16221484027 y web 16220694440.
+- Próximo módulo: M2 — modelos de GPS y sus funciones; revisar las dos imágenes de modelos, evitar duplicados y verificar disposición horizontal sin overflow.

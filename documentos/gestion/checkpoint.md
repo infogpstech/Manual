@@ -2075,3 +2075,17 @@
 - Chromium: tres iconos de advertencia cargados, todos dentro de su bloque, 34×37.11 px y proporción preservada; documento sin overflow en 1366 y 390 px. La tabla usa scroll interno de 520/308 px en móvil sin desbordar el documento.
 - No se realizan cambios en HTML/CSS/JS productivo. Se corrige el workflow para retirar un job fuera de alcance M1 (PDF p.32–33 y Word Partes III/VI/VII) y capturar cada bloque de advertencia en viewport móvil, además de las capturas fullPage.
 - M1 queda pendiente solo de inspeccionar las tres capturas viewport independientes; no avanzar a M2 antes de esa revisión.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — cierre M1 y transición M2 (2026-12-08)
+
+- HEAD antes del cierre: \`77231fe837ab808a1309d6ad731ecd349bedf95f\`; rama \`redesign/manual-ux-2026-11-30\`.
+- Run \`48172180752\` completado \`success\`: job web y render de fuentes aprobados. Artefactos: fuentes \`16221484027\`; web \`16220694440\`.
+- M1 cotejado con PDF p.5–8 y Word Parte I p.6–9. No existen figuras técnicas independientes en las fuentes; no se detectaron omisiones ni reubicaciones.
+- Web M1: tres iconos (2 amarillos, 1 rojo), 34×37.11 px, proporción natural preservada, ubicados dentro de sus advertencias y visibles en capturas individuales; cero overflow de página a 1366/390 px, cero errores de consola.
+- Tabla de componentes: scroll interno móvil 520/308 px, sin overflow general.
+- Glosario comprobado en último acordeón de M12: 36 términos. No se alteró; no se modificaron reproductores de video/QR.
+- Implementación M1: no se requirió cambio productivo. M1 queda CERRADO en correspondencia de imágenes y responsive.
+- Se retiró del workflow M1 la comparación errónea de PDF p.32–33 y Word Partes III/VI/VII, que pertenecen a otros módulos.
+- Siguiente paso: comenzar M2 desde la fuente HTML páginas 9–13; contrastar Word Parte II/PDF, inspeccionar imágenes de modelos, detectar duplicados y comprobar disposición horizontal sin scroll innecesario.
+- \`main\` permanece sin cambios.

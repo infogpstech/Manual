@@ -14637,3 +14637,17 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - QA render run 48156605800: cuatro viewports, cero imágenes rotas, cero overflow, cero errores; M10 tiene tres acordeones y no contiene imágenes/tablas.
 - Las páginas fuente 66–73 pertenecen a M7 y 94–98 a M3; no acreditan contenido M10.
 - Se implementó un índice de extracción JSON/Markdown para localizar las páginas reales de fabricantes en las fuentes Word/PDF. Ejecución [parity-only] pendiente.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — prueba visual M1 (2026-12-08)
+
+- [x] PDF páginas 5–8 inspeccionadas: no hay figuras técnicas independientes.
+- [x] Word Parte I páginas 6–9 inspeccionadas: no hay figuras técnicas independientes.
+- [x] Web M1 capturada a 1366 px y 390 px; tres iconos cargados y correctamente ubicados.
+- [x] Proporción de iconos: 34×37.11 px para recursos 1798×1963; error 0.00029.
+- [x] Capturas móviles individuales de los tres avisos confirman visibilidad sin obstrucción.
+- [x] Cero overflow horizontal de página y cero errores de consola.
+- [x] Tabla móvil con desplazamiento interno, sin overflow global.
+- Evidencia: run \`48172180752\`; artefactos \`16221484027\` y \`16220694440\`.
+- Resultado: PASS. M1 cerrado para correspondencia visual de imágenes.
+- Nota: el análisis de contraste WCAG permanece como revisión de accesibilidad independiente; no se declara conformidad WCAG completa.
