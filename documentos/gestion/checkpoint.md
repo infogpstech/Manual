@@ -1058,3 +1058,10 @@
 - Método/evidencia M4: HTML fuente `manual.html`, imágenes de página y recursos del repositorio; QA existente `qa-m4-visual-429`, ID `16198098516`, capturas móvil 390 px y escritorio 1440 px. No se afirma que la capa PNG de fondo del HTML sustituya por sí sola la renderización del PDF cuando las figuras vectoriales no estén disponibles.
 - No se modificó `main`; ninguna modificación de HTML/CSS/JS/assets en esta etapa. Próximo paso: continuar auditoría visual por módulos según prioridad; conservar los pendientes M2/M3 y el hallazgo editorial M4.
 - Commit del registro de auditoría M4: `708c31fcb56a3bffc8dad5396c9e71e94b1b2084`.
+
+## Continuidad documental — MAN-M4-EDIT-001 (2026-12-08)
+
+- Se añadió la tarea `MAN-M4-EDIT-001` a `documentos/gestion/Tareas_activas.md` para dar seguimiento al metatexto detectado en M4. Estado abierto, sin autorización de corrección durante la auditoría.
+- Commit de tarea: `52fe5e1b32ab3734921e39a8930f5990f7ae8542`.
+- Se conserva el estado de M2/M3: QA responsive aprobado en sus alcances específicos; M2 mantiene validación OEM de ubicaciones del micrófono pendiente y M3 mantiene VIS-005/VIS-009 abiertos.
+- M4: QA responsive previo vigente; nuevo hallazgo editorial registrado. No se alteró contenido productivo ni la rama `main`.
