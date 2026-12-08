@@ -1175,3 +1175,8 @@
 - QA focalizado MAN-M9-VISUAL-001 PASS en siete viewports, cinco acordeones expandidos, iconos 34×37.11 px, cero rotas/alt ausentes/overflow/errores JS.
 - Nuevo hallazgo `MAN-M9-EDIT-001`: metatexto en líneas aprox. 145, 164 y 169 («la fuente disponible no define», «La fuente establece», «normas del manual»). Conservar los criterios validados, redactarlos directamente y referir el procedimiento operativo aplicable.
 - Commit de auditoría M9: `c66d0b24437710a7a0db73889f03980b50835fc8`.
+
+## Registro de tarea M9 (2026-12-08)
+
+- Se añadió `MAN-M9-EDIT-001` a tareas activas.
+- Commit de tarea: `daa5ea9be7cb3cb9b0edbff527af3399cf86c70c`.
