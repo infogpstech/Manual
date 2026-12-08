@@ -82,17 +82,14 @@
 
 
 ### MAN-UX110/111 — primera implementación M3 (2026-12-03)
-- Estado: EN CURSO; alcance inicial limitado a preparación del vehículo y procedimiento de encendido de M3.
 - Las imágenes se integran dentro del `li` que describe cada acción; se establece secuencia: freno de estacionamiento → posición de transmisión (automática/manual) → llave/START y posiciones → pedal/botón Smart Key → registro de testigos.
 - Se sustituyen las figuras sueltas por una composición de paso con texto y medios relacionados; CSS responsive mantiene el texto junto a imágenes compactas también en móvil.
 - Orden de trabajo y procedimiento de recepción comparten max-width 680px y max-height 900px.
 - EPC recibe clase específica y escala máxima 112×46px. No se añade referencia BMW hasta validar nomenclatura con documentación OEM.
-- QA Chromium se amplía para comprobar número/orden de pasos, imágenes cargadas, límites de tamaño EPC y max-width común de las dos infografías.
-- Pendiente: ejecución del workflow, inspección de capturas 390/1366, Code Review y aplicar la estrategia a otros procedimientos M1–M10.
+- QA Chromium se amplía para comprobar número/orden de pasos, imágenes cargadas, límites de tamaño EPC y max-width común de las dos infografías.: ejecución del workflow, inspección de capturas 390/1366, Code Review y aplicar la estrategia a otros procedimientos M1–M10.
 
 
 ### MAN-UX112 — implementación CSS (2026-12-03)
-- Estado: IMPLEMENTACIÓN REALIZADA; QA Chromium pendiente.
 - Se elimina el fondo oscuro, padding y radio de borde de las reglas base y override de `.remote-control-icon`; se conserva tamaño máximo de 24 px y alineación inline.
 - Se amplía el harness visual para comprobar dimensiones, fondo transparente, padding cero y ausencia de marco en todas las referencias M1–M10.
 - Los PNG fuente no se modifican. Pendiente confirmar contraste y lectura visual en capturas reales de M3/M7.
@@ -100,12 +97,10 @@
 
 ### MAN-UX110/111 — ajuste de límites y QA (2026-12-03)
 - Se corrige la segunda regla de `.img-formato-orden-trabajo` para que ambos medios de recepción usen límites iguales: max-width 680px y max-height 900px.
-- El harness compara ahora ambos valores calculados, no solo max-width.
-- Pendiente QA Chromium del commit actualizado.
+- El harness compara ahora ambos valores calculados, no solo max-width. QA Chromium del commit actualizado.
 
 
 ### MAN-UX113 — implementación de navegación (2026-12-03)
-- Estado: IMPLEMENTACIÓN REALIZADA; QA Chromium pendiente.
 - `navigation.js` inserta al final de `main` una barra común con «Anterior», «Volver al inicio» y «Siguiente». Se eliminan los controles de retorno antiguos para evitar duplicados y ubicaciones dentro de acordeones.
 - M1 no muestra «Anterior» y M10 no muestra «Siguiente»; no se crean rutas circulares en los extremos.
 - Se añade estilo compacto y responsive en CSS centralizado.
@@ -122,19 +117,16 @@
 ### MAN-UX112 — CIERRE (2026-12-03)
 - Run 47021804830: QA visual 63/63 PASS; 0 imágenes rotas, 0 overflow y 0 discrepancias de tamaño; estilos de Lock/Unlock validados transparentes, padding 0 y radio 0.
 - M3/M7 quedan visualmente sin fondo oscuro CSS añadido. PNG originales conservados.
-- Estado: COMPLETADA.
 
 ### MAN-UX113 — CIERRE (2026-12-03)
 - Run 47021804830: navegación y teclado 105/105 PASS; M1–M10 con labels/hrefs correctos; M5→M6→M5 verificado; 0 excepciones JS.
 - QA visual 63/63 PASS; axe-core 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
-- Estado: COMPLETADA. En M1 no se muestra Anterior y en M10 no se muestra Siguiente.
 
 ### MAN-UX114/117 — primera mejora tipográfica (2026-12-03)
 - M3: «Flujo de Trabajo Profesional» pasa a «Flujo de trabajo»; se acortan títulos redundantes de inspección sin modificar IDs ni el contenido.
 - Se fuerza alineación izquierda en H1–H4 de los módulos; los párrafos conservan justificación e incorporan guionado automático/interword para reducir espacios excesivos.
 - Las imágenes de los pasos aumentan a 120–130px de ancho disponible en móvil y 100px de alto, manteniendo el texto junto a ellas.
 - QA se amplía para validar alineación de títulos, justificación y guionado en M1–M10.
-- Estado: EN CURSO; pendiente workflow y revisión visual de las nuevas capturas.
 
 
 ### MAN-UX112 — CIERRE (2026-12-03)
@@ -144,13 +136,11 @@
 ### MAN-UX113 — CIERRE (2026-12-03)
 - Run 47021804830: navegación/teclado 105/105 PASS; M1–M10 con labels/hrefs correctos; M5→M6→M5 PASS; 0 excepciones JS.
 - axe-core: 22 escaneos, 0 violaciones confirmadas; Pages build/deploy SUCCESS.
-- Estado: COMPLETADA.
 
 ### MAN-UX114/117 — segunda ronda editorial (2026-12-03)
 - Se acortan títulos redundantes de M4/M7/M8/M9 manteniendo IDs, numeración y contenido técnico.
 - Texto de tarjetas de pasos/flujo en M3/M8/M9 se alinea a la izquierda para evitar huecos excesivos; párrafos extensos continúan justificados con guionado automático.
 - M3 títulos ya simplificados; se mantiene la explicación completa en el cuerpo.
-- Estado: EN CURSO; pendiente QA del commit 23d1ce4 y revisión visual de todas las secciones.
 
 
 ### MAN-UX114/117 — avance verificado (2026-12-03)
@@ -158,7 +148,6 @@
 - Run 47023437636 SUCCESS: responsive 63/63 PASS; navegación/teclado 105/105 PASS; axe-core 22 escaneos, 0 violaciones confirmadas.
 - Pages build/deploy SUCCESS en run 47023560829 (commit descendiente 1c653366, incluye el código 23d1ce4).
 - Captura M9/390 inspeccionada: título «Evaluación previa» y tarjetas de pasos con texto alineado a la izquierda; se conserva la justificación en párrafos largos. M3/390 inspeccionada con imágenes integradas por paso.
-- Estado: EN CURSO; falta revisión global de imágenes y títulos restantes.
 
 ### MAN-UX115 — herramienta de auditoría Word→HTML
 - Se añade `scripts/auditar_paridad_word_html.py`, que compara los bloques extraídos de las siete fuentes DOCX con M1–M10 y genera TSV/Markdown con coincidencias candidatas.
@@ -185,7 +174,6 @@
 
 
 ### MAN-UX115 — revisión humana de paridad documental (2026-12-02)
-- Estado: EN CURSO. La auditoría automática terminó en run 47031072302 (artefacto 15683977547); el total correcto es 79 exactos, 327 probables, 464 paráfrasis por revisar y 779 posibles omisiones heurísticas.
 - Se descargó y examinó el artefacto con los 1,649 bloques y los textos extraídos. Revisión contextual inicial de Partes III (153 bloques), VI (121) y VII (816), contrastadas con M2/M3/M4/M7/M10.
 - Hallazgos iniciales: M3 ya contiene inspección, preparación y voltaje; requiere revisar el uso del brillo del probador para inferir voltaje, la recomendación general de no desconectar batería y la terminología serie/paralelo. M7 ya contiene relé de cinco pines y advertencia de no intervenir sistemas críticos; no importar listas de modelos ni métodos de corte sin evidencia OEM. M2 ya contiene descripción prudente del micrófono y terminales; bloquear instrucciones de ocultamiento y secreto del micrófono por riesgo de captación encubierta y falta de aviso/consentimiento verificable.
 - Totales de candidatos por revisar en estas tres partes: Parte III 97; Parte VI 106; Parte VII 665 (868 en total). La etiqueta automática no equivale a omisión real.
