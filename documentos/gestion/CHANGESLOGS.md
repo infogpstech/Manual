@@ -11781,3 +11781,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-NAV-003, refinamiento
 
 - Se mantiene el buscador como primer foco del drawer; el enlace contextual se restaura destacado y visible, sin exigir que el usuario vuelva a buscarlo.
+
+
+## 2026-12-08 — MAN-M3-RECEPTION-SEQ-002
+
+- Reordenada la recepción M3 conforme a páginas fuente 23–28: aproximación, identidad, área, inspección visual y encendido.
+- Añadida confirmación de marca/modelo/color/año/placa/VIN y manejo de discrepancias antes de intervenir.
+- Reubicadas las infografías de identidad e inspección visual; Smart Key condicionado a OEM.
+- Sub-TOC M3 actualizado a 15 enlaces. QA Chromium pendiente.

@@ -756,3 +756,13 @@
 - Se preparó plan para reorganizar recepción, añadir identidad (seis campos y discrepancias), reubicar infografía y documentar precondiciones de encendido. Smart Key permanece sujeto al OEM, sin número fijo de pulsaciones.
 - Muestra de OT completada no se publicará sin fuente anonimizada/autorización.
 - Auditoría: `Auditoria_MAN-M3-RECEPTION-SEQ-002.md`; plan: `Plan_MAN-M3-RECEPTION-SEQ-002.md`. Implementación pendiente.
+
+
+## MAN-M3-RECEPTION-SEQ-002 — implementación de secuencia (2026-12-08)
+
+- Se ordenó M3 según páginas fuente 23–28: aproximación → identidad → asegurar área → inspección visual interior → encendido/verificación inicial → inspección complementaria → exterior → comunicación → inicio de instalación.
+- Se incorporó el bloque de identidad con marca, modelo, color, año, placa y VIN, comparación OT/documentos/vehículo físico y detención/registro/reporte ante discrepancias.
+- Se reubicaron las infografías de identidad, área e inspección en su contexto fuente. La infografía interior ya no queda al final, junto al inicio de instalación.
+- Se documentaron precondiciones de encendido y registro de testigos; Smart Key remite al OEM, sin número universal de pulsaciones.
+- Se añadieron tres encabezados al sub-TOC M3 y se actualizó QA para 13 encabezados + 2 acordeones (15 enlaces).
+- QA Chromium de navegación, imágenes y responsive pendiente.

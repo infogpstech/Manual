@@ -31,9 +31,9 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
     const accordionSubData=m3SubData.filter(item=>!sourceIds.has(item.id));
     const uniqueM3Ids=new Set(m3SubData.map(item=>item.id));
     const m3SubMatches=headingSubData.length===m3SourceData.length&&headingSubData.every((item,index)=>item.id===m3SourceData[index].id&&item.label===m3SourceData[index].label);
-    record('Sub-TOC M3 genera 12 enlaces: 10 encabezados y 2 acordeones',m3SubData.length===12&&accordionSubData.length===2,'enlaces='+m3SubData.length+', encabezados='+headingSubData.length+', acordeones='+accordionSubData.length);
+    record('Sub-TOC M3 genera 15 enlaces: 13 encabezados y 2 acordeones',m3SubData.length===15&&accordionSubData.length===2,'enlaces='+m3SubData.length+', encabezados='+headingSubData.length+', acordeones='+accordionSubData.length);
     record('Sub-TOC M3 conserva IDs únicos, orden y etiquetas fuente',m3SubMatches&&uniqueM3Ids.size===12,JSON.stringify({ids:uniqueM3Ids.size,source:m3SourceData.length,headings:headingSubData.length}));
-    const selectedM3Index=width===360?0:11;
+    const selectedM3Index=width===360?0:14;
     const selectedM3=m3SubData[selectedM3Index];
     if(selectedM3){
      await m3SubLinks.nth(selectedM3Index).click();

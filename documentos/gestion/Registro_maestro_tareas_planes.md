@@ -1466,3 +1466,6 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Formato OT en blanco se conserva; no publicar muestra completada sin anonimización/autorización.
 - Auditoría/plan: `Auditoria_MAN-M3-RECEPTION-SEQ-002.md` y `Plan_MAN-M3-RECEPTION-SEQ-002.md`.
 - Estado: auditoría y plan registrados; implementación pendiente.
+
+
+**MAN-M3-RECEPTION-SEQ-002 — implementación:** M3 reorganizado según páginas fuente 23–28. Se incorporó confirmación de seis datos de identidad con regla de discrepancias, se ordenaron área e inspección visual y se reubicaron las infografías. Se añadió procedimiento de encendido seguro con remisión OEM para Smart Key. Sub-TOC ampliado a 13 encabezados + 2 acordeones; QA Chromium pendiente.
