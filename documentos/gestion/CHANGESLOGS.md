@@ -2530,3 +2530,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se creó `Tareas_activas_52.md` y se actualizó el registro maestro para apuntar a la nueva tarea vigente.
 - Se distinguieron hallazgos accionables de registros de evidencia/cierre; se conservaron alias históricos de QA-VIS-016/023/024/031.
 - No se modificaron archivos productivos ni fuentes Word/PDF. Próxima tarea: MAN-CORR-A02, corrección sticky/encabezados tras inspección y respaldo.
+
+## 2026-12-07 — Ajuste de trazabilidad individual QA-VIS-001–090
+- Se reemplazó la tabla de rangos por una asignación individual para cada identificador QA-VIS-001–090.
+- Se preservaron alias de identificadores históricos duplicados y se separaron defectos accionables de registros de evidencia/proceso/cierre.
+- Próxima tarea: MAN-CORR-A02 — inspección y corrección focalizada del sticky/encabezados en móvil/tablet.

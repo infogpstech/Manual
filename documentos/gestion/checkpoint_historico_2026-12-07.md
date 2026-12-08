@@ -427,3 +427,10 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - La captura focalizada de M2 §2.3.6 confirmó solapamiento del control sticky «Contenido» con el encabezado en móvil 390 px y tablet 768 px: botón x=12–152/y=8–56; encabezado x=41–349/y=16–64 en móvil y x=49–719/y=16–40 en tablet. En escritorio 1366 px el control no se muestra y no hay solapamiento. Hallazgo visual nuevo para registrar en QA-VIS-070; no corregir durante auditoría.
 - El render anterior cubría páginas fuente HTML 9–13 y 84–90, pero faltaba la fuente impresa pp.55–57 correspondiente al botón de pánico (QA-VIS-061). Se amplía el script auxiliar para renderizar también los índices HTML 55–57 antes de consolidar el cierre visual.
 - Las capturas M2 siguen sin overflow horizontal, con 21 imágenes cargadas y 0 errores de render/JavaScript. M2 permanece abierto hasta completar las fuentes de botón de pánico y registrar la evidencia.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-082 (2026-12-07)
+- La comparación visual renderizada PDF/HTML y M2 web ya está completa con 15 páginas fuente y tres viewports. Para respetar la secuencia mínima de la norma, se añade un render complementario del DOCX Parte I, párrafos 199–395, que el plan identifica como fuente textual de M2 2.2.
+- Se utilizará LibreOffice headless para convertir el DOCX original a PDF y PyMuPDF para seleccionar las páginas que contienen esos párrafos; el mapa de párrafos y las capturas se publicarán como artefacto separado. No se altera el DOCX fuente ni el manual web.
+- Próximo: inspeccionar las páginas Word renderizadas, contrastarlas con la fuente HTML y M2 web, y después consolidar el cierre de M2. Mantener la fase observacional.

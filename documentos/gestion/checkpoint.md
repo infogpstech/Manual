@@ -26,25 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-082 (2026-12-07)
-- La comparación visual renderizada PDF/HTML y M2 web ya está completa con 15 páginas fuente y tres viewports. Para respetar la secuencia mínima de la norma, se añade un render complementario del DOCX Parte I, párrafos 199–395, que el plan identifica como fuente textual de M2 2.2.
-- Se utilizará LibreOffice headless para convertir el DOCX original a PDF y PyMuPDF para seleccionar las páginas que contienen esos párrafos; el mapa de párrafos y las capturas se publicarán como artefacto separado. No se altera el DOCX fuente ni el manual web.
-- Próximo: inspeccionar las páginas Word renderizadas, contrastarlas con la fuente HTML y M2 web, y después consolidar el cierre de M2. Mantener la fase observacional.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-CODE-REVIEW-083 (2026-12-07)
 - Revisión del nuevo job de render DOCX detectó un escape doble en la expresión regular de normalización antes de aceptar el resultado; se corrige el patrón para reconocer espacios, tabulaciones y saltos de línea en el texto extraído.
 - La ejecución que contiene el patrón previo no se utilizará como evidencia si no localiza los párrafos objetivo; se repetirá con el flujo corregido. El código del manual y los documentos fuente no se modifican.
@@ -363,4 +344,12 @@
 - **Siguiente tarea:** MAN-CORR-A02 — inspeccionar y corregir el solapamiento del control sticky «Contenido» con encabezados en móvil/tablet. Antes de editar: auditar selectores y módulos afectados, crear respaldos exactos, preparar checkpoint de inicio y aislar el cambio.
 - **Estado:** planificación completada; implementación aún no iniciada. Las decisiones técnicas de conexiones/medición/soldadura/Smart Key/alternador/JC371 siguen bloqueadas individualmente hasta validación autorizada.
 - **HEAD anterior:** a0caa44815a63a8c3c9d6837f5ffabff2297c0d8. `main` debe permanecer en 9371492ebe968f9b4f6913d1d6f5e319c5e063e9.
+
+## MAN-CP-MAN-QA-CORRECTIVO-002-TRAZABILIDAD-113 (2026-12-07)
+- **Ajuste realizado:** se fortaleció la matriz de trazabilidad del backlog para mostrar cada identificador QA-VIS-001–090 de forma individual, no solo mediante rangos abreviados.
+- Se conservaron las colisiones como alias: QA-VIS-016-M4/M5, QA-VIS-023-HALLAZGO/EXTRACCION/MATRIZ, QA-VIS-024-CONTENIDO/OBSERVACIONES y QA-VIS-031-CAPTURAS/METODOS.
+- Se distinguieron defectos accionables de registros de procedimiento, evidencia y cierre observacional; no se generaron tareas correctivas ficticias.
+- **Tarea principal:** MAN-QA-CORRECTIVO-002, backlog y plan por fases.
+- **Siguiente tarea:** MAN-CORR-A02, inspección focalizada y corrección del solapamiento sticky/encabezados en móvil/tablet, con respaldo y checkpoint de inicio antes de modificar código.
+- HEAD anterior: 7c6b8826839f3b6390f631e0fe4f21956a932c01; main permanece intacta.
 

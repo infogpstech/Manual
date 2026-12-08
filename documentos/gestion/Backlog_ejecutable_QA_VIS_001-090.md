@@ -302,41 +302,103 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: completar pruebas de ampliación manual, teclado, lector de pantalla, video, navegación real y aceptación física donde aplique.
 - Aceptación: registro por dispositivo/navegador/viewport, pasos, resultado, evidencia y responsable; limitaciones declaradas.
 
-## 3. Trazabilidad completa de QA-VIS-001–090
+## 3. Trazabilidad individual de los 90 identificadores QA-VIS
 
-| IDs de auditoría | Tratamiento ejecutable |
+Cada identificador queda asignado explícitamente. Los registros de proceso/evidencia/cierre no generan una corrección ficticia; su tratamiento se indica en la segunda columna.
+
+| Identificador exacto | Tarea o tratamiento |
 |---|---|
-| 001 | A01 |
-| 002–004 | B01–B03 |
-| 005–009 | C01–C03 |
-| 010–013 | D01–D04 |
-| 014–016-M4 | D07; E01 |
-| 016-M5–018 | D05–D07; E02 |
-| 019–021 | E03–E05 |
-| 022 | A06 |
-| 023-HALLAZGO/EXTRACCION/MATRIZ, 024-CONTENIDO/OBSERVACIONES, 025–026 | B04–B05 |
-| 027–028 | Registros de cotejo M1; usar su evidencia y no crear correcciones adicionales sin hallazgo individual |
-| 029 | A04 |
-| 030–031-CAPTURAS/METODOS | Evidencia de comparación; conservar como trazabilidad, no como defectos de producto |
-| 032–034 | A05, A03, A04 |
-| 035–037 | Criterios editoriales/iconográficos y procedimiento de auditoría; aplicar en A05/A06 y futuros cotejos |
-| 038–040 | Procedimiento/evidencia de render y cotejo; alimentan B04, no son por sí solos defectos productivos |
-| 041–044 | A05, D04, B05 |
-| 045–047 | G03/G05; PASS automatizado no cierra revisión manual |
-| 048–055 | Evidencia/cierres de auditoría M1; incidencias individuales continúan en A/B según QA asociado |
-| 056–070 | Evidencia/cotejo M2; defectos reales se asignan a C01–C07 y A02/A05 |
-| 071–072 | Evidencia/cierre observacional M3; acciones D01–D06 |
-| 073–075 | Cierre observacional M4–M6; acciones D07/E01–E05 |
-| 076 | A02/A06; G05 para reproducción de video |
-| 077 | Verificación de regresión/estructura M8; sin corrección de contenido mientras no haya hallazgo específico |
-| 078 | E03/E06 y A02 |
-| 079 | E07 y G04 |
-| 080 | F01 y A02 |
-| 081–086 | F02–F07 |
-| 087 | A02 |
-| 088 | Cierre observacional M12; no es tarea correctiva |
-| 089 | Regla de trazabilidad/alias; no renumerar |
-| 090 | F08 |
+| QA-VIS-001 | MAN-CORR-A01 |
+| QA-VIS-002 | MAN-CORR-B01 |
+| QA-VIS-003 | MAN-CORR-B02 |
+| QA-VIS-004 | MAN-CORR-B03 |
+| QA-VIS-005 | MAN-CORR-C01 |
+| QA-VIS-006 | MAN-CORR-C02 |
+| QA-VIS-007 | MAN-CORR-C02 |
+| QA-VIS-008 | MAN-CORR-C03 |
+| QA-VIS-009 | MAN-CORR-C01 |
+| QA-VIS-010 | MAN-CORR-D01 |
+| QA-VIS-011 | MAN-CORR-D02 |
+| QA-VIS-012 | MAN-CORR-D03 |
+| QA-VIS-013 | MAN-CORR-D04 |
+| QA-VIS-014 | MAN-CORR-D07 / MAN-CORR-E01 |
+| QA-VIS-015 | MAN-CORR-E01 |
+| QA-VIS-016-M4 | MAN-CORR-D07; MAN-CORR-E01 |
+| QA-VIS-016-M5 | MAN-CORR-D05; MAN-CORR-D06 |
+| QA-VIS-017 | MAN-CORR-D03 |
+| QA-VIS-018 | MAN-CORR-E02 |
+| QA-VIS-019 | MAN-CORR-E03 |
+| QA-VIS-020 | MAN-CORR-E04 |
+| QA-VIS-021 | MAN-CORR-E05 |
+| QA-VIS-022 | MAN-CORR-A06 |
+| QA-VIS-023-HALLAZGO / QA-VIS-023-EXTRACCION / QA-VIS-023-MATRIZ | MAN-CORR-B04; conservar las tres entradas y su evidencia |
+| QA-VIS-024-CONTENIDO / QA-VIS-024-OBSERVACIONES | MAN-CORR-B04; conservar ambas entradas |
+| QA-VIS-025 | MAN-CORR-B05 |
+| QA-VIS-026 | MAN-CORR-B04 |
+| QA-VIS-027 | Evidencia de cotejo M1; no defecto de código autónomo |
+| QA-VIS-028 | Evidencia de cotejo M1; usar hallazgos concretos |
+| QA-VIS-029 | MAN-CORR-A04 |
+| QA-VIS-030 | Evidencia comparativa M1; no defecto autónomo |
+| QA-VIS-031-CAPTURAS / QA-VIS-031-METODOS | Evidencia de captura y método; conservar ambos registros |
+| QA-VIS-032 | MAN-CORR-A05 |
+| QA-VIS-033 | MAN-CORR-A03 |
+| QA-VIS-034 | MAN-CORR-A04 |
+| QA-VIS-035 | Criterio editorial de imágenes; aplicar paquetes A/C/F |
+| QA-VIS-036 | Criterio iconográfico; aplicar MAN-CORR-A05/A06 |
+| QA-VIS-037 | Procedimiento de auditoría; no defecto productivo |
+| QA-VIS-038 | Procedimiento de render; no defecto productivo |
+| QA-VIS-039 | Evidencia comparativa M1; alimenta B01–B03 |
+| QA-VIS-040 | MAN-CORR-B04 |
+| QA-VIS-041 | MAN-CORR-A05 |
+| QA-VIS-042 | MAN-CORR-D04 |
+| QA-VIS-043 | MAN-CORR-B05 |
+| QA-VIS-044 | MAN-CORR-A05 |
+| QA-VIS-045 | MAN-CORR-G03/G05; automatización PASS, manual pendiente |
+| QA-VIS-046 | Revisar solo incidencias concretas responsive ya mapeadas |
+| QA-VIS-047 | MAN-CORR-G03/G05; axe manual pendiente |
+| QA-VIS-048 | Evidencia M1 de MAN-CORR-B01/B02 |
+| QA-VIS-049 | MAN-CORR-B03 |
+| QA-VIS-050 | Evidencia M1 de MAN-CORR-B04 |
+| QA-VIS-051 | Evidencia M1; no defecto autónomo |
+| QA-VIS-052 | Procedimiento de incorporar HTML fuente; evidencia |
+| QA-VIS-053 | Evidencia de estructura; usar defectos concretos M1 |
+| QA-VIS-054 | MAN-CORR-A03/B04 |
+| QA-VIS-055 | Cierre observacional M1; no tarea correctiva |
+| QA-VIS-056 | Cotejo M2; usar paquetes C |
+| QA-VIS-057 | MAN-CORR-C05 |
+| QA-VIS-058 | MAN-CORR-C01/C03 |
+| QA-VIS-059 | MAN-CORR-C04 |
+| QA-VIS-060 | MAN-CORR-C05/C06 |
+| QA-VIS-061 | MAN-CORR-C03/C05 |
+| QA-VIS-062 | MAN-CORR-C01/C02/C03 |
+| QA-VIS-063 | MAN-CORR-A05 |
+| QA-VIS-064 | MAN-CORR-C07 |
+| QA-VIS-065 | MAN-CORR-C06/E01 |
+| QA-VIS-066 | MAN-CORR-C05/C06 |
+| QA-VIS-067 | MAN-CORR-C06 |
+| QA-VIS-068 | MAN-CORR-C04 |
+| QA-VIS-069 | MAN-CORR-C07 |
+| QA-VIS-070 | Evidencia visual M2 y MAN-CORR-A02; cierre observacional |
+| QA-VIS-071 | Evidencia M3; usar MAN-CORR-D01–D06 |
+| QA-VIS-072 | MAN-CORR-D06 |
+| QA-VIS-073 | Evidencia M4; MAN-CORR-D07/E01 |
+| QA-VIS-074 | Evidencia M5; MAN-CORR-D03/D05/D06 |
+| QA-VIS-075 | Evidencia M6; MAN-CORR-E02–E05 |
+| QA-VIS-076 | MAN-CORR-A02/A06 y G05 |
+| QA-VIS-077 | Cierre observacional M8; regresión solamente si cambio compartido |
+| QA-VIS-078 | MAN-CORR-E03/E06 y MAN-CORR-A02 |
+| QA-VIS-079 | MAN-CORR-E07/G04 |
+| QA-VIS-080 | MAN-CORR-F01/A02 |
+| QA-VIS-081 | MAN-CORR-F02 |
+| QA-VIS-082 | MAN-CORR-F03 |
+| QA-VIS-083 | MAN-CORR-F04 |
+| QA-VIS-084 | MAN-CORR-F05 |
+| QA-VIS-085 | MAN-CORR-F06 |
+| QA-VIS-086 | MAN-CORR-F07 |
+| QA-VIS-087 | MAN-CORR-A02 |
+| QA-VIS-088 | Cierre observacional M12; no defecto correctivo autónomo |
+| QA-VIS-089 | Regla de trazabilidad/alias; no reenumerar registros |
+| QA-VIS-090 | MAN-CORR-F08 |
 
 ## 4. Exclusiones explícitas y estados que no deben confundirse
 
