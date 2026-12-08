@@ -71,3 +71,16 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 
 - La regla `.warning-icon--m5m6` mantiene `height:auto` y la proporción original; la corrección global de `.warning-icon` no altera este override.
 - El cotejo de imágenes fuente y el QA responsive general de M5 siguen en ejecución en el workflow `48130173808`; no se declara cierre final de M5 hasta recibir su resultado.
+
+## MAN-M5-CONT-001 — contenido de desmontaje de páginas 38–39 en M5 (2026-12-08)
+
+- Fuente: `documentos/fuentes/manual/manual.html`, páginas 20 y 36–39; página 20 reúne herramientas/materiales, páginas 36–37 continúan identificación de cables e higiene, y páginas 38–39 inician el apartado VII «Instalación» con técnicas de desmontaje.
+- Archivo web: `modulos/modulo5.html`, blob `e855d16e7d3e914750d7df07a177a91448904d7e`; `modulos/modulo6.html`, blob `cd28c5746b98da122abd88bb42c9f2d18aed1d3f`.
+- Hallazgo confirmado: M5 todavía contiene el bloque textual «Técnicas para desarmar plásticos» y sus apartados 1.1–1.6 (líneas 359–405 aprox.), que corresponden al contenido de páginas 38–39. El bloque incluye uso de herramientas plásticas, identificación de clips/tornillos ocultos, fuerza uniforme, desconexión de conectores y almacenamiento de piezas.
+- La auditoría previa trasladó cuatro imágenes de procedimiento de M5 a M6, pero el texto de ese procedimiento continúa en M5. En M6 no se encontraron los encabezados equivalentes ni las frases de los seis apartados al revisar su contenido actual.
+- Impacto: división inconsistente entre texto e imágenes; M5 conserva contenido del procedimiento de desmontaje mientras que sus figuras asociadas fueron trasladadas a M6. Además, M6 no presenta todavía el texto fuente correspondiente en el bloque revisado.
+- Clasificación: discrepancia de contenido/ubicación entre módulos y fuente; requiere decisión editorial antes de implementación.
+- Recomendación: trasladar el bloque textual 1.1–1.6 a M6 junto con las figuras correspondientes, o documentar una justificación explícita si la estructura del sitio pretende separar identificación de herramientas y procedimiento. Evitar duplicarlo en ambos módulos.
+- Estado: ABIERTO. No se modificó HTML, CSS, JavaScript ni recursos durante esta auditoría.
+- Observación de QA: las cinco advertencias de M5 ya utilizan `.warning-icon--m5m6`; CSS global `.warning-icon` fija ancho 34 px y `height:auto`, por lo que la proporción natural 1798×1963 se conserva. El workflow general `48130173808` tiene el job `chromium-responsive` fallido (149 ejecuciones/84 incidencias), así que no se declara aprobado el QA responsive actual de M5 basándose en ese run.
+- Inventario M5: 29 elementos img / 26 rutas únicas; el informe previo indica que todas las rutas existen, 0 alt ausentes y no se identificaron QR ni iframes. La auditoría de inventario y correspondencia de herramientas/cable coaxial-fibra está completada; el cierre global queda condicionado al hallazgo textual y QA posterior.
