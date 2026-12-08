@@ -35,3 +35,11 @@ El botón móvil «Contenido» se mantiene sticky (CSS `.manual-nav-toggle`, `po
 
 ## 6. Estado
 Hallazgo confirmado y causa identificada. La implementación se limita al alcance descrito. No se modifican fuentes DOCX/PDF ni `main`.
+
+
+## 7. Resultado de verificación — 2026-12-08
+- Run `47981590596`, job `147191932137`: **QA M2 PASS, 8 viewports, 0 incidencias**. Artifact `16132737052`.
+- En 320/360/390/430/768/850 px se midió la separación real entre el encabezado 2.3.6 y el borde inferior del botón sticky: 32/32/32/32/31/31 px, respectivamente. El botón conserva `position:sticky`; no hay superposición.
+- En 1024/1440 px el botón móvil permanece oculto; las galerías, figuras, imágenes/alt, overflow y errores JS/consola mantienen los criterios aprobados.
+- HTML5 run `47981590769` SUCCESS; CSS conformance run `47981590624` PASS; navegación job PASS 230/230; axe job SUCCESS y M2 sin violaciones.
+- Capturas móvil/escritorio revisadas desde el artifact. C08 queda COMPLETADA.

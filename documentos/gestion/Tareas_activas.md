@@ -2,7 +2,7 @@
 
 El registro vigente de tareas es [Tareas_activas_66.md](Tareas_activas_66.md).
 
-- Tareas_activas_66.md contiene MAN-CORR-C06 COMPLETADA; MAN-CORR-C07 bloqueada por aprobación técnica; MAN-CORR-C08 en ejecución para corregir el solapamiento sticky de M2.
+- Tareas_activas_66.md contiene C06 y C08 COMPLETADAS; C07 bloqueada por aprobación técnica; C09 en curso para consolidar offset sticky en M3/M4/M7/M8/M9/M11.
 - Tareas_activas_65.md conserva MAN-CORR-C05: 14 figuras originales incorporadas; QA M2 8 viewports PASS, accesibilidad 230/230 PASS; tarea cerrada.
 - Tareas_activas_64.md conserva MAN-CORR-C04: orden y jerarquía de figuras/tablas M2.
 - Tareas_activas_63.md conserva MAN-CORR-B05: alternador PDF/DOCX bloqueado por decisión de fuente.

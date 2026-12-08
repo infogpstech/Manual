@@ -22,3 +22,7 @@ Evitar que el botón sticky «Contenido» tape el encabezado 2.3.6 en dispositiv
 - En 1024/1440 px el control móvil permanece oculto y no se introduce desplazamiento innecesario.
 - M2 mantiene seis galerías, 14 figuras, 14 imágenes cargadas, alt completo, cero overflow y cero errores JS/consola.
 - No se altera el contenido técnico ni la navegación de otros módulos.
+
+
+## Cierre — 2026-12-08
+QA Chromium PASS 8/8, cero incidencias. Gap medido 31–32 px en los seis viewports con control sticky visible. HTML5, CSS y navegación PASS. MAN-CORR-C08 COMPLETADA.

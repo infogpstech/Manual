@@ -44,7 +44,7 @@
 | Navegación global | QA-VIS-001 | Verificar sincronización del estado activo durante scroll manual, además de hash/enlaces |
 | M1 | QA-VIS-029, QA-VIS-033 | Revisar justificación/alineación del propósito y tabla comprimida en móvil |
 | M7 | QA-VIS-076 | Revisar espacios verticales de galerías y validar reproducción real de videos; captura negra automatizada no demuestra por sí sola un fallo |
-| M1–M12 | QA-VIS-073–080, QA-VIS-087 | Consolidar solapamientos del control sticky por causa común; comprobar cada módulo y viewport antes de agrupar correcciones |
+| M1–M12 | QA-VIS-071, 073, 076–078, 080, 087 | C08 resuelve M2; C09 audita encabezados sin ID en M3/M4/M7/M8/M9/M11 y prepara offset responsive común con QA geométrico |
 | M1/M2/M12 | QA-VIS-032, QA-VIS-041, QA-VIS-044, QA-VIS-063, QA-VIS-082 | Revisar tamaño, semántica, color y legibilidad de iconos/indicadores frente a cada fuente |
 
 ## P4 — aceptación Beta y controles manuales
@@ -76,3 +76,8 @@ QA-VIS-089 documenta las colisiones históricas. Utilizar los alias `QA-VIS-016-
 ### Adenda — hallazgo P1 de ubicación JC371 (QA-VIS-090)
 - Añadir a P1: resolver la contradicción de ubicación del equipo JC371: PDF p.7/Word p.8 indica parte inferior central; diagrama de esa página y paso 6 en PDF p.9/Word p.10 indican parte superior central detrás del retrovisor. La web conserva ambas indicaciones. No elegir una ubicación sin decisión técnica/OEM.
 - La decisión de montaje JC371 es una dependencia independiente de los defectos visuales de M12 (QA-VIS-081–087); no cerrar la aceptación de ubicación hasta resolverla.
+
+
+### Adenda — continuidad sticky MAN-CORR-C08/C09
+- C08: QA-VIS-070 M2 completado; gap 31–32 px en 320/360/390/430/768/850 px.
+- C09: causa común confirmada por inspección CSS/HTML en M3/M4/M7/M8/M9/M11; pendiente implementación global y prueba geométrica por módulo.

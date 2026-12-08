@@ -86,7 +86,7 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Fecha: 2026-12-08.
 - Fase: 3 — M2.
 - Prioridad: media.
-- Estado: IMPLEMENTACIÓN ACOTADA; QA Chromium focalizado pendiente.
+- Estado: COMPLETADA. QA Chromium PASS 8/8; gap 31–32 px en los seis viewports móviles/tablet.
 - Hallazgo: QA-VIS-070, M2 móvil/tablet.
 - Archivos: `modulos/modulo2.html`, `assets/css/style.css`, `scripts/qa/m2-peripherals.cjs`.
 - Auditoría: Auditoria_MAN-CORR-C08.md.
@@ -102,4 +102,25 @@ Continuar con la siguiente tarea independiente no bloqueada de la fase 3. Reabri
 - Añadido ID `m2-sensores-temperatura-nivel` al encabezado 2.3.6.
 - Regla específica móvil `scroll-margin-top:4.5rem` para ese ID.
 - El script focalizado mide gap entre el encabezado y el borde inferior del botón; falla si es menor de 8 px.
-- `node --check`: PASS. QA Chromium posterior al commit pendiente.
+- QA Chromium run 47981590596/job 147191932137 PASS 8/8, artifact 16132737052. Gap: 31–32 px en 320/360/390/430/768/850; botón oculto en 1024/1440.
+- HTML5 PASS, CSS conformance PASS, navegación 230/230 PASS; axe M2 sin violaciones.
+- C08 COMPLETADA.
+
+
+## MAN-CORR-C09 — consolidar el offset sticky de encabezados en módulos con incidencias
+- Fecha: 2026-12-08.
+- Fase: 3 — responsive/navegación M1–M12.
+- Prioridad: media.
+- Estado: AUDITORÍA COMPLETADA; IMPLEMENTACIÓN PENDIENTE.
+- Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11). M2 se resolvió en C08.
+- Auditoría: Auditoria_MAN-CORR-C09.md.
+- Plan: Plan_MAN-CORR-C09.md.
+
+### Hallazgo común
+La regla móvil de scroll-margin-top actual alcanza objetivos con ID y botones de acordeón, pero no encabezados h2/h3/h4 sin ID. Se observaron encabezados sin ID en M3, M4, M7, M8, M9 y M11, coincidentes con los módulos que registran solapamiento sticky.
+
+### Alcance propuesto
+Extender el offset a todos los encabezados h2/h3/h4 dentro de main, solo en el breakpoint móvil/tablet. Mantener el offset de 4.5rem y probar los encabezados reales en M3/M4/M7/M8/M9/M11 a 390 y 768 px. No alterar el contenido ni la posición del botón.
+
+### Siguiente paso
+Implementar el selector compartido, añadir scripts/qa/sticky-heading-offset.cjs y el job de Chromium específico; revisar todas las mediciones antes de cerrar QA-VIS-071/073/076/077/078/080.

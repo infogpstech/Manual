@@ -2792,3 +2792,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - C06: QA focalizado M2 PASS en ocho anchos, seis galerías/14 figuras, 14 imágenes cargadas con alt, cero overflow y errores JS/consola. HTML5 PASS; navegación 230/230; axe M2 0 violaciones; contraste incomplete revisado manualmente.
 - C08: añadido ID al encabezado 2.3.6 y scroll-margin-top específico de 4.5rem en móvil para evitar que el botón sticky «Contenido» lo cubra.
 - scripts/qa/m2-peripherals.cjs ahora comprueba separación geométrica ≥8 px en móvil/tablet además de los criterios visuales previos. QA posterior al commit pendiente.
+
+
+## 2026-12-08 — Cierre MAN-CORR-C08 y auditoría MAN-CORR-C09
+- C08: encabezado M2 2.3.6 protegido frente al botón sticky; QA PASS 8/8, gap 31–32 px en seis anchos móviles/tablet, control oculto en escritorio.
+- C09: auditoría detecta causa común de sticky en M3/M4/M7/M8/M9/M11: h2/h3/h4 sin ID no reciben scroll-margin-top. Plan de selector responsive común y QA geométrico en preparación.

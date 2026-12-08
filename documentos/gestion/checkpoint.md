@@ -467,3 +467,12 @@
 - **Implementación:** ID único al h3, offset específico 4.5rem en ≤850 px y aserción geométrica con gap mínimo 8 px en seis anchos.
 - **BLK-005:** workflow extracción run 47980717077 falló por falta de `Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md` al ejecutar integración ST-907 no relacionada. Los siguientes commits usan marcador `[parity-only]` para evitar integradores ajenos; no se creó evidencia ficticia.
 - **Siguiente paso:** ejecutar QA Chromium actualizado y revisar capturas; después continuar la siguiente tarea independiente no bloqueada. README raíz disponible es README.txt; main intacta.
+
+
+## MAN-CP-MAN-CORR-C09-AUDITORIA-154 (2026-12-08)
+- **HEAD anterior:** 67c77a6a9f2d1f4330fabd4904dc5b5b992c68d1. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **C08 completada:** run 47981590596/job 147191932137 PASS 8/8, artifact 16132737052. Gap real 32/32/32/32/31/31 px en 320/360/390/430/768/850. Botón oculto en 1024/1440. HTML5 PASS, CSS PASS, navegación 230/230 PASS, axe M2 0 violaciones.
+- **C09 auditoría:** hallazgos sticky registrados en M3/M4/M7/M8/M9/M11 (QA-VIS-071/073/076/077/078/080). Causa común: scroll-margin-top móvil solo cubre IDs y acordeones, no h2/h3/h4 sin ID. Auditoría y plan creados; implementación pendiente.
+- **C07:** permanece bloqueada por aprobación técnica; no se modificó el bloque estándar.
+- **BLK-005:** extracción con [parity-only] run 47981590648 SUCCESS; los integradores ajenos se omitieron. El archivo de auditoría ST-907 ausente sigue siendo una dependencia de esa tarea.
+- **Siguiente paso:** implementar selector responsive compartido y test geométrico para C09; no tocar contenido técnico.

@@ -1,0 +1,44 @@
+# Auditoría — MAN-CORR-C09
+- Fecha: 2026-12-08.
+- Fase: 3 — responsive/navegación M1–M12.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` protegida, NO MODIFICAR.
+- Hallazgos: QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9), QA-VIS-080 (M11).
+- M2 QA-VIS-070 se corrigió y validó por MAN-CORR-C08.
+
+## 1. Hallazgos registrados
+- M3: solapamiento sticky y tarjetas estrechas en móvil (QA-VIS-071).
+- M4: solapamiento sticky (QA-VIS-073).
+- M7: solapamiento sticky y espacios verticales excesivos de galerías (QA-VIS-076).
+- M8: solapamiento sticky en móvil/tablet (QA-VIS-077).
+- M9: solapamiento complementario registrado junto a M6/M9 (QA-VIS-078).
+- M11: superposición sticky (QA-VIS-080).
+
+## 2. Causa técnica común
+El control `.manual-nav-toggle` permanece sticky en móvil/tablet (`top:8px`). La media query de `assets/css/style.css` aplica `scroll-margin-top:3.5rem` a `.manual-layout main [id]` y a `.manual-layout main .accordion`, pero no a encabezados h2/h3/h4 sin identificador. La inspección de HTML confirma encabezados sin ID en:
+- M3: h3 «Datos de la orden de instalación» y «Registro de la información de instalación».
+- M4: h2 de secciones y h3 «Selección de cables y terminales» / «Extensión del arnés».
+- M7: h3 de funcionamiento general y diagnósticos.
+- M8: h3 de diagnóstico y fallas comunes.
+- M9: h3 de evaluación, localización, retiro/restauración, pruebas y registro.
+- M11: h2 «Registro de IMEI y SIM» y «Pruebas con monitoreo».
+
+La omisión del selector coincide con el tipo de elemento y el patrón visual reportado. No se requiere modificar cada encabezado ni asignar IDs artificiales.
+
+## 3. Corrección propuesta
+Extender la regla responsive existente para incluir `.manual-layout main h2`, `.manual-layout main h3` y `.manual-layout main h4`, con `scroll-margin-top:4.5rem`. El cambio se limita al breakpoint ≤850 px. El ID M2 incorporado por C08 se conserva como ancla estable; su regla específica puede integrarse en el selector compartido.
+
+## 4. Pruebas requeridas
+- M3/M4/M7/M8/M9/M11 en 390 y 768 px.
+- Expandir todos los acordeones para incluir encabezados interiores.
+- Desplazar cada h2/h3/h4 de `main` a `block:start` y medir separación con el borde inferior del botón sticky.
+- Criterio: gap mínimo 8 px en todos los encabezados; sin error JS/consola.
+- Confirmar que C08 M2 conserva gap ≥8 px en 320/360/390/430/768/850 y que el botón móvil sigue oculto en escritorio.
+- Mantener pruebas de overflow y recursos en sus tareas existentes; C09 no reabre galerías ni contenido técnico.
+
+## 5. Respaldos y alcance
+- CSS actual: blob SHA `5c` (consultar HEAD antes de editar y registrar SHA exacto en plan de implementación).
+- Los HTML de los seis módulos se inspeccionaron sin modificar.
+- La implementación prevista afecta únicamente una regla CSS compartida y añade un script de QA. No se modifican fuentes DOCX/PDF, texto del manual ni `main`.
+
+## 6. Estado
+Auditoría completada; implementación pendiente. El cambio global se autoriza solo dentro del breakpoint móvil/tablet y con prueba geométrica por módulo. C08 permanece cerrada; C07 permanece bloqueada por aprobación técnica independiente.

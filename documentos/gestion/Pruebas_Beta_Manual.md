@@ -1562,7 +1562,7 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [x] Verificar 21 imágenes cargadas, cero rotas, cero alt ausentes, cero overflow y cero errores JS/consola.
 - [x] Comparar modelos, pines, botón de pánico y periféricos; actualizar trazabilidad sin duplicar QA-VIS-057/059/061/066/068.
 - [x] Registrar solapamiento del botón sticky «Contenido» con encabezado 2.3.6 en móvil/tablet.
-- [x] Corregir el solapamiento sticky del encabezado 2.3.6 mediante MAN-CORR-C08; verificación geométrica Chromium pendiente.
+- [x] Corregir el solapamiento sticky del encabezado 2.3.6 mediante MAN-CORR-C08; Chromium PASS con gap 31–32 px en 320/360/390/430/768/850.
 - [ ] Revisar diferencias visuales restantes registradas, fuera del alcance de C08.
 
 
@@ -1735,3 +1735,16 @@ El resultado automatizado no equivale a conformidad WCAG global ni sustituye la 
 - [ ] Verificar con Chromium que el gap entre encabezado y botón sticky sea ≥8 px en seis anchos móviles/tablet.
 - **Respaldo CSS previo:** blob 377129f57d2c64446cc270e485e0dae5cb69dfd4.
 - **Respaldo HTML previo:** blob 6b6ba36df8fa01ee4ec57d58b8f8d9c665364c98.
+
+
+## M2 — MAN-CORR-C08, verificación geométrica del encabezado 2.3.6
+- [x] QA Chromium PASS en 8/8 viewports; cero incidencias.
+- [x] Gap del encabezado frente al botón sticky: 31–32 px en 320/360/390/430/768/850 px.
+- [x] Control móvil oculto en 1024/1440 px.
+- **Evidencia:** run 47981590596, artifact 16132737052.
+
+## M1–M12 — MAN-CORR-C09, auditoría del offset sticky común
+- [x] Identificar encabezados sin ID en M3/M4/M7/M8/M9/M11 y contrastar con hallazgos Beta QA-VIS-071/073/076/077/078/080.
+- [x] Confirmar causa CSS común: scroll-margin-top no alcanza h2/h3/h4 sin ID.
+- [ ] Extender el offset responsive a todos los encabezados h2/h3/h4 dentro de main.
+- [ ] Verificar geometría Chromium de todos los encabezados afectados en 390/768 px; conservar C08 M2 PASS.

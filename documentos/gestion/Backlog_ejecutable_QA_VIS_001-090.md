@@ -434,3 +434,9 @@ Un paquete se cierra solo cuando:
 - Causa: el h3 2.3.6 carecía de ID y no recibía el scroll-margin-top del breakpoint móvil.
 - Implementación acotada: ID único, offset 4.5rem y prueba geométrica en seis anchos ≤850 px. No cambiar offsets globales ni navegación de otros módulos.
 - C06 queda cerrada con QA M2 focalizado PASS; C07 continúa bloqueada por aprobación técnica.
+
+
+## 8. MAN-CORR-C09 — offset sticky común
+- QA-VIS-070 (M2) corregido y verificado por MAN-CORR-C08.
+- QA-VIS-071 (M3), QA-VIS-073 (M4), QA-VIS-076 (M7), QA-VIS-077 (M8), QA-VIS-078 (M9) y QA-VIS-080 (M11) comparten un patrón probable: el selector móvil de scroll-margin-top no cubre encabezados h2/h3/h4 sin ID.
+- Auditoría de HTML confirma encabezados sin ID en los seis módulos; implementar regla responsive común solo dentro de main y verificar geometría en 390/768 px antes de cerrar los hallazgos.
