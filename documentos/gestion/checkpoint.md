@@ -1118,3 +1118,9 @@
 - Se precisó `MAN-M5-CONT-001`: M6 sí contiene equivalentes conceptuales reorganizados en 6.1 y 6.2; el problema es la duplicación de ese contenido con el bloque 1.1–1.6 que M5 todavía conserva. Acción futura: retirar la repetición de M5 y mantener la versión organizada de M6, sujeto a autorización de implementación.
 - Se registró metatexto adicional en M5 línea 266 («Este manual no recomienda…»); conservar la advertencia técnica y eliminar la referencia al propio manual durante la corrección.
 - Commit de aclaración: `c9961ef659aa99cfe389aecc79b18dd80df6b3d2`.
+
+## Registro de tareas visuales M5/M6 (2026-12-08)
+
+- Se añadió `MAN-M6-VISUAL-002` a tareas activas: diferencia de composición de figuras frente a páginas 38–39 y ausencia del triángulo amarillo en M6 §6.5.
+- Se precisó `MAN-M5-CONT-001`: M6 sí contiene equivalentes conceptuales; M5 conserva una duplicación. Se agregó metatexto adicional en M5.
+- Commit de tareas: `1f81968f5f6927edc583c22d4348787423928b7d`.
