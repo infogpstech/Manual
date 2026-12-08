@@ -26,3 +26,14 @@ Blob previo M6: `3e9c7f8578b39520ae9549b24dbc2b00a2aef2c2`. La edición se limit
 
 ## Pruebas
 Revisión estática del HTML y del diff. La revisión de la figura y la auditoría visual quedan pospuestas para la etapa correspondiente.
+
+
+## MAN-M6-VISUAL-001 — figura de localización del botón de pánico
+
+1. Reutilizar `m2_boton_de_panico_5.png`, verificada visualmente contra `manual104.png`.
+2. Colocarla después del texto que explica cómo seguir el cableado del botón hacia el arnés GPS.
+3. Añadir alt y pie descriptivos, sin introducir texto redundante sobre el diseño del manual.
+4. Ejecutar Chromium en siete viewports: inventario de siete imágenes, carga, alt, ubicación semántica, warning icon natural y ausencia de overflow.
+5. Revisar capturas móvil/escritorio y registrar resultados.
+
+Criterios: figura de fuente presente una vez y en el bloque correcto; cero imágenes rotas/alt ausentes/overflow; triángulo sin deformación.

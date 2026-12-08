@@ -946,3 +946,11 @@
 - Capturas móvil 390 px y escritorio 1440 px revisadas.
 - MAN-M4-VISUAL-001 cerrada.
 - MAN-NAV-REG-001 cerrada tras Chromium 233/233; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`.
+
+## MAN-M6-VISUAL-001 — inicio de corrección visual (2026-12-08)
+
+- Comparada `manual104.png` con los recursos del repositorio; se identificó `m2_boton_de_panico_5.png` como la figura correspondiente al botón instalado y su indicador rojo.
+- Añadida al bloque de localización del GPS en M6, después del párrafo que explica cómo seguir visualmente su cableado.
+- Se mantiene el recurso fuente sin modificaciones; alt y pie descriptivos.
+- QA Chromium específico en siete anchos añadido al workflow.
+- Estado: implementación aplicada; QA pendiente.

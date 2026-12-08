@@ -1552,3 +1552,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - Chromium PASS 233/233; artifact `qa-navigation-manual-428`, ID `16199090413`, run `48128022647`.
 - Conteos M3 dinámicos y foco del buscador sincronizado con TOC listo y requestAnimationFrame; sin cambios a navigation.js. Tarea cerrada.
+
+
+### MAN-M6-VISUAL-001 — figura de botón de pánico (2026-12-08)
+
+- Página fuente 104 cotejada con `m2_boton_de_panico_5.png`; recurso incorporado al bloque de localización del arnés en M6.
+- QA Chromium focalizado en siete anchos pendiente; warning icon con proporción natural corregida globalmente.

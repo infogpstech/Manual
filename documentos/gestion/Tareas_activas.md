@@ -43,3 +43,9 @@
 - Implementado: clases específicas para imágenes 1–3 y 14–15; EPC inline en su párrafo; reglas CSS acotadas a M3. QA Chromium detectó que image-layout.js convertía automáticamente los cinco contenedores en una galería horizontal. Se agregó data-image-layout="static" para excluirlos del agrupamiento. Re-test PASS en siete anchos; sin overflow, imágenes rotas ni alt ausentes. M2 PASS en ocho anchos, con siete galerías y 18 figuras.
 ## MAN-M4-VISUAL-001 — completar correspondencia visual de M4
 - Estado: completado. QA Chromium PASS en siete viewports (320–1440 px), artifact `qa-m4-visual-429`, ID `16198098516`. 27 imágenes cargadas, cero rotas/alt ausentes/overflow; secuencia de fotos y diagrama en el orden fuente; iconos con proporción natural. Capturas móvil/escritorio revisadas.
+## MAN-M6-VISUAL-001 — recuperar figura de localización del botón de pánico
+- Estado: implementación aplicada; QA Chromium focalizado pendiente.
+- Fuente: `manual104.png`; recurso correspondiente: `m2_boton_de_panico_5.png`.
+- Se insertó después del párrafo que describe el botón como referencia para localizar el arnés GPS.
+- Auditoría: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`; plan: `Plan_MAN-UX-CONT-089_M6.md` (anexo MAN-M6-VISUAL-001).
+- Próximo paso: revisar artefacto `qa-m6-visual` en siete viewports.

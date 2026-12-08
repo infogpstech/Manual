@@ -46,3 +46,13 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 
 - Se añadió la clase específica `.warning-icon--m5m6` al triángulo rojo de M6; CSS con altura automática para conservar la proporción original (1798×1963) sin alterar la anchura de 34 px.
 - QA responsive posterior pendiente.
+
+
+## MAN-M6-VISUAL-001 — figura de localización recuperada (2026-12-08)
+
+- Cotejo directo de `manual104.png`: contiene una fotografía del botón de pánico instalado en una cavidad del tablero.
+- La imagen `assets/images/m2_boton_de_panico_5.png` coincide con el detalle del botón y su indicador rojo; se reutiliza en M6, sin duplicar ni modificar el archivo fuente.
+- Se insertó en `6.6 Desinstalación del dispositivo GPS`, inmediatamente después del párrafo que explica el uso del botón como referencia para localizar el arnés, con alt y pie descriptivos.
+- Inventario esperado: 7 imágenes M6 (las seis previas más el detalle del botón).
+- La regla global de `.warning-icon` ya conserva la proporción natural 1798×1963; no se requiere un override adicional.
+- QA Chromium focalizado en siete anchos pendiente.

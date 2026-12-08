@@ -11915,3 +11915,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - M4: QA Chromium PASS en siete anchos; 27 imágenes cargadas, sin rotas, alt ausentes ni overflow; dos fotos y diagrama GV300 recuperados de página 40; advertencias sin deformación.
 - Navegación: Chromium PASS 233/233; conteos M3 derivados del HTML y foco medido tras el ciclo requestAnimationFrame.
+
+## 2026-12-08 — MAN-M6-VISUAL-001
+
+- Recuperada en M6 la figura del botón de pánico de página 104, reutilizando `m2_boton_de_panico_5.png` después del texto de localización del arnés.
+- Añadido QA Chromium focalizado en siete viewports para verificar ubicación, inventario, carga, alt, advertencias y overflow.
+- La corrección global de iconos mantiene la proporción natural de advertencias en M5/M6.
