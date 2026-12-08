@@ -725,3 +725,10 @@
 - Se corrigió la redacción que presentaba «ocultar» unidad GPS/relés como requisito universal. La ubicación se define por procedimiento aprobado, instalación, protección y acceso de mantenimiento.
 - La recomendación específica de soldadura para micrófono sigue pendiente de cotejo directo de fuente; no se generalizó.
 - Producción: commit `e5bd585ed44dbbe40c6e1f085fb09aaa4d8d67da`; QA Chromium pendiente.
+
+
+## MAN-IMG-M5/M6-QA-002 — corrección dimensional (2026-12-08)
+
+- M5: cinco triángulos y M6: un triángulo ahora usan `.warning-icon--m5m6` con `height:auto`, conservando el ancho base de 34 px y la proporción original 1798×1963.
+- No se modificó la regla global ni la iconografía de otros módulos.
+- Producción: `eae13c1efad09c9a2ab2f3d33550893ef0aa4ff4`. QA Chromium responsive pendiente.

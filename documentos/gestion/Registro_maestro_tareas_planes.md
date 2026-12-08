@@ -1441,3 +1441,8 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se sustituyó la exigencia de «ocultar» unidad GPS/relés por ubicación conforme a procedimiento, instalación, protección y aseguramiento.
 - La recomendación de soldadura de micrófono sigue pendiente de cotejo directo; no publicar una conclusión general.
 - Auditoría/plan: `Auditoria_MAN-M4-UX-CHECKLIST-001.md` y `Plan_MAN-M4-UX-CHECKLIST-001.md`. QA pendiente.
+
+
+## MAN-IMG-M5/M6-QA-002 — corrección de proporción de advertencias
+- M5: cinco iconos y M6: un icono pasan a usar altura automática con clase específica, manteniendo ancho de 34 px y proporción fuente 1798×1963.
+- No se altera CSS global ni iconografía de otros módulos. QA responsive pendiente.

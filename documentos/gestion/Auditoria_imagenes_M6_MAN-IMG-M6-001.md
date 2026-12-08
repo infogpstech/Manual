@@ -40,3 +40,9 @@ El icono rojo `warning_icon1.png` de `modulos/modulo6.html` línea 196 se render
 ### Límites
 
 El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de referencia. No se declara una comparación visual independiente contra el render original DOCX/PDF de cada página. La equivalencia con esas fuentes requiere conservar esa evidencia adicional si no está ya disponible en las auditorías de origen.
+
+
+## Corrección dimensional — MAN-IMG-M5/M6-QA-002 (2026-12-08)
+
+- Se añadió la clase específica `.warning-icon--m5m6` al triángulo rojo de M6; CSS con altura automática para conservar la proporción original (1798×1963) sin alterar la anchura de 34 px.
+- QA responsive posterior pendiente.

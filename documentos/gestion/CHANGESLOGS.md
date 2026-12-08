@@ -11763,3 +11763,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Eliminada la duplicación de cinco puntos de limpieza al remitir al checklist post-instalación único.
 - Corregido el lenguaje de ubicación para no exigir ocultamiento universal de unidad GPS y relés.
 - Pendiente QA Chromium; la recomendación de soldadura específica de micrófono sigue sujeta a cotejo de fuente.
+
+
+## 2026-12-08 — MAN-IMG-M5/M6-QA-002
+
+- Corregida la deformación de seis triángulos de advertencia: cinco en M5 y uno en M6, con clase específica y altura automática.
+- Pendiente ejecutar QA responsive de los módulos afectados.

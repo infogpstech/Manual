@@ -51,3 +51,10 @@ Se mantuvieron en M5 las imágenes de herramientas (incluida la palanca plástic
 ### Hallazgo dimensional pendiente
 
 Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5.html`) se renderizan a 34 × 34 px. Los recursos `warning_icon.png` y `warning_icon1.png` tienen dimensiones naturales 1798 × 1963 px (proporción 0.916:1). El tamaño cuadrado no conserva esa proporción y deforma ligeramente los triángulos. El verificador lo detectó en los ocho anchos. Se registra como corrección pendiente para la fase de implementación posterior; no se modificó HTML/CSS durante esta auditoría.
+
+
+## Corrección dimensional — MAN-IMG-M5/M6-QA-002 (2026-12-08)
+
+- Se añadieron clases específicas `.warning-icon--m5m6` a los cinco triángulos de M5.
+- La regla CSS `height:auto` conserva la proporción original del recurso (1798×1963) manteniendo el ancho de 34 px definido por la regla base. No se modifica la regla global ni la presentación de otros módulos.
+- QA responsive posterior pendiente.
