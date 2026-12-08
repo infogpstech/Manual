@@ -82,3 +82,40 @@ Se añadieron reglas CSS específicas para conservar la composición relativa en
 - M10–M12: continuar las tareas de conciliación de fuente, procedencia OEM y atributos alternativos registradas en `Tareas_activas.md` y `Tareas_activas_2.md`.
 
 No se modificó `main`; no se realizaron merge ni rebase.
+
+
+## Continuación de implementación — M3, M10 y M12 — 2026-12-08
+
+### M3 — recepción y fotografías fuente (VIS-005)
+- Se comparó con la página 23 del PDF renderizado en `manual.html`; la fuente contiene dos fotos independientes (saludo y entrega de llaves).
+- Se sustituyó la infografía compuesta por dos recortes SVG independientes del PNG fuente `manual023.png`, con viewBox separados. El recurso original se conserva y solo se muestran las regiones de las fotografías.
+- Se alineó el texto a los dos pasos fuente; se retiraron explicaciones adicionales y la solicitud de acompañamiento/documentos duplicada.
+- HTML commit `93201e0b078f20527d7f69f38d84ac078b19ef91`; CSS commit `c4cd2a860d40a3814eef9276d5ba5083796aa22e`.
+- Revisión estática: 2 SVG, 2 referencias al PNG, 54 li y 64 div balanceados. QA visual del recorte y responsive pendiente. El probador de línea (VIS-009) sigue abierto.
+
+### M10 — glosario duplicado
+- Se retiró el acordeón 10.4 de glosario (19 entradas) porque los 14 términos originales, incluida «Pruebas de Plataforma», ya están en el glosario de M1.
+- Se conservaron los tres apartados de fabricantes; su correspondencia con la fuente continúa abierta.
+- Commit `7fa73d98fc333d155f296b3704acb4fa1fe92aae`; respaldo `2bc6680574dc878af4beffc4f1864d78f3f9c341`.
+- Verificación: 3 acordeones, 3 paneles, 9 div abiertos/cerrados.
+
+### M12 — descripciones alternativas y advertencia de modelo
+- Se actualizaron 18 alt después de inspeccionar los recursos; los alt genéricos, duplicados y párrafos de instrucciones se sustituyeron por descripciones visuales.
+- El diagrama 4.3 está rotulado como referencia JC450 dentro de la guía JC371. Se añadió advertencia roja para impedir su aplicación a JC371 sin validación OEM; se conservó el diagrama.
+- Se detectó que una figura junto al paso de montaje muestra un conjunto de limpiaparabrisas, no una ubicación de cámara; se corrigió el alt y se abrió tarea para validar su ubicación.
+- Se detectó una orden de trabajo con campos personales/vehiculares rellenados; se abrió revisión de privacidad para confirmar datos de prueba o anonimizar.
+- Commit `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`; respaldo `f8cf0886b59e3bf969e145576e80bf36fbb1421e`.
+- Verificación: 29 img/29 alt, cero duplicados no vacíos, cero patrones genéricos revisados, 57 div balanceados.
+
+### M7 — cotejo adicional
+- Página fuente 45 confirma el orden conjunto → lateral → inferior del relé GV58LAU; la corrección anterior coincide.
+- La comparación Ford PNG/WEBP continúa abierta. Se inspeccionó el WebP, pero el PNG no pudo reconstruirse desde la descarga segmentada del conector. No se reemplazó ni modificó ninguno de los dos archivos.
+
+## Pendientes vigentes
+- M2: ubicación de micrófono pendiente de validación OEM.
+- M3: QA renderizado de los recortes y decisión técnica del probador de línea.
+- M6: QA renderizado escritorio/móvil.
+- M7: cotejo de imagen Ford PNG/WEBP y auditoría integral.
+- M10: trazabilidad de los apartados de fabricantes.
+- M11: fuente aprobada ST-907.
+- M12: fuente OEM JC371, compatibilidad del diagrama JC450, ubicación de figura de limpiaparabrisas y revisión de privacidad del formulario.
