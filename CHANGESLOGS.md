@@ -231,3 +231,8 @@
 - Se amplía el registro de numeración duplicada M3 a los encabezados 3.1.2 y 3.1.3. La fuente Word Parte III usa secciones 9–12; la jerarquía web debe resolverse por correspondencia temática.
 - Se registra metatexto web-only en §3.1.8 («Para evitar duplicar esa lista… indicados en la fuente»). Mantener el contenido técnico y retirar la referencia editorial en fase autorizada.
 - Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M8-EDIT-002 / MAN-M9-EDIT-002
+- Se detectan cuatro referencias metatextuales residuales en M8 y una en M9 que no aparecen en los Word de fuente. Se mantienen los datos técnicos y advertencias; la corrección deberá eliminar las referencias a «este manual»/«la fuente» sin inventar información.
+- Sin cambios productivos.

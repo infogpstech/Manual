@@ -55,3 +55,11 @@ Cotejo visual de las páginas fuente 109–115 (`manual109.png` a `manual115.png
 - Se conserva el valor 0,58 mA y la aclaración de que es un ejemplo puntual, no especificación universal.
 - No se movieron tablas ni imágenes.
 - Commit: `0e8131e23dc947ebc54bcccb323e4a87427f019d`.
+
+
+## MAN-M8-EDIT-002 — referencias metatextuales residuales (2026-12-08)
+
+- HTML vigente `modulos/modulo8.html`: §8.4.1, «En la configuración descrita en este manual…» (línea 169 aprox.); §8.5, «Como referencias nominales indicadas en la documentación de los modelos de este manual…» (línea 248); §8.5, «Una lectura de referencia incluida en la fuente…» (línea 283); y «La fuente menciona una nueva medición…» (línea 306).
+- Los cuatro textos no aparecen literalmente en los Word de fuente revisados (Parte V–VII); son referencias editoriales añadidas en la web. No deben explicar al lector la estructura del manual ni la procedencia del dato.
+- Mantener los datos técnicos y sus límites: configuración de cable blanco/café, valores nominales por modelo, lectura puntual 180/35/145 mA como ejemplo no universal y condición de medición en banco autorizado. Reformular directamente el contenido sin mencionar «este manual» o «la fuente».
+- Estado: ABIERTO para fase de corrección autorizada. No se modificó HTML/CSS.

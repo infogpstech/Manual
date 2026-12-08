@@ -318,3 +318,10 @@
 - La fuente Word Parte III usa secciones 9–12 y no una numeración 3.1.x; usar correspondencia temática/orden para definir la numeración web.
 - M3 §3.1.8 contiene el metatexto «Para evitar duplicar esa lista… elementos específicos … indicados en la fuente», no localizado en Word Parte III. Debe reformularse en fase editorial sin perder los elementos técnicos.
 - Estado: ABIERTO para corrección autorizada; sin cambios productivos durante la auditoría.
+
+
+## MAN-M8-EDIT-002 / MAN-M9-EDIT-002 — metatexto residual (2026-12-08)
+
+- M8 mantiene cuatro referencias editoriales: «En la configuración descrita en este manual», «documentación de los modelos de este manual», «lectura de referencia incluida en la fuente» y «La fuente menciona una nueva medición». Preservar los datos y las advertencias; reformular sin aludir a la estructura o procedencia del contenido.
+- M9 conserva «la fuente disponible no define un formato completo de mensaje». Reemplazar por una instrucción directa al procedimiento interno vigente, sin inventar un formato.
+- Estas frases no se localizaron en los Word de fuente Parte V–VII. Estado ABIERTO para corrección autorizada.

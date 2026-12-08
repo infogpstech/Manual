@@ -1933,3 +1933,11 @@
 - M3 HTML actual contiene dos pares de encabezados duplicados: 3.1.2 (Formularios de recepción / Formulario de Orden de Trabajo) y 3.1.3 (Registro de la Orden de Trabajo / Aproximación inicial con el cliente). La fuente Word Parte III estructura el contenido como secciones 9–12, no como 3.1.x; la jerarquía web debe resolverse por tema/orden, sin renumerar por suposición.
 - MAN-M3-EDIT-002: párrafo §3.1.8 «Para evitar duplicar esa lista… indicados en la fuente» es metatexto web-only, no localizado en Word Parte III. Reformular en fase editorial conservando elementos técnicos.
 - QA de recortes p.23/p.34 continúa PASS y cerrado; no se realizaron cambios productivos.
+
+
+## Checkpoint MAN-M8-EDIT-002 / MAN-M9-EDIT-002 — metatexto residual (2026-12-08)
+
+- HEAD previo: `2f5cc7a8b3e42a91e47ae28f405d479e7cc8b968`; rama `redesign/manual-ux-2026-11-30`.
+- M8 actual: cuatro referencias editoriales web-only en líneas aprox. 169, 248, 283 y 306. Conservar la configuración técnica, valores nominales por modelo, lectura puntual 180/35/145 mA y advertencia de medición en banco; retirar «este manual»/«la fuente» en fase autorizada.
+- M9 actual: una referencia web-only en línea 146 «la fuente disponible no define un formato completo de mensaje». Sustituir por instrucción directa al procedimiento interno vigente.
+- Las frases no se localizaron en Word Parte V–VII. M8/M9 mantienen QA visual PASS; se registran hallazgos editoriales, sin cambios productivos.

@@ -42,3 +42,11 @@ Cotejo de las páginas fuente 075–076 (`manual075.png`, `manual076.png`) con `
 - Verificación manual de estructura: 24 etiquetas `div` de apertura y 24 de cierre; pila de elementos sin cierres excedentes ni contenedores abiertos.
 - Se reformuló el texto de reactivación REC y el criterio de cumplimiento sin referencias metatextuales a la fuente o al manual.
 - Commit final: `f464b2630bbd595e2eaf4b57cc10efb9410fdd9e`.
+
+
+## MAN-M9-EDIT-002 — referencia residual a la fuente (2026-12-08)
+
+- HTML vigente `modulos/modulo9.html`, §9.4 aprox., línea 146: «la fuente disponible no define un formato completo de mensaje».
+- La frase explica al lector una limitación editorial del documento fuente, no un requisito operativo. No aparece en el Word de fuente consultado.
+- Recomendación: sustituir por una instrucción directa sobre el formato que debe seguirse según el procedimiento interno vigente, sin inventar un formato no documentado.
+- Estado: ABIERTO para fase de corrección autorizada. Las demás menciones a manual del vehículo, documentación OEM, procedimiento interno y Centro de Monitoreo son referencias operativas legítimas.
