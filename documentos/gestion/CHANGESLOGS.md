@@ -12040,3 +12040,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA visual MAN-M9-VISUAL-001 PASS en siete viewports, tres iconos rojos 34×37.11 px, cinco acordeones expandidos, cero rotas/alt ausentes/overflow/errores JS.
 - Registrado MAN-M9-EDIT-001 por referencias editoriales a la fuente y al propio manual.
 - Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
+
+## 2026-12-08 — auditoría M10
+
+- M10: cinco acordeones, cero imágenes; QA visual responsive PASS en 360/390/768/1366 px, sin imágenes rotas, overflow, errores JS ni solapamiento de navegación.
+- Se detectó mapeo de páginas fuente incorrecto en la prueba M10 (66–73 y 94–98 corresponden a contenido de otros módulos).
+- Glosario web de 19 entradas frente a 14 en p.8; falta entrada independiente «Pruebas de Plataforma» y existen ampliaciones pendientes de validar.
+- Registrado metacontenido 10.5 «Control documental y versiones» para revisión editorial.
+- Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
