@@ -163,8 +163,8 @@ No se modificó `main`; no se realizaron merge ni rebase.
 
 
 ### M7 — nuevo intento de recuperación del PNG Ford
-- Se probaron lecturas base64 por rangos: 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas devuelven fragmentos, pero la reconstrucción completa en una sola ejecución excede el límite RPC.
-- No se obtuvo una imagen PNG verificable ni se sustituyó por el WebP. Se mantienen ambos recursos sin cambios.
+- Se recuperó el PNG completo en base64 (5.48 MB; 1068×1658), pero el visor rechaza el data URI completo por límite RPC y no existe materialización local. El WebP mide 755×947; no se puede asumir equivalencia.
+- No se obtuvo cotejo visual ni se modificó/sustituyó ningún recurso.
 - Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, BLK-017.
 
 
