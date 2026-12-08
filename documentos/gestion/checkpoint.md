@@ -239,3 +239,13 @@
 - Se retiró literalmente la frase indicada por el responsable en el apartado del buzzer. Se conserva el resto de la referencia fuente sin esa coletilla.
 - Las galerías de periféricos M2 se configuraron en una sola columna para apilar figuras y evitar que la composición genere desplazamiento horizontal por imágenes lado a lado.
 - Revisión estática de las modificaciones; no se ejecutó todavía navegador ni prueba responsive.
+
+
+## Reorganización de Fundamentos de Electrónica Vehicular — 2026-12-08
+
+- Se retiró del inicio del apartado 1.2 la repetición de magnitudes eléctricas y conceptos elementales (voltaje, corriente, potencia, Ley de Ohm y clasificación básica de señales), ya que el usuario indicó que estos conocimientos deben ser presaberes y no el contenido central de esta sección.
+- Se reorganizó la jerarquía para comenzar por la arquitectura y el recorrido de la energía; después batería, sistema de carga, chasis/masa, distribución y protección, relés, tipos de alimentación/señales y ubicación de componentes.
+- Se amplió la explicación de sistemas nominales de 12 V y 24 V sin presentar una tensión de operación universal.
+- Se explicó que, en la mayoría de los vehículos con negativo a chasis, la carrocería/chasis forman parte del retorno eléctrico común hacia el borne negativo; se conserva la advertencia de que no cualquier metal es un punto de masa válido.
+- Se explicó el flujo desde el positivo de batería, protecciones principales y distribución, pasando por los consumidores y el retorno a negativo.
+- Revisión estática de la estructura y texto; sin renderizado ni prueba de navegador.

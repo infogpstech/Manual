@@ -49,29 +49,16 @@
     <div class="panel" id="m1_modelos_de_gps_y_sus_funciones">
      <div class="text-block">
       <h2>1. Clasificación y capacidades</h2>
-      <p>Las unidades GPS se diferencian por las funciones que pueden realizar, las entradas y salidas disponibles, los periféricos compatibles y la configuración habilitada para cada servicio. Para comprender sus capacidades conviene separar las funciones de localización, la telemetría y sensores, y las funciones de control y seguridad.</p>
-      <h3>Localización y seguimiento</h3>
-      <p>Es la función principal del rastreador. Permite consultar la ubicación del vehículo, registrar recorridos, conservar historial y establecer geocercas o zonas de control. La precisión y frecuencia de actualización dependen de la recepción GNSS, la comunicación móvil, el modelo y la configuración del servicio.</p>
-      <h3>Telemetría y sensores</h3>
-      <p>La telemetría consiste en recopilar y transmitir datos sobre el estado o las condiciones del vehículo. Los sensores y entradas compatibles permiten registrar eventos o variables específicas cuando están instalados y configurados.</p>
+      <p>Los dispositivos GPS se seleccionan según la arquitectura eléctrica del vehículo y los requerimientos del servicio. Mientras que algunas unidades están diseñadas para un rastreo básico de ubicación, otras integran funciones avanzadas de telemetría como:</p>
       <ul>
-       <li><strong>Estado de puertas:</strong> informa la apertura o cierre mediante una señal o sensor compatible, cuando el vehículo y la instalación permiten obtener ese dato.</li>
-       <li><strong>Temperatura:</strong> permite supervisar la temperatura de una carga o compartimento mediante un sensor y, cuando se requiere, un módulo de lectura compatible.</li>
-       <li><strong>Nivel de combustible:</strong> permite registrar información de un sensor compatible, según el tipo de señal y la integración disponible.</li>
-       <li><strong>Ignición y otros estados:</strong> permiten reconocer condiciones eléctricas o eventos definidos por el equipo y su configuración.</li>
+       <li><strong>Localización y seguimiento:</strong> consulta de ubicación, recorridos, historial y geocercas.</li>
+       <li><strong>Alertas y conducción:</strong> eventos configurados, exceso de velocidad y otros hábitos de conducción que el dispositivo pueda detectar.</li>
+       <li><strong>Comunicación y seguridad:</strong> funciones de voz, botón de pánico y acciones remotas autorizadas, cuando el hardware y el servicio sean compatibles.</li>
+       <li><strong>Telemetría y sensores:</strong> lectura de sensores compatibles, por ejemplo temperatura, nivel de combustible o apertura de puertas, cuando estén instalados y configurados.</li>
       </ul>
-      <h3>Funciones de control y seguridad</h3>
-      <p>Son funciones que permiten al usuario o al centro de monitoreo interactuar con el vehículo mediante periféricos, entradas, salidas o módulos compatibles. No son sensores de telemetría; tienen una finalidad de alerta o control.</p>
-      <ul>
-       <li><strong>Botón de pánico (SOS):</strong> pulsador que permite enviar una alerta de emergencia al centro de monitoreo cuando el usuario lo activa.</li>
-       <li><strong>Inmovilizador o paro de motor:</strong> función de seguridad que, mediante el sistema y los componentes autorizados, permite impedir el funcionamiento o solicitar la detención del motor bajo las condiciones definidas para el servicio y el vehículo.</li>
-       <li><strong>Apertura remota de seguros:</strong> función que permite accionar el sistema de cierre centralizado para desbloquear las puertas, cuando existe compatibilidad y autorización.</li>
-      </ul>
-      <h3>Comunicación y audio</h3>
-      <p>Algunos modelos admiten periféricos de audio, como micrófonos o parlantes, para las funciones que contemple el servicio. Su disponibilidad depende de los terminales dedicados, el firmware, la configuración y los accesorios compatibles.</p>
-      <p>La disponibilidad de cada función depende del modelo, los accesorios, la instalación, la configuración de plataforma y el alcance del servicio. La presencia de una función en esta clasificación no significa que esté habilitada en todas las unidades.</p>
-      <h3>Unidades descontinuadas y reemplazo técnico</h3>
-      <p>Corresponden a dispositivos que el fabricante ya no suministra para nuevas instalaciones o cuya tecnología de comunicación ha quedado obsoleta, como ocurre con equipos que utilizan redes 2G en zonas donde se ha realizado el apagón tecnológico. Su evaluación y reemplazo deben seguir el procedimiento de la empresa y la compatibilidad requerida para el servicio.</p>
+      <p>La disponibilidad de cada función depende del modelo, los accesorios, la instalación, la configuración de plataforma y el alcance del servicio; no debe suponerse que todas están habilitadas en cada unidad.</p>
+      <h3>1.1. Unidades descontinuadas y reemplazo técnico</h3>
+      <p>Corresponden a dispositivos que el fabricante ya no suministra para nuevas instalaciones o cuya tecnología de comunicación ha quedado obsoleta, como ocurre con equipos que utilizan redes 2G en zonas donde se ha realizado el apagón tecnológico.</p>
      </div>
      <div class="img-container m2-model-order-crop m2-model-order-crop--front">
       <img src="../assets/images/m1_modelos_de_gps_y_sus_funciones_1.png" alt="Unidades GPS GV55/GV100 y modelos de la serie GV300."/>
@@ -155,12 +142,16 @@
         Ignición Este pin se conecta a una señal constante de ignición del vehículo, es decir: la señal debe de activarse al momento que el vehículo se encienda y apagarse al momento que el vehículo se apague.
        </li>
        <li>
-        <strong>Pin 6 (Negro):</strong>
-        Negativo (GND o masa). Este conductor corresponde al retorno negativo del dispositivo y se conecta al punto de masa previsto para la instalación. <img class="remote-control-icon" src="../assets/images/m1_modelos_de_gps_y_sus_funciones_7.png" alt="Símbolo de tierra o masa, polo negativo."/>
+        <strong>
+         Pin 6 (Negro):
+        </strong>
+        Negativo Este pin se conecta a tierra del vehículo
        </li>
       </ul>
      </div>
-
+     <div class="img-container">
+      <img src="../assets/images/m1_modelos_de_gps_y_sus_funciones_7.png" alt="Símbolo eléctrico de conexión a tierra."/>
+     </div>
      <div class="text-block">
       <ul>
        <li><strong>Pin 4 (Rosa): RXD.</strong> Recepción de datos seriales.</li>
@@ -447,7 +438,7 @@
       <h3>2.3.5. Buzzer o zumbador</h3>
       <p>El buzzer o zumbador es un periférico que emite alertas sonoras asociadas a eventos o condiciones configuradas en el dispositivo o en el servicio GPS. Su activación depende de la configuración y de que la unidad disponga de una salida compatible. Por ejemplo, puede generar una alerta audible cuando el vehículo supera una velocidad máxima previamente programada, siempre que esa función esté disponible y habilitada para el equipo y el servicio.</p>
       <p>Antes de instalarlo, confirme la compatibilidad entre el dispositivo, su revisión y el buzzer mediante la documentación técnica oficial. Verifique que la salida prevista admita los requisitos eléctricos del periférico. No asuma números de pin, colores de cables ni asignaciones universales; utilice únicamente el diagrama correspondiente al equipo exacto y el procedimiento autorizado.</p>
-      <p><strong>Referencia de la fuente:</strong> se describe el cable negro del buzzer a GND y el rojo a una salida programable, identificada allí como pin 7 y cable café. </p>
+      <p><strong>Referencia de la fuente:</strong> se describe el cable negro del buzzer a GND y el rojo a una salida programable, identificada allí como pin 7 y cable café. Confirme la asignación, polaridad, configuración y capacidad eléctrica en el diagrama oficial del modelo y revisión antes de conectar; no aplique esta referencia de forma universal.</p>
       <p>Fije el buzzer de forma segura y proteja su cableado para evitar vibraciones, roces, humedad o contactos accidentales. Compruebe la alerta mediante la configuración autorizada y registre el periférico y el resultado en la Orden de Trabajo.</p>
 <div class="m2-peripheral-gallery" role="group" aria-label="Figura fuente del buzzer">
   <figure class="m2-peripheral-figure">
