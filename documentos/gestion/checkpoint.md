@@ -2207,3 +2207,13 @@
 - Verificación realizada: inspección estática de selectores, reglas responsive y referencias DOM. No se ha ejecutado Chromium ni se declara PASS visual; falta verificar tamaños reales, legibilidad y overflow en móvil/escritorio.
 - M2 sigue ABIERTO: resolver el orden interno de página 9 con medios originales de Word Parte II y continuar cotejo visual integral de todas las figuras.
 - Siguiente acción: ejecutar QA renderizado en 320/360/390/430/600/768/850/1024/1440 px; ajustar anchos/alturas si el contenido no resulta legible; luego continuar auditoría e implementación de M2 sin detenerse en el registro de hallazgos.
+
+
+## Checkpoint MAN-M2-IMG-RESTART-001 — QA responsive confirmado (2026-12-08)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Implementación CSS: commit `14ab878b743cfad5bd4774b1c981f6c18ebfa1d6`. Se mantienen en una fila horizontal los modelos obsoletos (_1/_2) y los actuales (_3/_4), sin carrusel ni scroll horizontal; _5/_6 permanecen lado a lado.
+- QA Chromium focalizado M2: workflow run `48186720087`, artifact `qa-m2-peripherals-496`, resultado PASS, 8/8 viewports (320, 360, 390, 430, 768, 850, 1024, 1440 px), cero fallos, cero overflow horizontal, 18/18 imágenes periféricas cargadas, proporción de modelos preservada.
+- Capturas 390 px revisadas: grupo obsoleto en una fila; grupo actual en una fila, GV75W visible y sin deformación. Auditoría registrada en commit `f01c8f708bb2554052576f47a29dfb83edd923c9`.
+- Pendiente real M2: página 9. El recurso web `_1.png` es una composición de GV55/GV100, GV300/GV300L/GV300N y CalAmp; `_2.png` contiene GMT100. La fuente Word Parte I image3 contiene los cuatro grupos en secuencia GV55/GV100 → GV300 → GMT100 → CalAmp. No se recortará ni duplicará la imagen compuesta a ciegas; falta recuperar/renderizar la imagen fuente exacta y decidir una disposición fiel sin crear duplicados visibles.
+- La auditoría de periféricos confirmó carga y geometría, pero no certifica por sí sola la posición semántica de cada imagen en todas las páginas de M2.
+- Próximo paso inmediato: recuperar evidencia original de página 9 y resolverla en HTML/CSS; después completar el cotejo imagen por imagen del resto de M2 y repetir QA visual integral antes de cerrar el módulo.
