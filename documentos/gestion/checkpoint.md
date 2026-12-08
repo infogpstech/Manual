@@ -1232,3 +1232,8 @@
 - `MAN-M12-IMG-001`: 10 imágenes tienen alt genérico o insuficiente. `MAN-M12-IMG-002`: se detectaron alts largos duplicados en secuencias y un logotipo Tracklink con alt que reproduce el texto de «Consideraciones finales».
 - Se registró metatexto estructural y referencia a la fuente en el contenido M12, manteniendo la advertencia técnica sobre la ubicación de montaje hasta confirmación OEM.
 - Commit de auditoría M12: `cb171dcc3e016953de3ff4e3aaa07ef40298b1ee`.
+
+## Registro de tareas M12 (2026-12-08)
+
+- Añadidas `MAN-M12-SOURCE-001`, `MAN-M12-IMG-001` y `MAN-M12-IMG-002` a tareas activas.
+- Commit de tareas: `687638ed3782884c641321df8f2596c84e504af6`.
