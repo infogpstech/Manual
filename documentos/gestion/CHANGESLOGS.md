@@ -11508,3 +11508,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Archivo: `documentos/gestion/checkpoint.md`.
 - Referencia: HEAD previo `30f02df1b90f7fd6e43e475f5193aeefb084797b`, rama `redesign/manual-ux-2026-11-30`.
 - Se actualiza la referencia de continuidad y se registra el alcance de la revisión documental y las comprobaciones pendientes de M7. No se modificó contenido productivo.
+
+
+## 2026-12-08 — BLK-011, evidencia visual pendiente de M7
+
+- Archivos: `documentos/gestion/Registro_bloqueos_y_metodos_resolucion.md`, `documentos/gestion/checkpoint.md`.
+- Se registran los intentos fallidos de descarga del DOCX por DNS, la indisponibilidad de captura de navegador en esta sesión y la decisión de no descargar el artefacto QA de 387 MB. No se realizaron cambios productivos ni se declaró paridad visual.

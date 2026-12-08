@@ -47,3 +47,11 @@
 - Hallazgos M7 abiertos: M7-IMG-001/002/003/005; candidatos pendientes de confirmar con DOCX: M7-IMG-006/007/008. M7-IMG-004 documenta expectativa obsoleta del test. La auditoría única conserva los detalles.
 - Próximo paso: obtener/renderizar la Parte V DOCX y capturas reales de M7 en escritorio y móvil; completar el cotejo individual y registrar solo diferencias respaldadas. Mantener la auditoría como observación y registro, sin corregir el manual. Continuar con M8 únicamente cuando se complete la etapa M7 conforme a las normas.
 - `main`: sin modificaciones.
+
+
+## Registro de impedimento de evidencia M7 — 2026-12-08
+
+- Se agrega BLK-011 al registro acumulativo: en esta sesión no se logró materializar el DOCX Parte V ni obtener capturas web reales. La descarga directa falló por resolución DNS; el artefacto QA visual disponible ocupa 387,414,984 bytes y no se descargó. El artefacto pequeño recuperado corresponde a M1, no a M7.
+- No se declara paridad visual ni cierre de M7. M7-IMG-006/007/008 continúan como candidatos pendientes de cotejo Word; M7-IMG-001/002/003/005 permanecen abiertos conforme a la auditoría.
+- Próximo paso: materializar/renderizar Parte V mediante el procedimiento BLK-001, obtener capturas reales del sitio en escritorio y móvil, completar cotejo M7 y luego avanzar M8. No modificar el manual durante la auditoría.
+- HEAD al inicio de este registro: `2a0e78b310bcc13d927f705144ad67c05478adb0`; rama: `redesign/manual-ux-2026-11-30`; `main` intacta.

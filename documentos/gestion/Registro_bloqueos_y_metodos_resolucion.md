@@ -96,3 +96,14 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - Impacto: falso fallo de QA sobre la cantidad de reproductores; no indica por sí mismo un defecto en el manual. Las repeticiones contextuales son intencionales y están documentadas.
 - Acción posterior: actualizar la expectativa del test a los seis contextos y validar los cuatro IDs únicos; conservar la comprobación de título, host, orden y fallback. No retirar iframes válidos.
 - Estado: REGISTRADO; no modificar el test durante la fase de auditoría visual.
+
+
+### BLK-011 — captura web y render DOCX M7 no disponibles en la sesión (PARCIAL)
+- Fecha: 2026-12-08. Tarea/fase: auditoría visual M7; HEAD de referencia `2a0e78b310bcc13d927f705144ad67c05478adb0`.
+- Operaciones pendientes: obtener una captura renderizada real de `modulos/modulo7.html` en escritorio y móvil y renderizar/cotejar `documentos/fuentes/Manual Borrador_parte V.docx`.
+- Evidencia de disponibilidad: el DOCX Parte V existe en la rama (blob `74d3f58116a5b4f46ab42037edec2c91a651e80c`). El run QA visual responsive 336 tiene el artefacto `qa-visual-manual-336` de 387,414,984 bytes; no se descargó por su tamaño, conforme a la norma de gestión eficiente de artefactos. El artefacto pequeño disponible `qa-source-render-m1` corresponde a Parte I/M1 y no sirve como evidencia para M7.
+- Alternativa probada: descarga directa del DOCX desde `raw.githubusercontent.com` mediante `container.download` y urllib; ambas fallaron por resolución DNS/red (`Temporary failure in name resolution`). El conector GitHub permite consultar metadatos y texto, pero el archivo DOCX es binario y no se materializó en esta sesión. No hay herramienta de navegador/captura web disponible en las acciones expuestas en esta sesión.
+- Causa comprobada: fallo de resolución DNS en la descarga directa y ausencia de una acción de navegador/captura en el conjunto de herramientas disponible. No se afirma que el DOCX esté dañado ni que el sitio no sea accesible en general.
+- Resultado: M7 sigue abierto. No se declara paridad visual, ni se confirman M7-IMG-006/007/008. No se modificó el contenido productivo.
+- Próximo paso: reutilizar el renderizado Word con LibreOffice headless y PyMuPDF documentado en BLK-001 cuando el archivo pueda materializarse; obtener capturas de navegador reales en 1440 px y 390 px o viewport equivalente; completar el cotejo y continuar con M8.
+- Estado: PARCIAL; no bloquea el registro de hallazgos ya respaldados, pero sí el cierre visual de M7.
