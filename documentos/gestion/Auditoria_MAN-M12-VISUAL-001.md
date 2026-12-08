@@ -85,7 +85,7 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Se mantienen visibles las etiquetas, el formato, los recuadros rojos y el llamado que indica dónde registrar los identificadores.
 - La figura SVG tiene título y `aria-label`; el alt ya no reproduce ni describe valores sensibles.
 - También se retiró el párrafo duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo Tracklink al acordeón final.
-- Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
+- Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4` y ajuste de máscaras `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
 - Estado: COMPLETADO. El recurso OEM original permanece intacto.
 
 
