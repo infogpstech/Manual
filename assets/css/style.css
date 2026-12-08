@@ -478,3 +478,6 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* Ajustes específicos de iconografía inline y advertencias M7 */
 .warning-icon--m7{height:auto;aspect-ratio:1798/1963;object-fit:contain}
 .m7-inline-indicator{display:inline-block;width:auto;height:1.2em;max-width:1.2em;object-fit:contain;vertical-align:-.2em;margin:0 .15em;border-radius:0}
+
+/* Evita ampliar la figura de distribución Volvo recortada desde la fuente p.63 */
+.m7-volvo-distribution img{width:100%;max-width:432px;height:auto}
