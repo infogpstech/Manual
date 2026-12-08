@@ -10,7 +10,6 @@ Rama base protegida: main (NO MODIFICAR).
 - Responsive global: 67/67 PASS. Pages run 47120403215 SUCCESS. axe-core 0 violaciones/0 fatales, pero REVIEW por 3 nodos incomplete (M7 iframes y tablas M8/M10).
 
 ## MAN-UX-IMG-LOCK-001 — corrección visual M7
-- Estado: EN CURSO; hallazgo confirmado.
 - M7 §7.2.1 paso 4 contiene «Accione el cierre remoto» sin icono lock. M7 §7.2.2 ya tiene unlock. El mockup M7 sí incluye ambos.
 - Respaldo exacto M7: blob 1f5a34cc3cefe10ab0b044b89ae8c2e44e1da971.
 - Asset lock original: assets/images/m7_sleep_mode_locks.png, blob 3fddedb439eec12475725e66aa8ce292cfea5b01, PNG RGBA 385×496 px.
