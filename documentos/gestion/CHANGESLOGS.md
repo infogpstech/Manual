@@ -12085,3 +12085,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3: se explicitó la verificación de testigos en posición de ignición antes del arranque, conservando la remisión OEM de Smart Key y el registro posterior de testigos persistentes. Commit `e5589b846747cef739171e12287e8e6087763524`.
 - Code review manual focalizado: posiciones de inserción, referencias de imágenes, orden de figuras y secuencia textual comprobados. Sin ejecución de suites largas ni afirmación de PASS automatizado.
 - Registro detallado: `Implementacion_MAN-IMPL-M2-M3-001.md`.
+
+## 2026-12-08 — implementación productiva M4–M6 (MAN-IMPL-M4-M6-001)
+
+- M4: se eliminaron metatextos y se aclararon criterios de ubicación y acceso de componentes, sin mover figuras. Commit `71905757058015822ca736404d8ed2ff4b0d2a73`.
+- M5: se retiró el texto duplicado del procedimiento de desmontaje, conservando las figuras de herramientas; se consolidó la advertencia de batería. Commit `f9006f5ce216500c87890d5e06c8efa640162d10`.
+- M6: se añadió almacenamiento ordenado de piezas y la nota de daños accidentales con triángulo amarillo, manteniendo el triángulo rojo eléctrico y el orden de figuras. Commit `fe4bbaf898eb88a83258ad29d249d9b6acbe6812`.
+- Inspección manual focalizada de código e imágenes; no se ejecutaron suites largas ni se afirma PASS automatizado nuevo.
+- Registro: `Implementacion_MAN-IMPL-M4-M6-001.md`.
