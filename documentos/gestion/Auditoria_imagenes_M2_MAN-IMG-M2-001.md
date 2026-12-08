@@ -58,3 +58,16 @@ Los tres avisos de M2 utilizan el triángulo rojo para precauciones sobre alimen
 - Pendiente: validación OEM de las ubicaciones del micrófono y política de privacidad de audio.
 - QR/YouTube: no hay QR en M2.
 - Continuar con M3. El fallo del test de secuencia de imágenes de baterías M3 se revisará en esa etapa.
+
+
+## Reauditoría de modelos GPS — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- Fuente visual: \`documentos/fuentes/manual/manual.html\`, página 9 (imagen de página \`manual009.png\`). Presenta GV55/GV100, GV300, GMT100 y CalAmp en el mismo bloque, después de la descripción y antes del protocolo de reemplazo.
+- El recurso \`m1_modelos_de_gps_y_sus_funciones_1.png\` es un compuesto completo que ya incluye GV55/GV100, GV300/GV300L/GV300N y CalAmp. \`m1_modelos_de_gps_y_sus_funciones_2.png\` presenta GMT100.
+- La implementación previa referenciaba el mismo archivo \`_1.png\` dos veces mediante recortes CSS \`front/rear\`, intercalando \`_2.png\`. Aunque los recortes mostraban partes distintas, el recurso se repetía y la secuencia se convertía en una fila horizontal desplazable.
+- Evidencia visual web previa: run \`48162724041\`, artefacto \`16218815661\`; a 1440 px el recorte CalAmp queda parcialmente fuera del área visible; a 390 px solo se ve la primera parte y aparece el aviso «Desliza horizontalmente». La prueba anterior solo comprobaba overflow del documento y no detectaba el scroll interno de esta secuencia.
+- Hallazgo confirmado: el grupo no cumple la instrucción del responsable de mostrar las unidades sin scroll horizontal, ni la norma de no recortar/reencuadrar imágenes fuente.
+- Corrección inmediata: retirar los dos recortes y la segunda referencia de \`_1.png\`; mostrar el compuesto original \`_1.png\` una sola vez y \`_2.png\` una sola vez en una cuadrícula estática 2:1, con proporción natural y ancho limitado al contenido. El alt de \`_1.png\` describe también el CalAmp incluido en el compuesto.
+- La solución conserva completos ambos archivos originales, elimina la repetición, evita el recorte y no genera \`.image-sequence\` ni scroll interno. En móvil las imágenes se reducen proporcionalmente dentro del ancho disponible.
+- Respaldo exacto antes de implementar: \`modulos/modulo2.html\` blob \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; \`assets/css/style.css\` blob \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; \`scripts/qa/m2-peripherals.cjs\` blob \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
+- QA ampliado: 8 anchos (320, 360, 390, 430, 768, 850, 1024, 1440); valida dos imágenes originales, una referencia por archivo, proporción, ausencia de secuencia/scroll interno y capturas enfocadas a 390/1440 px. Ejecución pendiente.

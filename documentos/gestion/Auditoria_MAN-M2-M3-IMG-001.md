@@ -97,3 +97,11 @@
 - Capturas inspeccionadas manualmente en móvil (390 px) y escritorio (1440 px).
 - HTML5 conformance PASS y GitHub Pages deployment PASS.
 - Estado de la tarea: cerrada. Esto no cierra la auditoría visual general de M3 ni los pendientes técnicos independientes del módulo.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — hallazgo de imágenes M2 (2026-12-08)
+
+- El grupo inicial de modelos GPS reutilizaba \`m1_modelos_de_gps_y_sus_funciones_1.png\` en dos recortes CSS. El grupo se convertía en una secuencia horizontal: en 1440 px el CalAmp quedaba parcialmente fuera del contenedor; en 390 px aparecía solo la primera parte y el hint de desplazamiento.
+- La reauditoría confirma que \`_1.png\` ya contiene GV55/GV100, GV300/GV300L/GV300N y CalAmp; \`_2.png\` contiene GMT100. La repetición no es necesaria para conservar el contenido.
+- Se reemplaza el grupo de tres referencias por dos imágenes completas, sin recortes, en cuadrícula estática 2:1. Alt de la primera imagen actualizado para describir todos los modelos del compuesto.
+- Se elimina CSS de recorte y se amplía Chromium para validar conteo exacto, carga, proporción, ausencia de secuencia/scroll y capturas enfocadas.

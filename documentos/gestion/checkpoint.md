@@ -2089,3 +2089,16 @@
 - Se retiró del workflow M1 la comparación errónea de PDF p.32–33 y Word Partes III/VI/VII, que pertenecen a otros módulos.
 - Siguiente paso: comenzar M2 desde la fuente HTML páginas 9–13; contrastar Word Parte II/PDF, inspeccionar imágenes de modelos, detectar duplicados y comprobar disposición horizontal sin scroll innecesario.
 - \`main\` permanece sin cambios.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — M2 implementación de modelos (2026-12-08)
+
+- HEAD previo: \`0aac38b04a9c285cb7464738f2a1f297ec17bf2f\`; rama \`redesign/manual-ux-2026-11-30\`.
+- M1 permanece cerrado con evidencia run \`48172180752\`.
+- M2 fuente HTML p.9 revisada: muestra GV55/GV100, GV300, GMT100 y CalAmp en el bloque de modelos.
+- Revisión web confirma que \`m1_modelos_de_gps_y_sus_funciones_1.png\` se reutilizaba dos veces con recortes front/rear y que el grupo producía scroll horizontal/clipping (artefacto \`16218815661\`: 1440 px recorte CalAmp parcial; 390 px hint de deslizar).
+- Implementación M2: sustituir tres referencias por dos imágenes completas \`_1.png\` y \`_2.png\`, una vez cada una, en cuadrícula estática 2:1. Eliminar reglas de recorte CSS.
+- QA M2: ampliar \`scripts/qa/m2-peripherals.cjs\` para verificar conteo, carga, proporción, ausencia de secuencia/scroll y capturas enfocadas 390/1440. Ejecución pendiente.
+- Backups: módulo2 \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; CSS \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; QA \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
+- No se modifican periféricos, pinouts, videos ni QR. Glosario sigue al final de M12.
+- Siguiente paso: revisar Actions y capturas; cerrar M2 antes de M3.

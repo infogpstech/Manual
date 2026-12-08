@@ -326,3 +326,12 @@
 - No se modificó código productivo de M1 por ausencia de discrepancias visuales.
 - Evidencia: run 48172180752; artefactos 16221484027 y 16220694440.
 - Siguiente etapa: M2, revisión de modelos GPS y sus imágenes.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · corrección visual M2
+- Se elimina la referencia duplicada a \`m1_modelos_de_gps_y_sus_funciones_1.png\` y el recorte front/rear.
+- El grupo inicial usa los dos recursos completos \`_1.png\` y \`_2.png\`, una vez cada uno, en cuadrícula estática 2:1 sin scroll.
+- Se elimina el CSS específico de recorte y se añade QA para conteo, proporción, scroll interno y capturas 390/1440.
+- No se modifican las galerías de periféricos ni los documentos fuente.
+- Backups: módulo2 \`01eef5bea88d250213e8d1b5615d0d9f9b4cf60f\`; CSS \`8440ad63507985c427530fa2b7a7da8f6b7d07e8\`; script QA \`55a7abe047f2dbdc002b2c6646af208f3154b967\`.
+- QA posterior pendiente.

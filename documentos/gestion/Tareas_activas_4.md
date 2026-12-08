@@ -286,3 +286,12 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Resultado de implementación: no se modificó HTML/CSS/JS productivo porque no se demostró omisión ni desplazamiento de figuras fuente.
 - Evidencia final: run 48172180752; artefactos fuentes 16221484027 y web 16220694440.
 - Próximo módulo: M2 — modelos de GPS y sus funciones; revisar las dos imágenes de modelos, evitar duplicados y verificar disposición horizontal sin overflow.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M2 en implementación (2026-12-08)
+
+- Fuente HTML página 9 cotejada con el grupo inicial de modelos.
+- Hallazgo: \`m1_modelos_de_gps_y_sus_funciones_1.png\` estaba duplicada en dos recortes; la secuencia horizontal cortaba el CalAmp en escritorio y requería desplazamiento en móvil.
+- Implementación: el grupo queda con dos imágenes completas, \`_1.png\` y \`_2.png\`, una sola referencia por recurso, en cuadrícula estática 2:1 sin recorte ni scroll.
+- QA M2 ampliado para verificar las dos imágenes, su proporción y ausencia de overflow interno/global en 8 anchos.
+- Próximo paso: ejecutar Actions, inspeccionar capturas 390/1440 y corregir cualquier diferencia demostrada antes de cerrar M2.

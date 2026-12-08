@@ -142,3 +142,14 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - Glosario permanece como último acordeón de M12 y conserva 36 términos.
 - Implementación inmediata: no se modificó código productivo porque la comparación no mostró discrepancias de imágenes que corregir. M1 queda cerrado.
 - Siguiente módulo: M2, páginas fuente HTML 9–13 y Word Parte II/PDF correspondiente; atención especial a las figuras de modelos GPS y a cualquier repetición.
+
+
+## Reauditoría M2 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+### MAN-M2-IMG-RESTART-001 — grupo inicial de modelos GPS
+- Fuente: HTML de referencia, página 9. Modelos mostrados: GV55/GV100, GV300, GMT100 y CalAmp.
+- Estado anterior: tres elementos visuales en secuencia horizontal; \`m1_modelos_de_gps_y_sus_funciones_1.png\` se referenciaba dos veces con recortes front/rear y \`_2.png\` quedaba entre ambos.
+- Evidencia de fallo: el recorte CalAmp se cortaba en escritorio (1440 px); en móvil (390 px) solo aparecía la primera parte con indicación de deslizar. La prueba anterior no detectaba overflow interno.
+- Corrección: dos figuras completas, \`_1.png\` y \`_2.png\`, una referencia por archivo, cuadrícula estática 2:1, ancho máximo 900 px, \`height:auto\` y \`object-fit:contain\`. Sin recortes ni secuencia horizontal.
+- QA ampliado en \`scripts/qa/m2-peripherals.cjs\`: 8 viewports, dos imágenes exactas, proporción, ausencia de scroll interno y capturas de grupo a 390/1440 px.
+- Estado: implementación realizada; QA y revisión visual posteriores pendientes.

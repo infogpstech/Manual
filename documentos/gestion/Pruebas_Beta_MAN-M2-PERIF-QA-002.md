@@ -13,3 +13,14 @@ Rama: `redesign/manual-ux-2026-11-30`
 - [x] Verificar 18 figuras en 7 galerías, incluidos cinco recursos del micrófono.
 - [x] Inspeccionar fullPage móvil 390 px y escritorio 1440 px; figuras visibles y en orden.
 - [x] PASS en 320/360/390/430/768/850/1024/1440 px; cero overflow y errores.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — modelos GPS M2
+
+- [x] Confirmar que el compuesto \`m1_modelos_de_gps_y_sus_funciones_1.png\` contiene GV55/GV100, GV300 y CalAmp.
+- [x] Confirmar que \`m1_modelos_de_gps_y_sus_funciones_2.png\` presenta GMT100.
+- [x] Detectar que el archivo \`_1.png\` estaba referenciado dos veces en recortes distintos y que la secuencia generaba scroll/clipping.
+- [x] Sustituir por dos imágenes originales completas, una referencia por archivo, sin recorte.
+- [ ] Chromium 320/360/390/430/768/850/1024/1440: dos imágenes cargadas, proporción preservada, sin secuencia ni scroll interno/global.
+- [ ] Inspeccionar capturas enfocadas de modelos a 390 y 1440 px.
+- Resultado final pendiente de QA y revisión visual.
