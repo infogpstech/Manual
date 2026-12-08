@@ -2188,3 +2188,11 @@
 - Página 9 abierta: `_1.png` contiene tres modelos y CalAmp antes de GMT100, aunque la fuente ordena GMT100 antes de CalAmp. Falta extraer medios individuales de `Manual Borrador_parte II.docx`; no alterar por conjetura.
 - Estado M2: implementación parcial de fidelidad visual; no cerrar hasta resolver página 9 y revisar la representación renderizada de los cambios.
 - Archivos tocados: `modulos/modulo2.html`, `assets/css/style.css`, auditoría M2, tareas, changelog y checkpoint.
+
+
+## Checkpoint MAN-M2-SOURCE-VIS-002 — proporción y fidelidad de modelos (2026-12-08)
+- El artefacto QA de Chromium del commit `97bde11` falló en 768, 850 y 1440 px: `m1_modelos_de_gps_y_sus_funciones_4.png` presentaba aspectError por límite simultáneo de ancho y altura.
+- CSS corregido a width/height automáticos, max-width/max-height y object-fit:contain. Repetir QA tras el commit.
+- Fuente Word Parte I: `word/media/image3.png` (párrafo 227) muestra cuatro modelos en una sola composición y orden GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp. La web los distribuye entre `_1.png` y `_2.png` y muestra CalAmp antes de GMT100. Esta diferencia está confirmada visualmente y permanece ABIERTA; debe integrarse la composición fuente exacta o reproducirse fielmente.
+- Fuente Word Parte I también relaciona `image4.png` y `image5.png` con el grupo de modelos actualmente en uso (párrafo 236); su orden y posición se deben contrastar con el render real de Word y PDF, no inferir solo del orden de relaciones XML.
+- M2 NO CERRADO. Falta cotejar una por una las imágenes de los apartados de GPS, arnés, pines y periféricos, verificando correspondencia con el texto inmediato.

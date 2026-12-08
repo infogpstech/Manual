@@ -745,14 +745,17 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  justify-content:flex-start;
 }
 .m2-models-overview--compact .m2-models-overview__figure--secondary img{
- width:32%;
+ width:auto;
+ height:auto;
  max-width:290px;
  max-height:220px;
+ object-fit:contain;
 }
 @media (max-width:600px){
  .m2-models-overview--compact .m2-models-overview__figure--secondary img{
-  width:48%;
+  width:auto;
   max-width:220px;
+  max-height:220px;
  }
 }
 

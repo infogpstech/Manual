@@ -12175,3 +12175,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Fuente HTML/PDF cotejada visualmente. Página 10: `_3/_4` pasa de dos columnas a flujo vertical (grupo GV300W/GV310LAU/GV58LAU y GV75W debajo), con tamaño reducido proporcional. Página 11: `_5/_6` se mueve junto al párrafo explicativo de pines, antes del bloque adicional de etiquetas.
 - Página 9: queda registrada discrepancia de orden porque `_1.png` integra GV55, GV300 y CalAmp, mientras GMT100 está en `_2.png`; extracción de medios originales de DOCX Parte II pendiente para resolver sin recortar/recrear por suposición.
 - Archivos productivos: `modulos/modulo2.html`, `assets/css/style.css`; auditoría y tareas actualizadas. Sin eliminación ni sustitución de imágenes.
+
+
+## 2026-12-08 — Corrección geométrica pendiente de revalidación M2
+- Se corrige la restricción simultánea de ancho porcentual y altura máxima de GV75W que deformaba la imagen a 768/850/1440 px. Se cambia a dimensiones automáticas con límites máximos y object-fit:contain.
+- No se considera cierre visual del módulo: sigue pendiente corregir la composición de modelos descontinuados de la página 9 y completar cotejo integral con fuentes.

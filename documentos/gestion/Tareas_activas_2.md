@@ -68,3 +68,7 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Hallazgos y correcciones: página 10, grupo `_3/_4` apilado como fuente (GV300W/GV310LAU/GV58LAU arriba, GV75W debajo); página 11, pareja `_5/_6` reubicada junto a su explicación de pines y antes del bloque de etiquetas.
 - Pendiente: página 9 presenta orden interno incorrecto por composición de `_1.png` (GV55, GV300, CalAmp) frente a GMT100 en `_2.png`; extraer los medios originales individuales de Parte II antes de cambiar/recrear la composición.
 - Estado: correcciones de páginas 10–11 aplicadas; discrepancia de página 9 ABIERTA. No declarar M2 visualmente cerrado.
+
+
+- QA focalizado de M2 (commit `97bde11`): falló en 768, 850 y 1440 px por distorsión de proporción de la figura vertical GV75W. Causa identificada y corrección CSS aplicada en commit siguiente; repetir QA antes de cerrar.
+- Sigue abierta la comparación de orden y ubicación de todas las figuras con Word/PDF; no cerrar M2.

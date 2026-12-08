@@ -80,3 +80,9 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Página 11: las imágenes 1 y 2 del conector (recursos web `_5.png` y `_6.png`) aparecen juntas, en dos columnas, después del texto «DESCRIPCIONES DE LOS PINES (SERIE GV300)» y antes de la guía/tablas. La web las tenía después de las fotografías ampliadas de etiquetas, separadas de su explicación. CORREGIDO: pareja trasladada inmediatamente después del párrafo que explica el conector y su infografía, antes de la advertencia complementaria y del bloque «Identificación de etiquetas».
 - Word Parte II: el archivo fuente está presente en el repositorio, pero la extracción de sus medios originales no se completó en esta revisión. La página HTML/PDF permite confirmar la disposición, no resolver el orden de los elementos dentro de la imagen compuesta de página 9.
 - No se modificaron ni eliminaron imágenes originales. La página 9 permanece abierta hasta recuperar los medios individuales y cotejarlos con el Word.
+
+
+### Hallazgo adicional — QA geométrico de la imagen GV75W (2026-12-08)
+- El artefacto Chromium del commit `97bde11` detectó pérdida de proporción en la imagen vertical `m1_modelos_de_gps_y_sus_funciones_4.png` a 768, 850 y 1440 px. La causa era limitar simultáneamente el ancho porcentual y la altura máxima: el navegador reducía la altura sin ajustar proporcionalmente el ancho.
+- Corrección CSS: ancho automático, altura automática, límites máximos de ancho/alto y `object-fit:contain`. Se conserva la proporción intrínseca.
+- Esta corrección geométrica no resuelve la discrepancia de orden identificada en la página 9 ni sustituye el cotejo de la posición de todas las figuras de M2 con el Word/PDF.
