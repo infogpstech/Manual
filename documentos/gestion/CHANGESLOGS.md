@@ -11823,3 +11823,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Evitada la restauración de un tema anterior cuando el usuario entra a un módulo distinto sin hash. El contexto guardado se aplica solo dentro del mismo módulo.
 - QA pendiente.
+
+
+## 2026-12-08 — QA MAN-M3/M4
+
+- Añadidas aserciones de contenido y orden de recepción M3, así como integridad del checklist y alcance de soldadura M4.
+- Ejecutar Chromium en los viewports de la batería responsive.

@@ -808,3 +808,10 @@
 - La restauración por href/hash/etiqueta guardados queda condicionada al mismo número de módulo. Al entrar a otro módulo sin hash, no se reactiva un tema antiguo; se usa el contexto inicial del módulo actual.
 - El hash actual de la página conserva prioridad.
 - Producción: commit `1b50fed7adf967a8dea81fd0b6b5a94375a6bb0a`; QA Chromium pendiente.
+
+
+## QA MAN-M3/M4 — cobertura de contenido (2026-12-08)
+
+- `scripts/qa/visual-manual.cjs` ahora valida el orden de los nueve bloques principales de recepción M3, los seis datos de identidad, detención ante discrepancias, las tres infografías, el alt con ocho componentes y remisión OEM para Smart Key.
+- Añadida validación M4 del checklist único (5 grupos/27 puntos), remisión única al bloque 5 y alcance específico de soldadura para micrófono.
+- Producción de QA: commit `9de8a69d0312c757aded1e3c62ae1d3c23e0fc9d`; ejecución Chromium pendiente.
