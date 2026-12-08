@@ -55,3 +55,12 @@ No se registraron errores de ejecución JS en las pruebas de M3; el job de bater
 - En `loadTOC()`, habilitar `searchInput` antes de establecer `aria-busy=false`.
 - Al cerrar por clic en backdrop, restaurar foco al toggle cuando el destino del clic no sea un control; si es un control, enfocar ese control.
 - Repetir el job de navegación y teclado y exigir 230/230 PASS.
+
+
+## Cierre QA Chromium — 2026-12-08
+
+- Run `48107286134`, job `147622369619`, artefacto `16189036243`: **230/230 PASS**, cero fallos.
+- Subíndice M3: 12 enlaces únicos, 10 encabezados h2/h3/h4 comparados con `data-toc-label` y dos enlaces a acordeones internos.
+- Enlace al subtema 1 y al subtema 12: ambos abren paneles antecesores, cierran drawer, actualizan hash y enfocan destino.
+- Buscador recibe el primer foco; Tab envuelve al buscador; backdrop cierra drawer y restaura foco a `manual-nav-toggle`; sin overflow móvil.
+- MAN-NAV-002 queda **cerrada**. La regresión del subíndice lateral M3 queda corregida y validada.

@@ -645,3 +645,11 @@
 - El HTML actual utiliza `m3-inicio-procedimiento-instalacion` una vez; no hay referencias a `infografia_m3_16.png` ni `infografia_m3_17.png`.
 - Se actualizó `scripts/integrar_infografia_m3.py` para usar el ancla actual. Auditoría/plan: `Auditoria_Plan_MAN-M3-IMG-016-017.md`.
 - Siguiente paso: workflow de integración automática, validar las dos figuras y registrar el commit generado. No modificar el texto M3 ni la rama `main`.
+
+
+## Cierre MAN-NAV-002 — 2026-12-08
+
+- QA Chromium run `48107286134`, job `147622369619`, artefacto `16189036243`: **230/230 PASS**, cero fallos.
+- M3: 12 enlaces únicos (10 encabezados con `data-toc-label` + 2 acordeones). Los enlaces primero y último abren paneles antecesores y enfocan el encabezado destino.
+- Buscador como primer foco; Tab y backdrop restauran foco correctamente; drawer móvil sin overflow.
+- MAN-NAV-002 cerrada. La regresión del índice lateral M3 queda corregida.
