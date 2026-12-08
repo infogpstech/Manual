@@ -173,3 +173,14 @@ No se modificó `main`; no se realizaron merge ni rebase.
 - Se eliminó el texto duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo al acordeón final.
 - HTML commits `de3077661876f0669c2fef7c8e2c2376a5bc22d4` y `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
 - Límite residual: el WebP original permanece accesible en assets; el SVG protege la vista del manual, pero no elimina la exposición del archivo directo. MAN-M12-PRIVACY-001 sigue parcial hasta reemplazo/retirada binaria segura o confirmación de que los datos son ficticios.
+
+
+### M6 — validación estática de recursos e iconografía
+- Se comprobaron los ocho recursos referenciados por el módulo; todos existen.
+- `warning_icon.png` (amarillo) acompaña «Importante» y `warning_icon1.png` (rojo) acompaña «PRECAUCIÓN». Ambos mantienen `alt=""` intencional porque el texto adyacente comunica el significado.
+- La secuencia de figuras 11 → 12 → 13 → 15 → 16 se mantiene. QA de render escritorio/móvil sigue pendiente.
+
+### M10 — alcance de notas por fabricante
+- Se cambió la introducción para aclarar que son precauciones generales, no procedimientos por marca/modelo ni sustitutos de documentación OEM.
+- Toyota/Lexus y Mini no aparecen en el texto de Partes I–VII; la trazabilidad sigue parcial hasta confirmar si son ampliaciones aprobadas.
+- Commit HTML: `35f2699a5cabd420101d40821574b56b69ce6aee`.
