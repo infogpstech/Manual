@@ -1759,3 +1759,12 @@
 - Comparación visual PDF/Word p.1: dispositivo junto al texto inicial y arnés debajo del bloque explicativo. Web reproduce el orden en escritorio y móvil; proporción de recursos conservada.
 - HTML5 run 48159504549 PASS; CSS conformance run 48159504937 PASS; Code Review PASS, alcance limitado a HTML M11 y CSS específico.
 - MAN-M11-LAYOUT-005 cerrado para composición. Privacidad del formulario rellenado sigue abierta.
+
+
+## Checkpoint MAN-M10-TRACE-002 — render de fuentes contextuales y auditoría M10 (2026-12-08)
+
+- Run `48160079099` SUCCESS; artifact `16214258110`. El reporte renderiza PDF/HTML p.66 (contexto VAG de M7) y p.75 (precauciones de alta gama de M9), sin atribuirlas como páginas propias de M10.
+- M10 web: tres acordeones de texto, sin imágenes/tablas; cuatro viewports 360/390/768/1366, cero overflow, cero errores JS/consola, cero recursos rotos y sin solapamiento del heading. Inspección visual móvil/escritorio PASS.
+- No se identifican imágenes omitidas que pertenezcan a M10. No duplicar recursos de M7/M3.
+- Trazabilidad de fabricantes PARCIAL: VAG/Audi/VW/BMW aparecen en fuentes de otros módulos; Toyota/Lexus/Mini/Seat no localizados en Partes I–VII/PDF. Pendiente decisión editorial; no se modifica contenido productivo.
+- Evidencia de extracción completa: run 48157394134, artifact 16214746499.

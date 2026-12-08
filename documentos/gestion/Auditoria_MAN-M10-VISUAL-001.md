@@ -121,3 +121,14 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - Cotejo visual: el artefacto anterior 16212423284 capturó páginas 66–73 y 94–98, que mezclan material de M7/M3 y no prueban omisiones gráficas de M10. El HTML M10 contiene tres acordeones de texto, sin imágenes ni tablas. Las capturas mobile 390 y desktop 1366 muestran tarjetas legibles, secuencia coherente y sin overflow. No se identifican figuras de M10 que deban añadirse; no duplicar diagramas de M7/M9.
 - Corrección auxiliar: `scripts/qa/visual-m10.cjs` se actualizó para renderizar únicamente páginas contextuales 66 y 75, y rotularlas como referencias cruzadas de M7/M9, no como páginas fuente exclusivas de M10. Run actualizado 48160079099 en ejecución al registrar esta nota; completar evidencia y resultado en la siguiente actualización.
 - Estado: paridad gráfica M10 sin omisiones identificables; trazabilidad de las ampliaciones por marca parcialmente no sustentada y requiere decisión editorial. No se modificó el contenido productivo de M10.
+
+
+## MAN-M10-TRACE-002 — render contextual corregido y cierre de cotejo visual (2026-12-08)
+
+- Workflow `qa-visual-m10.yml`, run 48160079099, job 147809956802 SUCCESS; artifact `qa-visual-render-m10-14`, ID 16214258110, generado desde commit `4f1876c05a100a582bd2db6b7e5b6a1b28da9314`.
+- El artifact contiene solo dos páginas fuente contextuales: PDF/HTML p.66 y p.75, ambas cargadas a 918×1188 px. La nota del reporte aclara que p.66 es contexto VAG de M7 y p.75 es contexto de vehículos de alta gama de M9; no son páginas exclusivas de M10.
+- M10 web renderizado en 360/390/768/1366 px: tres acordeones; cero imágenes y tablas; cero imágenes rotas, cero overflow, cero errores JS/consola y cero solapamiento del encabezado con el control de navegación.
+- Inspección de capturas móvil y escritorio: jerarquía de título, párrafo introductorio y tres acordeones legible; botones con ancho disponible, párrafos contenidos y secuencia consistente. No se identifican imágenes fuente correspondientes a estas tres precauciones generales ni omisiones gráficas demostrables. No insertar QR, diagramas de relés, fusileras o arneses de M7/M3.
+- Se descarta como evidencia de paridad M10 el artifact anterior 16212423284 (13 páginas 66–73/94–98): mezclaba secciones de M7/M3.
+- Resultado visual: PASS para la presentación actual de M10 y para el mapeo de páginas contextuales. Trazabilidad editorial: PARCIAL; Toyota/Lexus, Mini y Seat no se localizaron en el texto fuente, y BMW/VAG aparecen en contextos de otros módulos. Requiere decisión del responsable antes de retirar o ampliar contenido.
+- No se modificaron `modulos/modulo10.html`, CSS, JS ni recursos productivos.

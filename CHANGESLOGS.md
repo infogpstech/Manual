@@ -109,3 +109,10 @@
 - Se confirmó contexto VAG en Parte V p.82/PDF p.66 y contexto BMW/Mercedes/Porsche en Parte VI p.34/PDF p.75. Toyota/Lexus/Mini/Seat no localizados en texto fuente.
 - El contenido M10 permanece sin cambios; se ajustó el script QA para renderizar las páginas contextuales 66 y 75 y evitar asignar páginas de M3/M7 como fuente directa.
 - QA M10 actualizado pendiente de resultado.
+
+
+## 2026-12-08 — MAN-M10-TRACE-002 / render corregido
+- QA M10 run 48160079099 artifact 16214258110 SUCCESS. Se renderizaron las páginas contextuales 66 y 75, identificadas como referencias cruzadas de M7/M9, y la web en cuatro viewports.
+- Tres acordeones, cero imágenes/tablas, cero overflow, cero errores JS/consola y cero solapamiento del encabezado.
+- Inspección visual móvil/escritorio PASS. No se identifican figuras omitidas propias de M10; no duplicar recursos de M3/M7.
+- La trazabilidad editorial de Toyota/Lexus/Mini/Seat sigue pendiente de decisión; no se modificó el contenido productivo.

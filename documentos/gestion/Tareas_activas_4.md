@@ -141,3 +141,9 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Parte VI p.34 / PDF p.75: BMW, Mercedes-Benz y Porsche, contexto M9.
 - Toyota, Lexus, Mini y Seat no localizados en texto fuente. No retirar ni modificar las ampliaciones sin decisión editorial.
 - El render M10 se ajustó a páginas contextuales 66 y 75; esperar resultado del run 48160079099. No añadir imágenes de M7/M9 a M10.
+
+
+### MAN-M10-TRACE-002 — resultado de render y trazabilidad
+- QA render actualizado PASS: run 48160079099, artifact 16214258110; páginas contextuales 66/75 renderizadas; M10 en 360/390/768/1366 px, tres acordeones, sin imágenes/tablas, cero overflow/roturas/errores.
+- No se identifican figuras fuente omitidas de M10; las páginas anteriores 66–73/94–98 mezclaban contenido de M7/M3.
+- Trazabilidad editorial parcial: Toyota/Lexus/Mini/Seat sin mención fuente localizada; VAG y BMW aparecen en otros módulos. No retirar contenido sin decisión.
