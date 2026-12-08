@@ -2562,3 +2562,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se crearon `Auditoria_MAN-CORR-A01.md`, `Plan_MAN-CORR-A01.md`, `Tareas_activas_54.md`; maestro actualizado.
 - Se corrigió la documentación A02 para reflejar `scroll-margin-top:3.5rem` más `scroll-padding-top:1rem`; mockup PASS en cuatro viewports, validación integrada pendiente.
 - No se modificó `navigation.js` en el checkpoint de inicio. Siguiente paso: respaldo exacto e implementación del observador.
+
+## 2026-12-07 — MAN-CORR-A01: sincronizar enlace activo con desplazamiento
+- Archivo: `assets/js/navigation.js`; se añadió observación de destinos del módulo actual con IntersectionObserver y fallback pasivo con requestAnimationFrame.
+- `updateActiveLink()` ahora filtra por pathname y hash; `setActiveLink()` centraliza aria-current. No se altera hash/history durante scroll manual.
+- Respaldo exacto SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`; diff revisado y Code Review estático PASS.
+- Mockup Playwright/Chromium: scroll a acordeones y subencabezado M3 en 390/768/1366; enlace correcto activo, otros módulos excluidos, hash intacto. Fallback probado en 390/1366. Capturas inspeccionadas.
+- Integración del sitio completo pendiente por falta de red en navegador local.
+- Próxima tarea: MAN-CORR-A03 — tabla eléctrica M1.

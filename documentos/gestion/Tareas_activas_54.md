@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Base protegida:** `main` — NO MODIFICAR.
-- **Estado:** EN IMPLEMENTACIÓN — auditoría completada.
+- **Estado:** IMPLEMENTACIÓN JS Y PREVISUALIZACIÓN LOCAL COMPLETADAS; integración del sitio completo pendiente de red.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-A01-INICIO-117.
 
 ### Requisitos iniciales
@@ -40,6 +40,14 @@
 6. No se generan entradas de historial durante el scroll.
 7. Diff limitado, respaldo exacto, Code Review y previsualización focalizada documentados.
 8. No declarar prueba visual integrada si el sitio completo no pudo renderizarse.
+
+### Resultado de MAN-CORR-A01
+- Respaldo exacto de `assets/js/navigation.js`: SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`; no se versionó.
+- Implementación: `setActiveLink()`, actualización de hash filtrada por pathname y `initializeScrollTracking()` con IntersectionObserver; fallback pasivo con requestAnimationFrame.
+- Code Review estático: PASS; un solo enlace activo, path actual, acordeones dinámicos y subenlaces M3 cubiertos; no modifica hash/history en scroll.
+- Mockup local: PASS en 390×844, 768×1024 y 1366×900; targets de dos acordeones y subencabezado M3 activan el enlace correcto; enlace de otro módulo con ID coincidente permanece inactivo; hash sin cambios.
+- Fallback sin IntersectionObserver: PASS en 390×844 y 1366×900.
+- Capturas del mockup 390×844 y 1366×900 inspeccionadas; el sitio completo no pudo cargarse por falta de red, por lo que la integración visual real queda pendiente.
 
 ### Estado de MAN-CORR-A02
 - CSS implementado y mockup focalizado verificado en 360/390/768/1366.

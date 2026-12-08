@@ -26,20 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-SELECTOR-087 (2026-12-07)
-- La revisión estática del M3 HTML confirmó que el encabezado 3.1.6.1 es h3, no h2. Se corrige el selector del render focalizado antes de aceptar evidencia; el primer run iniciado con h2 no se considerará válido si falla en esa comprobación.
-- El cambio es exclusivamente en el script auxiliar de QA. No modifica el manual web ni los recursos productivos.
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-RESULTADO-088 (2026-12-07)
 - Workflow run 47937089125 completado con éxito en ambos jobs. Se renderizaron PDF/HTML pp.20–35 (16 páginas, 918×1188 px), Word Parte II párrafos 155–259 (páginas 6–15, 1102×1426 px) y M3 web a 360, 390, 768 y 1366 px.
 - Web M3: un acordeón expandido, 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow horizontal y 0 errores JS/consola.
@@ -325,4 +311,14 @@
 - **Tarea realizada en este commit:** auditoría focalizada y checkpoint de inicio A01; aún no se modifica `navigation.js`.
 - **Siguiente paso inmediato:** implementar sincronización con `IntersectionObserver` (con fallback de scroll pasivo si no está disponible), limitado a destinos del módulo actual, conservar la actualización por hash y evitar crear entradas de historial al hacer scroll.
 - **HEAD anterior:** a27f40c9ad0e4caf6c048afbac77d097502175af. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A01-IMPLEMENTACION-118 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A01 — se sincronizó el enlace activo del índice con los destinos visibles del módulo actual.
+- **Archivo:** `assets/js/navigation.js`; SHA de respaldo exacto `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`.
+- **Implementación:** `setActiveLink()`; `updateActiveLink()` filtrado por pathname + hash; `initializeScrollTracking()` con `IntersectionObserver`, banda de activación dinámica y fallback pasivo con `requestAnimationFrame`.
+- **Code Review estático:** PASS. Se conservan hash/popstate, foco y apertura de acordeones; scroll manual no cambia URL/history; solo se observa el módulo actual, incluyendo subenlaces M3.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96. Scroll manual a dos acordeones y un subencabezado M3 en 390×844, 768×1024 y 1366×900: enlace correcto activo, otro módulo con ID coincidente inactivo, un solo aria-current y hash intacto. Fallback sin IO PASS en 390×844 y 1366×900. Capturas mockup móvil/escritorio revisadas.
+- **Limitación:** el sitio completo no pudo cargarse por falta de resolución de red en el navegador local; integración visual real pendiente. No se declara validación integrada.
+- **Siguiente tarea:** MAN-CORR-A03 — legibilidad y desplazamiento de la tabla eléctrica M1. A02 mantiene pendiente confirmación integrada del sitio completo.
+- **HEAD anterior:** ae87770448ba6d7127ab31fefd625a38a301cd12. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

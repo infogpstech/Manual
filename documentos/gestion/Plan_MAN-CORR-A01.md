@@ -13,11 +13,17 @@ Mantener el enlace activo del índice lateral sincronizado con la sección visib
 2. Construir mapa de enlaces del módulo actual filtrando por pathname.
 3. Resolver IDs y observar destinos reales; excluir IDs inexistentes y enlaces de otros módulos.
 4. Implementar `IntersectionObserver` con zona de activación debajo del control sticky; seleccionar el destino visible más próximo al inicio de esa zona.
-5. Implementar fallback pasivo con `requestAnimationFrame` solo para navegadores sin IntersectionObserver.
+5. Implementar fallback pasivo con `requestAnimationFrame` solo para navegadores sin IntersectionObserver. **Hecho.**
 6. Mantener `updateActiveLink()` para hash/popstate y centralizar la asignación única de `aria-current`.
-7. Comparar con respaldo; Code Review de ciclo de vida del observador, elementos ocultos, IDs repetidos, M3 subenlaces y navegación de historial.
-8. Previsualización focalizada de scroll manual y navegación por hash en viewport móvil y escritorio. No ejecutar suites automatizadas.
-9. Actualizar auditoría, tarea, changelog y checkpoint en el commit; limpiar respaldo temporal.
+7. Comparar con respaldo; Code Review de ciclo de vida del observador, elementos ocultos, IDs repetidos, M3 subenlaces y navegación de historial. **Comparación PASS; Code Review estático PASS.**
+8. Previsualización focalizada de scroll manual y navegación por hash en viewport móvil y escritorio. **Mockup PASS en tres viewports; fallback probado en dos.**
+9. Actualizar auditoría, tarea, changelog y checkpoint en el commit; limpiar respaldo temporal. **En curso.**
+
+## Resultado de previsualización
+- Playwright 1.57.0 / Chromium 144.0.7559.96; mockup con enlaces del módulo actual, dos acordeones, subencabezado M3 y un enlace homónimo de otro módulo.
+- Scroll manual en 390×844, 768×1024 y 1366×900: el enlace correcto se activa para cada destino; el enlace de otro módulo no se activa; solo un `aria-current` presente; hash no cambia.
+- Fallback sin IntersectionObserver: 390×844 y 1366×900 PASS.
+- Inspección visual de capturas mockup móvil/escritorio realizada. La página completa del repositorio no pudo cargarse por restricción de red; la integración real queda pendiente.
 
 ## Aceptación
 - Un solo enlace activo.

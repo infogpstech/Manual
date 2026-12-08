@@ -464,3 +464,9 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - M3 inicia la inspección visual renderizada. Fuente HTML/PDF a renderizar: páginas 20–35; fuente Word: Manual Borrador_parte II.docx, párrafos 155–259; web: modulos/modulo3.html.
 - Se preparó un flujo auxiliar que captura M3 en 360, 390, 768 y 1366 px, expande el acordeón principal, registra las 38 referencias de imagen, errores, overflow y posible solapamiento sticky con el encabezado 3.1.6.1.
 - Próximo: ejecutar los dos jobs, inspeccionar visualmente los artefactos y registrar los hallazgos actuales. No modificar el manual web ni los documentos fuente.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-SELECTOR-087 (2026-12-07)
+- La revisión estática del M3 HTML confirmó que el encabezado 3.1.6.1 es h3, no h2. Se corrige el selector del render focalizado antes de aceptar evidencia; el primer run iniciado con h2 no se considerará válido si falla en esa comprobación.
+- El cambio es exclusivamente en el script auxiliar de QA. No modifica el manual web ni los recursos productivos.

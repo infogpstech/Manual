@@ -172,11 +172,92 @@ document.addEventListener("DOMContentLoaded", () => {
       if (moveFocus) focusElement(focusTarget);
     });
   }
+  function setActiveLink(link) {
+    toc.querySelectorAll('a[aria-current="location"]').forEach(active => active.removeAttribute("aria-current"));
+    if (link) link.setAttribute("aria-current", "location");
+  }
   function updateActiveLink() {
-    toc.querySelectorAll("a[aria-current]").forEach(link => link.removeAttribute("aria-current"));
-    if (!location.hash) return;
-    const active = toc.querySelector(`a[href$="#${CSS.escape(decodeURIComponent(location.hash.slice(1)))}"]`);
-    if (active) active.setAttribute("aria-current", "location");
+    if (!location.hash) {
+      setActiveLink(null);
+      return;
+    }
+    const targetId = decodeURIComponent(location.hash.slice(1));
+    const active = Array.from(toc.querySelectorAll("a[href]")).find(link => {
+      const url = new URL(link.href, window.location.href);
+      return url.pathname === window.location.pathname && decodeURIComponent(url.hash.slice(1)) === targetId;
+    });
+    setActiveLink(active || null);
+  }
+  function initializeScrollTracking() {
+    if (currentModule === 0) return;
+    const targetLinks = new Map();
+    toc.querySelectorAll("a[href]").forEach(link => {
+      const url = new URL(link.href, window.location.href);
+      if (url.pathname !== window.location.pathname || !url.hash) return;
+      const targetId = decodeURIComponent(url.hash.slice(1));
+      const target = document.getElementById(targetId);
+      if (target && !targetLinks.has(target)) targetLinks.set(target, link);
+    });
+    const targets = Array.from(targetLinks.keys());
+    if (!targets.length) return;
+
+    const getActivationBand = () => {
+      const offset = isMobileNav() ? 72 : 16;
+      const bandHeight = Math.max(80, Math.round(window.innerHeight * 0.2));
+      return { offset, bandHeight };
+    };
+
+    if (typeof IntersectionObserver === "function") {
+      const visibleTargets = new Set();
+      let scrollObserver;
+      const createObserver = () => {
+        if (scrollObserver) scrollObserver.disconnect();
+        visibleTargets.clear();
+        const { offset, bandHeight } = getActivationBand();
+        const bottomInset = Math.max(0, window.innerHeight - offset - bandHeight);
+        scrollObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) visibleTargets.add(entry.target);
+            else visibleTargets.delete(entry.target);
+          });
+          const candidates = Array.from(visibleTargets).map(target => ({
+            target,
+            link: targetLinks.get(target),
+            top: target.getBoundingClientRect().top
+          })).filter(item => item.link)
+            .sort((a, b) => Math.abs(a.top - offset) - Math.abs(b.top - offset));
+          if (candidates.length) setActiveLink(candidates[0].link);
+        }, {
+          rootMargin: `-${offset}px 0px -${bottomInset}px 0px`,
+          threshold: 0
+        });
+        targets.forEach(target => scrollObserver.observe(target));
+      };
+      createObserver();
+      window.addEventListener("resize", createObserver, { passive: true });
+      return;
+    }
+
+    let framePending = false;
+    const updateFromScroll = () => {
+      if (framePending) return;
+      framePending = true;
+      requestAnimationFrame(() => {
+        framePending = false;
+        const { offset, bandHeight } = getActivationBand();
+        const bandBottom = offset + bandHeight;
+        const candidates = targets.map(target => ({
+          target,
+          link: targetLinks.get(target),
+          rect: target.getBoundingClientRect()
+        })).filter(item => item.link && item.rect.top <= bandBottom && item.rect.bottom > offset)
+          .sort((a, b) => Math.abs(a.rect.top - offset) - Math.abs(b.rect.top - offset));
+        if (candidates.length) setActiveLink(candidates[0].link);
+      });
+    };
+    window.addEventListener("scroll", updateFromScroll, { passive: true });
+    window.addEventListener("resize", updateFromScroll, { passive: true });
+    updateFromScroll();
   }
   let focusWasInsideSidebarBeforeOutsideClick = false;
   layout.addEventListener("pointerdown", event => {
@@ -429,6 +510,7 @@ document.addEventListener("DOMContentLoaded", () => {
     loadingNotice.remove();
     toc.setAttribute("aria-busy", "false");
     searchInput.disabled = false;
+    initializeScrollTracking();
     const unavailable = results.filter(result => !result.document).map(result => result.number);
     if (unavailable.length) {
       const notice = document.createElement("p");

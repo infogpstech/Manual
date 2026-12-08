@@ -35,3 +35,16 @@ La lógica existente sincroniza el índice con el fragmento de URL, no con la se
 
 ## Estado
 Auditoría completada; implementación autorizada. No se ha modificado código en este documento.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldo exacto:** blob SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`, idéntico al SHA original de `assets/js/navigation.js`.
+- **Archivo modificado:** `assets/js/navigation.js`.
+- **Cambios:** se centralizó la asignación de `aria-current` en `setActiveLink()`; `updateActiveLink()` ahora filtra por pathname actual además de hash; se añadió `initializeScrollTracking()` para observar solo destinos del módulo abierto.
+- **Mecanismo:** `IntersectionObserver` con banda dinámica de activación (72 px en móvil/tablet, 16 px en escritorio y 20% de altura visible); fallback pasivo de scroll limitado por `requestAnimationFrame` si IntersectionObserver no está disponible. El observador se reconstruye al cambiar el viewport.
+- **Cobertura:** IDs dinámicos de acordeones y subenlaces M3 con `data-toc-label`; enlaces de otros módulos excluidos incluso cuando comparten fragmento/ID.
+- **Code Review:** PASS estático. El scroll manual solo cambia el estado visual/ARIA; no altera `location.hash` ni crea entradas de historial. Hashchange/popstate y handlers existentes se conservan.
+- **Previsualización local:** Playwright 1.57.0 / Chromium 144.0.7559.96. En 390×844, 768×1024 y 1366×900 se desplazó a dos acordeones y un subencabezado M3; el enlace correcto quedó activo y el enlace de otro módulo permaneció inactivo. Un solo `aria-current` por vez; hash sin cambio. Fallback sin IntersectionObserver verificado en 390×844 y 1366×900.
+- **Inspección visual:** capturas de mockup revisadas en móvil y escritorio. No es render del sitio completo; falta validación integrada porque el navegador no puede acceder a GitHub por restricción de red del entorno.
+- **Estado:** implementación y mockup focalizado PASS; integración visual del sitio completo pendiente.
