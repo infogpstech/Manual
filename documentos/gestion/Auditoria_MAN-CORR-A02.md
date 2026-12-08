@@ -50,3 +50,7 @@ Auditoría terminada; implementación autorizada. Ningún archivo productivo se 
 - **Code Review estático:** PASS. El selector queda limitado al layout de módulos y al breakpoint móvil/tablet; 3.5rem (56 px) más el scroll-padding existente de 1rem (16 px) da un offset efectivo de 72 px; la previsualización confirmó ~16 px de separación respecto del botón. No se altera la navegación hash/foco ni el comportamiento desktop.
 - **Previsualización local focalizada:** PASS en mockup de estructura y estilos relevantes. Playwright 1.57.0 con Chromium 144.0.7559.96; se inspeccionaron capturas 390×844 y 768×1024. Se probaron targets accordion, panel y encabezado en 360×800, 390×844, 768×1024 y 1366×900; cero intersecciones. La página completa del repositorio no pudo cargarse por falta de acceso de red, por lo que queda pendiente la confirmación integrada.
 - **Estado:** cambio CSS implementado y revisado estáticamente; aceptación visual final permanece pendiente.
+
+
+## Actualización de alcance por QA-VIS-076 (2026-12-07)
+La inspección observacional M7 registra solapamiento del control sticky «Contenido» con el encabezado «Configuración básica para corte de ignición» a 360/390/768 px. Se mantiene dentro de MAN-CORR-A02. No se declara corregido por la previsualización de mockup; requiere validación integrada y revisión de encabezados que no tengan ID.

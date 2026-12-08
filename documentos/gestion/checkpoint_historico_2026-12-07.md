@@ -522,3 +522,11 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - QA-VIS-016: medidas Torx/hex/sockets y ejemplo Ford Escape 2008–2012 sin respaldo fuente. QA-VIS-017: brillo del probador coincide con fuente p.15 y contradice M3. QA-VIS-018 se cierra como no duplicación sustantiva.
 - Evidencia web: artefacto 16113247664, SHA-256 86f6828fcb92343dae1758138e9c8124dcb4ebabbe7c3cf85c29627f2166c0e0. Word: 16113971132, SHA-256 8a03b5a2237c58bbc5c9f639a5833fb97e0049b47d329e3298483b0814a5db91.
 - M5 queda cerrado en fase observacional; no se modificó código productivo.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-INICIO-094 (2026-12-07)
+- Siguiente etapa iniciada: M6, desmontaje/desinstalación, restauración, pruebas, documentación y reactivación. Tarea activa: Tareas_activas_44.md.
+- Fuentes: HTML/PDF pp.100–108; Word Parte VII párrs.555–721; web modulos/modulo6.html.
+- Revalidar QA-VIS-019/020/021, especialmente localización por botón de pánico, figura, umbral de un mes, uso de unidad REC y contenido adicional.
+- No modificar código ni recursos productivos durante la fase observacional.

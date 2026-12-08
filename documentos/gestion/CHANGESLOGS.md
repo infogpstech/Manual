@@ -2614,3 +2614,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Code Review PASS. Mockup 390/768/1366: iconos 34/61.44/80 px, sin overflow, textos legibles.
 - Integración visual del sitio completo pendiente por falta de red.
 - Próxima tarea: MAN-CORR-A06.
+
+## 2026-12-07 — Inicio MAN-CORR-A06: galerías y medios M7
+- Se descargaron y revisaron artefactos QA web (16113249254) y Word (16114323798), incluidos PDF/Word renderizados.
+- Se confirmó duplicación de m7_bloqueo_seguros_iconos.png; se mantendrá una sola figura suplementaria y los iconos individuales Lock/Unlock.
+- Se identificaron grupos dinámicos de figuras M7 con relaciones de aspecto muy distintas; se definió apilado responsive en móvil/tablet y galería horizontal en escritorio.
+- Se verificaron seis iframes, cuatro IDs únicos y cinco fallbacks reconocidos por URL youtube.com; el primer iframe carece de fallback. Se añadirá el sexto. Reproducción real no validada por captura.
+- Se actualizó A02 para registrar el solapamiento sticky adicional observado en M7.
+- Se crearon Auditoria_MAN-CORR-A06.md, Plan_MAN-CORR-A06.md y Tareas_activas_58.md; backlog y maestro actualizados.
+- No se modificó código productivo en este commit. Próximo: respaldos exactos e implementación.

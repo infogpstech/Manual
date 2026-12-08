@@ -26,18 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-INICIO-094 (2026-12-07)
-- Siguiente etapa iniciada: M6, desmontaje/desinstalación, restauración, pruebas, documentación y reactivación. Tarea activa: Tareas_activas_44.md.
-- Fuentes: HTML/PDF pp.100–108; Word Parte VII párrs.555–721; web modulos/modulo6.html.
-- Revalidar QA-VIS-019/020/021, especialmente localización por botón de pánico, figura, umbral de un mes, uso de unidad REC y contenido adicional.
-- No modificar código ni recursos productivos durante la fase observacional.
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M6-CIERRE-095 (2026-12-07)
 - M6 CERRADO por QA-VIS-075. Evidencia: PDF/HTML pp.100–108, Word Parte VII párrs.555–721 (páginas principales 22–28), web 360/390/768/1366.
 - 7 acordeones, 2 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores.
@@ -310,4 +298,18 @@
 - **Limitación:** mockup focalizado PASS; validación integrada del sitio completo pendiente por falta de red.
 - **Siguiente tarea:** MAN-CORR-A06 — revisar galerías y video M7, con auditoría y checkpoint propios.
 - **HEAD anterior:** af07c2780ff8c5f2e1b79cfae9f78c03e5f53503. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A06-INICIO-125 (2026-12-07)
+- **Tarea:** MAN-CORR-A06 — corregir composición responsive de galerías M7, eliminar duplicación de figura Lock/Unlock y completar fallback del primer video.
+- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgos:** QA-VIS-022 y QA-VIS-076.
+- **Evidencia:** artefacto web M7 16113249254, SHA-256 4539762545b83e907d1aca0033ec9ee60aeae70c266d893e3431ecb2039fd5bb; artefacto Word M7 16114323798, SHA-256 4f84168603bc43dd20ec1fa77acee343b808e339b9ca1ae13db9ed110be69a17.
+- **Hallazgo Lock/Unlock:** modulos/modulo7.html líneas 594 y 596 referencian dos veces m7_bloqueo_seguros_iconos.png con alt idéntico y pies equivalentes. Word Parte VI p.8 y PDF p.81–82 muestran una figura de puerta/seguros; el recurso compuesto web es suplementario y está duplicado. Mantener una sola copia; preservar iconos individuales m7_sleep_mode_locks.png y m7_sleep_mode_unlocks.png en sus contextos.
+- **Galerías:** image-layout.js agrupa hijos img-container consecutivos dentro de text-block/panel. El grupo Ford Territory (M7 líneas 503/506/508) contiene imágenes de 745×232, 1581×946 y 755×947 px; el grupo BCM (líneas 638/639) contiene imágenes de 4096×2761 y 4096×4096 px. La fila horizontal adopta la altura del recurso más alto, dejando grandes áreas vacías bajo imágenes más bajas. Captura móvil 390 del artefacto muestra este espacio.
+- **Fuente de composición:** Word Parte V p.8 presenta la secuencia Ford Territory en composición vertical; Parte V p.10 muestra los dos ejemplos BCM en composición lado a lado. Se propone adaptar en móvil/tablet a secuencia vertical, sin recortar ni deformar, y conservar la galería horizontal en escritorio.
+- **Videos:** seis iframes, cuatro IDs únicos; IDs repetidos corresponden a contextos distintos y se conservan. Todos tienen enlaces fallback salvo el primero (qtF-RcteLsk, Sleep Mode). Añadir un fallback de YouTube. El artefacto registra 6 iframes, 0 solicitudes fallidas, 0 errores JS/consola; las capturas muestran reproductores negros y no validan reproducción real.
+- **Hallazgo relacionado:** el solapamiento del sticky «Contenido» con encabezados en M7 a 360/390/768 px sigue bajo MAN-CORR-A02; no se duplica en A06 y requiere validación integrada.
+- **Tarea realizada en este commit:** auditoría focalizada de HTML, JS, CSS y artefactos PDF/Word; checkpoint de inicio. No se modifica código todavía.
+- **Siguiente paso inmediato:** crear respaldos exactos de modulo7.html, style.css e image-layout.js; añadir modifier image-sequence--m7 para secuencias compuestas solo por figuras fuente M7; apilar dichas secuencias en móvil/tablet con imágenes proporcionales; retirar figura duplicada y añadir fallback faltante.
+- **HEAD anterior:** a1b7128dfbbd88725b69664972385c15688cb92f. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

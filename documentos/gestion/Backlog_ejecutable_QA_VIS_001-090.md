@@ -55,11 +55,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: M1 ubicación no universal pasa a rojo; Add-a-Fuse queda pendiente por QA-VIS-024 y no se recolorea. M2 avisos de rango GV300, secuencia GV58LAU y conector GV75W se mantienen rojos; añadir modifier responsive `warning-icon--m2` (34–80 px) para aproximar la escala fuente sin tocar el estilo global.
 - Aceptación: color según consecuencia, escala M2 proporcional, Add-a-Fuse sin decisión asumida, otros módulos sin cambios.
 
-**MAN-CORR-A06 — Revisar presentación de galerías y video M7**
+**MAN-CORR-A06 — Revisar galerías, figura duplicada y videos M7**
 - QA: 022, 076.
-- Archivo: `modulos/modulo7.html` y CSS compartido solo si la causa es común.
-- Acción: verificar si la repetición Lock/Unlock duplica una misma lámina compuesta o si representa funciones distintas; corregir solo la duplicación confirmada. Ajustar espaciado vertical de galerías y validar reproducción de videos con interacción real.
-- Aceptación: Lock y Unlock son iconos independientes correctos; figuras no redundantes; galería compacta y responsive; reproducción comprobada o limitación documentada.
+- Archivos: `modulos/modulo7.html`, `assets/css/style.css`, `assets/js/image-layout.js`.
+- Acción: retirar segunda copia de m7_bloqueo_seguros_iconos.png y conservar una; preservar iconos Lock/Unlock individuales. Marcar secuencias compuestas solo por m7-source-figure como image-sequence--m7 y apilarlas en móvil/tablet con proporción intacta; mantener horizontal en escritorio. Añadir fallback YouTube al primer iframe Sleep Mode; conservar los seis iframes y sus IDs repetidos por contexto.
+- Aceptación: sin figura redundante ni espacios excesivos en galerías móviles; imágenes sin recorte/deformación; seis fallbacks; reproducción real pendiente de validación externa.
 
 ### Paquete B — M1: fidelidad de contenido y fundamentos
 
