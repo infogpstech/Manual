@@ -51,3 +51,16 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Se reformuló el párrafo metatextual sobre «Este manual constituye una guía…» como instrucción directa para configuraciones no contempladas.
 - Inventario: 28 imágenes antes/después.
 - Commit final: `3dc231551c52e43ebcf60f9a709eaa3aba0d4fb2`.
+
+
+
+## Implementación M12 — alts descriptivos y discrepancia JC450/JC371 — 2026-12-08
+
+- Se inspeccionaron 18 recursos gráficos y se actualizaron sus atributos `alt` para describir el contenido visual real; se retiraron fórmulas genéricas, títulos de apartado y párrafos de instrucciones usados como alt.
+- Se individualizaron descripciones repetidas de las fotografías de los pasos 5 y 7. Se mantuvo la descripción breve del logotipo.
+- El diagrama del apartado 4.3 muestra la leyenda «Referencia de iconos para JC450», aunque el módulo es JC371. Se actualizó el alt para declarar la referencia visible y se añadió una advertencia roja: no aplicar sus conexiones a JC371 sin confirmación OEM. El diagrama no se sustituyó ni eliminó.
+- La figura `dashcam_9c5d15ec16c5277e.webp` muestra un conjunto de brazo/escobilla de limpiaparabrisas y goma de recambio, no un montaje de cámara. Se actualizó el alt; su ubicación junto al paso de selección de cámara queda pendiente de validación OEM.
+- La imagen de la orden de trabajo `dashcam_82ecc4246868fd65.webp` contiene campos personales/vehiculares rellenados. Se abrió revisión de privacidad para confirmar que los datos sean ficticios o reemplazar el recurso por una copia anonimizada; no se reprodujeron los datos en el alt.
+- Inventario tras el cambio: 29 etiquetas img (28 recursos originales y el icono de advertencia), 29 atributos alt, cero duplicados no vacíos y cero patrones genéricos revisados.
+- Commit: `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`.
+- La guía OEM JC371 continúa sin estar localizada en las fuentes del manual; la auditoría de correspondencia total de figuras permanece abierta.
