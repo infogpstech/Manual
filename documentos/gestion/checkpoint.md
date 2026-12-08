@@ -1084,3 +1084,11 @@
 - M9: PASS en siete viewports; artifact `16199049382`; cinco acordeones expandidos, tres iconos visibles 34×37.11 px, cero overflow.
 - M11: PASS en cuatro viewports; artifact `16202350469`; tres imágenes cargadas, dos hardware y una de formulario diferenciada, cero overflow/errores; tabla y texto R2/solo ubicación validados.
 - Tareas MAN-M8-VISUAL-001, MAN-M9-VISUAL-001 y MAN-M11-VISUAL-001 cerradas.
+
+## Continuidad — auditoría M5 (2026-12-08)
+
+- M5 revisado contra `manual.html` páginas 20 y 36–39. Inventario actual: 29 elementos img / 26 rutas únicas; el registro previo confirma rutas válidas, 0 alt ausentes y ausencia de QR/YouTube. Herramientas de página 20 y figura coaxial/fibra de p.36 están representadas.
+- La regla CSS `.warning-icon` usa ancho 34 px y alto automático; cinco iconos de M5 conservan la clase específica y la proporción 1798×1963.
+- Hallazgo nuevo `MAN-M5-CONT-001`: el texto «Técnicas para desarmar plásticos» (apartados 1.1–1.6, M5 líneas aprox. 359–405) sigue en M5, aunque cuatro figuras relacionadas fueron trasladadas a M6. El texto equivalente no está en el HTML M6 actual. Registrar como discrepancia de estructura/contenido abierta, sin modificar módulos durante la auditoría.
+- QA responsive: workflow `48130173808`, job `chromium-responsive` falló con 149 ejecuciones y 84 incidencias; no se declara M5 aprobado por ese run. La evidencia focalizada anterior de M5 (ocho anchos) corresponde a un commit anterior a la corrección actual.
+- Commit de auditoría M5: `313b303fe2da35871a6e1f3103befd7d60c62b1a`.
