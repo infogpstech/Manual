@@ -86,3 +86,14 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - El artefacto Chromium del commit `97bde11` detectó pérdida de proporción en la imagen vertical `m1_modelos_de_gps_y_sus_funciones_4.png` a 768, 850 y 1440 px. La causa era limitar simultáneamente el ancho porcentual y la altura máxima: el navegador reducía la altura sin ajustar proporcionalmente el ancho.
 - Corrección CSS: ancho automático, altura automática, límites máximos de ancho/alto y `object-fit:contain`. Se conserva la proporción intrínseca.
 - Esta corrección geométrica no resuelve la discrepancia de orden identificada en la página 9 ni sustituye el cotejo de la posición de todas las figuras de M2 con el Word/PDF.
+
+
+## MAN-M2-IMG-RESTART-001 — implementación de filas horizontales (2026-12-08)
+- Estado: IMPLEMENTADO; QA renderizado pendiente.
+- Archivo productivo: `assets/css/style.css`; commit `14ab878b743cfad5bd4774b1c981f6c18ebfa1d6`.
+- Los grupos `_1/_2` (modelos obsoletos) y `_3/_4` (modelos actuales) usan una cuadrícula horizontal proporcional 2fr/0.8fr. Esto permite que la imagen compuesta principal conserve espacio y que GMT100/GV75W permanezcan en la misma fila, sin carrusel ni scroll horizontal.
+- Altura máxima de imágenes: 220 px; en pantallas de hasta 600 px: 150 px y separación de 6 px. Las imágenes conservan `width:auto`, `height:auto`, `max-width:100%` y `object-fit:contain`.
+- La pareja `_5/_6` conserva dos columnas sin desplazamiento horizontal y su ubicación junto al texto de pines.
+- No se sustituyeron ni eliminaron imágenes. La distribución horizontal actual responde al requisito de presentación del usuario; queda separada de la disposición vertical del original en página 10.
+- Verificación estática del CSS y estructura HTML: completada. Pendiente prueba renderizada en móvil/escritorio, medición de overflow y revisión de legibilidad.
+- Página 9 permanece abierta para corregir la secuencia interna GMT100 antes de CalAmp cuando se disponga de los medios originales separados de Word Parte II; no recortar ni reconstruir recursos por conjetura.
