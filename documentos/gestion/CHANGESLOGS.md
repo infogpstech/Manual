@@ -11928,3 +11928,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Figura del botón de pánico presente una vez y correctamente ubicada; siete imágenes cargadas, cero rotas/alt ausentes/overflow/errores.
 - Icono de advertencia conserva su proporción natural. Capturas 390 y 1440 px revisadas.
 - Se cierra la recuperación puntual de la figura; la auditoría general M6 sigue abierta.
+
+## 2026-12-08 — cierre MAN-M6-VISUAL-001
+
+- Añadida y verificada la figura del botón de pánico de página 104 en M6.
+- Chromium PASS en siete viewports; siete imágenes, cero rotas/alt ausentes/overflow; capturas móvil y escritorio revisadas.

@@ -65,3 +65,9 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - La regla global `.warning-icon` se corrigió en el commit `bbec1dd14b71df3ab49025508f8add45483c4ebd` a ancho 34 px y alto automático.
 - Las cinco advertencias de M5 ya tenían la clase `.warning-icon--m5m6`; el cambio global conserva la proporción de 1798×1963 y no altera su ancho.
 - QA posterior de M5 dentro de Chromium responsive en curso.
+
+
+## Verificación responsive posterior — 2026-12-08
+
+- La regla `.warning-icon--m5m6` mantiene `height:auto` y la proporción original; la corrección global de `.warning-icon` no altera este override.
+- El cotejo de imágenes fuente y el QA responsive general de M5 siguen en ejecución en el workflow `48130173808`; no se declara cierre final de M5 hasta recibir su resultado.

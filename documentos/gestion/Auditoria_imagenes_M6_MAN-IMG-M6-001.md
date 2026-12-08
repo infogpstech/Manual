@@ -66,3 +66,15 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 - El triángulo rojo conserva proporción natural: 34 × 37.1 px, frente a 34 × 37.12 px esperados.
 - Capturas revisadas: `m6-visual-390.png` y `m6-visual-1440.png`; composición sin desbordamiento y figura en posición contextual correcta.
 - Se cierra MAN-M6-VISUAL-001 para el alcance de recuperación de la figura y su QA responsive. La auditoría visual completa de M6 continúa abierta para cotejar el resto del contenido contra todas las páginas fuente y resolver cualquier omisión adicional.
+
+
+## Resultado QA MAN-M6-VISUAL-001 — PASS
+
+- Commit probado: `fdb3e4fd1b2b866ffc0aebabe9b561d775b6ff16`.
+- Artifact: `qa-m6-visual-430`, ID `16199247726`.
+- Chromium PASS en 320, 360, 390, 430, 768, 1024 y 1440 px.
+- Inventario: 7 imágenes; cero imágenes rotas, cero alt ausentes y cero overflow horizontal.
+- La imagen `m2_boton_de_panico_5.png` aparece una vez en el bloque «Localización mediante el botón de pánico», después del párrafo contextual, con alt y pie descriptivos.
+- Los iconos de advertencia conservan su proporción natural; cero errores JS/consola.
+- Capturas móvil 390 px y escritorio 1440 px revisadas.
+- Estado: MAN-M6-VISUAL-001 completada.

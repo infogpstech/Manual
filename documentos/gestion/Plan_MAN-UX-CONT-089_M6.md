@@ -45,3 +45,11 @@ Criterios: figura de fuente presente una vez y en el bloque correcto; cero imág
 - Figura del botón de pánico única, cargada, con alt y en el bloque contextual correcto (151 × 260 px).
 - Icono de advertencia sin deformación (34 × 37.1 px); capturas 390 y 1440 px revisadas.
 - Se cierra el alcance de recuperación de la figura. La auditoría general de M6 permanece abierta para cotejo integral de contenido e imágenes.
+
+
+## Resultado — PASS (2026-12-08)
+
+- Chromium PASS en siete viewports; artifact `qa-m6-visual-430`, ID `16199247726`.
+- Siete imágenes cargadas, sin rotas/alt ausentes/overflow; figura del botón de pánico en el bloque correcto.
+- Icono de advertencia sin deformación; capturas 390 px y 1440 px revisadas.
+- Criterios de aceptación cumplidos; tarea cerrada.

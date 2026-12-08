@@ -964,3 +964,11 @@
 - Warning icon: 34 × 37.1 px, proporción natural conservada.
 - Capturas móvil 390 px y escritorio 1440 px revisadas. Alcance de recuperación de figura cerrado; auditoría integral M6 sigue abierta.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin cambios.
+
+## MAN-M6-VISUAL-001 — cierre (2026-12-08)
+
+- Commit probado: `fdb3e4fd1b2b866ffc0aebabe9b561d775b6ff16`.
+- Chromium PASS en siete viewports; artifact `qa-m6-visual-430`, ID `16199247726`.
+- Siete imágenes cargadas, cero rotas, alt ausentes u overflow; botón de pánico en la ubicación prevista y con texto alternativo.
+- Advertencias sin deformación; capturas móvil 390 px y escritorio 1440 px revisadas.
+- MAN-M6-VISUAL-001 cerrada. QA general M5 sigue pendiente de resultado.

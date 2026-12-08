@@ -1565,3 +1565,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Siete imágenes presentes; cero rotas, alt ausentes, overflow o errores JS/consola.
 - Figura de botón de pánico única, cargada y en contexto; icono triangular sin deformación.
 - Capturas 390/1440 px revisadas. Cierre de recuperación puntual; auditoría integral de M6 permanece abierta.
+
+
+### MAN-M6-VISUAL-001 — cierre (2026-12-08)
+
+- Artifact `16199247726`: Chromium PASS en siete viewports, 7 imágenes, cero rotas/alt ausentes/overflow; figura de botón de pánico correctamente ubicada.
+- Capturas 390 px y 1440 px revisadas; tarea cerrada.

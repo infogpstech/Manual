@@ -49,3 +49,8 @@
 - QA Chromium PASS en siete viewports (320–1440 px), run `48131318690`, artifact `qa-m6-visual-430` ID `16199247726`: 7 imágenes, 0 rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola; triángulo 34 × 37.1 px sin deformación.
 - Capturas móvil 390 px y escritorio 1440 px revisadas.
 - Auditoría: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`; plan: `Plan_MAN-UX-CONT-089_M6.md`.
+
+## MAN-M6-VISUAL-001 — figura del botón de pánico
+- Estado: completado. QA Chromium PASS en siete viewports; artifact `qa-m6-visual-430`, ID `16199247726`.
+- Siete imágenes cargadas; cero rotas/alt ausentes/overflow; figura fuente de página 104 ubicada en el bloque correcto; warning icon proporcional.
+- Capturas 390 px y 1440 px revisadas.
