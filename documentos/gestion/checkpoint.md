@@ -669,3 +669,10 @@
 - La comparación demostró que el script leía `extraccion/Manual Borrador_parte II.docx_media/image17.png`, mientras el workflow ya había extraído y validado el medio correcto en `extraccion/seleccionada/parte-ii-image17.png` (SHA256 `95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a`).
 - Se alinearon las rutas MEDIA16/MEDIA17 del script con los dos medios selectivos validados por el workflow; no se modifican los SHA esperados ni se omite la validación.
 - Próximo paso: repetir extracción e integración, comprobar que image16/17 se inserten una vez y que el script genere los dos WEBP.
+
+
+## MAN-M7-IMG-001 — actualizar aserción de captura dedicada (2026-12-08)
+
+- Run M7 `48107286134`, job `147622369719`, artefacto `16187739282`: en los ocho viewports se detectan 3 grupos M7, 59 imágenes cargadas, cero rotas/alt ausentes y cero overflow; Ford composition=1/legacy=0, Volvo=2, foto física etiquetada=1, Z125=1, EPC=2, advertencia con proporción correcta.
+- El job falló únicamente porque `.github/workflows/qa-visual-manual.yml` todavía exigía `m7ImageSequences===0`, incompatible con las tres secuencias accesibles aprobadas. Se actualizó la expectativa a exactamente 3.
+- El job `chromium-responsive` de ese run continúa ejecutándose; su resultado queda pendiente.

@@ -312,7 +312,7 @@ jobs:
             await browser.close();
             fs.writeFileSync('resultados-qa-m7/report.json',JSON.stringify({generatedAt:new Date().toISOString(),results},null,2));
             console.log(JSON.stringify(results.map(r=>({viewport:r.viewport.name,httpStatus:r.httpStatus,images:r.imageCount,broken:r.brokenImages.length,overflow:r.horizontalOverflow,m7ImageSequences:r.m7ImageSequences,warningIcon:r.warningIcon,epcIcon:r.epcIcon,pageErrors:r.pageErrors})),null,2));
-            if(results.some(r=>r.httpStatus!==200||r.brokenImages.length||r.missingAlt.length||r.horizontalOverflow||r.pageErrors.length||r.m7ImageSequences!==0||r.fordCompositionCount!==1||r.fordLegacyCount!==0||r.volvoFigureCount!==2||r.relayFusePhotoCount!==1||r.z125FigureCount!==1||r.epcIconCount!==2||r.z125HeadingCount!==1||r.z125NestedInList||!(r.volvoHeadingTop<r.kiaHeadingTop)||r.volvoDistributionNaturalWidth!==432||r.volvoDistributionWidth>432||!r.epcIcon?.loaded||r.warningIcon?.ratioError>0.02)) process.exitCode=1;
+            if(results.some(r=>r.httpStatus!==200||r.brokenImages.length||r.missingAlt.length||r.horizontalOverflow||r.pageErrors.length||r.m7ImageSequences!==3||r.fordCompositionCount!==1||r.fordLegacyCount!==0||r.volvoFigureCount!==2||r.relayFusePhotoCount!==1||r.z125FigureCount!==1||r.epcIconCount!==2||r.z125HeadingCount!==1||r.z125NestedInList||!(r.volvoHeadingTop<r.kiaHeadingTop)||r.volvoDistributionNaturalWidth!==432||r.volvoDistributionWidth>432||!r.epcIcon?.loaded||r.warningIcon?.ratioError>0.02)) process.exitCode=1;
           })().catch(error=>{console.error(error);process.exitCode=1;});
           NODE
       - name: Publicar capturas e informe M7
