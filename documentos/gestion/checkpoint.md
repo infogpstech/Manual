@@ -747,3 +747,12 @@
 - El enlace del tema recordado se destaca con `aria-current`, se desplaza a la zona visible del panel y no exige que el usuario lo vuelva a localizar; el foco inicial permanece en el buscador.
 - Se ajustó la prueba de reapertura para comprobar visibilidad/selección del tema y foco inicial en el buscador.
 - QA Chromium de navegación pendiente de nueva ejecución.
+
+
+## MAN-M3-RECEPTION-SEQ-002 — auditoría y plan de secuencia (2026-12-08)
+
+- Cotejo directo de páginas fuente 23–28: aproximación/saludo y llaves/documentos; identidad; asegurar área; inspección visual interior; encendido; testigos/funciones eléctricas.
+- HTML actual invierte área y aproximación, no presenta bloque explícito de identidad, y la infografía interior estaba colocada después de comunicación de resultados.
+- Se preparó plan para reorganizar recepción, añadir identidad (seis campos y discrepancias), reubicar infografía y documentar precondiciones de encendido. Smart Key permanece sujeto al OEM, sin número fijo de pulsaciones.
+- Muestra de OT completada no se publicará sin fuente anonimizada/autorización.
+- Auditoría: `Auditoria_MAN-M3-RECEPTION-SEQ-002.md`; plan: `Plan_MAN-M3-RECEPTION-SEQ-002.md`. Implementación pendiente.

@@ -1456,3 +1456,13 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-003 — refinamiento de accesibilidad:** al reabrir el drawer, el tema contextual se restaura y destaca en el panel, pero el foco inicial permanece en el buscador para conservar el criterio previo de teclado/accesibilidad. QA pendiente.
+
+
+## MAN-M3-RECEPTION-SEQ-002 — secuencia de recepción y preinstalación
+
+- Fuente páginas 23–28: aproximación/saludo y llaves/documentos → identidad → asegurar área → inspección visual interior → encendido → testigos/funciones eléctricas.
+- HTML previo: área antes de aproximación; identidad no está desarrollada como bloque; infografía interior estaba fuera de contexto. Se deben incorporar seis campos y detener/reportar discrepancias antes de intervenir.
+- Smart Key mantiene remisión OEM por discrepancia entre texto y diagrama; no establecer pulsaciones universales.
+- Formato OT en blanco se conserva; no publicar muestra completada sin anonimización/autorización.
+- Auditoría/plan: `Auditoria_MAN-M3-RECEPTION-SEQ-002.md` y `Plan_MAN-M3-RECEPTION-SEQ-002.md`.
+- Estado: auditoría y plan registrados; implementación pendiente.
