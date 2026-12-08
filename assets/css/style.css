@@ -500,9 +500,14 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  margin:0;
  transform:translateY(-50%);
 }
-.m2-models-overview--legacy .m2-models-overview__crop--calamp img{
- left:-200%;
- width:300%;
+.m2-models-overview--legacy .m2-models-overview__crop--calamp::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ background-image:url("../images/m1_modelos_de_gps_y_sus_funciones_1.png");
+ background-repeat:no-repeat;
+ background-size:300% auto;
+ background-position:right center;
 }
 .m2-models-overview__figure{
  display:flex;
