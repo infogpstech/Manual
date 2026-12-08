@@ -11693,3 +11693,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se eligió una ubicación universal; se mantiene la protección del campo de visión.
 - Auditoría/plan: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`, `Plan_MAN-SRC-097_M12-UBICACION-JC371.md`.
 - Matriz y registro maestro actualizados; revisión estática, sin QA visual. Checkpoint incluido.
+
+
+## 2026-12-08 — MAN-NAV-001: restaurar índice lateral de M3
+- Archivo: `assets/js/main.js`, línea 3.
+- Se corrigió el escape de la expresión regular que identifica `modulo3.html`; ahora reconoce la ruta real del módulo y permite ejecutar la creación de acordeones para sus subsecciones.
+- No se modificaron `assets/js/navigation.js`, CSS, HTML ni rutas de módulos.
+- Respaldo comparativo: blob anterior `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`; el diff contiene únicamente la sustitución de la expresión regular.
+- Verificación estática de ruta: patrón corregido coincide con `/modulos/modulo3.html`; patrón defectuoso no coincide. No se ejecutó navegador/Chromium, prueba responsive ni Beta.
+- Auditoría/plan: `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
