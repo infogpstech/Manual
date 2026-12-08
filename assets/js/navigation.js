@@ -76,13 +76,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const sidebarStateKey = "manual-sidebar-context-v1";
   const readSidebarState = () => {
-    try { return JSON.parse(sessionStorage.getItem(sidebarStateKey) || "{}"); }
+    try { return JSON.parse(window.sessionStorage.getItem(sidebarStateKey) || "{}"); }
     catch { return {}; }
   };
   const saveSidebarState = (patch = {}) => {
     try {
       const previous = readSidebarState();
-      sessionStorage.setItem(sidebarStateKey, JSON.stringify({
+      window.sessionStorage.setItem(sidebarStateKey, JSON.stringify({
         ...previous,
         scrollTop: sidebar.scrollTop,
         ...patch

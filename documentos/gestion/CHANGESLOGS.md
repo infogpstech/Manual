@@ -11627,3 +11627,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se añadieron formatos físicos de fusibles sin asignar amperajes, colores o funciones de circuito universales.
 - Se amplió la explicación de la tensión variable en sistemas de carga inteligente sin fijar valores de referencia no respaldados.
 - Se mantiene pendiente CONS-022 sobre Add-a-Fuse.
+
+
+## 2026-12-08 — Ajuste de compatibilidad ESLint en navegación
+- Se calificó el almacenamiento de sesión mediante window.sessionStorage para respetar el entorno global declarado por ESLint. La persistencia de contexto permanece protegida por try/catch.

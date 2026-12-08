@@ -332,3 +332,8 @@
 - Se amplió el apartado de batería para explicar que los sistemas de carga inteligente pueden variar la tensión según las condiciones del vehículo, sin publicar un rango universal.
 - Se añadieron formatos físicos de fusibles (Micro2, Micro3, Low Profile Mini, Mini Blade/ATM, ATO/ATC, Maxi Blade, JCASE y PAL), sin asignar colores, amperajes o circuitos protegidos de forma universal.
 - La consulta CONS-022 sobre Add-a-Fuse se mantiene pendiente; no se repone la recomendación universal retirada.
+
+
+## Ajuste de compatibilidad ESLint — 2026-12-08
+
+- ESLint detectó que sessionStorage no estaba declarado como global en la configuración del proyecto. Se cambió el acceso a window.sessionStorage, manteniendo los bloques try/catch para entornos que bloqueen el almacenamiento.
