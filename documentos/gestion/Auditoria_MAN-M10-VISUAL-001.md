@@ -35,3 +35,25 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - La inspección de páginas 66–73 confirma que incluyen imágenes de fusilera, relés, motocicleta, empalmes y conexiones que coinciden con material ya presente en M7/M4/M6. Las páginas 94–98 también muestran conectores/arneses y equipo de instalación, con posible correspondencia a M6.
 - Por tanto, la lista `SOURCE_PAGES` de `visual-m10.cjs` es contextual y no puede tratarse como fuente exclusiva de M10. No se insertan esas figuras en M10 ni se duplican en otros módulos.
 - Pendiente: identificar en la fuente Word/PDF la ubicación exacta de los contenidos VAG, Toyota/Lexus y BMW/Mini, o corregir el mapeo de páginas del workflow. M10 queda abierto solo por esta correspondencia documental; la presentación responsive del HTML está aprobada.
+
+## MAN-M10-SOURCE-001 — correspondencia de contenido y páginas fuente (2026-12-08)
+
+- HTML actual: `modulos/modulo10.html`, blob `913c8c361546e354a7f9885f2fdae0d017ee00bc`.
+- Se cotejaron las páginas 6–11, 66–76 y el registro de páginas 94–98 en `documentos/fuentes/manual/manual.html`.
+- La prueba visual M10 que usa páginas 66–73 y 94–98 mezcla contenido de otros módulos: las páginas 66–73 contienen material de bomba/relés, señales y casos ya asignados principalmente a M7; las páginas 75–76 corresponden a vehículos no aptos y restricciones tratadas en M9. Las páginas 94–98 incluyen material visual de conectores/arneses y no constituyen una fuente exclusiva de M10. No deben insertarse estas figuras en M10 por el mero hecho de estar listadas en `visual-m10.cjs`.
+- El HTML M10 no contiene elementos `img`; la revisión visual confirma que no hay figuras embebidas ni recursos faltantes identificables para sus secciones VAG, Toyota/Lexus y BMW/Mini. Esos tres apartados no se localizaron con esos nombres en el texto extraído de la fuente HTML consultada; tratarlos como contenido ampliado de la versión web pendiente de validación editorial, no como figuras omitidas.
+- El glosario web de M10 contiene 19 entradas. La fuente p.8 contiene 14. Se observan cambios de numeración y ampliaciones; el concepto «Pruebas de Plataforma» (entrada 12 de la fuente) no aparece como entrada independiente en el glosario web. M10 añade «Datos de Orden de Trabajo» y desarrolla otras definiciones. Registrar para conciliación de contenido, no como error visual.
+- La sección 10.5 «Control documental y versiones» describe versiones del PDF y del sitio web, es decir, el historial editorial del propio manual y no contenido técnico para el instalador. Revisar su pertinencia conforme a la norma de pureza del contenido y economía del lenguaje.
+- Estado: ABIERTO para conciliación de fuente y revisión editorial. No se modificó HTML/CSS/JS ni recursos.
+
+## MAN-M10-EDIT-001 — metatexto en control documental (2026-12-08)
+
+- La sección 10.5 «Control documental y versiones» y la fila «Documento PDF: creación del manual…» describen la historia editorial y la estructura del documento, no un procedimiento o concepto técnico del instalador.
+- Recomendación: retirar del contenido formativo web o trasladar a un registro de gestión/versionado fuera del manual de consulta, si el proyecto requiere conservar ese historial.
+- Estado: ABIERTO.
+
+## QA vigente de M10
+
+- Run `48134253218`, artefacto `qa-visual-render-m10-2`, ID `16200753919`.
+- Renderizó 13 páginas fuente y capturas web en 360/390/768/1366 px; cero imágenes rotas, cero overflow, cero errores JS/consola y sin solapamiento del encabezado con la navegación.
+- Se confirma inventario correcto de cinco acordeones y cero imágenes en el HTML. QA responsive del contenido web aprobado; la correspondencia de fuente permanece abierta.
