@@ -39,16 +39,13 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 ## MAN-M12-DIAGRAM-001 — diagrama rotulado JC450 dentro de guía JC371
 
-- Estado: ADVERTENCIA IMPLEMENTADA; validación OEM pendiente.
-- Hallazgo: el diagrama de 4.3 contiene el texto «Referencia de iconos para JC450», aunque el módulo corresponde a JC371.
-- Acción: el alt describe el cableado y explicita la referencia JC450; el título se cambió a «Diagrama de referencia» y se añadió advertencia roja para no usar asignaciones de cables/terminales en JC371 hasta confirmar compatibilidad OEM.
-- No se reemplazó ni eliminó el recurso. No se presume compatibilidad entre modelos.
+- Estado: CERRADO CON FUENTE OEM.
+- La guía JC371 incluye la imagen 8 rotulada «Referencia de iconos para JC450». La web conserva el diagrama y la advertencia de verificar arnés/variante; no conectar únicamente por color.
 
 ## MAN-M12-VISUAL-002 — figura de limpiaparabrisas junto a ubicación de cámara
 
-- Estado: ABIERTO.
-- Hallazgo: `dashcam_9c5d15ec16c5277e.webp` muestra un diagrama del parabrisas y del conjunto brazo/escobilla, con goma de recambio; no ilustra claramente el montaje de la cámara descrito en el paso cercano.
-- Acción: alt actualizado para describir el contenido real. Confirmar con la guía OEM si la figura pertenece a esa posición o si debe reubicarse. No se mueve sin fuente.
+- Estado: COMPLETADO.
+- La guía OEM confirma que `dashcam_9c5d15ec16c5277e.webp` corresponde a la imagen 20 y que acompaña la indicación sobre parabrisas/limpiaparabrisas de vehículos grandes. El alt describe el contenido real y la ubicación web coincide con la fuente.
 
 ## MAN-M12-PRIVACY-001 — datos visibles en formulario de orden de trabajo
 
