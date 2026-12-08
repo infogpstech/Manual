@@ -87,7 +87,7 @@
 
 ## MAN-M4-EDIT-001 — auditoría de metatexto en M4
 - Fase: auditoría visual/editorial; corrección reservada para fase posterior autorizada.
-- Estado: abierto. Se detectaron referencias editoriales al documento/fuente en `modulos/modulo4.html` líneas 81, 138, 495, 542, 548 y 591.
+- Estado: COMPLETADO — corrección editorial aplicada en M4; metatexto retirado y condiciones técnicas conservadas. Se detectaron referencias editoriales al documento/fuente en `modulos/modulo4.html` líneas 81, 138, 495, 542, 548 y 591.
 - Alcance: presentar directamente las condiciones técnicas sin frases sobre procedencia o contenido del manual; conservar las instrucciones operativas, advertencias, restricciones de seguridad y compatibilidad.
 - Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`, sección MAN-M4-EDIT-001.
 - Dependencias: no requiere modificar ni reemplazar imágenes. Evaluar por separado la utilidad de la referencia cruzada a M2 §2.3.3.
@@ -97,7 +97,7 @@
 - Estado actualizado MAN-M10-VISUAL-001: renderizado técnico PASS (run `48134253218`, artifact `16200753919`); cinco acordeones, cero overflow/errores. La correspondencia de las páginas fuente listadas con M10 sigue pendiente; no insertar imágenes de M4/M6/M7 por duplicado.
 
 ## MAN-M5-CONT-001 — coherencia del procedimiento de desmontaje entre M5 y M6
-- Estado: ABIERTO — auditoría, pendiente de decisión editorial.
+- Estado: COMPLETADO — bloque duplicado retirado de M5 y procedimiento conservado en M6.
 - Hallazgo: M5 mantiene el bloque textual «Técnicas para desarmar plásticos» y apartados 1.1–1.6 de las páginas 38–39, pero cuatro figuras del procedimiento ya fueron reubicadas en M6. El texto equivalente no se encontró en el HTML de M6.
 - Evidencia: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md`, sección MAN-M5-CONT-001.
 - Acción propuesta para la fase autorizada: trasladar el bloque textual 1.1–1.6 a M6 junto con las figuras, o documentar una separación editorial deliberada. Evitar duplicación.
@@ -105,7 +105,7 @@
 - QA: el workflow general `48130173808` falló en `chromium-responsive` (149 ejecuciones, 84 incidencias); se requiere diagnóstico y ejecución focalizada posterior para M5/M6.
 
 ## MAN-M6-VISUAL-002 — composición de figuras e icono amarillo
-- Estado: ABIERTO — revisión visual/editorial.
+- Estado: IMPLEMENTACIÓN APLICADA — disposición corregida; pendiente inspección del render web en escritorio y móvil.
 - Hallazgos: distribución web centrada/apilada distinta de la composición escalonada de páginas fuente 38–39; falta triángulo amarillo junto a la nota de daños accidentales en M6 §6.5.
 - Evidencia: `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`, sección MAN-M6-VISUAL-002.
 - Acción propuesta: decidir si se aproxima la composición de la fuente; añadir el recurso amarillo `warning_icon.png` junto a la nota de §6.5, conservando el rojo de §6.6 para el riesgo eléctrico.
@@ -118,26 +118,26 @@
 - Se añadió metatexto en M5 línea 266 («Este manual no recomienda…») para reformulación directa, conservando la advertencia técnica.
 
 ## MAN-M7-VISUAL-011 — orden de vistas del relé GV58LAU
-- Estado: ABIERTO.
+- Estado: COMPLETADO — orden conjunto → lateral → inferior implementado en M7.
 - Hallazgo: orden web actual inferior → lateral → conjunto; la fuente p.45 presenta conjunto → lateral → inferior. Las tres figuras no están agrupadas como secuencia común.
 - Acción propuesta: reordenar y agrupar las tres imágenes en una secuencia accesible/responsive.
 - Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, sección MAN-M7-VISUAL-011.
 
 ## MAN-M7-EDIT-001 — metatexto en captions de M7
-- Estado: ABIERTO.
+- Estado: COMPLETADO — captions y alt descriptivos implementados en M7.
 - Hallazgo: referencias editoriales a la fuente y captions «referencia visual» en varias figuras de M7.
 - Acción propuesta: redactar captions directos que describan lo mostrado; conservar advertencias técnicas y limitaciones de compatibilidad.
 - Evidencia: `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`, sección MAN-M7-EDIT-001.
 
 ## MAN-M8-EDIT-001 — metatexto editorial en diagnóstico
-- Estado: ABIERTO.
+- Estado: COMPLETADO — metatexto retirado y lectura puntual conservada como ejemplo en M8.
 - Hallazgo: M8 contiene «En la configuración descrita en este manual» y «La fuente documenta una lectura puntual…».
 - Acción propuesta: reformular directamente las condiciones técnicas, conservar la limitación de que 0,58 mA es un ejemplo puntual y no una especificación universal.
 - Evidencia: `Auditoria_MAN-M8-VISUAL-001.md`, sección MAN-M8-EDIT-001.
 - Nota QA: MAN-M8-VISUAL-001 completada con Chromium PASS en siete viewports; la tarea editorial no bloquea el cierre visual.
 
 ## MAN-M9-EDIT-001 — metatexto editorial en casos especiales
-- Estado: ABIERTO.
+- Estado: COMPLETADO — referencias editoriales retiradas y criterios técnicos conservados en M9.
 - Hallazgo: referencias a «la fuente disponible», «La fuente establece» y «normas del manual» en M9.
 - Acción propuesta: mantener solo criterios técnicos validados y expresarlos directamente; referir el procedimiento operativo aplicable cuando corresponda.
 - Evidencia: `Auditoria_MAN-M9-VISUAL-001.md`, sección MAN-M9-EDIT-001.
@@ -150,7 +150,7 @@
 - Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-SOURCE-001.
 
 ## MAN-M10-EDIT-001 — control documental dentro del manual de consulta
-- Estado: ABIERTO.
+- Estado: COMPLETADO — historial trasladado a gestión y sección 10.5 retirada de M10.
 - Hallazgo: sección 10.5 y tabla de versiones describen el historial editorial del PDF y del sitio web.
 - Acción propuesta: trasladar el historial al registro de gestión/versionado o retirarlo del contenido formativo web.
 - Evidencia: `Auditoria_MAN-M10-VISUAL-001.md`, sección MAN-M10-EDIT-001.
@@ -163,7 +163,7 @@
 - Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-SOURCE-001.
 
 ## MAN-M11-EDIT-001 — metatexto ST-907
-- Estado: ABIERTO.
+- Estado: COMPLETADO — alcance operativo expresado directamente en M11.
 - Hallazgo: «Este módulo reúne únicamente…» y «la nota de la fuente indica…».
 - Acción propuesta: expresar directamente las condiciones operativas y eliminar referencias a la estructura del manual o procedencia documental.
 - Evidencia: `Auditoria_MAN-M11-VISUAL-001.md`, sección MAN-M11-EDIT-001.
