@@ -235,3 +235,39 @@ La comparación no exige igualdad de estructura: el Manual web conserva su propi
 Se inspeccionó estructuralmente el HTML fuente en las páginas 63–74 y se extrajo texto de esas páginas. Una comparación automatizada preliminar de términos arrojó solapamientos variables y contiene falsos positivos por diferencias de redacción/HTML; no se convierte en hallazgo ni certifica paridad. Continuar con cotejo semántico y visual por sección y por figura. Los candidatos M7-IMG-006/007/008 deben verificarse contra este HTML antes de confirmarse.
 
 Esta nota sustituye el requisito anterior de renderizar la Parte V DOCX/PDF para poder continuar el cotejo. La evidencia responsive existente sigue siendo útil para revisar el Manual web, pero no sustituye la comprobación de cada figura.
+
+
+## Cotejo directo HTML fuente → M7: confirmación de tres figuras faltantes — 2026-12-08
+
+Se inspeccionaron directamente las imágenes de página que utiliza el HTML fuente (`documentos/fuentes/manual/manual.html`) y se contrastaron con las 52 referencias `img` de `modulos/modulo7.html`. La fuente HTML contiene la representación de las páginas 63–74 mediante `manual063.png`–`manual074.png`. El Manual web no necesita reproducir la maquetación de esas páginas; se evalúa si conserva los elementos informativos y gráficos que correspondan.
+
+### M7-IMG-006 — dos figuras de fusilera Volvo no presentes en M7
+
+- **Fuente HTML:** página 63, imagen `manual063.png`, SHA `27e14484bb9383c1d6f8f8c67bfb1682bdc0c05a`.
+- **Elementos visibles:** (1) fotografía de la fusilera/leyenda Volvo con ubicaciones señaladas; (2) diagrama de distribución de fusibles/relés Volvo con tabla de circuitos.
+- **Distribución en la fuente:** ambas figuras aparecen juntas en la zona inferior de la página, debajo del diagrama de relé de la parte superior.
+- **Manual web:** no contiene referencia textual a Volvo ni imágenes Volvo identificables entre sus 52 elementos `img`. Los diagramas/fotografías de otras marcas no son equivalentes.
+- **Resultado:** ausencia gráfica confirmada en la versión actual de M7. Mantener el registro como brecha de cobertura fuente; no sustituir por fusileras de Kia/Ford/Honda.
+- **Ubicación de contenido para la revisión de migración:** sección de identificación de fusibles/relés relacionada con la explicación de la página fuente 63; validar el contexto del bloque antes de definir el destino exacto.
+
+### M7-IMG-007 — fotografía de fusilera con varios relés no presente en M7
+
+- **Fuente HTML:** página 68, imagen `manual068.png`, SHA `c08630aac2c0cc8a7e78b7e112b855a77b4fd7c4`.
+- **Elemento visible:** fotografía vertical de una fusilera con varios relés y fusibles señalados mediante flechas; debajo aparece el diagrama explicativo de relé.
+- **Distribución en la fuente:** fotografía en la zona superior derecha; diagrama de relé en la zona inferior de la misma página.
+- **Manual web:** no se identificó la misma fotografía ni una imagen equivalente entre los 52 elementos `img`. Las fotografías de fusileras/relés de otros modelos o los diagramas independientes no sustituyen esta evidencia.
+- **Resultado:** ausencia de la fotografía fuente confirmada en la versión actual de M7. El diagrama de relé que acompaña la página se debe evaluar por separado y no se contabiliza como sustituto de la fotografía.
+- **Ubicación de contenido para la revisión de migración:** bloque de selección/intervención sobre fusible o relé, dentro del contenido relacionado con corte de ignición; confirmar el punto de inserción al revisar la secuencia textual.
+
+### M7-IMG-008 — fotografía compuesta de bobina de alta Italika Z125 no presente en M7
+
+- **Fuente HTML:** página 74, imagen `manual074.png`, SHA `49e2e04657bddba0513e1d2ab569fb917c5ba8b5`.
+- **Elemento visible:** figura compuesta titulada «Corte de bobina de alta Italika Z125», con vista de la zona de bobina/arnés, recuadros y flecha que relacionan la vista general con el detalle del cableado.
+- **Distribución en la fuente:** zona central derecha de la página; comparte página con la figura de fusilera Honda Africa Twin en la parte superior izquierda y el diagrama de relé/advertencia en la zona inferior.
+- **Manual web:** no existe referencia a Z125 ni imagen con esa composición entre las 52 referencias. La imagen web asociada a Italika DM150/ahogador (Shock) representa otro modelo y otro procedimiento; no es equivalente.
+- **Resultado:** ausencia de la figura Z125 confirmada en la versión actual de M7. No sustituirla por la imagen DM150.
+- **Ubicación de contenido para la revisión de migración:** subsección de apagado remoto en motocicletas, en el contexto de bobina de alta; mantener separada de la explicación de ahogador/Shock.
+
+### Estado actualizado de los tres hallazgos
+
+M7-IMG-006, M7-IMG-007 y M7-IMG-008 dejan de ser candidatos pendientes de cotejo DOCX: el HTML fuente ya permite confirmar que las figuras existen en la fuente y no están representadas en el inventario actual de imágenes de M7. Queda pendiente revisar la cobertura textual exacta y registrar la ubicación final de migración en la matriz correspondiente. No se realizaron cambios productivos ni se declara M7 cerrado.

@@ -66,3 +66,11 @@
 - El análisis textual preliminar de páginas 63–74 no es prueba de paridad ni constituye hallazgos por sí solo.
 - Próximo paso: cotejar directamente cada sección y figura del HTML fuente con M7, actualizar la matriz de cobertura y registrar solo diferencias comprobadas. Mantener la fase como auditoría sin cambios productivos.
 - La rama protegida main permanece intacta.
+
+
+## Resultado de cotejo directo HTML fuente — M7-IMG-006/007/008 — 2026-12-08
+
+- El cotejo de `documentos/fuentes/manual/manual.html` con `modulos/modulo7.html` confirma tres brechas gráficas: dos figuras de fusilera Volvo en p.63 (M7-IMG-006), fotografía vertical de fusilera con varios relés en p.68 (M7-IMG-007) y figura compuesta de bobina de alta Italika Z125 en p.74 (M7-IMG-008).
+- No se identifican Volvo ni Z125 entre las imágenes/contenido del M7 web; las imágenes de otras marcas/modelos no son equivalentes. La imagen de Italika DM150/ahogador no sustituye la Z125.
+- Estos tres hallazgos dejan de estar pendientes de cotejo DOCX y pasan a ser brechas fuente confirmadas. La ubicación final y cobertura textual deben registrarse al completar la matriz de migración.
+- M7 permanece en auditoría; no se realizaron cambios de código, imágenes ni contenido productivo.

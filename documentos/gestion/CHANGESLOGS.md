@@ -11521,3 +11521,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se ajustó el método: cotejar primero el HTML fuente con `modulos/modulo7.html`; no exigir render PDF/Word si la referencia HTML ya contiene la información.
 - Se aclaró que la estructura del Manual web es independiente y no debe copiar la maquetación del HTML fuente.
 - BLK-011 se marcó superado como bloqueo de acceso a la fuente; M7 permanece abierto por cotejo detallado. Sin cambios productivos.
+
+
+## 2026-12-08 — cotejo HTML fuente confirma brechas gráficas M7
+- M7-IMG-006: dos figuras de fusilera Volvo presentes en HTML fuente p.63 y ausentes del inventario gráfico de M7.
+- M7-IMG-007: fotografía de fusilera con varios relés presente en HTML fuente p.68 y no representada en M7.
+- M7-IMG-008: figura compuesta de bobina de alta Italika Z125 presente en HTML fuente p.74 y no representada en M7; la imagen DM150/ahogador no es equivalente.
+- Los tres hallazgos pasan de candidatos pendientes de DOCX a brechas fuente confirmadas mediante el HTML. Sin cambios productivos.
