@@ -78,3 +78,16 @@ El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de r
 - Los iconos de advertencia conservan su proporción natural; cero errores JS/consola.
 - Capturas móvil 390 px y escritorio 1440 px revisadas.
 - Estado: MAN-M6-VISUAL-001 completada.
+
+## MAN-M6-VISUAL-002 — distribución de figuras y triángulo amarillo ausente (2026-12-08)
+
+- Fuentes visuales inspeccionadas directamente: `documentos/fuentes/manual/manual038.png` y `manual039.png`; texto extraído de `manual.html` páginas 38–39.
+- HTML web: `modulos/modulo6.html`, blob `cd28c5746b98da122abd88bb42c9f2d18aed1d3f`.
+- Inventario actual: 7 elementos img (herramientas plásticas, detalle de moldura, secuencia de cubierta, panel de fusibles/conectores, secuencia de tablero, botón de pánico, triángulo rojo de precaución). Las cinco figuras de desmontaje y la fotografía de botón están en las secciones contextuales esperadas.
+- Hallazgo de composición: en la página fuente 38, el conjunto de herramientas aparece en la zona superior derecha y el detalle de moldura en la zona inferior izquierda. En la página web ambas figuras se muestran como bloques centrados, apilados verticalmente en 6.1. El orden se conserva, pero no la distribución ni alineación espacial de la fuente.
+- Hallazgo de composición: en la página fuente 39, la secuencia de retiro de cubierta aparece como una fila de tres fotos; el panel de fusibles aparece debajo hacia la izquierda; la secuencia de desmontaje del tablero aparece después como otra fila de tres fotos; el triángulo amarillo está al final de la página. En M6, los tres recursos fotográficos están en bloques individuales consecutivos, centrados, cada uno con contenedor propio. La secuencia conceptual se conserva, pero la composición de página no coincide.
+- Hallazgo de iconografía: la página fuente 39 termina con un triángulo amarillo de nota importante junto al aviso de informar al superior ante daños accidentales. El HTML M6 conserva ese texto en 6.5 (línea 178 aprox.) pero no muestra el icono amarillo en ese bloque. El único icono presente en M6 es `warning_icon1.png`, rojo, dentro de la precaución de 6.6 (línea 204), donde sí corresponde por el riesgo de intervenir circuitos eléctricos sin certeza. No debe confundirse el triángulo rojo de riesgo eléctrico con el amarillo de nota importante.
+- Regla del proyecto: usar el triángulo amarillo para una nota importante y reservar el rojo para advertencias cuyo incumplimiento pueda dañar el sistema eléctrico del vehículo. El recurso amarillo existente es `assets/images/warning_icon.png`; el rojo es `assets/images/warning_icon1.png`.
+- Resultado de QA técnico focalizado previo: MAN-M6-VISUAL-001 PASS en 320/360/390/430/768/1024/1440 px, 7 imágenes, cero rotas, cero alt ausentes, cero overflow, triángulo rojo a 34×37.1 px. Este PASS valida responsive/carga, no equivalencia de composición de página fuente.
+- Estado: ABIERTO para revisión visual/editorial. No se modificó HTML/CSS/JS/assets.
+- Recomendación: decidir si se conserva el rediseño centrado o se aproxima la disposición de la fuente; en cualquier caso, recuperar el icono amarillo junto a la nota de daños accidentales en 6.5, sin reemplazar el icono rojo de 6.6.
