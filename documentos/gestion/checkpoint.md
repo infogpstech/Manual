@@ -170,3 +170,5 @@
 - **Ajuste editorial tras inspección de capturas M7:** la primera captura ubicó Z125 dentro de la lista de métodos, con sangría y bajo el encabezado de Yamaha WR155. Se convirtió en subsección independiente «Italika Z125 — corte a la bobina de alta», fuera de la lista, y se añadió el diagrama de configuración de relé de la fuente. La nota amarilla queda al final de la subsección. Commit: `96d86b2ea275f36750291b6718b81ab6021a3991`. Repetir captura focalizada para certificar posición final.
 
 - **Orden de fuentes M7 y EPC:** se reubicó «Ejemplo Volvo» antes de «Ejemplo Kia» para respetar la secuencia de las páginas fuente 63→64. Se añadió el segundo EPC inline junto al testigo de avería del motor, conservando la primera aparición en el texto de comportamiento de la bomba. Commit: `0eaedd4473cb6cf5e9fad6336036cfc6532fe4a0`.
+
+- Se reforzó el job focalizado para validar dos apariciones EPC, el orden Volvo→Kia y que la subsección Italika Z125 tenga encabezado propio y no permanezca anidada en una lista. Commit: `7bf1f1a7d4d6635785d9fc5b4d1c7d03edc87ba4`.
