@@ -1,7 +1,6 @@
 # Tareas activas — continuación 14
 
 ## MAN-UX115 — Revisión humana Word→HTML (continuación)
-- Estado: CLASIFICACIÓN HUMANA Y QA AUTOMATIZADO COMPLETADOS; VALIDACIÓN BETA PENDIENTE.
 - Rama: `redesign/manual-ux-2026-11-30`.
 - HEAD de referencia: `3346983a6d0433f1c05d8eb3bbc7dcee03034521`.
 - Evidencia: workflow `47031072302`, artefacto `15683977547`, TSV de 1,649 bloques.
@@ -36,7 +35,6 @@
 
 
 ### Implementación atómica MAN-UX115-M6-POSTCHECK-01
-- Estado: IMPLEMENTACIÓN INICIADA.
 - Archivo: `modulos/modulo6.html`, sección 6.6.
 - Respaldo previo (blob SHA): `2e0fcb424be91cb8ed4b38c5224a1ad2a3bb02b3`.
 - Alcance: aclarar qué funciones se verifican tras restaurar conexiones, únicamente cuando hayan sido afectadas por la instalación retirada.
@@ -62,7 +60,6 @@
 
 
 ## MAN-UX115-M4-MONITORING-01 — coordinación de pruebas de instalación con monitoreo
-- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría y diseño completados).
 - Prioridad: dentro de MAN-UX115; depende de la revisión contextual de Parte VII, bloques 203–227.
 - Requisito: documentar el flujo entre pruebas manuales, envío de la Orden de Trabajo/evidencias, recepción por monitoreo, coordinación de pruebas y cierre.
 - Requisitos iniciales: incluir tipo de trabajo, servicio, funciones instaladas, ubicación y observaciones relevantes; adjuntar las evidencias requeridas mediante canal autorizado.
@@ -73,7 +70,6 @@
 
 
 ### Resultado de implementación MAN-UX115-M4-MONITORING-01
-- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
 - Archivo: modulos/modulo4.html, sección 4.4.6.
 - Se incorporó el flujo de envío de documentación/evidencias por canal autorizado, confirmación de recepción, coordinación con monitoreo, pruebas de funciones instaladas y registro de incidencias.
 - No se duplicaron las pruebas manuales 4.4.1 ni los datos ya registrados en M3. No se impusieron aplicaciones de mensajería ni se añadieron instrucciones de micrófono, pinouts o comandos específicos.
@@ -82,7 +78,6 @@
 
 
 ### Cierre MAN-UX115-M4-MONITORING-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit de implementación: ab23ecb963c200378f8d7c63675ff18cd43097ed.
 - QA run 47096601308 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe-core 22 escaneos, 0 violaciones; M4 sin incomplete en 390/1366.
 - Pages build/deploy run 47096599254 SUCCESS.
@@ -92,7 +87,6 @@
 
 
 ## MAN-UX115-POWER-PERIPH-01 — criterios de alimentación y periféricos
-- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
 - Archivos: modulos/modulo2.html y modulos/modulo4.html.
 - Brechas confirmadas: ausencia de información general sobre buzzer y sensores de temperatura/nivel de combustible en M2; ausencia de criterio explícito para evitar fuentes de alimentación tomadas de sensores/circuitos críticos y verificar capacidad del circuito en M4.
 - Contenido permitido: descripción funcional y límites de compatibilidad/configuración; selección de fuente según documentación técnica del equipo y vehículo.
@@ -102,7 +96,6 @@
 
 
 ### Resultado de implementación MAN-UX115-POWER-PERIPH-01
-- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
 - M2: nuevas secciones 2.3.5 Buzzer y 2.3.6 Sensores de temperatura/nivel de combustible, sin pines, colores ni compatibilidad no verificada.
 - M4: nuevo criterio de selección de fuente en 4.1, con exclusión de líneas de sensores/circuitos críticos y verificación de capacidad según documentación técnica.
 - Code Review estático preliminar: PASS; cambio limitado al alcance, sin modificar proceso de batería.
@@ -110,13 +103,11 @@
 
 
 ### Cierre MAN-UX115-POWER-PERIPH-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit: 3e17ddf9b3a6d87f6b2cb7020f5852314325eb40.
 - QA run 47097659924 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe 22 escaneos, 0 violaciones; M2/M4 sin incomplete. Pages run 47097657166 SUCCESS.
 - Limitación global: axe conserva REVIEW por iframe M7 y un incomplete M10 móvil; lector de pantalla y Beta real no ejecutados.
 
 ## MAN-UX115-M6-RESTORE-FINISH-01 — cierre de restauración en desinstalación
-- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
 - Archivo: modulos/modulo6.html, sección 6.6.
 - Brechas: retirar solo fijaciones exclusivas del GPS que no sean parte de aislamiento/protección original; asegurar conductores originales y evitar cables expuestos, sueltos o innecesarios; confirmar con monitoreo el retiro del servicio cuando el proceso lo requiera.
 - Límites: no describir restauración genérica de cortes/relés; no seguir cables del botón de pánico como método universal; no añadir reglas de un mes/REC ni métodos de corte. No desconectar batería ni conducir para probar.
@@ -125,20 +116,17 @@
 
 
 ### Resultado de implementación MAN-UX115-M6-RESTORE-FINISH-01
-- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
 - Archivo: modulos/modulo6.html, sección 6.6.
 - Se añadieron los criterios de fijación/aislamiento/cableado y confirmación condicional con monitoreo.
 - Code Review estático preliminar PASS; QA pendiente.
 
 
 ### Cierre MAN-UX115-M6-RESTORE-FINISH-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit: 4e7400fbfc4a29002284a75be04ca069a193605b.
 - QA run 47098438059 SUCCESS: responsive 63/63; navegación 105/105; axe 22 escaneos/0 violaciones; M6 sin incomplete. Pages 47098435074 SUCCESS.
 - Captura móvil M6 inspeccionada sin overflow.
 
 ## MAN-UX115-M8-POWER-01 — diagnóstico de posible pérdida de alimentación
-- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
 - Archivo: modulos/modulo8.html, sección 8.2.1.
 - Omisión: M8 contempla daño físico, GNSS y soporte, pero no menciona la interrupción de alimentación como causa posible de ausencia de ubicación.
 - Añadir solo la causa general y la derivación de cualquier revisión eléctrica a personal autorizado/procedimiento aprobado. No incluir reconexión, puentes ni intervención durante triage.
@@ -147,20 +135,17 @@
 
 
 ### Resultado de implementación MAN-UX115-M8-POWER-01
-- Estado: IMPLEMENTACIÓN REALIZADA; VALIDACIÓN AUTOMATIZADA PENDIENTE.
 - Archivo: modulos/modulo8.html, sección 8.2.1.
 - Se añadió interrupción de alimentación como causa posible y derivación segura de la comprobación eléctrica, sin manipulación de conductores durante el triage.
 - Code Review estático preliminar PASS; QA pendiente.
 
 
 ### Cierre MAN-UX115-M8-POWER-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit: 81ee45ff502419ccc6c3aebcd7aa8d171e801404.
 - QA run 47099228637 SUCCESS: responsive 63/63; navegación 105/105; axe 22 escaneos/0 violaciones; M8 sin incomplete. Pages 47099227142 SUCCESS.
 - Captura móvil M8 inspeccionada sin overflow.
 
 ## MAN-UX115-M8-BATTERY-CAUSES-01 — causas alternativas de descarga de batería
-- Estado: IMPLEMENTACIÓN PENDIENTE (auditoría completada).
 - Archivo: modulos/modulo8.html, sección 8.3.
 - Brecha: M8 solicita evaluación técnica de descarga, pero no resume causas alternativas comunes descritas en Parte VII 881–893.
 - Añadir solo un párrafo explicativo de causas posibles y no atribución automática al GPS.
@@ -169,7 +154,6 @@
 
 
 ### Cierre MAN-UX115-M8-BATTERY-CAUSES-01 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit de implementación: cc07c1cffa99626feba71e2dae1728f53d580516.
 - QA run 47099955964 SUCCESS: responsive 63/63; navegación/teclado 105/105; axe 22 escaneos/0 violaciones; M8 sin incomplete en 390/1366.
 - Pages build/deploy run 47099954584 SUCCESS.
@@ -185,5 +169,4 @@
 - axe global continúa REVIEW por iframe cross-origin M7 y un incomplete M10 móvil; lector de pantalla no ejecutado.
 - Beta manual: PENDIENTE. No se localizó lista de pruebas Beta ni se ejecutaron pruebas con usuarios.
 - Bloqueos: MAN-UX-SAFETY-011 P0, pinouts/compatibilidades sin fichas OEM, procedimientos de relés/fusibles/corte y mediciones eléctricas universales.
-- Estado: clasificación e implementación segura COMPLETADAS; queda validación Beta externa y resolución de bloqueos con documentación/autoridad correspondiente.
 - Rama de trabajo: redesign/manual-ux-2026-11-30. main no modificada.
