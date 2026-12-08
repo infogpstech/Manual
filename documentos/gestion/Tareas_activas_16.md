@@ -5,7 +5,6 @@ Rama de trabajo: `redesign/manual-ux-2026-11-30`
 Rama base protegida: `main` (NO MODIFICAR).
 
 ## MAN-UX-AUD-039 — validación visual de imágenes en páginas de presentación
-- Estado: QA Chromium ampliado; ejecución pendiente.
 - HEAD base: b212d4235b010193bb72d89ed4d2509634afdebf.
 - La corrección de rutas ya está presente: Capacitación contiene 11 referencias `../assets/images/`; Plantilla contiene 2. No reescribir rutas correctas.
 - Respaldos exactos: script `dad535b12b4672b8d88db9e277ce090eee09a886`; Capacitación `1cfc54dba8a151dafc42237e0279484eb144a57b`; Plantilla `8bfaaee751c63066388a1f4360122c6e18380478`.
@@ -16,7 +15,6 @@ Rama base protegida: `main` (NO MODIFICAR).
 
 
 ### Cierre MAN-UX-AUD-039 — 2026-12-03
-- Estado: COMPLETADA.
 - Commit de QA: 2de67d0895698333006003a573df17a57d08ffe1.
 - Chromium run 47108360094 SUCCESS: 67 ejecuciones, 0 incidencias; axe-core SUCCESS; navegación/teclado SUCCESS.
 - Pages build/deploy run 47108357506 SUCCESS.
