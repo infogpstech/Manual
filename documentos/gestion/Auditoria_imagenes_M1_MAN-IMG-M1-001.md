@@ -76,3 +76,11 @@ El texto «Use siempre Add-a-Fuse» en el bloque de fusibles no aparece localiza
 - Inventario web vigente: tres iconos de aviso, dos amarillos y uno rojo, todos dentro de \`.warning-box\`. Recursos de 1798×1963 px; CSS de 34 px de ancho con altura automática, sin deformación por regla estática.
 - No se confirma ninguna imagen fuente omitida ni fuera de contexto en M1. La validación de tamaño, alineación y flujo responsive queda pendiente de capturas comparativas PDF/Word/web.
 - Se incorpora captura web focalizada en el workflow existente; manifiesto de geometría y capturas de 390/1366 px pendientes de ejecución e inspección.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — resultado renderizado (2026-12-08)
+
+- PDF p.5–8 y Word Parte I p.6–9 inspeccionados visualmente: no contienen fotografías, diagramas ni figuras técnicas independientes.
+- Web M1 a 1366/390 px: tres iconos cargados dentro de sus bloques, 34×37.11 px, proporción natural preservada (error 0.00029), sin overflow horizontal del documento ni errores de consola.
+- La tabla móvil mantiene scroll interno accesible (520/308 px) sin desbordar la página; no es una secuencia de imágenes.
+- No hay omisión ni reubicación de imágenes fuente confirmada. Inspección de capturas viewport independientes de advertencias pendiente por control sticky en fullPage.

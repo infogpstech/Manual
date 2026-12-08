@@ -117,3 +117,16 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - No se generaron capturas ni métricas y no se considera prueba visual ejecutada/aprobada.
 - Corrección acotada: construir el nombre de archivo por concatenación (\`'m1-' + viewport.name + '.png'\`), sin cambiar las aserciones ni el contenido productivo.
 - Backup exacto previo del workflow: blob \`d6e2630b99059d40fd0fb08329b706b4f25f01bc\`.
+
+
+## Resultado de comparación renderizada M1 — run 48171276953 (2026-12-08)
+
+- Run \`48171276953\`: los tres jobs terminaron \`success\`. Artefactos: fuentes M1 \`16220723927\` (1.81 MB) y web M1 \`16222341947\` (3.75 MB).
+- PDF físico p.5–8 inspeccionado: p.5 introducción, p.6 presaberes, p.7 conocimientos/habilidades y p.8 términos/glosario. No aparecen fotografías, diagramas ni figuras técnicas en estas páginas.
+- Word Parte I inspeccionado: páginas renderizadas 6–9 corresponden a introducción, presaberes, conocimientos/habilidades y términos/glosario. Tampoco contienen imágenes técnicas. La página 4 del PDF convertido aparece por coincidencias del mapeo de párrafos y no sustituye las páginas 6–9.
+- Web M1: capturas escritorio 1366 px y móvil 390 px. Manifiesto: tres iconos cargados, cada uno dentro de \`.warning-box\`; dimensiones renderizadas 34×37.11 px frente a recurso 1798×1963, error de proporción 0.00029; cero overflow horizontal de página en ambos anchos y cero errores de consola.
+- En móvil, la tabla de ubicación tiene scroll interno (520 px de contenido frente a 308 px visibles) y mantiene el ancho del documento en 390 px. El hint «Desliza horizontalmente» confirma el comportamiento previsto; no se clasifica como overflow de página ni como galería de imágenes.
+- No se detectan imágenes fuente omitidas, duplicadas o fuera de contexto en M1. No se requiere modificación productiva por correspondencia de figuras.
+- Hallazgo de herramienta: el job anterior \`render-electrical-source-pages\` no pertenece al alcance M1: PDF p.32–33 corresponde a consideraciones de preinstalación y el resto de fuentes son Partes III/VI/VII. Se retira de este workflow para evitar evidencia cruzada entre módulos.
+- La captura fullPage móvil coloca el control sticky de navegación sobre una advertencia durante el mosaico de captura; se añaden capturas de viewport independientes de cada bloque para comprobar visibilidad real de los iconos sin confundir el artefacto de captura con el render normal.
+- Estado M1: correspondencia de figuras fuente PASS; inspección focalizada final de los tres viewports de advertencia pendiente antes de cerrar el módulo.

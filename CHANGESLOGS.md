@@ -309,3 +309,10 @@
 ## 2026-12-08 — MAN-M11-IMG-002 / reversión por alcance de fuente
 - Se retiró del HTML la imagen complementaria `st907_referencia_arnes.webp` porque no pertenece al conjunto de fuentes Manual Borrador solicitado.
 - El HTML se restauró byte a byte a la versión previa a la inserción. No se eliminó el asset del repositorio. QA posterior pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · depuración del render M1
+- Se retiró del workflow M1 el job que renderizaba PDF p.32–33 y Word Partes III/VI/VII, fuera del alcance de este módulo.
+- Se añadieron capturas móviles individuales para los tres bloques de advertencia y coordenadas de imagen/bloque en el manifiesto.
+- Evidencia base: run 48171276953; PDF/Word p.5–8 y web 1366/390. No se detectaron figuras fuente omitidas ni overflow de página.
+- No se modificó contenido productivo; inspección final de las capturas individuales pendiente.

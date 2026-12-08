@@ -265,3 +265,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ### MAN-AUDIT-M1-M12-RESTART-001 — ajuste del render web
 - Run 48171075775, job render-m1-web: FALLÓ por sintaxis del script de captura (plantilla literal escapada); no se produjo evidencia ni se declara QA.
 - Se corrige el nombre de captura por concatenación de cadenas. Repetir el workflow y revisar el artefacto antes de cerrar M1.
+
+
+### MAN-AUDIT-M1-M12-RESTART-001 — resultado renderizado M1
+- Run 48171276953: PDF p.5–8, Word Parte I p.6–9 y web M1 desktop/móvil generados; inspección de fuente confirma cero figuras técnicas fuente en M1.
+- Tres iconos web cargados y contextualizados; 34×37.11 px, proporción preservada, cero overflow de página en 1366/390 px. Scroll de tabla interno en móvil.
+- No se modifica HTML/CSS productivo por imágenes ausentes o fuera de lugar; pendiente revisar capturas individuales de los bloques de advertencia antes de cerrar M1.
+- Se retirará del workflow M1 el job que renderizaba PDF p.32–33 y Word Partes III/VI/VII por no corresponder a este módulo.

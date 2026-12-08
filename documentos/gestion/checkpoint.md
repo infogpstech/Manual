@@ -2065,3 +2065,13 @@
 - `modulos/modulo11.html` se restauró exactamente al contenido del commit `bc6dd6fe043633e8a6adc422da877b04343b12bf`, blob `5d028464557f6e45ca16f10a2675da4a00f9760f`; comparación byte a byte PASS.
 - PDF/Word Manual Borrador p.1 ya muestran el dispositivo y el diagrama de conexiones; ambos están representados en web. No hay omisión fuente confirmada en M11 por este recurso.
 - QA M11 posterior a la reversión pendiente. El formulario de orden con datos personales continúa como hallazgo de privacidad separado.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — evidencia renderizada M1 (2026-12-08)
+
+- HEAD previo: \`09920b1ada096dc6a438efba48cab62fcc1771a6\`; rama \`redesign/manual-ux-2026-11-30\`.
+- Run \`48171276953\` completado con éxito. Artefactos: PDF/Word M1 \`16220723927\`; capturas web \`16222341947\`.
+- Comparación visual de PDF p.5–8 y Word Parte I p.6–9: no hay imágenes técnicas fuente que deban migrarse; no se detecta omisión de figuras.
+- Chromium: tres iconos de advertencia cargados, todos dentro de su bloque, 34×37.11 px y proporción preservada; documento sin overflow en 1366 y 390 px. La tabla usa scroll interno de 520/308 px en móvil sin desbordar el documento.
+- No se realizan cambios en HTML/CSS/JS productivo. Se corrige el workflow para retirar un job fuera de alcance M1 (PDF p.32–33 y Word Partes III/VI/VII) y capturar cada bloque de advertencia en viewport móvil, además de las capturas fullPage.
+- M1 queda pendiente solo de inspeccionar las tres capturas viewport independientes; no avanzar a M2 antes de esa revisión.
