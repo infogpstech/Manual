@@ -2248,3 +2248,5 @@
 - Pendiente: QA HTML5/Chromium posterior a este commit y revisión visual de las capturas para confirmar orden, lectura y ausencia de espacios vacíos.
 
 - Auditoría refinada y changelog actualizados en commits `9884728dc7957a0dd72a7a885a0a9f704b84149f` y `4615544bdde43a6fa02390b61a45a3fb701f5363`; checkpoint conserva los commits de implementación anteriores.
+
+- QA Chromium de orden de modelos aprobado y capturas móvil/escritorio inspeccionadas; auditoría `1775ac47d322c5c851e4cc8b7452b5dc40649bb1`, tareas `4686e19d9047dd88c1031e3dc1f3f62f7bc7368a`. Sigue pendiente el render de advertencias reposicionadas.
