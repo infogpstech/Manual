@@ -1415,3 +1415,10 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 
 **MAN-NAV-002 — ampliación tras QA:** el run 48102910679 registró 223/230 PASS. Se amplía el alcance a incluir h2/h3/h4 con `data-toc-label` (10 headings) y dos acordeones secundarios (12 enlaces); corregir orden de estado busy/buscador y restauración de foco al cerrar backdrop. Implementación y revalidación pendientes.
+
+
+### MAN-M7-IMG-010 — distribución Ford e iconografía de advertencias
+- Run M7 48103950197/job 147610468941: 59 imágenes cargadas, cero rotas/alt ausentes/overflow en 8 viewports; Ford composition=1/legacy=0; EPC=2; Volvo=2; Z125=1.
+- Corregir la segunda referencia duplicada a la foto física Ford y usar triángulo rojo para la precaución de positivo constante/picos de tensión; conservar amarillo para nota de variación de motocicletas y motocross.
+- Auditoría/plan: addendum en `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Estado: implementación pendiente y QA visual global M7 abierta.

@@ -593,3 +593,13 @@
 - El clic en backdrop restaura foco al toggle; clic en control externo dirige foco a ese control.
 - Auditoría ampliada: `Auditoria_Plan_MAN-NAV-002.md`; commit audit `2fbf19d0f5a5263ffd2bafb5a13d8b9427aa11c8`.
 - Chromium navegación/teclado posterior pendiente.
+
+
+## MAN-M7-IMG-010 — continuación de QA visual y correcciones puntuales (2026-12-08)
+
+- Captura M7 actual: run `48103950197`, job `147610468941`, artefacto `16186954747`; 8 viewports, 59 imágenes cargadas, cero rotas/alt ausentes y cero overflow.
+- M7-IMG-009: composición combinada Ford RY02/F29 ya implementada y confirmada (composition=1, legacy=0); se detecta una segunda referencia duplicada a la fotografía física Ford. Conservar solo la primera.
+- M7-IMG-010: el triángulo de la precaución sobre positivo constante/picos de tensión debe ser rojo `warning_icon1.png`; el triángulo de variación entre motocicletas y la nota de motocross permanecen amarillos.
+- EPC: dos iconos cargados a 19×19; Volvo: dos figuras; Z125: una composición y encabezado independiente; icono de advertencia mantiene proporción 34×37.
+- Auditoría y plan de corrección añadidos a `Auditoria_imagenes_M7_MAN-IMG-M7-001.md`.
+- Siguiente paso: retirar foto duplicada, aplicar triángulo rojo en la precaución eléctrica, actualizar QA focalizado y repetir captura. La auditoría global M7 permanece abierta.

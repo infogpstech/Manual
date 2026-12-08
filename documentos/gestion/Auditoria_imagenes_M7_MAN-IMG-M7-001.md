@@ -367,3 +367,32 @@ Hallazgos visuales confirmados: M7-IMG-001 (galerías horizontales/filas desalin
 
 
 
+
+
+## Revisión renderizada del HEAD actual y plan de corrección — 2026-12-08
+
+### Evidencia de captura
+- Run: `48103950197`; job `147610468941`; artefacto `16186954747` (`qa-rendered-m7-397`).
+- Ocho viewports: 320, 360, 390, 430, 768, 850, 1024 y 1440 px.
+- 59 imágenes cargadas; cero rotas; cero alt ausentes; cero overflow horizontal.
+- `fordCompositionCount=1`, `fordLegacyCount=0`: la composición PNG RY02/F29 está integrada y las dos WEBP separadas ya no se referencian.
+- `epcIconCount=2`, ambos iconos cargados a 19×19 px.
+- Dos figuras Volvo y una composición Z125 detectadas.
+- Icono de advertencia en caja: 34×37 px, proporción correcta; la antigua distorsión queda resuelta.
+- El render contiene 0 grupos `.image-sequence`; no hay desbordamiento horizontal del documento.
+
+### M7-IMG-009 — estado actualizado
+La composición única `ford-territory-2025-rele-encendido-ry02.png` ya está colocada después del texto que explica conjuntamente RY02 y F29, antes de la fotografía física, coincidiendo con la composición de la página fuente 67. La fotografía de fusilera corresponde a la página fuente 68. El HTML, sin embargo, referencia `ford-territory-2025-fusilera-fisica.webp` dos veces: una junto al ejemplo Ford Territory y otra más adelante en «Cómo reconocer el fusible o relé de ignición». La fuente contiene una sola fotografía física; la segunda referencia web es duplicada y debe retirarse, conservando la primera.
+
+### M7-IMG-010 — semántica de color de triángulos
+En la figura junto a la precaución sobre positivo constante y riesgo de picos de tensión se utiliza `m7_advertencia_circuito.png` (amarillo). Ignorar esa precaución puede dañar el circuito eléctrico, por lo que debe utilizarse el triángulo rojo existente `warning_icon1.png`. La figura posterior que advierte que la configuración eléctrica de motocicletas varía entre modelos debe conservar el triángulo amarillo `m7_advertencia_circuito.png`. La nota de compatibilidad de motocross de dos tiempos mantiene el triángulo amarillo `warning_icon.png`.
+
+### Plan de corrección
+1. Retirar únicamente la segunda figura duplicada `ford-territory-2025-fusilera-fisica.webp` en la sección «Cómo reconocer el fusible o relé de ignición»; conservar la primera foto después de la composición Ford.
+2. Cambiar solo la primera figura `m7_advertencia_circuito.png` (precaución de positivo constante) a `warning_icon1.png` rojo.
+3. Mantener amarillas las advertencias de variación de motocicletas y compatibilidad de motocross.
+4. Ajustar el QA focalizado para exigir una composición Ford, cero WEBP legacy y una sola fotografía física Ford.
+5. Repetir captura M7 en los ocho viewports y revisar las zonas modificadas.
+
+### Estado
+M7-IMG-009: composición combinada implementada; duplicación de foto física pendiente de retirar. M7-IMG-010: hallazgo confirmado; corrección pendiente. La auditoría visual global de M7 sigue abierta hasta completar cotejo de todas las figuras, QR/video, iconos inline y capturas finales.
