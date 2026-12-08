@@ -896,3 +896,84 @@ Los planes históricos pueden registrar decisiones de no modificar contenido, no
 - **CONS-014 — procedencia de imágenes:** determinar publicación de recursos con marca de agua o derechos no aclarados; no publicar mientras no haya autorización/alternativa.
 - **CONS-015 — formulario de recepción:** confirmar anonimización/autorización antes de redistribuir imágenes que puedan contener datos personales.
 - **CONS-016 — CAN/LIN/BCM:** proporcionar fuente técnica/aprobación para afirmaciones específicas añadidas fuera del contexto fuente de M2.
+
+## Requisitos complementarios consolidados desde planes de implementación
+
+### Migración documental y control de fuentes
+- Mantener el DOCX por partes como fuente textual/visual primaria para el contenido que contiene y el PDF consolidado como referencia de paginación y contraste; no asumir automáticamente que uno prevalece sobre otro cuando difieren.
+- La extracción debe producir texto de párrafos y tablas, medios originales, hashes y un mapa de contexto que vincule cada imagen con documento, párrafo, tabla, texto anterior/actual/siguiente, descripción/alt y bytes.
+- No convertir páginas PDF completas en imágenes de contenido. Extraer objetos individuales y excluir escaneos de página completa salvo que se trate de una copia de inspección identificada como tal.
+- Separar los artefactos de extracción de la publicación del manual; una ejecución de paridad no debe activar integradores productivos ni sobrescribir módulos ya integrados.
+- La idempotencia debe reconocer el estado final correcto: si el contenido/figura ya está integrado exactamente una vez, validar y no volver a insertar ni eliminarlo.
+- Las fuentes históricas PDF I/II no deben reintroducir procedimientos obsoletos cuando los DOCX vigentes los actualizaron. Registrar el origen histórico y su decisión individual.
+- Los 10 medios no estándar WDP/WMF/EMF requieren relación OOXML y contexto; distinguir recurso referenciado de medio huérfano. Las conversiones a PNG/WebP son copias de inspección/publicación, conservando el original.
+- Para medios PDF/DOCX, hash exacto identifica duplicado binario; pHash/similitud visual solo prioriza inspección, nunca certifica equivalencia por sí sola.
+- Cada medio debe clasificarse individualmente como coincidencia exacta, equivalente visual, contenido representado por texto/otra figura, único pendiente, obsoleto/no pertinente o pendiente de validación técnica/derechos.
+- No publicar formularios de ejemplo con datos cumplimentados sin confirmar que son ficticios o que existe versión anonimizada autorizada.
+- No descargar paquetes completos grandes para una figura aislada cuando exista extracción selectiva verificable.
+
+### Módulos y procedimientos: criterios adicionales
+- M2 unidades descontinuadas: incluir solo síntomas fuente (fallas de comunicación, reinicios constantes o daño físico), reporte a Monitoreo/superior y reemplazo por modelo vigente como procedimiento estándar; no inventar responsables, plazos, garantía o excepciones.
+- M2 infografía del arnés: comparar el arnés con la infografía de la unidad antes de energizar, condicionando el cotejo a etiqueta y ficha técnica de la variante/revisión exacta; no cambiar pinouts ni colores en esa acción.
+- M3 anomalías: comunicar anomalías de componentes eléctricos al cliente/superior/encargado y registrarlas en la OT, manteniendo la advertencia junto a la verificación.
+- M3 bienvenida y recepción: incluir saludo/presentación cordial antes de iniciar recepción e inspección; no añadir requisitos no documentados.
+- M3 identidad: seis campos (marca, modelo, color, año, placa, VIN); detener recepción, registrar y reportar discrepancias y no intervenir hasta confirmar. La numeración ausente de la fuente no se reconstruye por inferencia.
+- M3 encendido: mantener freno de estacionamiento, P/neutral según transmisión, llave mecánica START y Smart Key según OEM; no aplicar pulsaciones fijas ni conducir para apagar testigos.
+- M3 inspección interior/exterior: preservar los ocho componentes interiores y los puntos exteriores concretos de carrocería, parabrisas, VIN, luces, defensas, espejos, guardafangos, neumáticos/copas, esquinas y paneles; documentar rayones/golpes/abolladuras/piezas faltantes y evidencia.
+- M4 distribución: evitar concentrar unidad GPS, alimentación, conexiones, relé y botón de pánico en un único punto; mantener diseño OEM, mantenibilidad y separación de áreas, sin recomendar ubicación encubierta ni ubicación universal.
+- M4 calibre: seleccionar conductor según corriente requerida, longitud/caída de tensión y aislamiento adecuado; no convertir 16 AWG café o 22 AWG en valores universales ni sustituir conductor de mayor capacidad sin validación.
+- M4 empalmes/terminales: conservar método Wester Short y empalmes T según fuente; retirar medidas fijas de pelado sin respaldo; no cortar hebras para forzar dos conductores dentro de un terminal; elegir terminal compatible con cantidad/calibre o alternativa aprobada.
+- M4 arnés: seguir ruta próxima al arnés original cuando corresponda, sujetar contra vibración/roce/movimiento, separar calor/bordes/piezas móviles, evitar aplastamiento y mantener holgura de conectores; no fijar longitudes universales.
+- M4 entrega: checklist de aceptación debe cubrir seguridad, instalación eléctrica, arnés, componentes, integridad física, pruebas, documentación y limpieza. Funciones no aplicables deben identificarse; una prueba obligatoria fallida o no ejecutada no permite declarar instalación aprobada.
+- M4 pruebas: checklist manual debe incluir comunicación y señal GNSS; distinguir funciones instaladas/no aplicables y prueba manual/validación remota. Bloqueo solo por procedimiento autorizado y nunca con vehículo en movimiento.
+- M4 puesta en marcha: asegurar conector, esperar inicio y comunicación antes de pruebas; los indicadores se interpretan según documentación exacta del modelo/servicio, no mediante secuencias LED universales.
+- M4 paneles: reinstalar en posición original, verificar clips/grapas/pines/tornillos, encaje sin fuerza, ausencia de deformación, arnés sin presión, conectores reconectados y daños visibles.
+- M5 herramientas: preferir herramientas plásticas para paneles/clips; no utilizar cinceles ni herramientas de impacto; mantener medidas/modelos específicos solo con fuente.
+- M5 multímetro/probador: no publicar medición de corriente en serie, sondeo invasivo ni afirmación de protección interna del LED sin instrumento y ficha exactos. El brillo no sustituye medición cuantitativa.
+- M6 desmontaje: comenzar por borde/esquina con presión suave y uniforme; si no cede, revisar fijaciones en vez de aumentar fuerza. Apagar vehículo antes de manipular conectores, revisar orientación/seguros, no tirar de cables y registrar posición/fijaciones mediante fotos.
+- M6 limpieza: diferenciar higiene durante el trabajo, limpieza final interior y revisión del área exterior de estacionamiento; retirar recortes/restos de cable. Evitar duplicar M5.
+- M7 relés: no publicar topología universal 30/85/86/87/87a ni invertir terminales sin modelo de GPS/arnés, relé, vehículo y diagrama OEM exactos. Un zumbido/vibración puede ser realimentación/ciclo de bobina, pero cualquier revisión debe condicionarse a la configuración real; no prescribir inversión genérica.
+- M7 extremos/corte: identificación con instrumento adecuado y diagrama OEM; aislamiento/restauración solo bajo procedimiento autorizado; no realizar pruebas exploratorias con motor encendido ni cortes que puedan apagar vehículo en movimiento.
+- M7 bomba/ignición: distinguir fusible, relé y módulo de control; localizar mediante tapa/manual/diagrama OEM; confirmar vehículo, caja y recorrido del arnés. Categorías de alimentación tradicional, por ignición y temporizada son referencias descriptivas, no procedimientos universales.
+- M7 motocicletas: distinguir START de alimentación del switch; ubicar fusilera/Kill Switch/EFI/Shock solo como referencias orientativas; casos como Honda Africa Twin 2022 FUEL PUMP 10 A o Yamaha WR155 son ejemplos específicos, no reglas generales. No publicar CDI/pulso/AC ni pinouts sin ficha exacta.
+- M7 fusibles: inspección visual no garantiza integridad; prueba conforme al instrumento y OEM; continuidad solo con circuito desenergizado; reemplazo mismo formato/capacidad; nunca puentear o aumentar amperaje.
+- M7 videos/QR: cada QR se decodifica desde original y se valida destino/contenido/autorización. Un iframe cargado o playerReady no equivale a reproducción; solo prueba manual con salida real de video/audio acredita reproducción.
+- M8 autodescarga: los tiempos 24–48 h y valores de consumo solo se pueden describir con alcance y autorización del fabricante; advertir efectos de desconectar batería y que caída de tensión por sí sola no diagnostica batería defectuosa.
+- M9 motocross 2T: cuando no exista DC/batería adecuada, no recomendar GPS convencional; servicio móvil solo sujeto a disponibilidad/configuración. No publicar CDI, bobina alta ni pinouts.
+- M10 fabricantes: sustituir afirmaciones específicas sin documentación OEM por criterios generales de confirmar modelo/año/versión y consultar fabricante; no presentar como universal VAG sleep, Toyota/Lexus DC/DC o BMW/Mini accesorios 15–20 min sin fuente.
+- M11/M12: los módulos específicos de fabricante deben conservar autonomía sin duplicar procedimientos generales, e incluir solo datos verificables. Los manuales complementarios no autorizan extrapolar instrucciones a otros modelos.
+
+### Requisitos de navegación, semántica y accesibilidad recuperados de planes UX
+- Mantener el índice lateral generado desde encabezados reales, con IDs estables y enlaces profundos que abran el acordeón ancestro o desplacen a la sección directa.
+- El panel lateral debe seguir la sección visible durante scroll manual, hashchange y popstate; el scroll manual no modifica hash/history. Debe existir un único aria-current.
+- En móvil, el panel inicia oculto, abre/cierra por botón, Escape y fondo, mantiene foco y restaura foco cuando corresponde; la carga lenta de módulos no debe impedir el registro de listeners esenciales.
+- Los enlaces back-to-top regresan al inicio del módulo; el enlace de cabecera regresa al portal/índice principal. No mezclar ambos destinos.
+- Subnavegación M3 debe enlazar subtemas internos sin dividir acordeones ni reescribir encabezados técnicos; etiquetas abreviadas se separan del texto fuente mediante metadatos cuando corresponda.
+- Los acordeones deben tener type=button, IDs únicos y relación aria-controls/aria-expanded correcta. El avance automático, si existe, exige nuevo gesto descendente, no se dispara por scroll ascendente/programático y no modifica URL/foco/historial.
+- Respetar prefers-reduced-motion; para movimiento reducido usar desplazamiento automático sin animación. Conservar APIs globales usadas por compatibilidad cuando no exista evidencia de consumidores inexistentes.
+- La jerarquía semántica h1–h4 debe ser coherente, sin saltos; separar descripciones de los headings y no usar headings para texto corrido.
+- El panel/índice no debe robar foco ni dejarlo dentro de un drawer oculto. Fetch fallido comunica el problema mediante role=status.
+- El scroll de tablas debe ser interno, accesible por teclado y táctil; la pista visual aparece solo si el overflow real se mide. El documento no debe desbordarse.
+- Las galerías de imágenes deben mantener relación semántica texto→figura, secuencia y caption. Los floats solo se aplican con contexto válido; figuras con leyenda adyacente no deben separarse.
+- Alt debe describir lo visible sin inferir datos técnicos, no repetir texto redundante y no transcribir datos personales de formularios. Alt vacío es válido para decorativos correctamente marcados.
+- Los iconos de advertencia se clasifican por consecuencia: nota importante frente a precaución/peligro; no cambiar el significado del texto ni clasificar por color únicamente.
+- Contraste normal de texto debe cumplir 4.5:1; el harness debe informar incomplete sin convertirlos en PASS. Revisiones cross-origin y lector de pantalla requieren comprobación manual.
+- Validadores HTML, CSS y JS deben distinguir sintaxis, conformidad y comportamiento de navegador; CI PASS no equivale a conformidad WCAG ni aceptación Beta.
+- Pruebas de navegación/responsive/axe deben incluir portada y M1–M12, acordeones expandidos cuando proceda, viewports definidos y evidencia de capturas/logs; conservar limitaciones de red y terceros.
+
+### Diseño editorial y consistencia visual
+- Título de portada en dos líneas exactas («Manual de capacitación» / «Técnica»), eje central compartido y escalado legible en móvil/tablet/escritorio.
+- Títulos de módulos y apartados deben ser concisos, específicos y consistentes; evitar metatexto redundante y títulos genéricos que no describan contenido.
+- Imágenes conservan dimensiones/proporción y recorte fuente; no se estiran, recortan ni recomprimen sin justificación. Excepciones de formularios/infografías se definen por contenido, no por regla global.
+- Figuras horizontales y secuencias deben conservar lectura y proporción; en móvil se apilan cuando mejora la legibilidad o se usa scroll interno cuando el tamaño del detalle lo exige.
+- Formularios e infografías deben permitir ampliar el original cuando los campos pequeños no sean legibles en miniatura.
+- Los iconos Lock/Unlock y testigos Check Engine/EPC deben usar recursos individuales/contextuales; no publicar composiciones erróneas o duplicadas.
+- Los mockups editoriales son prototipos de validación, no sustituyen la inspección del sitio productivo ni autorizan integrar cambios sin aprobación.
+
+### Paquetes de pruebas y automatización
+- La matriz responsive más reciente define anchos 320/360/390/430/768/850/1024/1440; las matrices históricas 360/390/768/1366 o 320/375/390/768/851/1280/1366 se conservan como evidencias separadas.
+- El harness debe registrar URL/línea/columna de errores de consola y no clasificar como externo un mensaje sin evidencia de frame/recurso.
+- Validar CSS con análisis sintáctico y semántico; no aplicar auto-fix ni reglas de formato/orden/indentación.
+- Validar JavaScript con reglas objetivas como no-undef y globals de navegador realmente usados; no añadir dependencias runtime ni modificar comportamiento productivo por defecto.
+- Para carga lenta, probar drawer mientras aria-busy=true, cierre Escape antes de resolver fetch, restauración de foco y carga progresiva del TOC.
+- Para imágenes, verificar rutas, carga HTTP, bytes/hash, dimensiones, alt y referencia única. No asumir que el conteo de referencias equivale a contenido correcto.
