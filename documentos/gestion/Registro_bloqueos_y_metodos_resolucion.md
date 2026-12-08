@@ -153,3 +153,10 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - **Resultados:** se resolvió la discrepancia de brillo del probador M3 con Word Part III; se confirmó el pinout ST-907; se comprobó que el diagrama JC450 y la figura de limpiaparabrisas pertenecen a la guía OEM JC371.
 - **Límite:** el paquete de medios no ofrece una vía directa de escritura binaria al repositorio mediante las funciones Contents disponibles; la foto frontal/posterior ST-907 extraída no se pudo incorporar sin crear un árbol/blob Git seguro. No se incrustó base64 ni se usó un sustituto.
 - **Reutilización:** buscar primero en el paquete de texto; descargar el paquete grande solo cuando una imagen concreta sea crítica y extraer únicamente los medios requeridos. El uso del artefacto fue para recuperar fuentes, no para aceptar resultados de pruebas de Actions.
+
+
+### BLK-017 — límite RPC en recuperación completa del PNG Ford M7 (2026-12-08)
+
+- Los rangos base64 de 1,000/2,000 líneas y bloques individuales de 10,000/18,000 líneas se recuperan; la concatenación completa en una sola ejecución excede el límite RPC.
+- No se obtuvo un PNG verificable, no se modificó el archivo y no se reemplazó por el WebP. Mantener ambos recursos.
+- Próxima alternativa: descarga/materialización binaria completa o checkout local que permita comparar las imágenes completas.
