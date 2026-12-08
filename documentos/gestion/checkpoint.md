@@ -1,15 +1,17 @@
 # Checkpoint único — ejecución del plan general de implementación
 
-## MAN-CP-PLAN-MANUAL-WEB-MIGRACION-001 — 2026-12-08
+## MAN-CP-PLAN-MANUAL-WEB-MIGRACION-002 — 2026-12-08
 
-- **Estado:** continuidad reorientada a la migración prioritaria del contenido documental.
+- **Estado:** implementación textual de migración aplicada en M3; la migración documental continúa.
 - **Plan rector:** `documentos/gestion/Plan_general_implementacion_manual_web.md`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
-- **HEAD de partida:** `ef5caa62a87e63e1be0ca88ae63735e600c2f72d`.
-- **Prioridad inmediata:** migrar el contenido documental de las fuentes a los módulos correspondientes, completando texto, tablas, notas, advertencias, diagramas y demás elementos informativos aplicables.
-- **Después de la migración:** verificar las imágenes módulo por módulo, cotejando identidad, contexto, ubicación, proporción, dimensiones, alineación y correspondencia con la fuente.
-- **Regla QR por módulo:** durante la verificación del módulo que contenga el QR, decodificar y validar el destino. Si corresponde a YouTube, insertar un reproductor integrado, adaptable y reproducible dentro del Manual web, en el contexto correspondiente; no dejar un enlace externo como interacción principal.
-- **Auditoría visual global:** se mantiene para la última fase del plan, una vez terminada la migración y las demás implementaciones.
-- **Continuidad:** reutilizar los hallazgos y matrices ya consolidados en el registro maestro; no reiniciar migraciones ni duplicar contenido que ya esté correctamente integrado.
-- **Commits:** actualizar este checkpoint en cada commit de la rama.
+- **HEAD anterior:** `5df352c063a3160170ee4245dd4ae3395e3d7cdc`.
+- **Actividad registrada:** MAN-M3-RECEPTION-CONTENT-001.
+- **Archivo productivo:** `modulos/modulo3.html`, sección 3.1.7.
+- **Contenido incorporado:** ocho grupos de inspección interior (tablero, paneles, empaques de puertas, asientos/alfombrado, consola, techo, palanca y parabrisas), más pertenencias, daños preexistentes y evidencia de recepción.
+- **Alcance del cambio:** texto únicamente. No se modificaron imágenes, sus referencias, posiciones, dimensiones ni proporciones.
+- **Verificación:** comprobación estática de presencia y unicidad de los ocho grupos; estructura del bloque y referencias gráficas existentes conservadas.
+- **Pendiente:** QA de navegador y continuación del cotejo textual de las fuentes; no se declara migración completa.
+- **Siguiente paso:** continuar con la siguiente omisión textual confirmada en el orden del plan. Tras cerrar la migración completa, revisar imágenes módulo por módulo y aplicar la regla QR en cada módulo que corresponda.
+- **Commits:** cada commit de esta rama debe actualizar este checkpoint en el mismo commit.
 - **Rama protegida `main`:** sin modificaciones.

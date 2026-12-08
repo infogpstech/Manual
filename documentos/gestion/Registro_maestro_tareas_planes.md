@@ -1194,3 +1194,11 @@ Total retirado: 386 archivos. Sus requisitos, hallazgos, restricciones, referenc
 El documento central de gestión es ahora Registro_maestro_tareas_planes.md. Se conservaron los demás documentos y respaldos de gestión que no eran registros de tareas, planes ni auditorías, así como los archivos fuente y los materiales del manual. No se modificaron archivos de código, HTML, CSS, JavaScript, assets ni funcionalidades.
 
 Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
+
+
+## Registro de implementación — MAN-M3-RECEPTION-CONTENT-001 (2026-12-08)
+- M3 §3.1.7: se completó el detalle textual de los ocho grupos interiores de inspección (tablero, paneles, empaques de puertas, asientos/alfombrado, consola, techo, palanca y parabrisas).
+- Se incorporó el bloque de pertenencias, daños preexistentes y evidencia inicial con autorización y registro en OT.
+- Cambio de código limitado al contenido textual; no se modificaron medios ni referencias gráficas.
+- Evidencia: `documentos/gestion/Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
+- La cobertura restante y las validaciones finales siguen el orden del plan rector; esta entrada no declara migración completa.

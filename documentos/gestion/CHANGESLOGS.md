@@ -11397,3 +11397,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Los QR se resuelven durante la revisión del módulo donde aparecen; los QR de YouTube deben convertirse en reproductores integrados y reproducibles en contexto.
 - La auditoría visual global comparativa permanece como última fase.
 - Checkpoint actualizado en el mismo commit.
+
+
+## 2026-12-08 — MAN-M3-RECEPTION-CONTENT-001: completar migración textual de inspección interior
+- M3 §3.1.7 ahora expresa los ocho grupos de componentes interiores requeridos por las fuentes: tablero, paneles, empaques de puertas, asientos/alfombrado, consola, techo, palanca y parabrisas.
+- Se añadió el registro de pertenencias, daños preexistentes y evidencia inicial con autorización del cliente y cuidado de datos personales.
+- Cambio limitado a texto; imágenes y referencias permanecen intactas. Evidencia: `Auditoria_MAN-M3-RECEPTION-CONTENT-001.md`.
+- Checkpoint único actualizado en el mismo commit.
