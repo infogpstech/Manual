@@ -1218,3 +1218,9 @@
 
 - Añadidas `MAN-M11-SOURCE-001` (trazabilidad de contenido ST-907) y `MAN-M11-EDIT-001` (metatexto).
 - Commit de tareas: `5641b993544f43d11e97ae63cf3765fe3daf5d5e`.
+
+## Registro changelog M11 (2026-12-08)
+
+- Auditoría M11 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `f6733ba3a0c691eca93e13d3e0d6322f35adf355`.
+- Sin cambios productivos ni modificaciones a `main`.
