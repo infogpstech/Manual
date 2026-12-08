@@ -2262,3 +2262,5 @@
 - La advertencia GV75W continúa después de la composición _11, siguiendo la página 13.
 - QA focalizado previo al retiro de los dos elementos: PASS (run `48188779072`, artifact `qa-m2-peripherals-502`). Debe repetirse Chromium y actualizar expectativas geométricas tras la retirada.
 - M2 sigue abierto hasta que el nuevo QA pase y se termine el cotejo visual de todas las imágenes de páginas 9–13.
+
+- Auditoría, tareas y changelog de la depuración GV58LAU actualizados en commits `ee4eb5af2df5862ee6b34ea1e80b1ddf989fbaf3`, `9c8b47bf002d01127ec6873c9819dd5ec2affbcc` y `8f4292e54a817d12ef7ea9be816e4f3bc66ca9d8`; falta QA Chromium posterior al commit HTML.
