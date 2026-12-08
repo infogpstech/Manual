@@ -14651,3 +14651,13 @@ Todas las casillas anteriormente marcadas se han desmarcado por instrucción adm
 - Evidencia: run \`48172180752\`; artefactos \`16221484027\` y \`16220694440\`.
 - Resultado: PASS. M1 cerrado para correspondencia visual de imágenes.
 - Nota: el análisis de contraste WCAG permanece como revisión de accesibilidad independiente; no se declara conformidad WCAG completa.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M2 imágenes y responsive (2026-12-08)
+
+- [x] Dos grupos de modelos GPS en cuadrícula estática, sin recortes ni duplicación.
+- [x] Cuatro recursos originales usados una sola vez y con proporción preservada.
+- [x] 8 viewports (320–1440 px), sin overflow global ni interno.
+- [x] 36 imágenes cargadas, 7 galerías, 18 figuras y cero errores de consola/página.
+- [x] Capturas enfocadas de ambos grupos en móvil 390 px y escritorio 1440 px revisadas.
+- Evidencia: run 48175178327, job 147863191320, artifact 16223878738. Resultado PASS.

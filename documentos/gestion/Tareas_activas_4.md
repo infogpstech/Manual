@@ -310,3 +310,17 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - QA 8 anchos confirmó que ambos grupos ya no generan scroll interno ni overflow de página; los cuatro recursos cargan.
 - Tres fallos restantes (768/850/1440) corresponden a la proporción del GV75W por \`max-height\` combinado con ancho forzado.
 - CSS corregido a ancho automático, máximo del contenedor, altura automática y límite de altura; falta repetir QA y revisar capturas.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M2 CERRADO (2026-12-08)
+
+- [x] Comparar HTML fuente páginas 9–13 con M2 web.
+- [x] Corregir el grupo de modelos página 9: dos imágenes completas, sin duplicación, recorte ni scroll.
+- [x] Corregir el grupo de modelos página 10: dos imágenes completas, sin secuencia horizontal.
+- [x] Verificar los cuatro recursos \`_1.png\` a \`_4.png\`: una sola referencia por archivo, proporción preservada.
+- [x] QA 8 viewports (320–1440): cero overflow global/interno, 36 imágenes cargadas, 7 galerías, 18 figuras, cero errores.
+- [x] Revisar capturas enfocadas de ambos grupos a 390 y 1440 px.
+- [x] HTML5 y CSS conformance PASS.
+- Evidencia: run 48175178327, job 147863191320, artifact 16223878738; CSS 48175178461; HTML5 48175178414.
+- Nota: el job responsive global del run 48175178327 sigue ejecutándose; se registrará por separado.
+- Siguiente módulo: M3.

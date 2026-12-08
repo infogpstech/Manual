@@ -120,3 +120,14 @@
 - Fallos restantes: proporción del GV75W \`_4.png\` a 768/850/1440 px por \`width:100%\` junto con \`max-height:240px\`.
 - Se cambia a \`width:auto; max-width:100%; height:auto; max-height:240px\` para conservar relación intrínseca y limitar altura sin estirar.
 - Run \`48174686692\`, artefacto \`16224805532\`. Reejecución pendiente.
+
+
+## Cierre M2 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- Páginas fuente HTML 9–13 contrastadas con el módulo web; grupos de modelos en páginas 9 y 10 corregidos.
+- Se eliminaron los recortes front/rear y el scroll horizontal. Dos grupos estáticos 2:1, dos recursos completos por grupo; archivos \`_1.png\` a \`_4.png\` una sola vez.
+- Capturas enfocadas 390/1440 revisadas: modelos GV55/GV100, GV300, GMT100, CalAmp, GV300W, GV310LAU, GV58LAU y GV75W visibles; sin recorte ni deformación.
+- QA M2 run \`48175178327\`, job \`147863191320\`, artifact \`16223878738\`: PASS. Ocho viewports; cero overflow global/interno; 36 imágenes cargadas; 7 galerías; 18 figuras; cero errores.
+- Error máximo de proporción: 0.000284. CSS conformance \`48175178461\` y HTML5 \`48175178414\`: PASS.
+- No se modificaron las galerías de periféricos, los videos ni los QR.
+- M2 queda cerrado. Siguiente módulo: M3, auditoría visual desde la primera página fuente que le corresponde.

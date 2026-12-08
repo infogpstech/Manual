@@ -2122,3 +2122,15 @@
 - Causa: \`width:100%\` junto con \`max-height:240px\` deformaba la imagen vertical.
 - Corrección CSS: \`width:auto; max-width:100%; height:auto; max-height:240px\`. No se recortan ni modifican imágenes.
 - Próximo paso: ejecutar CSS conformance y QA M2 nuevamente; inspeccionar cuatro capturas de grupos a 390/1440 y cerrar solo si proporción queda preservada.
+
+
+## Checkpoint MAN-AUDIT-M1-M12-RESTART-001 — M2 cerrado (2026-12-08)
+
+- HEAD previo: \`7751e6b8bb160d2ed5db930d43af06384f2ef446\`; rama \`redesign/manual-ux-2026-11-30\`.
+- M2 auditado contra HTML fuente páginas 9–13. Ambos grupos de modelos corregidos: dos imágenes completas por grupo, cuadrícula 2:1, sin recortes, duplicados ni scroll horizontal.
+- QA final focalizado: run \`48175178327\`, job \`147863191320\`, artifact \`16223878738\`, \`success\`. Ocho viewports (320/360/390/430/768/850/1024/1440), cero overflow global/interno, 36 imágenes cargadas, 7 galerías, 18 figuras, cero errores.
+- Cuatro archivos de modelos \`_1.png\` a \`_4.png\` aparecen una sola vez. Error máximo de proporción: 0.000284. Capturas enfocadas de los dos grupos a 390/1440 inspeccionadas.
+- CSS conformance \`48175178461\` y HTML5 conformance \`48175178414\`: success.
+- M2 queda CERRADO. El job responsive global del run \`48175178327\` permanece en ejecución y se documentará al terminar.
+- No se modificaron periféricos, videos ni QR; glosario de M12 permanece intacto al final.
+- Siguiente módulo: M3, comenzar auditoría desde su primera página fuente.

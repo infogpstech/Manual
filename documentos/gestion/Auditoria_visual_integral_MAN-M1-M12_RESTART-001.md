@@ -167,3 +167,14 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - Tres fallos de proporción (768/850/1440) limitados a la imagen vertical GV75W por la combinación \`width:100%\` + \`max-height:240px\`.
 - Se corrige CSS a \`width:auto; max-width:100%; height:auto; max-height:240px\`; debe mantener proporción natural en todas las columnas.
 - No se altera HTML ni se recortan imágenes. QA completo pendiente.
+
+
+## Cierre de M2 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- Fuente HTML páginas 9–13 revisada; imágenes y grupos de modelos cotejados con la web.
+- Ambos grupos de unidades se reorganizaron en cuadrículas estáticas 2:1 con imágenes completas, sin recortes ni duplicados.
+- QA focalizado run \`48175178327\`, job \`147863191320\`, artifact \`16223878738\`: PASS en 8 viewports (320–1440 px), cero overflow global/interno, 36 imágenes cargadas, 7 galerías, 18 figuras y cero errores.
+- Los cuatro recursos de modelos aparecen una sola vez; proporción máxima de error 0.000284. Capturas enfocadas 390/1440 revisadas.
+- HTML5 y CSS conformance: PASS.
+- M2 queda cerrado en auditoría visual y responsive. El job responsive global permanece en ejecución como comprobación transversal.
+- Próximo módulo: M3.

@@ -88,3 +88,15 @@ Los tres avisos de M2 utilizan el triángulo rojo para precauciones sobre alimen
 - Fallaron únicamente tres comprobaciones de proporción: 768, 850 y 1440 px. Causa: \`width:100%\` combinado con \`max-height:240px\` estiraba la imagen vertical GV75W (\`_4.png\`) al limitar su altura.
 - Corrección: \`width:auto; max-width:100%; height:auto; max-height:240px\`, centrando la imagen en su columna. Así se limita la altura sin deformar el recurso.
 - No se modifica ningún archivo de imagen ni el HTML. Repetir QA completo y revisar capturas 390/1440.
+
+
+## Cierre de reauditoría M2 — MAN-AUDIT-M1-M12-RESTART-001 (2026-12-08)
+
+- Se corrigieron ambos conjuntos de unidades de las páginas fuente 9 y 10. Cada conjunto muestra dos imágenes originales completas en cuadrícula estática 2:1; no hay recortes, repetición de recursos ni secuencias horizontales.
+- Los cuatro archivos \`m1_modelos_de_gps_y_sus_funciones_1.png\` a \`_4.png\` aparecen exactamente una vez en el módulo y conservan proporción.
+- QA final M2: run \`48175178327\`, job \`147863191320\`, artefacto \`16223878738\`, conclusión del job \`success\`.
+- Ocho anchos (320, 360, 390, 430, 768, 850, 1024, 1440): cero overflow horizontal del documento; scrollWidth igual a clientWidth en ambos grupos; cero secuencias de imágenes.
+- 36 imágenes cargadas, 7 galerías, 18 figuras; cero errores de página/consola. Error máximo de proporción de los cuatro recursos: 0.000284.
+- Capturas enfocadas de los dos grupos a 390 y 1440 px inspeccionadas: todas las unidades visibles, sin hint de deslizar ni deformación.
+- CSS conformance run \`48175178461\` y HTML5 conformance run \`48175178414\`: \`success\`.
+- M2 queda CERRADO para auditoría visual de imágenes y responsive. El job global de responsive del workflow \`48175178327\` sigue en ejecución y se registrará aparte; no invalida el PASS focalizado de M2.

@@ -41,3 +41,14 @@ Rama: `redesign/manual-ux-2026-11-30`
 - [x] Cuatro recursos cargados una sola vez.
 - [ ] Corregir y verificar proporción de GV75W a 768/850/1440.
 - [ ] Repetir QA completo y revisar capturas focalizadas.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M2 PASS (2026-12-08)
+
+- [x] Dos grupos de modelos estáticos, dos imágenes completas cada uno.
+- [x] Recursos \`_1.png\` a \`_4.png\`: una referencia por archivo, cargados y con proporción preservada.
+- [x] 8 viewports: 320/360/390/430/768/850/1024/1440; cero overflow global e interno.
+- [x] 36 imágenes cargadas; 7 galerías; 18 figuras; cero errores.
+- [x] Capturas de ambos grupos revisadas a 390 y 1440 px.
+- Evidencia: run 48175178327, job 147863191320, artifact 16223878738.
+- Resultado: PASS. M2 cerrado para revisión visual y responsive.

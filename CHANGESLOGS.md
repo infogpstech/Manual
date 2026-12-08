@@ -349,3 +349,12 @@
 - Se detectó estiramiento del GV75W en 768/850/1440 por ancho forzado y altura máxima.
 - CSS ajustado a \`width:auto\` y \`max-width:100%\` para preservar proporción, con altura automática y máximo de 240 px.
 - Evidencia del fallo: run 48174686692, artefacto 16224805532. Reejecución pendiente.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · cierre M2
+- Corregidos ambos grupos de unidades GPS: se retiraron referencias duplicadas y secuencias horizontales; dos imágenes completas por grupo en cuadrícula estática.
+- Ajuste final CSS conserva proporción de imágenes verticales en todos los anchos.
+- QA M2 PASS: 8 viewports, cero overflow global/interno, 36 imágenes, 7 galerías, 18 figuras, cero errores; capturas 390/1440 revisadas.
+- HTML5 y CSS conformance PASS.
+- Evidencia: run 48175178327, artifact 16223878738.
+- M2 cerrado; siguiente etapa M3.
