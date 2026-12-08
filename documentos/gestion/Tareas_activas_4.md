@@ -335,3 +335,14 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - [ ] Extraer todos los medios originales de Word Parte II para localizar las dos fotos de recepción p.23.
 - [ ] Reemplazar recortes por originales, sin alterar ubicación ni orden.
 - [ ] Revisar los demás grupos de imágenes p.24–35 y cerrar M3 con QA visual/responsive.
+
+
+## MAN-AUDIT-M1-M12-RESTART-001 — M3 hallazgos visuales confirmados (2026-12-08)
+
+- [ ] Extraer medios Parte II usando rutas del inventario verificado; el primer intento falló por ruta asumida.
+- [ ] Localizar originales de las dos fotos de recepción p.23.
+- [ ] Sustituir SVG recortados de p.23 y p.34 por imágenes originales.
+- [ ] Mostrar las cuatro imágenes del bloque 3.1.8 sin secuencia horizontal.
+- [ ] Eliminar la repetición de \`m1_inspeccion_de_vehiculo_8.png\`; mostrar el compuesto una sola vez y conservar juntos los diagramas de baterías.
+- [ ] Reordenar p.34: tablero, toma/adaptador y después probador; separar la imagen de relé bajo su encabezado.
+- [ ] Ajustar QA global del par exterior p.31 para validar disposición vertical conforme a fuente.

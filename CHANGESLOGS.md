@@ -366,3 +366,10 @@
 - Se localizan los originales del probador en Word Parte III (image19 bajo, image18 alto).
 - Se añade al workflow de extracción la publicación verificable de todos los medios de Word Parte II para localizar las fotos originales de recepción.
 - Sin cambios todavía en el módulo web M3; auditoría en curso.
+
+
+## 2026-12-08 — MAN-AUDIT-M1-M12-RESTART-001 · M3 diagnóstico visual
+- Se corrige la extracción de medios Parte II para usar las rutas verificadas del inventario, tras fallo por asumir un directorio no existente.
+- Se documentan diferencias confirmadas: grupo 3.1.8 con cuatro imágenes en secuencia, foto compuesta de baterías duplicada, orden incorrecto del bloque p.34 y cuatro SVG recortados de páginas fuente.
+- El par exterior p.31 se mantiene vertical por coincidencia con la fuente; se corregirá la expectativa errónea del QA global.
+- QA responsive global 48175178327 falló con 181 incidencias en varios módulos; QA focalizado M2 sigue PASS.

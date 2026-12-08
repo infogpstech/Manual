@@ -255,3 +255,15 @@
 - Las fotos originales de recepción de la página 23 aún deben localizarse en los medios de Word Parte II. Para evitar reutilizar recortes, se añade a \`extraccion-fuentes.yml\` un paso condicionado \`[m3-part-ii-media-full]\` que publica todos los medios originales verificados de Parte II con \`indice.tsv\` y \`contexto_parrafos.tsv\`.
 - El resto de imágenes de las páginas 24–33 y 35 está presente en la web y en la posición temática correspondiente; no se detectaron imágenes rotas ni alt ausentes. La auditoría visual detallada de los grupos de encendido, tablero, batería, relé y cableado se continuará antes de cerrar M3.
 - No se implementa aún el reemplazo de imágenes: primero se inspecciona el artefacto completo de Parte II y se registra la correspondencia exacta de las fotos de recepción.
+
+
+## Revisión de QA global y extracción de medios (2026-12-08)
+
+- El workflow \`extraccion-fuentes.yml\` run \`48177912539\` falló en el paso de medios Parte II porque se asumió una carpeta física \`extraccion/Manual_Borrador_parte_II.docx_media\` que no existe en esta ejecución. El artefacto previo de Parte III sí se publicó correctamente. Se corrige el método: tomar las rutas reales desde \`inventario_medios_fuentes.tsv\` y verificar bytes/SHA-256; no depender de un nombre de carpeta supuesto.
+- QA responsive global run \`48175178327\`, artifact \`16226320694\`: falló con 181 incidencias repartidas entre módulos; el QA focalizado M2 y los conformance HTML5/CSS permanecen PASS. Las incidencias M3 se usan como diagnóstico, no como verdad automática: se contrastan con la fuente.
+- Hallazgos M3 confirmados al comparar páginas 23–35:
+  - El grupo 3.1.8 contiene cuatro imágenes en secuencia horizontal; en la captura se muestran solo dos a la vez, mientras la fuente p.30 presenta tres fotos y un bloque de diagramas. Requiere disposición estática que muestre las cuatro.
+  - El bloque de baterías repite dos veces \`m1_inspeccion_de_vehiculo_8.png\`, que ya es un compuesto de dos fotos (serie/paralelo). Debe aparecer una sola vez; los diagramas de serie y paralelo deben conservar la disposición conjunta de la fuente.
+  - El bloque de p.34 coloca primero las fotos del probador y después tablero/toma/adaptador; la fuente presenta tablero, toma/adaptador y luego probador. Además, las dos fotos del probador son SVG recortados.
+  - El par exterior \`_21/_22\` se mantiene vertical porque así aparece en la fuente p.31; la expectativa global de fila horizontal/scroll es incorrecta y debe ajustarse en QA, no en el contenido.
+  - Las fotos de recepción p.23 también son SVG recortados de la página completa; falta localizar los originales de Word Parte II.

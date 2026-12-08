@@ -2147,3 +2147,11 @@
 - Fotos originales de recepción p.23 pendientes de localizar en medios Word Parte II. Se añade extracción completa y verificada de Parte II, condicionada por el tag \`[m3-part-ii-media-full]\`.
 - Reporte visual anterior: run \`48162724041\`, artifact \`16217406698\`; 7 viewports, sin overflow, imágenes rotas, alt vacíos ni errores, pero reporta cuatro figuras recortadas.
 - Siguiente paso: ejecutar extracción Parte II, inspeccionar contexto e imágenes, reemplazar los cuatro recortes por originales cuando estén localizados y repetir QA M3.
+
+
+## Checkpoint M3 — corrección del método de extracción (2026-12-08)
+
+- HEAD previo: \`932509d2\`; run extracción \`48177912539\` falló porque el paso nuevo asumía un directorio de medios Parte II con nombre incorrecto. El artefacto Parte III se publicó; se corrige Parte II para copiar desde las rutas verificadas en \`inventario_medios_fuentes.tsv\`.
+- QA responsive global \`48175178327\` terminó con failure (181 incidencias en varios módulos; artifact \`16226320694\`). M2 focalizado sigue PASS. En M3 se confirman visualmente: grupo 3.1.8 incompleto por secuencia horizontal, imagen compuesta de baterías duplicada, orden incorrecto del bloque p.34 y cuatro recortes de páginas fuente.
+- La pareja exterior p.31 se conserva vertical por correspondencia con la fuente; actualizar el test global que espera una fila horizontal.
+- Próximo paso: repetir extracción Parte II; localizar originales p.23; luego implementar de inmediato en M3: reemplazar recortes, corregir grupo 3.1.8, batería y orden p.34; actualizar QA según fuente.

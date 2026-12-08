@@ -464,10 +464,9 @@ jobs:
 
           inventory = Path("extraccion/inventario_medios_fuentes.tsv")
           context = Path("extraccion/docx_image_context.tsv")
-          source_dir = Path("extraccion/Manual_Borrador_parte_II.docx_media")
           output = Path("extraccion/seleccionada/parte-ii-media-full")
-          if not source_dir.is_dir():
-              raise SystemExit(f"Missing extracted Parte II media directory: {source_dir}")
+          if not inventory.is_file() or not context.is_file():
+              raise SystemExit("Missing verified media inventory or DOCX paragraph context")
           output.mkdir(parents=True, exist_ok=True)
 
           selected = []
