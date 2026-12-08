@@ -107,3 +107,10 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - Capturas móvil 390 px y escritorio 1440 px inspeccionadas: secuencia obsoletos GV55/GV100 → GV300 → GMT100 → CalAmp completa; modelos actuales GV300W/GV310LAU/GV58LAU/GV75W en una fila.
 - Workflow run `48188518103`, artifact `qa-m2-peripherals-500`; auditoría PASS registrada en `1775ac47d322c5c851e4cc8b7452b5dc40649bb1`.
 - Pendiente final de M2: render del último cambio de posición de advertencias (commit `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`) y cotejo de imágenes complementarias de arnés con Word Parte II. No cerrar antes de esa validación.
+
+
+## MAN-M2-SOURCE-VIS-003 — QA posterior a advertencias reubicadas
+- PASS focalizado Chromium después del commit `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`: ocho viewports 320–1440 px, cero overflow, 18/18 imágenes cargadas, 7 galerías/18 figuras.
+- Artifact `qa-m2-peripherals-502`, run `48188779072`; auditoría actualizada en `0785c8de8ab1f1ae3329f99fced9c20bafbcffdd`.
+- Advertencias GV58LAU y GV75W quedan debajo de las figuras respectivas. Pendiente confirmar contra Word Parte II las dos imágenes adicionales de arnés GV58LAU y concluir revisión integral de M2.
+- El workflow de extracción global terminó con fallo ajeno a M2 en el script de integración M3 por selector CSS ambiguo; las etapas de extracción/integración específicas de M2 fueron omitidas y no alteraron archivos.
