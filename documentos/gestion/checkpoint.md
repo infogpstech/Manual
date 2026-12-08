@@ -494,3 +494,10 @@
 - **C09 primer QA:** run 47982220142/job 147194005663, artifact 16132679258. 12 páginas y 284 encabezados; todos los gaps geométricos ≥31 px. El job falló solo por dos avisos de política compute-pressure de iframes YouTube en M7.
 - **Ajuste de test:** registrar ese mensaje como aviso externo únicamente si hay iframe YouTube en la página; conservarlo en report.json. Cualquier otro error JS/consola sigue siendo fallo. Normalización de espacios corregida.
 - **Siguiente paso:** repetir job sticky-heading-offset y revisar el informe; no cambiar CSS salvo que aparezca una superposición geométrica real.
+
+
+## MAN-CP-MAN-CORR-C09-TEST-FIX-157 (2026-12-08)
+- **HEAD anterior:** fe6c28be25a8193a7719c848de2c5b82d7b719d4. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (NO MODIFICAR).
+- **Ajuste de calidad del test C09:** corregidos escapes duplicados en las expresiones regulares de normalización de espacios y detección de dominios YouTube. La clasificación externa ahora reconoce únicamente `youtube-nocookie.com`/`youtube.com` cuando el mensaje exacto compute-pressure ocurre con esos frames presentes.
+- **Resultado geométrico previo:** 284/284 encabezados con gap ≥31 px; las únicas dos incidencias fueron los avisos de M7.
+- **Siguiente paso:** repetir job Chromium con los patrones corregidos; cualquier otro error sigue bloqueante.

@@ -24,7 +24,7 @@ const results = [];
           const text = message.text();
           const isYouTubeComputePressureNotice =
             text.includes('Permissions policy violation: compute-pressure is not allowed in this document.') &&
-            page.frames().some(frame => /youtube-nocookie\\.com|youtube\\.com/.test(frame.url()));
+            page.frames().some(frame => /youtube-nocookie\.com|youtube\.com/.test(frame.url()));
           if (isYouTubeComputePressureNotice) {
             externalWarnings.push({ text, source: message.location().url || 'YouTube iframe' });
           } else {
@@ -53,7 +53,7 @@ const results = [];
           const headingResults = [];
           for (let index = 0; index < headingCount; index++) {
             const heading = headings.nth(index);
-            const label = (await heading.textContent())?.trim().replace(/\\s+/g, ' ').slice(0, 120) || `heading-${index + 1}`;
+            const label = (await heading.textContent())?.trim().replace(/\s+/g, ' ').slice(0, 120) || `heading-${index + 1}`;
             await heading.evaluate(element => element.scrollIntoView({ block: 'start', behavior: 'instant' }));
             await page.waitForTimeout(25);
             const measurement = await heading.evaluate(element => {
