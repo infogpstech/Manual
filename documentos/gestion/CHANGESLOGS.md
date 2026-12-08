@@ -11441,3 +11441,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA de baterías M3 PASS a 390/768/1366 px; el test fue corregido para reconocer iconos decorativos con `alt=""`.
 - Hallazgos abiertos: infografía de recepción web de cuatro pasos vs dos fotos de fuente; falta la muestra de orden completada (se conserva el formato en blanco).
 - No hay QR en M3. Auditoría: `Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.
+
+
+## 2026-12-08 — MAN-IMG-M4-001: revisión de imágenes M4
+- 24 elementos img / 21 rutas únicas; todas las rutas existen.
+- Se cotejaron puntos de conexión, recorrido del arnés, calibres 16/22, kill switch, relé de motocicleta, empalmes, encintado y terminales con las páginas fuente 40–52.
+- Coaxial/fibra óptica se encuentra en M5; diagramas de relé cortacorriente se encuentran en M7, de acuerdo con la distribución temática.
+- No hay QR en M4. Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.

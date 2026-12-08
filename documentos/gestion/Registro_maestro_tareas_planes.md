@@ -1230,3 +1230,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Se cotejaron páginas 20–36 del PDF y presentaciones de recepción/inspección. QA de baterías PASS a 390/768/1366 px; test corregido para iconos decorativos con alt vacío.
 - Pendientes: infografía de recepción de cuatro pasos vs dos fotos de fuente; muestra de orden completada ausente, aunque el formato en blanco sí está integrado. Sin QR en M3.
 - Auditoría: `documentos/gestion/Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.
+
+
+## MAN-IMG-M4-001 — verificación de imágenes M4 (2026-12-08)
+- 24 elementos img / 21 rutas únicas, todas existentes. Cotejados puntos de conexión, tendido, calibre de cable, kill switch, empalmes, encintado y terminales con PDF páginas 40–52.
+- Coaxial/fibra óptica se revisa en M5; diagramas de relé cortacorriente en M7. No hay QR en M4.
+- Auditoría: `documentos/gestion/Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.

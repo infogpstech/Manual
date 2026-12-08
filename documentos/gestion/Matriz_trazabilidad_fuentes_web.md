@@ -2147,3 +2147,10 @@ La cobertura textual de las fuentes I–VII y los manuales de dispositivo se con
 - QA de baterías M3 PASS a 390/768/1366 px; cero rutas rotas, overflow o errores de página/consola. Se corrigió el falso positivo de alt en iconos decorativos.
 - Pendientes: infografía de recepción de cuatro pasos difiere de las dos fotografías fuente; ejemplo de orden completada no está representado (formato en blanco sí). M3 no contiene QR.
 - Auditoría: `Auditoria_imagenes_M3_MAN-IMG-M3-001.md`.
+
+
+## Verificación de imágenes — M4 (2026-12-08)
+- 24 elementos img / 21 rutas únicas; todas existentes.
+- Puntos de conexión, recorrido del arnés, calibre 16/22, kill switch, relé de motocicleta, empalmes, encintado y terminales cotejados con PDF páginas 40–52.
+- Figura coaxial/fibra óptica ubicada en M5; diagramas de relé cortacorriente ubicados en M7. No se consideran omisiones de M4 por su asignación temática.
+- Sin QR en M4. Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`.
