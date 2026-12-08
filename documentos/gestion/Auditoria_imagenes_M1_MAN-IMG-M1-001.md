@@ -58,3 +58,12 @@ El texto «Use siempre Add-a-Fuse» en el bloque de fusibles no aparece localiza
 - Los tres iconos están acompañados por texto; `alt=""` es apropiado para su función decorativa.
 - La regla global conserva 34 px de ancho y altura automática, manteniendo la proporción natural. El run global `48134449441` terminó con `chromium-responsive` success.
 - No se ejecutó un job focalizado de geometría M1 en el run nuevo. El QA responsive global está aprobado; se conserva pendiente la decisión técnica/editorial registrada sobre la afirmación «Use siempre Add-a-Fuse».
+
+
+## Cotejo Word Parte I y QA M1 vigente — 2026-12-08
+
+- Se inspeccionaron `manual005.png`–`manual008.png`: los cuatro recursos tienen SHA idéntico `86198cf2377bcb49ce9d61f5cdf5984548e822bf` y muestran páginas prácticamente en blanco con marcadores azules; no son evidencia visual válida de las secciones M1.
+- Como alternativa, se consultó `Manual Borrador_parte I.docx` mediante el artefacto `fuentes-texto-trazabilidad` ID `16214746499`. Los párrafos 114–157 contienen presaberes, fundamentos, componentes y conocimientos básicos; el inventario de medios no registra imágenes técnicas dentro de esas secciones. Las dos imágenes iniciales del DOCX son recursos de portada.
+- HTML vigente M1 (`modulos/modulo1.html`, blob `2c7d407de1311f8c44a5849c3a411febe73e3d14`): tres iconos de aviso (dos amarillos y uno rojo), una tabla de ubicación de componentes; no contiene el glosario. El glosario se trasladó a M12 mediante commit `1c2b5c803a5ce01f260e4c75f6bac60733f55faf`.
+- QA global run `48164736819` (commit del traslado): no se reportan fallos M1; el workflow general falla por incidencias M3/M6/M7/M10. La revisión anterior `48162724041` midió los tres iconos a 34×37 px (proporción natural 1798×1963), cero imágenes rotas/alt ausentes, cero overflow de página y cero errores JS. No hubo cambios CSS en el commit de traslado.
+- Resultado: inventario/semántica/proporción de iconos M1 CERRADOS; el cotejo textual integral sigue PARCIAL por la limitación de páginas renderizadas, aunque el Word aporta el contenido fuente. La afirmación «Use siempre Add-a-Fuse» continúa abierta para decisión técnica/editorial.

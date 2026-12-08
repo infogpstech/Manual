@@ -1916,3 +1916,12 @@
 - HTML actual usa `st907_dispositivo_interno.png` (189×320 natural) y `imagen st907_referencia_arnes2.png` (diagrama de pines 2155×1450); no muestra las fotografías originales. `st907_dispositivo_interno.jpeg` y `st907_referencia_arnes.webp` están en assets sin referencia. Se abre MAN-M11-IMG-002 y se corrige la conclusión previa de paridad de imágenes completa.
 - El QA de M11 confirma cuatro imágenes cargadas, cero rotas/alt ausentes/overflow, pero no paridad de fuente. No se modificó contenido productivo.
 - Pendientes M11: recuperar fotografía de dispositivo/arnés original; preservar diagrama de pines; decidir duplicación de Word image2; privacidad del formulario de orden de trabajo sigue abierta.
+
+
+## Checkpoint MAN-M1-IMG-001 / MAN-QA-EXPECTATIONS-003 (2026-12-08)
+
+- HEAD previo: `8a185420a256fbb0062beaf4e0f497471b09b28a`; rama `redesign/manual-ux-2026-11-30`.
+- M1: fuentes HTML `manual005.png`–`manual008.png` son marcadores en blanco (SHA común); Word Parte I no presenta figuras técnicas dentro del contenido M1. Los tres iconos web (dos amarillos, uno rojo) mantienen proporción 34×37 px y contexto correcto. El glosario fue trasladado fuera de M1; solo queda la tabla de componentes. Iconografía cerrada, texto integral parcial; «Use siempre Add-a-Fuse» abierto.
+- M12: glosario final añadido después de Consideraciones finales; 31 términos existentes + cinco nuevos. Capturas móvil/desktop del artifact `16219257121` inspeccionadas.
+- Job dedicado M12 falló únicamente por conteo esperado 19 vs 20 acordeones en cuatro viewports; el job «estructura y figuras M12» pasó. MAN-QA-EXPECTATIONS-003 registra el conteo obsoleto.
+- MAN-M12-PRIVACY-001 sigue parcial: recurso original de orden de trabajo accesible públicamente.

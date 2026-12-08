@@ -193,3 +193,13 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Términos agregados: ACC (accesorios), Accesorios, Ignición (IGN), SHOCK (ahogador) y START (arranque).
 - El índice lateral identifica el nuevo acordeón como tema final de M12 mediante el comportamiento existente de `navigation.js`; no se modificó el script de navegación.
 - Próximo paso: revisión visual focalizada y continuidad con M2, especialmente imágenes fuera de contexto y scroll horizontal.
+
+
+## MAN-M1-IMG-001 — cierre de iconografía y alcance visual (2026-12-08)
+- Tres iconos de aviso M1: dos amarillos para notas importantes y uno rojo para riesgo eléctrico. QA 48162724041 midió 34×37 px con proporción natural; sin imágenes rotas/alt ausentes ni overflow. El commit de traslado del glosario no cambió estos recursos.
+- Fuente HTML p.5–8 no es utilizable para figuras (marcadores en blanco); se utilizó Word Parte I y no se identificaron figuras técnicas dentro del contenido M1. Cotejo de iconos CERRADO; cotejo textual integral PARCIAL.
+- «Use siempre Add-a-Fuse» continúa pendiente de decisión técnica/editorial.
+
+## MAN-QA-EXPECTATIONS-003 — M12 acordeón adicional
+- Tras mover el glosario al final de M12, el script dedicado esperaba 19 acordeones y encontró 20 en cuatro viewports. El job de estructura/figuras M12 pasó y las capturas muestran la tabla final sin overflow.
+- Clasificación: expectativa obsoleta; ajustar el conteo en fase autorizada de herramientas, sin revertir el glosario.

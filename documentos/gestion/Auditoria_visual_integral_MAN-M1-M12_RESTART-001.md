@@ -79,3 +79,12 @@ Incluir y ordenar alfabéticamente, con definiciones técnicas breves y consiste
 - La navegación lateral enumera los acordeones de cada módulo mediante `navigation.js`; el nuevo acordeón queda incluido bajo M12 sin modificar JavaScript.
 - Respaldo exacto previo: M1 blob `25412ed5d6e3799b389b86010d7d0de4832dbdc4`; M12 blob `ebbb5cd5798a9e1ccf783df7f296ce9501a58c85`.
 - Comparación estática: glosario ausente en M1; un único glosario en M12; tabla anterior conservada y cinco filas nuevas detectadas. Inspección visual final a 390 px/escritorio pendiente.
+
+
+## Estado M1 y M12 tras traslado del glosario — 2026-12-08
+
+- M1: se inspeccionaron las páginas fuente HTML 5–8 (marcadores en blanco con SHA común) y el Word Parte I. No hay figuras técnicas en el contenido de M1; el web tiene tres iconos de seguridad adicionales, dos amarillos y uno rojo, con proporción correcta. El glosario ya no aparece en M1; permanece una tabla de ubicación de componentes. La revisión de iconos queda cerrada; el cotejo textual completo y «Use siempre Add-a-Fuse» quedan pendientes.
+- M12: el glosario se añadió al final después de Consideraciones finales. Se conserva la tabla original de 31 términos y se añaden ACC, Accesorios, Ignición (IGN), SHOCK y START.
+- La captura móvil M12 de artifact `qa-visual-render-m12-dashcam-16` ID `16219257121` muestra el glosario al final; el desktop 1366 px conserva la secuencia. La tabla no desborda el viewport.
+- La prueba `visual-m12.cjs` reportó cuatro fallos, todos por conteo: esperaba 19 acordeones y encontró 20 en 360/390/768/1366 px. No se detectaron otros fallos en ese script; el job global «estructura y figuras M12» terminó success.
+- Clasificación: expectativa QA obsoleta por el nuevo acordeón de glosario, no defecto visual. Actualizar la expectativa en la fase autorizada de ajuste de herramientas.

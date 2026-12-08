@@ -216,3 +216,12 @@
 - Se inspeccionaron medios extraídos de Word/PDF. Word image2 (500×500) combina dispositivo y arnés; PDF p.1 contiene foto de dispositivo (330×196) y foto de arnés (462×225).
 - La web utiliza una vista distinta del dispositivo y un diagrama de pines; no referencia las fotografías fuente. Se registra omisión/sustitución y se corrige la conclusión previa de paridad visual completa.
 - Recursos candidatos presentes en assets (`st907_dispositivo_interno.jpeg`, `st907_referencia_arnes.webp`) quedan pendientes de cotejo/ubicación. Sin cambios productivos.
+
+
+## 2026-12-08 — MAN-M1-IMG-001 / cotejo de iconos
+- Se inspeccionaron páginas fuente HTML 5–8 (marcadores en blanco) y Word Parte I; no se identificaron figuras técnicas dentro del contenido M1.
+- Los tres iconos web mantienen semántica y proporción natural (34×37 px); el glosario ya no está en M1. Se cierra la revisión de iconografía, no el cotejo textual integral.
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-003 / glosario M12
+- El traslado del glosario añadió un acordeón, elevando el conteo de 19 a 20. El test dedicado falló solo por esa expectativa; las capturas 360/390/768/1366 y el job de estructura/figuras pasaron.
+- Sin cambios productivos adicionales; privacidad del formulario M12 sigue pendiente.

@@ -113,3 +113,11 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - QA automatizado: run 48159504574, job «Chromium · estructura y figuras M12» SUCCESS; artifact `qa-m12-structure-474` ID 16214002891. PASS en 390/768/1366 px: 28 imágenes, cero rotas, cero alt ausentes, cero overflow, cero errores JS/consola; orden de secciones/figuras correcto; 2 parejas con columnas 1/2/2; tabla LED con scroll en móvil.
 - Resultado: MAN-M12-VISUAL-001 CERRADO para correspondencia, cobertura y orden visual de figuras.
 - Pendiente separado: MAN-M12-PRIVACY-001 continúa PARCIAL. El formulario original `dashcam_82ecc4246868fd65.webp` sigue presente en el repositorio y accesible por URL directa aunque la presentación web usa SVG con máscaras. No declarar eliminado el riesgo de exposición ni modificar el original sin una estrategia de privacidad aprobada.
+
+
+## MAN-QA-EXPECTATIONS-003 — M12 tras añadir el glosario final (2026-12-08)
+
+- Commit productivo `1c2b5c803a5ce01f260e4c75f6bac60733f55faf`: glosario trasladado desde M1 al final de M12, después de Consideraciones finales; se conservan 31 términos y se añaden cinco.
+- Run dedicado `48164736932`, artifact `qa-visual-render-m12-dashcam-16` ID `16219257121`: capturas 360/390/768/1366 px generadas; cuatro fallos, todos `acordeones esperados 19, encontrados 20`. La única diferencia es el nuevo acordeón de glosario.
+- El job general «Chromium · estructura y figuras M12» en run `48164736819` terminó SUCCESS. La inspección de captura móvil confirma glosario después de Consideraciones finales; tabla visible y sin overflow.
+- Clasificación: expectativa de conteo obsoleta, no defecto visual. M12 mantiene pendiente MAN-M12-PRIVACY-001 por acceso público al recurso original de orden de trabajo.

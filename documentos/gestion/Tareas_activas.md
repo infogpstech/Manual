@@ -304,3 +304,9 @@
 - Web M11 usa `st907_dispositivo_interno.png` (189×320 natural) y `imagen st907_referencia_arnes2.png` (diagrama de pines 2155×1450), no las fotografías originales. `st907_dispositivo_interno.jpeg` y `st907_referencia_arnes.webp` existen en assets pero no están referenciados; verificar identidad y ubicación antes de implementar.
 - Capturas `production-module-m11-390.png` y `production-module-m11-1440.png`, artifact 16218987177. Cuatro imágenes cargadas, cero rotas/alt ausentes/overflow; no certifica equivalencia visual.
 - No sustituir la foto del arnés por el diagrama ni eliminar el diagrama: conservar la función técnica del diagrama y recuperar la fotografía fuente correspondiente. Confirmar si la repetición Word de imagen2 debe mantenerse una o dos veces.
+
+
+## MAN-QA-EXPECTATIONS-003 — M12/accordion count (2026-12-08)
+- El traslado del glosario añadió un acordeón: 20 reales frente a 19 esperados en `scripts/qa/visual-m12.cjs` (360/390/768/1366 px).
+- Artifact `qa-visual-render-m12-dashcam-16` ID `16219257121`; cuatro capturas generadas. El job de estructura y figuras M12 pasó; la tabla del glosario aparece al final sin overflow.
+- Ajuste de expectativa pendiente; no revertir el glosario ni cambiar HTML durante la auditoría.
