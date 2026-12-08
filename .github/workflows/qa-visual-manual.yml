@@ -311,3 +311,70 @@ jobs:
           path: m7-source-media/
           if-no-files-found: error
           retention-days: 14
+
+  m7-rendered-evidence:
+    name: M7 · capturas renderizadas focalizadas
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar Playwright y Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Iniciar servidor HTTP
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/m7-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/m7-http.log
+          exit 1
+      - name: Capturar M7 en móvil y escritorio y medir figuras
+        run: |
+          mkdir -p resultados-qa-m7
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({headless:true});
+            const results = [];
+            for (const vp of [{name:'mobile-390',width:390,height:844},{name:'desktop-1440',width:1440,height:1000}]) {
+              const page = await browser.newPage({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:1});
+              const errors = [];
+              page.on('pageerror', error => errors.push(error.message));
+              const response = await page.goto('http://127.0.0.1:4173/modulos/modulo7.html',{waitUntil:'domcontentloaded',timeout:60000});
+              const accordions = page.locator('.accordion');
+              for (let i=0;i<await accordions.count();i++) { const item=accordions.nth(i); if (await item.getAttribute('aria-expanded')!=='true') await item.click(); }
+              await page.evaluate(async()=>{const imgs=[...document.images];imgs.forEach(img=>img.loading='eager');await Promise.all(imgs.map(img=>img.decode().catch(()=>null)));});
+              await page.waitForTimeout(250);
+              const metrics = await page.evaluate(()=>{
+                const d=document.documentElement,b=document.body;
+                const images=[...document.images].map(img=>{const r=img.getBoundingClientRect();return {src:img.getAttribute('src'),loaded:img.complete&&img.naturalWidth>0,naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,renderedWidth:Math.round(r.width),renderedHeight:Math.round(r.height),alt:img.getAttribute('alt')};});
+                const figures=[...document.querySelectorAll('.m7-source-figure')].map(f=>{const r=f.getBoundingClientRect();const img=f.querySelector('img');return {src:img?.getAttribute('src'),width:Math.round(r.width),height:Math.round(r.height),display:getComputedStyle(f).display,align:getComputedStyle(f).textAlign,caption:!!f.querySelector('figcaption')};});
+                const warning=document.querySelector('.warning-icon--m7')?.getBoundingClientRect();
+                const epc=document.querySelector('.m7-inline-indicator')?.getBoundingClientRect();
+                return {viewportWidth:innerWidth,documentWidth:Math.max(d.scrollWidth,b.scrollWidth),horizontalOverflow:Math.max(d.scrollWidth,b.scrollWidth)>innerWidth+1,imageCount:images.length,brokenImages:images.filter(x=>!x.loaded),missingAlt:images.filter(x=>x.alt===null||!x.alt.trim()),images,figures,m7ImageSequences:document.querySelectorAll('.image-sequence--m7').length,imageSequenceHints:document.querySelectorAll('.image-sequence-hint').length,warningIcon:warning?{width:Math.round(warning.width),height:Math.round(warning.height)}:null,epcIcon:epc?{width:Math.round(epc.width),height:Math.round(epc.height)}:null};
+              });
+              await page.screenshot({path:`resultados-qa-m7/m7-${vp.name}.png`,fullPage:true,animations:'disabled'});
+              results.push({viewport:vp,httpStatus:response?.status()??null,...metrics,pageErrors:errors});
+              await page.close();
+            }
+            await browser.close();
+            fs.writeFileSync('resultados-qa-m7/report.json',JSON.stringify({generatedAt:new Date().toISOString(),results},null,2));
+            console.log(JSON.stringify(results.map(r=>({viewport:r.viewport.name,httpStatus:r.httpStatus,images:r.imageCount,broken:r.brokenImages.length,overflow:r.horizontalOverflow,m7ImageSequences:r.m7ImageSequences,warningIcon:r.warningIcon,epcIcon:r.epcIcon,pageErrors:r.pageErrors})),null,2));
+            if(results.some(r=>r.httpStatus!==200||r.brokenImages.length||r.missingAlt.length||r.horizontalOverflow||r.pageErrors.length)) process.exitCode=1;
+          })().catch(error=>{console.error(error);process.exitCode=1;});
+          NODE
+      - name: Publicar capturas e informe M7
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-rendered-m7-${{ github.run_number }}
+          path: resultados-qa-m7/
+          if-no-files-found: error
+          retention-days: 14
