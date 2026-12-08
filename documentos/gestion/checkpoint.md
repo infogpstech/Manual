@@ -1224,3 +1224,11 @@
 - Auditoría M11 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `f6733ba3a0c691eca93e13d3e0d6322f35adf355`.
 - Sin cambios productivos ni modificaciones a `main`.
+
+## Continuidad — M12 (2026-12-08)
+
+- M12 actual: 28 imágenes en el módulo Dashcam JC371. El job «Chromium · estructura y figuras M12» y el job global `chromium-responsive` del run `48134449441` terminaron success.
+- `manual.html` no contiene referencias a JC371, Dashcam ni Jimi IoT; se registra `MAN-M12-SOURCE-001` para localizar la guía OEM y completar cotejo visual real.
+- `MAN-M12-IMG-001`: 10 imágenes tienen alt genérico o insuficiente. `MAN-M12-IMG-002`: se detectaron alts largos duplicados en secuencias y un logotipo Tracklink con alt que reproduce el texto de «Consideraciones finales».
+- Se registró metatexto estructural y referencia a la fuente en el contenido M12, manteniendo la advertencia técnica sobre la ubicación de montaje hasta confirmación OEM.
+- Commit de auditoría M12: `cb171dcc3e016953de3ff4e3aaa07ef40298b1ee`.
