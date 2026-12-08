@@ -37,11 +37,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: identificar causa compartida real (posición, altura, z-index, scroll-margin/offset o breakpoint) y corregir sin crear reglas duplicadas por módulo.
 - Aceptación: ningún encabezado queda tapado en 360, 390 y 768 px; escritorio 1366 px conserva el comportamiento; navegación por ancla y teclado no queda oculta.
 
-**MAN-CORR-A03 — Recuperar legibilidad de tabla eléctrica M1**
+**MAN-CORR-A03 — Recuperar legibilidad de tabla eléctrica M1 y condicionar hints al overflow real**
 - QA: 033, 054.
-- Archivos: `modulos/modulo1.html`, `assets/css/style.css`.
-- Acción: corregir ancho mínimo, contenedor de scroll y aviso de desplazamiento para que el desplazamiento exista cuando se indique; evitar compresión de columnas.
-- Aceptación: encabezados y celdas legibles; scroll horizontal interno real en móvil; aviso visible solo cuando corresponda; sin overflow de página.
+- Archivos: `modulos/modulo1.html`, `assets/css/style.css`, `assets/js/main.js`.
+- Acción: aplicar `table-scroll--wide` a la tabla de tres columnas; mostrar cada `.table-scroll-hint` solo si su wrapper anterior tiene `scrollWidth > clientWidth + 1`; actualizar al cargar, redimensionar y abrir paneles. Reutilizar la regla existente de min-width 520 px; no imponerla al glosario.
+- Aceptación: tabla eléctrica legible y desplazable en móvil; hint eléctrico aparece solo con overflow; hint del glosario oculto cuando no desborda; hints M8/M10/M11 condicionados al overflow real; sin overflow de página.
 
 **MAN-CORR-A04 — Corregir alineación del propósito y economía editorial M1**
 - QA: 029, 034.

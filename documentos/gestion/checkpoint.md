@@ -26,23 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-RESULTADO-088 (2026-12-07)
-- Workflow run 47937089125 completado con éxito en ambos jobs. Se renderizaron PDF/HTML pp.20–35 (16 páginas, 918×1188 px), Word Parte II párrafos 155–259 (páginas 6–15, 1102×1426 px) y M3 web a 360, 390, 768 y 1366 px.
-- Web M3: un acordeón expandido, 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow horizontal y 0 errores JS/consola.
-- Hallazgos: sticky «Contenido» cubre encabezado 3.1.6.1 en 360/390/768; tarjetas de procedimiento estrechas en móvil; el orden del procedimiento y del bloque baterías/voltaje difiere de fuente. Los grupos de imágenes horizontales muestran indicación de deslizamiento.
-- QA-VIS-013 se revalida y cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotografías reales de baterías; QA-VIS-042 permanece por orden de fotos/diagramas. QA-VIS-011/012 y asignación de herramientas/relé siguen pendientes.
-- Evidencia web: artefacto 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5. Evidencia Word: artefacto 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
-- M3 permanece EN CURSO. No se modificó el manual web ni los documentos fuente.
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-CIERRE-089 (2026-12-07)
 - M3 queda CERRADO en auditoría visual mediante QA-VIS-072. Evidencia: PDF/HTML pp.20–35, Word Parte II párrs.155–259, web 360/390/768/1366 px.
 - QA-VIS-013 se cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotos reales de baterías. QA-VIS-042 permanece por el orden de fotos/diagramas.
@@ -321,4 +304,17 @@
 - **Limitación:** el sitio completo no pudo cargarse por falta de resolución de red en el navegador local; integración visual real pendiente. No se declara validación integrada.
 - **Siguiente tarea:** MAN-CORR-A03 — legibilidad y desplazamiento de la tabla eléctrica M1. A02 mantiene pendiente confirmación integrada del sitio completo.
 - **HEAD anterior:** ae87770448ba6d7127ab31fefd625a38a301cd12. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A03-INICIO-119 (2026-12-07)
+- **Tarea:** MAN-CORR-A03 — corregir la legibilidad de la tabla eléctrica M1 y mostrar el aviso de desplazamiento solo cuando exista overflow real.
+- **Fase:** 1 — UX y diseño responsive. **Autorización:** continuidad aprobada por el responsable («continua»).
+- **Hallazgos:** QA-VIS-033 y QA-VIS-054; M1 §1.2.10, tabla de tres columnas.
+- **Auditoría de archivos:** modulos/modulo1.html líneas 288–302 (tabla eléctrica y hint), líneas 339–369 (glosario); assets/css/style.css líneas 157–159 (wrapper y min-width 520px solo para .table-scroll--wide), 324–325 (hint visible incondicionalmente en ≤700 px); assets/js/main.js SHA e983d990f11afa7cbe75bfa4bbb6f64e5bc88c55 (no contiene lógica de hints, pero se carga en los doce módulos).
+- **Causa:** el wrapper de la tabla eléctrica carece de .table-scroll--wide, por lo que no recibe min-width 520px y sus tres columnas se comprimen. El hint se muestra por breakpoint, no por overflow. La tabla de glosario (dos columnas) no desborda en 320/390 px, pero también muestra el hint.
+- **Dependencias:** M8, M10 y M11 también usan .table-scroll-hint; el ajuste global debe mostrar el aviso solo cuando el wrapper anterior tenga scrollWidth > clientWidth. Los doce módulos cargan main.js.
+- **Cambio mínimo planificado:** agregar .table-scroll--wide al wrapper de M1 §1.2.10; cambiar CSS para mostrar el hint mediante clase .is-visible; añadir en main.js medición de overflow con ResizeObserver, actualización al redimensionar y al abrir acordeones/hash. No cambiar textos técnicos ni las tablas de otros módulos.
+- **Previsualización preliminar:** con el wrapper wide, la tabla eléctrica tiene 520 px de ancho y desborda wrappers de 264 px (320 viewport) y 334 px (390 viewport); el glosario permanece ajustado al ancho y no desborda. El hint actual aparece en ambos por CSS, confirmando falso positivo en glosario.
+- **Tarea realizada en este commit:** auditoría focalizada y checkpoint de inicio; aún no se modifica código.
+- **Siguiente paso inmediato:** crear respaldos exactos de modulo1.html, style.css y main.js; aplicar el cambio mínimo y verificar mockup en 320/390/575/576/768/1366 px.
+- **HEAD anterior:** ddb48bc205be79341c567549ab4289f0d8267eec. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

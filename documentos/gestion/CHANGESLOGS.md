@@ -2570,3 +2570,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Mockup Playwright/Chromium: scroll a acordeones y subencabezado M3 en 390/768/1366; enlace correcto activo, otros módulos excluidos, hash intacto. Fallback probado en 390/1366. Capturas inspeccionadas.
 - Integración del sitio completo pendiente por falta de red en navegador local.
 - Próxima tarea: MAN-CORR-A03 — tabla eléctrica M1.
+
+## 2026-12-07 — Inicio MAN-CORR-A03: tabla eléctrica M1 y hints
+- Se auditó M1 §1.2.10 y el glosario, reglas de tabla/hint y el script común main.js.
+- Se confirmó que M1 no aplica table-scroll--wide, aunque CSS ya define min-width 520 px para ese modificador; el hint actual se muestra por breakpoint, no por overflow.
+- Se inspeccionaron los hints de M8, M10 y M11 y se confirmó que los doce módulos cargan main.js; el helper común debe medir el overflow real.
+- Se crearon Auditoria_MAN-CORR-A03.md, Plan_MAN-CORR-A03.md, Tareas_activas_55.md; se actualizó el backlog y maestro.
+- No se modificó código productivo en este commit. Próximo: respaldos exactos y corrección acotada.

@@ -470,3 +470,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-SELECTOR-087 (2026-12-07)
 - La revisión estática del M3 HTML confirmó que el encabezado 3.1.6.1 es h3, no h2. Se corrige el selector del render focalizado antes de aceptar evidencia; el primer run iniciado con h2 no se considerará válido si falla en esa comprobación.
 - El cambio es exclusivamente en el script auxiliar de QA. No modifica el manual web ni los recursos productivos.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-RENDER-RESULTADO-088 (2026-12-07)
+- Workflow run 47937089125 completado con éxito en ambos jobs. Se renderizaron PDF/HTML pp.20–35 (16 páginas, 918×1188 px), Word Parte II párrafos 155–259 (páginas 6–15, 1102×1426 px) y M3 web a 360, 390, 768 y 1366 px.
+- Web M3: un acordeón expandido, 38 imágenes cargadas, 0 rotas, 0 alt ausentes, 3 alt vacíos decorativos, 0 overflow horizontal y 0 errores JS/consola.
+- Hallazgos: sticky «Contenido» cubre encabezado 3.1.6.1 en 360/390/768; tarjetas de procedimiento estrechas en móvil; el orden del procedimiento y del bloque baterías/voltaje difiere de fuente. Los grupos de imágenes horizontales muestran indicación de deslizamiento.
+- QA-VIS-013 se revalida y cierra: m1_inspeccion_de_vehiculo_8.png contiene las dos fotografías reales de baterías; QA-VIS-042 permanece por orden de fotos/diagramas. QA-VIS-011/012 y asignación de herramientas/relé siguen pendientes.
+- Evidencia web: artefacto 16111408977, SHA-256 bcd047a033bfba4dae30569e7733071d1d2855d9ef2528695ab0b99923b9f5c5. Evidencia Word: artefacto 16112502131, SHA-256 159541c9bc6ddbe3c2aa2724d7784dbbcfbd70e8dce6f6440e4162277642dda6.
+- M3 permanece EN CURSO. No se modificó el manual web ni los documentos fuente.
