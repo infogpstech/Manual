@@ -2219,3 +2219,12 @@
 - Próximo paso inmediato: recuperar evidencia original de página 9 y resolverla en HTML/CSS; después completar el cotejo imagen por imagen del resto de M2 y repetir QA visual integral antes de cerrar el módulo.
 
 - Registro de tareas actualizado tras el PASS de Chromium M2 en commit `ec3f691c77e531c63082bee69cf43640b62ae80a`.
+
+
+## Checkpoint MAN-M2-IMG-ORDER-001 — orden original de modelos obsoletos implementado (2026-12-08)
+- Evidencia fuente: `documentos/fuentes/manual/manual009.png` renderizada e inspeccionada. La página presenta cuatro grupos en una fila: GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp.
+- Hallazgo resuelto en web: el recurso existente `m1_modelos_de_gps_y_sus_funciones_1.png` contiene GV55, GV300 y CalAmp; `_2.png` contiene GMT100. Antes, CalAmp aparecía antes de GMT100 por el orden de los dos recursos.
+- Implementación: HTML commit `ba0504098497c1ee40c0dec38cdad717aa5d2aa6`; CSS commit `12a322402078d99cae6f0364fcafea30fa03d0ba`. Se conservan los dos archivos de imagen existentes; el recurso compuesto _1 se presenta mediante dos ventanas CSS no destructivas (segmento izquierdo con GV55/GV300 y segmento derecho con CalAmp), con GMT100 entre ambos. No se crean archivos de imagen ni se altera el contenido original.
+- El grupo de modelos obsoletos ahora usa cuatro columnas equivalentes (la primera figura ocupa dos columnas) para respetar el orden fuente y mantener una sola fila.
+- QA pendiente tras estos commits: Chromium debe verificar crops, carga, proporción, visibilidad y ausencia de overflow en 320/360/390/430/768/850/1024/1440 px. El PASS anterior de M2 corresponde al commit anterior y no valida este cambio nuevo.
+- M2 sigue abierto hasta inspeccionar las nuevas capturas y terminar el cotejo integral de imágenes del módulo.
