@@ -37,7 +37,7 @@ const failures=[],results=[];
       parallelCaption:parallel?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       photoCaption:photos?.closest('figure')?.querySelector('figcaption')?.textContent.trim()||'',
       imageCount:images.length,brokenImages:images.filter(x=>!x.complete||x.naturalWidth===0).map(x=>x.getAttribute('src')),
-      missingAlt:images.filter(x=>!x.hasAttribute('alt')||!x.getAttribute('alt').trim()).map(x=>x.getAttribute('src')),
+      missingAlt:images.filter(x=>{const alt=x.getAttribute('alt');const decorative=alt===''&&x.classList.contains('warning-icon');return !x.hasAttribute('alt')||(!decorative&&!alt.trim());}).map(x=>x.getAttribute('src')),
       overflow:document.documentElement.scrollWidth>innerWidth,documentWidth:document.documentElement.scrollWidth,viewportWidth:innerWidth};
     });
     if(m.pairCount!==1||!m.pairContainsBoth||m.figureCount!==2||!m.seriesFirst||!m.parallelBeforePhotos)failures.push(`${width}px: orden/agrupación incorrectos`);

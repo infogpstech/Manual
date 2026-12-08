@@ -11426,3 +11426,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Las dos apariciones de `m1_modelos_de_gps_y_sus_funciones_1.png` son recortes front/rear intencionales del mismo compuesto; no se eliminaron.
 - QA Chromium focalizado de M2: PASS. Ubicaciones de micrófono quedan sujetas a validación OEM por airbags y privacidad de audio.
 - Auditoría: `Auditoria_imagenes_M2_MAN-IMG-M2-001.md`. Checkpoint actualizado.
+
+
+## 2026-12-08 — corrección de QA M3 para iconos decorativos
+- El test de secuencia de baterías marcaba tres iconos de advertencia con `alt=""` como texto alternativo ausente.
+- Se ajustó la validación: `alt=""` es válido únicamente para los elementos `.warning-icon`; el resto de imágenes informativas sigue requiriendo texto alternativo no vacío.
+- El reporte previo mostraba orden serie/paralelo, captions, columnas responsive y carga de imágenes correctos; el fallo era un falso positivo de accesibilidad.
+- Checkpoint actualizado en el mismo commit.
