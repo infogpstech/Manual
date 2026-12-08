@@ -84,3 +84,11 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - No se localizaron menciones de Toyota, Lexus ni Mini en el texto extraído de las partes I–VII.
 - Los tres apartados actuales de M10 son advertencias generales y no contienen pinouts ni instrucciones específicas de conexión. Se conservaron sin atribuirles respaldo documental no localizado.
 - Estado: trazabilidad parcial; confirmar si Toyota/Lexus y Mini son ampliaciones aprobadas o si deben retirarse en una etapa autorizada.
+
+
+## Aclaración de alcance — 2026-12-08
+
+- Se ajustó el párrafo introductorio de M10 para indicar que las tres secciones contienen precauciones generales y no procedimientos específicos por marca/modelo ni sustituyen documentación OEM.
+- Se mantienen los apartados VAG, Toyota/Lexus y BMW/Mini sin pinouts ni instrucciones de conexión. La trazabilidad de Toyota/Lexus y Mini sigue sin respaldo textual localizado en Partes I–VII.
+- Commit HTML: `35f2699a5cabd420101d40821574b56b69ce6aee`.
+- Estado: PARCIAL; la aclaración reduce el riesgo de interpretar los apartados como procedimientos OEM, pero falta confirmar si las marcas no citadas son ampliaciones aprobadas.
