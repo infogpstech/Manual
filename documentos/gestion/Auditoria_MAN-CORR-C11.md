@@ -24,3 +24,7 @@ Script `scripts/qa/m12-structure-visual.cjs` y job Chromium para 390/768/1366 px
 - Única incidencia: el test consultaba `table[aria-label]`, pero el `aria-label` pertenece al contenedor `div.table-scroll`. El HTML muestra 13 patrones LED distribuidos en rojo/verde/azul/blanco; el selector del test no encontraba los cuatro `th scope=rowgroup`.
 - Corrección: apuntar a `div[aria-label*="Estados de los indicadores LED"] table tbody th[scope="rowgroup"]`. No se modifica la tabla ni sus datos.
 - Repetición Chromium pendiente.
+
+
+## 5. Revisión visual de evidencia — tabla LED móvil
+La captura M12 móvil (artifact `16135220043`) mostró que la tabla de cuatro columnas se comprimía demasiado y partía palabras en varias líneas, aunque no había overflow de página. Se añade ancho mínimo de 760 px al elemento table dentro del contenedor horizontal desplazable. El usuario puede desplazar la tabla en móvil/tablet y el documento mantiene ancho de viewport.

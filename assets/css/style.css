@@ -459,6 +459,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .manual-layout .led-green{color:#16a34a}
 .manual-layout .led-blue{color:#2563eb}
 .manual-layout .led-white{color:#475569}
+.manual-layout .table-scroll[aria-label*="Estados de los indicadores LED"] table{min-width:760px}
 @media(max-width:640px){
  .manual-layout .m12-photo-pair,.manual-layout .m12-cellular-figure{grid-template-columns:minmax(0,1fr)}
  .manual-layout .m12-cellular-figure .m12-phone-frame{justify-self:center}

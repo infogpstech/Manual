@@ -18,3 +18,7 @@ Encabezados y tabla en secuencia; LED rojo/verde/azul/blanco; cero marcadores du
 
 ## Ajuste de QA tras primera ejecución
 El primer recorrido pasó todos los criterios de orden, responsive, duplicación, figura celular, imágenes/alt y overflow. Falló solo la consulta del test que buscaba aria-label en el elemento table, aunque está correctamente en el div contenedor. Selector corregido; repetir Chromium.
+
+
+## Ajuste de legibilidad móvil
+La inspección de la captura móvil detectó compresión excesiva de la tabla LED. Añadir `min-width:760px` al table dentro del contenedor `overflow-x:auto`; verificar scroll interno en 390/768 y ausencia de overflow de documento. La tabla debe ocupar 760 px en escritorio.
