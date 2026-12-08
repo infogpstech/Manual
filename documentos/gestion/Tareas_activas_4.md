@@ -181,7 +181,15 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Alcance: volver a comparar cada módulo del 1 al 12 con PDF/Word y HTML fuente; revisar imágenes fuera de contexto, orden, posición respecto del texto, tamaño, proporción, alineación, recortes, iconos, tablas, títulos, navegación y scroll horizontal en móvil/escritorio.
 - Los resultados de auditorías anteriores se conservan como antecedentes, pero no se consideran aprobación de este recorrido nuevo.
 - Restricción de fase: solo observación, comparación visual y registro; no editar contenido, HTML, CSS, JS ni medios productivos durante la auditoría.
-- Requisito de implementación posterior: trasladar el glosario desde M1 al final del manual web, después de M12, manteniendo navegación y anclas.
+- Requisito de implementación: trasladar el glosario desde M1 al final del manual web, después de M12, manteniendo navegación y anclas. Implementado en M1.
 - Términos nuevos: ACC, accesorios, ignición (IGN), START (aclarar que «STAR» se normaliza si el responsable se refiere a START) y SHOCK (apagado mediante halar un cable designado; no generalizar el método ni inventar un mecanismo).
-- M1: fuentes HTML p.5–8 localizadas; tres iconos de advertencia inventariados; pendiente render comparativo y revisión visual real. Auditoría: `Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`.
+- M1: revisión focalizada identificó tres iconos de aviso y ningún otro recurso `img`; glosario trasladado al final de M12 con cinco términos nuevos. Pendiente inspección visual responsive final. Auditoría: `Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`.
 - Criterios de avance: completar un módulo, registrar hallazgos y tareas, luego pasar al siguiente. No declarar módulo aprobado sin evidencia visual comparativa.
+
+
+### MAN-M1-GLOSSARY-END-001 — implementación completada
+- Estado: IMPLEMENTADO; revisión visual responsive focalizada pendiente.
+- El glosario completo se retiró de M1 y se añadió después de «Consideraciones finales» en M12, conservando la tabla original.
+- Términos agregados: ACC (accesorios), Accesorios, Ignición (IGN), SHOCK (ahogador) y START (arranque).
+- El índice lateral identifica el nuevo acordeón como tema final de M12 mediante el comportamiento existente de `navigation.js`; no se modificó el script de navegación.
+- Próximo paso: revisión visual focalizada y continuidad con M2, especialmente imágenes fuera de contexto y scroll horizontal.

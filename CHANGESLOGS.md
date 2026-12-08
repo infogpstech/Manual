@@ -176,3 +176,11 @@
 - Se confirma orden, composición y correspondencia de figuras de desmontaje; nota amarilla en el bloque de daños accidentales y triángulo rojo reservado para riesgo eléctrico.
 - QA run 48162724041, artifact 16219190560 PASS en siete viewports; 8 imágenes, cero rotas/alt ausentes/overflow/errores.
 - Se cierra MAN-M6-VISUAL-002 para el alcance visual; sin cambios productivos durante la auditoría.
+
+
+## 2026-12-08 — MAN-M1-GLOSSARY-END-001
+- `modulos/modulo1.html`: retirado el acordeón del glosario operativo.
+- `modulos/modulo12.html`: añadido el glosario después de «Consideraciones finales», conservando el contenido existente y agregando ACC, Accesorios, Ignición (IGN), SHOCK (ahogador) y START (arranque).
+- `Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`, `Tareas_activas_4.md` y `checkpoint.md`: el ciclo se aclara como auditoría focalizada seguida de implementación inmediata; se registra el resultado M1.
+- Navegación: reutiliza la enumeración existente de acordeones; no se modifica JavaScript.
+- Comparación estructural estática completada; inspección visual responsive pendiente.

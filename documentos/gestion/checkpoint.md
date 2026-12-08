@@ -1867,3 +1867,16 @@
 - Se confirma orden y composición: herramientas y moldura p.38; tres fotos de cubierta, panel de fusibles y tres fotos de tablero p.39. El triángulo amarillo aparece después de la secuencia y antes de reinstalación; el rojo queda en la advertencia eléctrica.
 - QA PASS en 7 viewports, 8 imágenes, cero rotas/alt ausentes/overflow/errores. MAN-M6-VISUAL-002 cerrado para composición e iconografía.
 - M5 siguiente: fuentes p.35–36 ya inspeccionadas; falta capturar y comparar la web actual a 390/1440 px. Hallazgo MAN-M5-EDIT-002 en revisión editorial.
+
+
+## Checkpoint MAN-M1-GLOSSARY-END-001 — auditoría focalizada e implementación inmediata (2026-12-08)
+
+- Se corrige la interpretación del ciclo: auditoría focalizada por módulo, seguida inmediatamente por implementación de los hallazgos confirmados. No se espera a auditar los doce módulos para comenzar a corregir.
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD base de implementación: `81a47492b2f1d5d2b5d267289932240ad77af60e`; `main` permanece intacta.
+- M1: auditoría focalizada identificó tres imágenes, todas iconos de advertencia dentro de sus bloques; no se encontraron otras figuras `img` desplazadas de contexto en este módulo.
+- Implementación: glosario eliminado de M1 y trasladado al final de M12, después de «Consideraciones finales».
+- Se conservaron 31 filas previas y se agregaron 5 entradas: ACC (accesorios), Accesorios, Ignición (IGN), SHOCK (ahogador) y START (arranque).
+- Backup blobs exactos previos: M1 `25412ed5d6e3799b389b86010d7d0de4832dbdc4`; M12 `ebbb5cd5798a9e1ccf783df7f296ce9501a58c85`.
+- Comparación estática: glosario ausente en M1; una única tabla al final de M12; cinco términos añadidos. El índice lateral lo incorpora mediante el recorrido de acordeones ya existente.
+- Inspección visual responsive final pendiente; no declarar M1 cerrado hasta revisar 390 px y escritorio.
+- Siguiente etapa: auditoría focalizada e implementación inmediata de M2, atendiendo imágenes fuera de contexto y scroll horizontal reportado.
