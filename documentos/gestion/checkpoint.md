@@ -2290,3 +2290,6 @@
 - Registro de tareas M3 y changelog actualizados en commits `d220a508a6bd059a5ae4d73df995155aede55791` y `1078027863052ad2d6b233670646f2267b57d961`.
 
 - Auditoría visual M3 creada en `documentos/gestion/Auditoria_MAN-M3-VIS-010.md`, commit `1d178d84b08ecde4a0a129142ff41de17f86d8fc`.
+
+- Refinamiento M3 adicional: carga diferida `loading=lazy`/decoding async para las figuras interiores _16–_19 y exteriores _21/_22, HTML commit `cb917bb8e89a647b91d9a451e2bd77d882866dbd`.
+- Extractor corregido: el segundo intento detectó que el alt vigente de image17 era más descriptivo que la constante del script; constante sincronizada en commit `2260f82018fbce2219a2ac61facd39e2859b4400`. Nuevo workflow extracción run `48190983497` pendiente; el run anterior `48190565031` falló únicamente por esa discrepancia de alt.
