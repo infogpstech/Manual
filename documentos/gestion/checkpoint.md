@@ -1712,3 +1712,13 @@
 - QA técnico: 4 imágenes, 0 rotas, 0 overflow, 0 errores JS/consola; no acredita fidelidad de composición. M11 mantiene pendiente privacidad del formulario rellenado.
 - Evidencia: artifact `qa-visual-render-m11-st907-34`, ID `16213143111`; SHA-256 `02c9b2f484aaf5f66d2bc52333612152835d5bfed4f45c7aa21e87975666d731`.
 - Próximo paso inmediato: auditar HTML/CSS afectados, crear respaldo exacto y ejecutar MAN-M11-LAYOUT-005 en la rama de trabajo.
+
+
+## Checkpoint MAN-M11-LAYOUT-005 — respaldo previo a implementación (2026-12-08)
+
+- HEAD base: `a4fcb5ce69f01c7de2a2dd3157c41c7493b198f6`; rama `redesign/manual-ux-2026-11-30`.
+- Auditoría previa: MAN-M11-LAYOUT-004-AUDIT registrada en el commit `a4fcb5ce69f01c7de2a2dd3157c41c7493b198f6`.
+- Respaldo exacto del HTML: `documentos/gestion/respaldo/2026-12-08_MAN-M11-LAYOUT-005/modulo11.html`, blob SHA `b82e7eb105464817a043c9115fde31f5c2afa4d2`; SHA original `b82e7eb105464817a043c9115fde31f5c2afa4d2`.
+- Respaldo exacto del CSS: `documentos/gestion/respaldo/2026-12-08_MAN-M11-LAYOUT-005/style.css`, blob SHA `d983c965bffad0298d9ef5ac5a373b7f50406fb1`; SHA original `d983c965bffad0298d9ef5ac5a373b7f50406fb1`.
+- Se leyeron el HTML completo de M11 y la hoja CSS compartida; la intervención queda limitada al contenedor de figuras M11 y sus reglas CSS específicas. No modificar estilos compartidos ni otros módulos.
+- Próximo paso: restaurar el flujo fuente (dispositivo junto al texto; arnés debajo del bloque explicativo) y validar render comparativo.
