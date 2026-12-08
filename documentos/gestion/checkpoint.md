@@ -2295,3 +2295,13 @@
 - Extractor corregido: el segundo intento detectó que el alt vigente de image17 era más descriptivo que la constante del script; constante sincronizada en commit `2260f82018fbce2219a2ac61facd39e2859b4400`. Nuevo workflow extracción run `48190983497` pendiente; el run anterior `48190565031` falló únicamente por esa discrepancia de alt.
 
 - Auditoría M3 actualizada con refinamiento y bloqueo anterior del extractor en commit `e0a78b7e85b06ea8b043d96bc33e1bfe52f48967`.
+
+
+## Checkpoint MAN-M3-VIS-011 — actualización de QA y trazabilidad de relé (2026-12-08)
+- QA focalizado de imágenes M3 en run `48190983531`: PASS; las imágenes 1–3/EPC y figuras 14–15 cargaron y cumplieron sus comprobaciones.
+- QA de baterías del mismo run: FAIL por 7 incidencias en tres viewports, todas relacionadas con expectativas antiguas: esperaba una columna de diagramas, dos referencias recortadas a _8 y captions separados para serie/paralelo. La fuente p.33 muestra diagramas juntos y una sola composición fotográfica; no es un defecto de la implementación, sino test desactualizado.
+- Se actualizó `scripts/qa/m3-battery-sequence.cjs` en commit `08bae8a9f5649037e8b2d9a4a4b725374ac988a0`: ahora valida una foto compuesta _8, diagramas 2 columnas >850 px / 1 columna móvil, galería interior 2×2, exteriores verticales y orden de voltaje.
+- Se añadió etiqueta accesible al compuesto de baterías en HTML commit `8f82e7d129a699e98399cb4e97ef592c2ff436b9`.
+- El extractor volvió a bloquearse por una validación literal del alt de image17 pese a que el contenido ya estaba actualizado. Se sustituyó por validación de términos semánticos en script commit `a116844a166a14973a5fad72e90e921b6a5f4e78`.
+- Alt del relé corregido para no afirmar que ambos relés son de 24 V: HTML commit `5a4c958809926e00476c360d0ad75d3c04771be7`.
+- QA y extracción nuevos pendientes en el último commit. M3 sigue abierto.
