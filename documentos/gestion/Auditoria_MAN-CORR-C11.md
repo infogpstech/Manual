@@ -28,3 +28,11 @@ Script `scripts/qa/m12-structure-visual.cjs` y job Chromium para 390/768/1366 px
 
 ## 5. Revisión visual de evidencia — tabla LED móvil
 La captura M12 móvil (artifact `16135220043`) mostró que la tabla de cuatro columnas se comprimía demasiado y partía palabras en varias líneas, aunque no había overflow de página. Se añade ancho mínimo de 760 px al elemento table dentro del contenedor horizontal desplazable. El usuario puede desplazar la tabla en móvil/tablet y el documento mantiene ancho de viewport.
+
+
+## 6. Accesibilidad detectada en axe-core — 2026-12-08
+El primer escaneo M12 (run 47985648910, artifact 16135180521) encontró:
+- `heading-order` moderada: los títulos principales 01–06 usaban h3 después del h1 del módulo. Se elevan a h2; los subtítulos 4.1 y 4.7 permanecen h3.
+- `color-contrast` seria: figcaption dentro del marco de teléfono heredaba gris oscuro sobre fondo oscuro. Se fija color claro #f9fafb.
+- `aria-prohibited-attr` quedó como incompleto, no violación: 13 patrones LED usaban aria-label en span genérico. Los patrones son decorativos porque color/estado ya están en celdas semánticas; se cambia a aria-hidden=true y se elimina aria-label.
+- Se oscurece el verde LED a #15803d para mantener contraste legible.

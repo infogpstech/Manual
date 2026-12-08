@@ -25,19 +25,22 @@ const results = [];
         await page.evaluate(async()=>Promise.all(Array.from(document.images).map(img=>img.decode().catch(()=>null))));
         const metrics=await page.evaluate(()=>{
           const txt=e=>e?.textContent?.trim()||'';
-          const hs=Array.from(document.querySelectorAll('.text-block h3')).map(txt);
+          const hs=Array.from(document.querySelectorAll('.text-block h2')).map(txt);
           const expected=['01 / Descripción General','02 / Componentes','03 / Información de operación','04 / Instalación','05 / Funciones Básicas','06 / Orden de trabajo'];
           const idx=expected.map(x=>hs.findIndex(y=>y.includes(x)));
           const orderOk=idx.every((v,i)=>v>=0&&(i===0||v>idx[i-1]));
-          const h=x=>Array.from(document.querySelectorAll('h3')).find(n=>txt(n).includes(x));
+          const h2=x=>Array.from(document.querySelectorAll('h2')).find(n=>txt(n).includes(x));
+          const h3=x=>Array.from(document.querySelectorAll('h3')).find(n=>txt(n).includes(x));
           const b=x=>Array.from(document.querySelectorAll('button.accordion')).find(n=>txt(n).includes(x));
           const after=(a,c)=>!!(a&&c&&(a.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_FOLLOWING));
-          const h03=h('03 / Información de operación'),h04=h('04 / Instalación'),params=document.querySelector('[aria-label="Tabla 4 — Parámetros de operación — Dashcam JC371"]');
-          const h47=h('4.7 Pruebas de funcionamiento'),b46=b('4.6 Instalación'),bV1=b('1. Verificación');
-          const h05=h('05 / Funciones Básicas'),bV4=b('4. Verificación de las cámaras'),b51=b('5.1 Operación');
-          const h06=h('06 / Orden de trabajo'),b52=b('5.2 Funciones'),b61=b('6.1 Registro');
+          const h03=h2('03 / Información de operación'),h04=h2('04 / Instalación'),params=document.querySelector('[aria-label="Tabla 4 — Parámetros de operación — Dashcam JC371"]');
+          const h47=h3('4.7 Pruebas de funcionamiento'),b46=b('4.6 Instalación'),bV1=b('1. Verificación');
+          const h05=h2('05 / Funciones Básicas'),bV4=b('4. Verificación de las cámaras'),b51=b('5.1 Operación');
+          const h06=h2('06 / Orden de trabajo'),b52=b('5.2 Funciones'),b61=b('6.1 Registro');
           const ledClasses=['led-red','led-green','led-blue','led-white'];
           const ledPatterns=ledClasses.map(x=>document.querySelectorAll('.led-pattern.'+x).length);
+          const ledAriaLabels=document.querySelectorAll('.led-pattern[aria-label]').length;
+          const ledAriaHidden=document.querySelectorAll('.led-pattern[aria-hidden="true"]').length;
           const ledWrapper=document.querySelector('div[aria-label*="Estados de los indicadores LED"]');
           const ledTable=ledWrapper?.querySelector('table');
           const ledTableWidth=ledTable?.getBoundingClientRect().width||0;
@@ -58,7 +61,7 @@ const results = [];
           const imgs=Array.from(document.images);
           return {expected,idx,orderOk,parameterTableAfter03:after(h03,params),parameterTableBefore04:after(params,h04),
             h47After46:after(b46,h47),h47BeforeV1:after(h47,bV1),h05AfterV4:after(bV4,h05),h05Before51:after(h05,b51),
-            h06After52:after(b52,h06),h06Before61:after(h06,b61),ledRows,ledPatterns,duplicateMarkers,
+            h06After52:after(b52,h06),h06Before61:after(h06,b61),ledRows,ledPatterns,ledAriaLabels,ledAriaHidden,duplicateMarkers,
             pairCount:pairs.length,pairFigures,pairColumns,cellularFigureCount:cellImgs.length,screenCount:screenImgs.length,
             deviceCount:deviceImgs.length,phoneNaturalWidth:phone?.naturalWidth||0,phoneRenderedWidth:Math.round(phoneWidth),
             cellularColumns:cellCols,badOcr,imageCount:imgs.length,

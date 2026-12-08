@@ -454,9 +454,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .manual-layout .m12-cellular-figure img{display:block;width:100%;height:auto;object-fit:contain}
 .manual-layout .m12-cellular-figure .m12-phone-frame{box-sizing:border-box;max-width:340px;margin-inline:auto;padding:6px;border:8px solid #1f2937;border-radius:20px;background:#111827}
 .manual-layout .m12-cellular-figure .m12-phone-frame img{max-width:100%;border-radius:6px}
+.manual-layout .m12-cellular-figure .m12-phone-frame figcaption{color:#f9fafb}
 .manual-layout .led-pattern{display:inline-block;font-size:1.15rem;letter-spacing:.12em;line-height:1.5;white-space:nowrap}
 .manual-layout .led-red{color:#dc2626}
-.manual-layout .led-green{color:#16a34a}
+.manual-layout .led-green{color:#15803d}
 .manual-layout .led-blue{color:#2563eb}
 .manual-layout .led-white{color:#475569}
 .manual-layout .table-scroll[aria-label*="Estados de los indicadores LED"] table{min-width:760px}

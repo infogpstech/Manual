@@ -22,3 +22,11 @@ El primer recorrido pasó todos los criterios de orden, responsive, duplicación
 
 ## Ajuste de legibilidad móvil
 La inspección de la captura móvil detectó compresión excesiva de la tabla LED. Añadir `min-width:760px` al table dentro del contenedor `overflow-x:auto`; verificar scroll interno en 390/768 y ausencia de overflow de documento. La tabla debe ocupar 760 px en escritorio.
+
+
+## Ajustes de accesibilidad
+- Secciones principales 01–06 usan h2; subsecciones 4.1/4.7 h3.
+- Caption del marco telefónico en #f9fafb sobre fondo oscuro.
+- Patrones LED decorativos usan aria-hidden=true, sin aria-label en span genérico; tabla aporta color y estado textual.
+- Verde ajustado a #15803d.
+- Repetir axe-core y QA Chromium tras commit.
