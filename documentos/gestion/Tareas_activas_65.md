@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** 14 FIGURAS ORIGINALES INCORPORADAS; validación visual integrada y QA responsive pendientes.
+- **Estado:** COMPLETADA — 14 figuras originales incorporadas y QA responsive/accesibilidad M2 PASS.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-C05-INICIO-136.
 
 ### Hallazgos y acciones
@@ -52,8 +52,16 @@
 5. No se modifica contenido técnico ni se altera la fuente DOCX/PDF.
 6. Diff acotado, respaldo exacto, Code Review y verificación de referencias.
 
+### Resultado de validación integrada — 2026-12-08
+- QA visual run 47973710823, commit probado 58b72ce6670fe94b2eeb0a94651e1dbbe69063e7: producción M2 en 320, 360, 390, 430, 768, 850, 1024 y 1440 px; HTTP 200 en todos; cero overflow horizontal, cero imágenes rotas y cero alt ausentes.
+- Cobertura M2: 36 imágenes cargadas; 5 secuencias dinámicas con 16 imágenes; seis galerías periféricas con 14 figuras originales verificadas.
+- QA de accesibilidad/navegación run 47973710823: 230/230 controles PASS, cero fallos; navegación y teclado PASS.
+- Orden botón de pánico confirmado: redondo (_2), rectangular (_1), empalme (_3), instalado (_4).
+- El workflow visual global finalizó FAIL por incidencias ajenas a M2 (M1/M3–M7/M8–M11); el informe no contiene fallos etiquetados M2. M7 y otros módulos permanecen en tareas independientes.
+- Cierre de C05: los criterios específicos de M2 quedan cumplidos; no se declara PASS global del manual ni se atribuye el fallo global a C05.
+
 ### Siguiente tarea
-Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individuales y completar su incorporación. No saltar a C06 mientras C05 siga parcialmente bloqueada.
+MAN-CORR-C06 — completar fidelidad de contenido de antena, micrófono, parlante y sensores; auditar afirmaciones CAN/BCM sin fuente directa.
 
 
 ### Mapeo de medios originales confirmado

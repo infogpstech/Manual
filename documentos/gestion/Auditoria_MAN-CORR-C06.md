@@ -1,0 +1,59 @@
+# Auditoría focalizada — MAN-CORR-C06: periféricos M2 y afirmaciones CAN/BCM
+
+- Fecha: 2026-12-08.
+- Rama: redesign/manual-ux-2026-11-30.
+- Checkpoint de inicio: MAN-CP-MAN-CORR-C06-INICIO-149.
+- Fuentes: Manual Borrador_parte VI.docx (párrs. 236–286); Manual Borrador_parte VII.docx (párrs. 4–133); Manual Borrador_parte I.docx (párrs. 222–320); Parte V (párrs. 164–169). Inventario/contexto del artefacto fuentes-texto-trazabilidad del workflow 47971849430.
+- Web: modulos/modulo2.html, secciones 2.3.2–2.3.6 y 2.4.
+
+## 1. Hallazgos por bloque
+
+### 2.3.2 Antena GPS externa
+- Fuente Parte VI: ¶236–251. GV310LAU: antena externa necesaria en las condiciones descritas; GV300W: recomendada en baja cobertura GNSS o disponibilidad limitada como 2G. Conector tipo F roscado; enroscar firmemente sin forzar ni doblar excesivamente el cable. Evitar obstáculos metálicos; discreción y fijación firme. No ocultar antena y unidad GPS en el mismo lugar. No cortar, modificar ni extender el cable.
+- Web actual: expresa compatibilidad general y nombra GV310LAU/GV300W; omite la referencia a redes 2G, el tipo de conector F, evitar dobleces excesivos y la prohibición explícita de ocultar ambos elementos juntos.
+- Corrección: restituir detalles exactos y la distinción entre requisito GV310LAU y recomendación GV300W, sin generalizar a otros modelos.
+
+### 2.3.3 Servicio de micrófono
+- Fuente Parte VI: ¶255–286. Compatibilidad GV300W/GV310LAU; dos conductores esmaltados con puntas estañadas; rojo al pin 1 (MICP), dorado al pin 2 (AGND), asociado al conductor gris con línea negra del arnés. Verificar colores/pines antes de conectar.
+- Fuente Parte VII: ¶4–7. Soldadura con estaño recomendada; cubrir por completo cada unión por separado con termorretráctil o cinta aislante. Si no es posible soldar, se permite empalme tipo cola de rata, con aislamiento individual.
+- Fuente Parte VII: ¶10–42. Dos ubicaciones de referencia: esquina superior izquierda del parabrisas y panel central de luz de cabina si hay espacio; mantener oculto, firme y con captación adecuada.
+- Fuente Parte VII: ¶45–54. Servicio a solicitud del cliente; discreción/confidencialidad; comunicaciones solo con el titular del contrato y sin terceros; evitar revelar recorrido/ubicación.
+- Web actual: no muestra el detalle textual rojo/MICP y dorado/AGND, ni la asociación del AGND con gris/línea negra. El párrafo de unión añade «estándar mecánico automotriz vigente» sin referencia fuente. La sección de autorización introduce «representante formalmente autorizado» y «normativa aplicable», expresiones no respaldadas por los párrafos fuente y contrarias a la norma editorial del repositorio, que prohíbe requisitos legales/autorizaciones añadidos.
+- Corrección: restituir pines/conductores, preferencia de soldadura y aislamiento individual, con cola de rata solo como alternativa descrita. Ajustar confidencialidad al alcance fuente, sin lenguaje legal añadido.
+
+### 2.3.4 Servicio de parlante
+- Fuente Parte VII: ¶54–89. Función de comunicación operador-conductor; compatibilidad GV300W/GV310LAU; rojo alimentación positiva, negro GND; blanco al pin 9 morado y azul al pin 10 morado con línea negra; se recomienda derivar alimentación desde el arnés del GPS evitando conexiones flojas/expuestas; soldadura con estaño recomendada para señales de audio y preparación previa fuera de las instalaciones; ubicación detrás de paneles del tablero, fijación al bastidor/tubo metálico fijo, propagación sonora, no fijar a paneles móviles ni bloquear acceso de diagnóstico/mantenimiento.
+- Web actual: conserva compatibilidad, señales de audio, ubicación/fijación y precauciones, pero omite el detalle textual de alimentación roja/negra y la recomendación concreta de derivar alimentación desde el arnés; presenta el método de unión como genérico y no conserva expresamente la recomendación de soldar las señales de audio.
+- Corrección: añadir solo las asignaciones y recomendaciones expresas de la fuente; no convertirlas en pinout universal ni añadir requisitos no documentados.
+
+### 2.3.5 Buzzer
+- Fuente Parte VII: ¶95–110. Alerta audible según evento configurado; ejemplo de exceso de velocidad; negro a GND; rojo a salida programable, como referencia habitual pin 7/cable café; comprobar pin y comportamiento de salida.
+- Web actual: conserva el ejemplo, polaridad, pin 7/cable café y la condición de confirmar compatibilidad.
+- Resultado: conforme en el alcance cotejado; no cambiar texto ni asignación.
+
+### 2.3.6 Sensores
+- Temperatura — fuente Parte VII ¶113–122: medición/registro en tiempo real; aplicación en cargas refrigeradas; requiere módulo adicional; módulo y sensor deben configurarse y asociarse al GPS para transmitir datos a plataforma. La fuente deja ambigua la conexión con el arnés (¶122), por lo que no se debe inventar pinout.
+- Web actual: describe uso y configuración, pero rebaja «requiere un módulo adicional» a «puede requerir».
+- Corrección: restituir que la integración descrita requiere módulo adicional y configuración/asociación; conservar la ausencia de pinout y la ambigüedad de conexión como límite.
+- Nivel combustible — fuente Parte VII ¶125–133: compatibilidad descrita para GV300W/GV310LAU; uso poco frecuente; instalación y calibración varían por sensor; consultar documentación específica.
+- Web actual: conserva el alcance y la advertencia de variabilidad.
+- Resultado: conforme; no añadir método, conexión ni calibración.
+
+### 2.4 Redes CAN/LIN y BCM
+- Web actual: añade «par trenzado», «nunca pinchar con lámpara de prueba» y atribuye al BCM administración de cierre/apertura de seguros.
+- Fuente Parte I ¶474–475: identifica riesgos de quemar salidas lógicas de BCM/ECU y alterar redes multiplexadas/CAN; no contiene en esos párrafos una guía explicativa de CAN/LIN ni atribuye al BCM control universal del cierre.
+- Fuente Parte V ¶164–169: menciona intervención de BCM para determinados métodos de apagado, pero no respalda la explicación de CAN/LIN ni la afirmación concreta de gestión de seguros.
+- Decisión: no eliminar ni ampliar esas afirmaciones por inferencia. Dejarlas identificadas como añadidos sin trazabilidad directa y solicitar aprobación/fuente técnica escrita antes de publicarlas como especificación del manual.
+
+## 2. Restricciones
+- No cambiar pinouts, polaridades, colores ni compatibilidades fuera de lo escrito en la fuente.
+- No agregar requisitos legales, autorizaciones individuales ni interpretación normativa.
+- No introducir procedimiento de instalación/calibración de sensores de nivel.
+- No completar la conexión de sensor de temperatura porque la fuente no define el arnés.
+- No modificar documentos fuente DOCX/PDF.
+- No modificar la sección CAN/BCM hasta recibir aprobación escrita.
+
+## 3. Archivos auditados
+- modulos/modulo2.html: bloques 2.3.2–2.3.6 y 2.4.
+- Fuentes extraídas: Parte VI y VII DOCX, Parte I DOCX y Parte V DOCX.
+- No se modificó código productivo durante esta auditoría.

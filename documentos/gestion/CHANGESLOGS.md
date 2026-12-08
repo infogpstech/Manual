@@ -2760,3 +2760,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió la aserción obsoleta 34×34 para validar triángulos 34×37 y escala responsive clamp(34px,8vw,80px).
 - Incidencias restantes de M4/M7/M11 se separan de C05.
 - Próximo: repetir QA visual y cerrar C05 si M2 permanece sin incidencias.
+
+## 2026-12-08 — Cierre MAN-CORR-C05 y comienzo MAN-CORR-C06
+- C05: 14 figuras originales en seis galerías M2, orden de botón de pánico correcto; QA visual de M2 PASS en 8 viewports (320–1440 px), sin overflow, imágenes rotas ni alt ausentes. Accesibilidad/navegación 230/230 PASS.
+- El run global 47973710823 terminó FAIL por incidencias de otros módulos; no hay fallos M2. C05 se cierra dentro de su alcance.
+- C06: cotejo Parte VI ¶236–286, Parte VII ¶4–133, Parte I ¶222–320/474–475 y Parte V ¶164–169. Auditoría y plan creados.
+- Cambios a implementar: detalles fuente de antena, micrófono MICP/AGND y aislamiento, alimentación/soldadura del parlante y módulo adicional del sensor de temperatura. Buzzer y sensor de nivel conformes.
+- Afirmaciones CAN/LIN/BCM no trazadas directamente quedan pendientes de aprobación; no se editarán por inferencia.
+- Próximo: respaldo exacto y edición acotada de modulo2.html.

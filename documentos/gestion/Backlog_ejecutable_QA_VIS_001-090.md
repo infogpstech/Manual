@@ -125,11 +125,11 @@ Cada paquete puede dividirse en commits atómicos por archivo. Los criterios de 
 - Acción: ordenar botón de pánico como fuente (redondo, rectangular, empalme, instalado). Restituir figuras originales de antena, micrófono, parlante, buzzer, temperatura y nivel. Auditoría confirma que no existen archivos individuales equivalentes en assets/images; los PNG disponibles son páginas completas manual084–090. Extraer desde DOCX/PDF originales, verificar visualmente y hash antes de incorporar; no recrear ni sustituir por páginas completas.
 - Aceptación: orden fuente restaurado; cada figura original junto a su texto, sin sustitución por iconos ni recreación; pinout y colores conservados; C05 no cierra mientras la extracción siga bloqueada.
 
-**MAN-CORR-C06 — Antena, micrófono, parlante y sensores**
+**MAN-CORR-C06 — Antena, micrófono, parlante y sensores; revisar CAN/BCM**
 - QA: 060, 065, 066, 067.
 - Archivo: `modulos/modulo2.html`.
-- Acción: completar detalles fuente de antena, micrófono MICP/AGND, aislamiento, preparación/alimentación del parlante y condiciones del módulo de temperatura; revisar CAN/BCM añadido sin trazabilidad directa.
-- Aceptación: contenido fiel; cualquier añadido CAN/BCM tiene fuente/aprobación o queda fuera de la publicación hasta decisión.
+- Acción: restaurar detalles fuente de antena (GV310LAU/GV300W, 2G, conector tipo F y cuidado del cable); micrófono (MICP/AGND, conductores y aislamiento individual); parlante (rojo/negro alimentación, señales 9/10 y soldadura recomendada); sensor de temperatura (módulo adicional requerido y asociación). Ajustar confidencialidad del micrófono a fuente/norma sin añadir requisitos legales. Buzzer y sensor de nivel permanecen intactos por conformidad.
+- Aceptación: cada detalle tiene párrafo fuente; 14 figuras/seis galerías intactas; no se inventan conexiones/calibración; CAN/LIN/BCM sin fuente directa queda bloqueado para aprobación.
 
 **MAN-CORR-C07 — Bloque de configuración estándar sin fuente localizada**
 - QA: 064, 069.
