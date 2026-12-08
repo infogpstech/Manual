@@ -178,3 +178,5 @@
 - Se eliminó el PNG duplicado `m7_fusilera_reles_foto_fuente.png`; la ubicación p.68 reutiliza la fotografía existente del Ford Territory 2025, manteniendo una sola fuente de imagen. Commit: `654373741de17a347533bfec8799eb95dfc7fe7e`.
 
 - Se ajustó el job de incorporación/QA para no volver a crear la copia PNG de la fotografía p.68 y para contar el elemento por su clase de ubicación `.m7-relay-fuse-photo`. Commit: `f3d0fa17b24e3722409b8d87aa1926ac3feb1cf5`.
+
+- **Calidad de imagen Volvo:** la captura de escritorio mostró que el recorte de distribución (432×252 px) se ampliaba a casi 988 px. Se añadió la clase `.m7-volvo-distribution` para limitarlo a su ancho nativo en escritorio y al ancho disponible en móvil, evitando ampliación borrosa. Commit: `b7b8cb4823e80818fefd41f145650411f154b27a`.
