@@ -1138,3 +1138,8 @@
 - Hallazgo `MAN-M7-EDIT-001`: se detectaron captions y textos metatextuales como «la fuente muestra», «documentado en la fuente» y «referencia visual». Sustituir por descripciones directas, conservando advertencias técnicas.
 - QA M7 previo: captura focalizada y geométrica PASS en ocho viewports, 59 imágenes, cero rotas, cero alt ausentes y cero overflow. QR/videos siguen con prueba Beta de reproducción pendiente; el cotejo visual integral de M7 permanece abierto.
 - Commit de auditoría M7: `fa3106084ed68db7deeada2f63bf22c087c2f802`.
+
+## Registro de tareas M7 (2026-12-08)
+
+- Añadidas `MAN-M7-VISUAL-011` (orden/agrupación GV58LAU) y `MAN-M7-EDIT-001` (metatexto de captions) a tareas activas.
+- Commit de tareas: `d039c83599dff96ab93c7ad5316aded150975e3d`.
