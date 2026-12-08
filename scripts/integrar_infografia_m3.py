@@ -79,20 +79,22 @@ if INSERT16 in original_html and INSERT17 in original_html:
             print("image16 e image17 ya están integradas con assets y selectores únicos; se omite commit duplicado.")
             raise SystemExit(0)
 html = original_html
+before_image16 = html
 if INSERT16 not in html:
     if html.count(ANCHOR16) != 1:
         raise SystemExit("BLOCKING: ancla de image16 ausente o duplicada")
     html = html.replace(ANCHOR16, '      </ul>' + chr(10) + INSERT16 + '      <h2  id="m3-aproximacion-cliente"', 1)
-    if html.replace(INSERT16, "") != original_html:
+    if html.replace(INSERT16, "") != before_image16:
         raise SystemExit("BLOCKING: comparación inversa image16 no coincide")
 elif html.count(INSERT16) != 1:
     raise SystemExit("BLOCKING: image16 está duplicada en M3")
 
+before_image17 = html
 if INSERT17 not in html:
     if html.count(ANCHOR17) != 1:
         raise SystemExit("BLOCKING: ancla de image17 ausente o duplicada")
-    html = html.replace(ANCHOR17, '      </div>' + chr(10) + INSERT17 + '      <h2  id="m3-procedimiento-estandar-inspeccion"', 1)
-    if html.replace(INSERT17, "") != original_html:
+    html = html.replace(ANCHOR17, INSERT17 + ANCHOR17, 1)
+    if html.replace(INSERT17, "") != before_image17:
         raise SystemExit("BLOCKING: comparación inversa image17 no coincide")
 elif html.count(INSERT17) != 1:
     raise SystemExit("BLOCKING: image17 está duplicada en M3")

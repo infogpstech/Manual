@@ -693,3 +693,11 @@
 - El QA reportó cuatro regiones totales: una secuencia genérica preexistente de GV58LAU y tres regiones específicas `.image-sequence--m7`.
 - El filtro M7 tenía un escape doble en `split`; se corrigió para reconocer el nombre de clase y contar únicamente las tres secuencias M7.
 - El siguiente run validará también la alineación de imágenes tras igualar padding/borde y la proporción natural de iconos.
+
+
+## MAN-M3-IMG-016-017 — corregir comparación inversa de inserción (2026-12-08)
+
+- Run `48108343261`, job `147626147235`: las extracciones selectivas image16 e image17 pasan sus SHA256 y se generan en `extraccion/seleccionada/`; la integración se bloquea en la comparación inversa de image17.
+- Causa: después de insertar image16, el script comparaba el HTML con image17 retirada contra `original_html`, por lo que también detectaba como cambio la inserción válida de image16. Además, la reconstrucción del ancla17 todavía restauraba el ID antiguo.
+- Se corrigió la comparación para usar el HTML intermedio previo a cada inserción y se cambió la inserción de image17 a `INSERT17 + ANCHOR17`, preservando el encabezado actual `m3-inicio-procedimiento-instalacion` sin añadir un cierre de contenedor extra.
+- Próximo paso: repetir el workflow; verificar ambos recursos una sola vez, CSS y commit automático.
