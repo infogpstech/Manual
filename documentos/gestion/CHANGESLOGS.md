@@ -12055,3 +12055,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La fuente HTML base no contiene referencias ST-907/CrediQ/R2; se registró la trazabilidad documental pendiente.
 - Registrado metatexto estructural y referencia a la fuente en el contenido ST-907.
 - Actualizados auditoría, tareas activas y checkpoint; sin cambios productivos.
+
+## 2026-12-08 — auditoría M12
+
+- M12 Dashcam JC371: inventario de 28 imágenes; no se encontró la guía OEM en `manual.html`, por lo que la equivalencia de origen queda pendiente.
+- Registrados 10 alt genéricos/insuficientes, alt largos duplicados en pasos 5 y 7, y logotipo Tracklink con alt incorrecto.
+- Run 48134449441: estructura/figuras M12 y chromium-responsive success; la prueba no reemplaza el cotejo visual OEM.
+- Actualizados auditoría M12, tareas activas y checkpoint. Sin cambios productivos.
