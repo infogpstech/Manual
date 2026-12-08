@@ -11455,3 +11455,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se detectaron cuatro imágenes de desmontaje (páginas 38–39) bajo «Otros materiales utilizados» en M5.
 - Se reubicaron a M6, junto a los pasos de desmontaje: detalle de moldura, retiro de cubierta, panel de fusibles/conectores y secuencia de tablero.
 - M5 queda con 29 img / 26 rutas únicas; M6 con seis img. Auditorías M5 y M6 registradas; checkpoint actualizado.
+
+
+## 2026-12-08 — QA responsive y cotejo de imágenes M5/M6
+- M5: 29 imágenes cargadas, sin imágenes rotas, alt ausentes ni overflow en ocho anchos; prueba del multímetro/leyenda PASS.
+- M6: seis imágenes cargadas, sin roturas, alt ausentes ni overflow en ocho anchos; secuencia cotejada con páginas visuales 38–39.
+- Hallazgo dimensional abierto: cinco iconos M5 y uno M6 están en 34×34 px pese a la proporción original 1798×1963; no se corrigieron durante la auditoría.
+- Evidencia: artefacto 16167643432 del run 48062029944. Auditorías M5/M6 ampliadas y checkpoint actualizado.

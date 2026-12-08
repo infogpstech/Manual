@@ -22,3 +22,21 @@ Se movieron cuatro imágenes desde M5 a M6, sin modificar los archivos ni su con
 ## Pendiente
 
 Ejecutar QA responsive del módulo tras el cambio y revisar el resto de las imágenes de M6. No hay QR identificados en esta primera inspección.
+
+
+## Suplemento de QA responsive y cotejo — run 48062029944 (2026-12-08)
+
+- Fuente de evidencia: `documentos/fuentes/manual/manual038.png` y `manual039.png`, más capturas Chromium del artefacto `qa-visual-manual-336` (ID `16167643432`), commit `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- Se inspeccionaron las páginas fuente 38–39 y capturas web de M6 en móvil (390 px) y escritorio (1440 px).
+- La secuencia corresponde visualmente: página 38 muestra herramientas plásticas y detalle de moldura; página 39 muestra retiro de cubierta, panel de fusibles/conectores, desmontaje del tablero y triángulo de advertencia. M6 conserva ese orden contextual.
+- En los ocho anchos 320, 360, 390, 430, 768, 850, 1024 y 1440 px: HTTP 200, seis imágenes cargadas, 0 rotas, 0 alt ausentes y sin overflow horizontal.
+- Las cinco figuras de procedimiento se presentan en contenedores de secuencia con `object-fit: contain`; las dimensiones naturales verificadas fueron 600×600, 716×684, 1218×298, 733×358 y 757×194 px. La escala se ajusta a la altura de 260 px manteniendo la composición completa.
+- No se identificaron QR ni iframes de YouTube en M6.
+
+### Hallazgo dimensional pendiente
+
+El icono rojo `warning_icon1.png` de `modulos/modulo6.html` línea 196 se renderiza a 34 × 34 px pese a que el archivo original mide 1798 × 1963 px (proporción 0.916:1). La caja cuadrada deforma ligeramente el triángulo. El verificador lo detectó en los ocho anchos. Registrar para la fase posterior de corrección; no se modificó HTML/CSS durante esta auditoría.
+
+### Límites
+
+El cotejo de esta sesión utiliza las páginas visuales exportadas del HTML de referencia. No se declara una comparación visual independiente contra el render original DOCX/PDF de cada página. La equivalencia con esas fuentes requiere conservar esa evidencia adicional si no está ya disponible en las auditorías de origen.

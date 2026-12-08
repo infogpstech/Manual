@@ -1,18 +1,16 @@
 # Checkpoint único — ejecución del plan general de implementación
 
-## MAN-CP-PLAN-MANUAL-WEB-IMAGENES-M5-001 — 2026-12-08
+## MAN-CP-PLAN-MANUAL-WEB-IMAGENES-M6-002 — 2026-12-08
 
-- **Estado:** M1, M2 y M4 revisados; M3 parcial con dos hallazgos; M5 revisado y cuatro figuras reubicadas de M5 a M6.
+- **Estado:** M1, M2, M4, M5 revisados; M3 parcial con dos hallazgos; M6 cotejado con QA responsive completado. Continúa revisión secuencial por módulos.
 - **Plan rector:** `documentos/gestion/Plan_general_implementacion_manual_web.md`.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
-- **HEAD anterior:** `9d3c120173a9f71a67a361bc0415c547abb3cd29`.
-- **M1:** iconos de aviso verificados; proporción corregida.
-- **M2:** revisión completada; QA focalizado PASS; ubicación de micrófono pendiente de validación OEM.
-- **M3:** 38 elementos img / 37 rutas; baterías responsive PASS; pendientes la infografía de recepción y la muestra de orden completada.
-- **M4:** 24 elementos img / 21 rutas; correspondencia verificada con páginas 40–52.
-- **M5:** 29 elementos img / 26 rutas después de mover cuatro figuras de desmontaje. Herramientas, materiales y coaxial/fibra óptica verificados.
-- **M6:** ahora contiene seis elementos img, incluidos detalle de moldura, retiro de cubierta, panel de fusibles y desmontaje del tablero, reubicados desde M5.
-- **Siguiente paso:** ejecutar QA responsive de M5/M6 y completar cotejo de imágenes M6. Continuar con M7 después de registrar el resultado.
-- **QR:** no identificados en M5/M6 hasta ahora.
-- **Commits:** checkpoint actualizado en cada commit de la rama.
+- **HEAD anterior:** `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- **M5:** 29/29 imágenes cargadas; sin alt ausentes ni overflow en 320/360/390/430/768/850/1024/1440 px. Prueba focalizada del SVG del multímetro y leyenda PASS. No QR.
+- **M6:** seis imágenes cargadas; sin roturas, alt ausentes ni overflow en los mismos ocho anchos. Páginas visuales 38–39 cotejadas con la secuencia M6; sin QR.
+- **Hallazgo abierto BLK-007:** cinco iconos M5 y uno M6 se renderizan a 34×34 px aunque los PNG originales son 1798×1963 (0.916:1), provocando deformación leve. Se reserva su corrección para la fase posterior; no modificar código durante la auditoría.
+- **QA general:** run 48062029944 finalizó FAIL con 99 incidencias en varios módulos. M5/M6 pasan carga/overflow; su incidencia es el tamaño cuadrado de los iconos. Otras incidencias M3/M4/M7/M8/M9/M11 permanecen pendientes y no se atribuyen a M5/M6.
+- **Evidencia:** artefacto `qa-visual-manual-336`, ID 16167643432. Auditorías M5/M6 ampliadas con capturas y métricas.
+- **Siguiente paso:** iniciar M7; cotejar cada imagen, icono y QR con las fuentes. Los QR de YouTube deben validarse y reproducirse dentro del módulo, en su contexto y orden.
+- **Commits:** actualizar checkpoint en cada commit.
 - **Rama protegida `main`:** sin modificaciones.

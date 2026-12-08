@@ -38,3 +38,16 @@ Se mantuvieron en M5 las imágenes de herramientas (incluida la palanca plástic
 - Las cuatro imágenes de procedimiento ya no aparecen bajo «Otros materiales utilizados»; se muestran en el módulo de desmontaje.
 - No se modificaron los archivos fuente de imagen ni se alteraron sus proporciones.
 - Continuar con QA responsive de M5/M6 y la verificación de imágenes M6.
+
+
+## Suplemento de QA responsive — run 48062029944 (2026-12-08)
+
+- Fuente de evidencia: artefacto `qa-visual-manual-336`, ID `16167643432`; commit probado `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- Se revisaron capturas reales de Chromium en 320, 360, 390, 430, 768, 850, 1024 y 1440 px.
+- En los ocho anchos: HTTP 200, 29 imágenes cargadas, 0 imágenes rotas, 0 alt ausentes y sin desbordamiento horizontal.
+- La prueba específica de M5 verificó el SVG del multímetro, su contenedor en bloque, la leyenda inmediatamente debajo, ausencia de float y ausencia de overflow en los ocho anchos: PASS.
+- No se identificaron códigos QR ni iframes de YouTube en M5.
+
+### Hallazgo dimensional pendiente
+
+Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5.html`) se renderizan a 34 × 34 px. Los recursos `warning_icon.png` y `warning_icon1.png` tienen dimensiones naturales 1798 × 1963 px (proporción 0.916:1). El tamaño cuadrado no conserva esa proporción y deforma ligeramente los triángulos. El verificador lo detectó en los ocho anchos. Se registra como corrección pendiente para la fase de implementación posterior; no se modificó HTML/CSS durante esta auditoría.

@@ -65,3 +65,11 @@ Antes de repetir una solución, buscar su ID, comprobar que herramientas y rutas
 - El HTML M11 mantiene tabla y advertencia que clasifican pin 87a como no utilizado. No se cambia sin ficha OEM o aprobación escrita del responsable técnico.
 - Acción: conservar el texto actual, solicitar validación y registrar la fuente/responsable antes de cualquier ajuste.
 - No bloquea la corrección descriptiva del diagrama ni la eliminación del literal `\n`.
+
+
+### BLK-007 — proporción de iconos de advertencia M5/M6 (ABIERTO)
+- Fecha: 2026-12-08. QA Chromium run 48062029944, artefacto 16167643432, commit probado `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- Evidencia: M5 líneas 65, 192, 264, 346 y 398; M6 línea 196. Los iconos se renderizan a 34×34 px, mientras que los PNG originales son 1798×1963 px (proporción 0.916:1); la presentación cuadrada deforma la figura.
+- Las comprobaciones de carga, alt y overflow de M5/M6 pasan en 320/360/390/430/768/850/1024/1440 px. La prueba específica de figura/leyenda M5 también pasa en esos ocho anchos.
+- No corregir durante la fase de auditoría visual, que es exclusivamente de observación y registro. Incorporar como tarea de corrección posterior, preservando la proporción natural y revisando los usos en todos los módulos afectados.
+- Estado: ABIERTO; no bloquea continuar la inspección de M7.

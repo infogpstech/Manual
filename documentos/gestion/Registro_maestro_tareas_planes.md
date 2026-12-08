@@ -1243,3 +1243,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Cuatro imágenes de las páginas 38–39 se movieron de M5 a M6 por corresponder al procedimiento de desmontaje: detalle de moldura, retiro de cubierta, panel de fusibles y secuencia de tablero.
 - M6 ahora contiene seis imágenes; QA responsive pendiente.
 - Auditorías: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md` y `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.
+
+
+## MAN-IMG-M5/M6-QA-002 — cierre de QA responsive y hallazgos dimensionales (2026-12-08)
+- Run 48062029944 / artefacto 16167643432 / commit probado `ebfd9a78cb49a4f0b63fe5e9fb55884a977de057`.
+- M5: 29/29 imágenes cargadas, sin alt ausentes ni overflow en ocho anchos; prueba específica del multímetro/leyenda PASS. Sin QR.
+- M6: 6/6 imágenes cargadas, sin alt ausentes ni overflow en ocho anchos; cotejo de secuencia con páginas visuales 38–39. Sin QR.
+- Hallazgo abierto: cinco iconos en M5 y uno en M6 se renderizan cuadrados 34×34 aunque los PNG originales son 1798×1963; registrar y corregir en fase posterior, no durante la auditoría.
+- Auditorías ampliadas: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md` y `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.
+- Siguiente módulo: M7, incluyendo verificación individual de QR/YouTube y comparación de cada embed con los códigos fuente.
