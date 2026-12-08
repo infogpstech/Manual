@@ -68,3 +68,10 @@ Se modifican únicamente `assets/js/image-layout.js` y `assets/css/style.css`. S
 - Se actualiza `scripts/qa/m4-visual-layout.cjs` para exigir `role=group`, etiqueta accesible, ausencia de tab stop, `overflow:visible` y `scrollWidth <= clientWidth`.
 - Se amplía el límite de M7 para que tanto figura como imagen Volvo queden limitadas a 432 px, sin ampliar la imagen fuente en 1024 px.
 - Backups exactos: M4 QA `8c28d48aff2ecda5fc78d851792f2d13a4832497`; CSS `e7e60b14f5f0ad07d83814b93c9edd1106f033d9`. Re-test pendiente.
+
+
+## MAN-IMG-LAYOUT-004G — límite Volvo responsivo en móvil (2026-12-08)
+
+- QA M7 run `48170247150`, artifact `qa-rendered-m7-487` ID `16220583360`: la figura Volvo ya no supera 432 px en desktop/tablet, pero el primer ajuste `max-width:432px!important` permitió que el recurso conservara 432 px en 320–430 px y generó overflow horizontal de página.
+- Corrección: el contenedor mantiene `max-width:432px`; la imagen usa `width:auto!important; max-width:100%!important`, de modo que conserva su ancho natural en desktop y se reduce al ancho disponible en móvil.
+- Backup exacto previo de `assets/css/style.css`: blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`. Re-test M7 y global pendiente.

@@ -246,3 +246,8 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ## M7-IMG-007 — cierre de correspondencia fotográfica (2026-12-08)
 - Word Parte V image8.jpeg (párrafo55, 1626×3629) corresponde a `assets/images/m7_bomba_fusible_parte_posterior.jpeg`, mismo contenido y dimensiones naturales.
 - HTML M7 la referencia una vez; QA 484 confirma carga en ocho viewports, alt y cero overflow. CERRADO en cuanto a presencia/posición fuente. El nombre `m7_fusilera_reles_foto_fuente.png` del registro anterior se corrige al nombre productivo real.
+
+
+## MAN-IMG-LAYOUT-004G — corrección de overflow M7 móvil
+- QA M7 run 48170247150: 320/360/390/430 px presentaban overflow por mantener la imagen Volvo a 432 px aunque el viewport era menor. Se conserva el límite de 432 px en el contenedor y se establece `max-width:100%` en la imagen para que reduzca en móvil.
+- Backup CSS blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`; re-test pendiente.

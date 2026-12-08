@@ -2026,3 +2026,11 @@
 - Word Parte V `image8.jpeg` (párrafo55, 1626×3629) coincide visualmente y en dimensiones con `assets/images/m7_bomba_fusible_parte_posterior.jpeg`; HTML M7 la referencia una vez en la inspección posterior de fusilera.
 - Artifact M7 484 ID `16220807386`: imagen cargada en ocho viewports, alt descriptivo y cero overflow. M7-IMG-007 queda cerrado; `relayFusePhotoCount=0` es otro selector y no indica omisión.
 - El fallo M7 pendiente es el ancho Volvo 432→442 px a 1024; regla CSS de limitación a 432 px aplicada, re-test pendiente.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004G — Volvo responsive en móvil (2026-12-08)
+
+- HEAD previo: `b4d907c1ff981eb38c07c25f9bcc709f65407a8b`; backup exacto `assets/css/style.css` blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`.
+- Artifact `qa-rendered-m7-487` ID `16220583360`: wrapping y ausencia de scroll interno PASS; ancho Volvo 432 px natural respetado en desktop, pero 320–430 px generaban overflow porque la imagen conservaba 432 px.
+- CSS actualizado: contenedor `max-width:432px`, imagen `width:auto!important; max-width:100%!important`; desktop conserva 432 px naturales y móvil se ajusta al ancho disponible.
+- Re-test M7/global pendiente.

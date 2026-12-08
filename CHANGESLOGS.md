@@ -285,3 +285,8 @@
 ## 2026-12-08 — M7-IMG-007 / cierre de foto de fusilera
 - Word Parte V image8.jpeg y web `m7_bomba_fusible_parte_posterior.jpeg` coinciden visualmente y en tamaño natural 1626×3629. El HTML la referencia una vez; QA 484 confirma carga en ocho viewports.
 - Se corrige el nombre del recurso consignado en el registro anterior. M7-IMG-007 cerrado; pendiente re-test del ancho natural de la figura Volvo.
+
+
+## 2026-12-08 — MAN-IMG-LAYOUT-004G / overflow móvil M7
+- La imagen Volvo conserva el límite natural de 432 px en escritorio, pero se ajusta a `max-width:100%` en móvil para evitar overflow a 320–430 px.
+- Backup CSS blob `893ae7c4ea177ad60414ef7dfc28576bc9dff408`; re-test pendiente.
