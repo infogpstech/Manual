@@ -429,3 +429,14 @@
 - Se condicionó el recorrido del cable al punto confirmado y se conservó la protección del campo de visión de cámara 2 y del conductor.
 - Auditoría: `Auditoria_MAN-SRC-097_M12-UBICACION-JC371.md`; plan: `Plan_MAN-SRC-097_M12-UBICACION-JC371.md`.
 - Revisión estática; sin QA visual.
+
+
+## MAN-NAV-001 — auditoría de regresión del índice lateral (2026-12-08)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD previo verificado: `b9c2ca0fdda861300e633b6e7ac7eaecfdc65ae6`.
+- Auditoría/plan: `Auditoria_MAN-NAV-001_INDICE-LATERAL.md`.
+- Hallazgo confirmado en `assets/js/main.js:3`: expresión regular con doble escape impide reconocer `/modulos/modulo3.html`, por lo que no se crean los acordeones dinámicos de las subsecciones M3 y el índice pierde esos subtemas.
+- `assets/js/navigation.js:5` revisado; la expresión que identifica el módulo está correctamente escapada y no se modificará. CSS del panel no presenta ocultamiento global en escritorio.
+- Commit de auditoría: `bd81251b12bd790f6f808dd89ccac024536174a5`.
+- Respaldo por blobs inmutables: main.js `4be023a978254f4b0e8b0b6b6dd73dcd76efd3ae`; navigation.js `13305b7f5dda6f91ffcbec4395d4f2109a66bac2`; style.css `b8187d691c058d5a66ed10a11e4c361c6622385e`.
+- Siguiente paso: corregir únicamente la expresión de M3, comparar contra respaldo y actualizar changelog/checkpoint. No modificar `main`.
