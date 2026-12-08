@@ -1,7 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const parents = Array.from(document.querySelectorAll(".text-block, .panel"));
   const processed = new WeakSet();
-  const gap = 16;
 
   const isLargeGraphic = figure => {
     const image = figure.querySelector("img");
@@ -54,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
       slotWidth = imageWidth;
     }
 
-    figure.style.width = grouped ? `${slotWidth}px` : `${imageWidth}px`;
+    figure.style.width = figure.classList.contains("figure-layout-large") ? `${width}px` : grouped ? `${slotWidth}px` : `${imageWidth}px`;
     figure.style.maxWidth = "100%";
     figure.style.flex = grouped ? `0 1 ${slotWidth}px` : "none";
     figure.style.marginInline = "auto";
@@ -113,7 +112,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const width = availableWidth(parent);
     if (!width) return;
     await Promise.all(figures.map(figure => imageReady(figure.querySelector("img"))));
-    figures.forEach(figure => sizeFigure(figure, width, Boolean(sequence)));\n    if (sequence) {\n      const hasLargeFigure = figures.some(figure => figure.classList.contains("figure-layout-large"));\n      sequence.style.width = hasLargeFigure ? "100%" : "95%";\n      sequence.style.maxWidth = hasLargeFigure ? "100%" : "95%";\n      sequence.style.marginInline = "auto";\n    }
+    figures.forEach(figure => sizeFigure(figure, width, Boolean(sequence)));
+    if (sequence) {
+      const hasLargeFigure = figures.some(figure => figure.classList.contains("figure-layout-large"));
+      sequence.style.width = hasLargeFigure ? "100%" : "95%";
+      sequence.style.maxWidth = hasLargeFigure ? "100%" : "95%";
+      sequence.style.marginInline = "auto";
+    }
   };
 
   parents.forEach(parent => {
@@ -152,6 +157,12 @@ document.addEventListener("DOMContentLoaded", () => {
         figures.forEach(figure => {
           const grouped = sequences.has(figure.parentElement);
           sizeFigure(figure, availableWidth(parent), grouped);
+        });
+        sequences.forEach(sequence => {
+          const hasLargeFigure = Array.from(sequence.children)
+            .some(figure => figure.classList.contains("figure-layout-large"));
+          sequence.style.width = hasLargeFigure ? "100%" : "95%";
+          sequence.style.maxWidth = hasLargeFigure ? "100%" : "95%";
         });
       });
     });

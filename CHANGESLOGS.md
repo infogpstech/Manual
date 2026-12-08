@@ -245,3 +245,5 @@
 - Estado QA: pendiente inspección visual Chromium; este registro no declara PASS.
 
 - Ajuste de revisión MAN-IMG-LAYOUT-004A: se corrigió el ancho de contenedor de figuras >65% y se limitó al 95% el ancho de las secuencias de figuras pequeñas/medianas. QA render pendiente.
+
+- MAN-IMG-LAYOUT-004B: revisión sintáctica PASS; corregido el ancho del contenedor de figuras grandes y el recálculo del ancho de secuencias al redimensionar. QA visual pendiente.

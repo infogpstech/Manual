@@ -217,3 +217,5 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - QA pendiente: previsualización Chromium en 320/390/768/1024/1440 px; revisar distribución, centrado, altura de infografías, cero scroll horizontal del documento y de las galerías, orden y proporción de cada figura. No declarar PASS hasta inspección de capturas.
 
 - Revisión estática adicional MAN-IMG-LAYOUT-004A: corregido el doble escalado de figuras grandes y establecido límite del 95% para filas de figuras medianas/pequeñas. Chromium pendiente.
+
+- MAN-IMG-LAYOUT-004B: corregida la sintaxis detectada en revisión y actualizado el ResizeObserver para recalcular la clasificación y el ancho máximo de las filas. Compilación sintáctica JavaScript PASS; render Chromium pendiente.

@@ -1960,3 +1960,11 @@
 - Los grupos compuestos únicamente por figuras medianas/pequeñas quedan limitados al 95% del ancho útil; los grupos con una figura grande mantienen el contenedor al 100% para centrarla al 80%.
 - Respaldo exacto de `assets/js/image-layout.js` previo al ajuste: blob `7b33fd4a09ca215286d6ebe9b2999c52377b944a`.
 - Esta es una corrección de revisión estática; la inspección Chromium responsive sigue pendiente.
+
+
+## Corrección MAN-IMG-LAYOUT-004B — revisión sintáctica (2026-12-08)
+- La compilación estática de JavaScript detectó secuencias `\\n` literales introducidas en el bloque de recálculo; se corrigieron antes de continuar.
+- Se corrigió el ancho del contenedor para imágenes >65% tanto en grupos como en figuras individuales: contenedor al 100% del ancho útil e imagen al 80%.
+- El ResizeObserver actualiza el límite de 95%/100% de las secuencias cuando cambia su clasificación.
+- Respaldo exacto del script previo a esta corrección: blob `893576f5ca031a3d6d119e54113acdd846e97836`.
+- Compilación sintáctica JavaScript: PASS. Inspección visual Chromium sigue pendiente.
