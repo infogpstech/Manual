@@ -1880,3 +1880,14 @@
 - Comparación estática: glosario ausente en M1; una única tabla al final de M12; cinco términos añadidos. El índice lateral lo incorpora mediante el recorrido de acordeones ya existente.
 - Inspección visual responsive final pendiente; no declarar M1 cerrado hasta revisar 390 px y escritorio.
 - Siguiente etapa: auditoría focalizada e implementación inmediata de M2, atendiendo imágenes fuera de contexto y scroll horizontal reportado.
+
+
+## Checkpoint MAN-M5-IMG-002/003 — cotejo web y fuente; suite global fallida (2026-12-08)
+
+- HEAD previo: `1c2b5c803a5ce01f260e4c75f6bac60733f55faf`; rama `redesign/manual-ux-2026-11-30`.
+- M5 fuente `manual020.png`, `manual035.png`, `manual036.png` renderizada e inspeccionada; capturas web `production-module-m5-390.png` y `production-module-m5-1440.png` del artifact `16218987177`.
+- M5: 29 imágenes cargadas, cero rotas/alt ausentes/overflow global. Se registran tres discrepancias visuales: orden inverso diagrama coaxial/foto arnés de p.35; cinco grupos con scroll horizontal (390 px: contenedor 308 px, scrollWidth 681–1992; 1440 px: contenedor 988 px, cuatro grupos superan ese ancho); icono amarillo fuente vs rojo web en nota p.36. MAN-M5-EDIT-002 registra «Aunque este tema se detallará más adelante» y «puedes observar».
+- Se corrige la referencia del diagrama coaxial/fibra: p.35, no p.36. La figura del relé ProLink p.35 se encuentra en M7.
+- Run global 48162724041 (workflow 477) terminó FAIL: 149 ejecuciones, 57 incidencias. M3 24 (expectativas de límites de formulario/infografías), M6 8 (dos imágenes con altura distinta de 260 px), M7 24 (expectativas de secuencias/inventario y grupo GV58LAU con scroll), M10 1 (indicador de scroll ausente). Error externo adicional YouTube `compute-pressure`. Reporte `resultados-qa-visual/report.json` extraído selectivamente con `unzip -p` del artifact 16218987177; no se extrajeron todas las capturas.
+- Las incidencias no se clasifican automáticamente como defectos ni como tests obsoletos. Próximo paso: cotejar M7 con fuente p.45 y revisar M3/M6/M10 contra capturas y estructura vigente; corregir únicamente las expectativas verificadamente obsoletas en scripts auxiliares.
+- M5 y la suite global no se declaran cerradas. No hubo cambios productivos en HTML/CSS/JS/assets.

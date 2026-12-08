@@ -121,3 +121,38 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Hallazgo editorial `MAN-M5-EDIT-002`: en `modulos/modulo5.html`, sección «Identificación de Cables», aparece «Aunque este tema se detallará más adelante», una referencia a la secuencia interna del documento; además se usa «puedes observar». Registrar para revisión editorial, preservando la advertencia técnica y sin asumir que la frase puede retirarse hasta resolver su relación con la fuente.
 - La figura `m5_cable_coaxial_fibra_optica.webp` sí corresponde a la ilustración fuente de la página 35; la auditoría corrige la página citada, no la referencia productiva ni el recurso.
 - QA render web actual de M5: pendiente de inspección de captura específica en esta sesión. No se declara paridad visual integral solo con la inspección de fuente y DOM.
+
+
+## MAN-M5-IMG-002 / MAN-M5-IMG-003 / MAN-M5-ICON-001 — cotejo visual directo p.20, 35 y 36 (2026-12-08)
+
+**Evidencia fuente y web**
+- Fuentes renderizadas directamente desde `manual.html`: `manual020.png` (918×1188 px, SHA `d316a4c2519d85b34b085d1b7c64cf35f4f2c81b`), `manual035.png` (918×1188 px, SHA `b3ccbe372afbf45bf192cb8de4d2e9d008d3294b`) y `manual036.png` (918×1188 px, SHA `d5feacaa8f92d8feb3805b5ff0ba822d53027756`). Se inspeccionó también el contenido posicionado de `#page35-div` y `#page36-div`.
+- Capturas web del commit probado `edcf3951bff45f40ec96d4a5d48ae068ccb40bd1`: `production-module-m5-390.png` y `production-module-m5-1440.png`, artifact `qa-visual-manual-477`, ID `16218987177`.
+- QA M5: 29 imágenes cargadas; cero rotas, cero alt ausentes, cero overflow de página. Cinco iconos decorativos tienen alt vacío y texto adyacente. Esto no valida la disposición de los grupos de imágenes.
+
+**MAN-M5-IMG-002 — orden y distribución de figuras de página 35**
+- Fuente p.35: sección «3. Selección del Relé Adecuado» con figura de relé ProLink; después «4. Tipos de Cables…», con fotografía del arnés (`m2_prevencion_de_corto_circuito_7.png`) y, más abajo, el diagrama «CABLE COAXIAL vs FIBRA ÓPTICA».
+- Web: la figura del relé se encuentra en M7 (`m7_reles_prolink_12v_24v.png`); en M5 el diagrama `m5_cable_coaxial_fibra_optica.webp` aparece antes de la fotografía del arnés `_7`, es decir, en orden inverso respecto de esas dos figuras de la página fuente.
+- Corrección de trazabilidad: el diagrama coaxial/fibra pertenece a p.35, no a p.36 como indicaba el registro inicial.
+- Clasificación: orden / distribución entre módulos. Estado ABIERTO; no mover ni duplicar imágenes durante la auditoría.
+
+**MAN-M5-IMG-003 — grupos con desplazamiento horizontal**
+- En 390 px, cinco grupos mantienen `overflow-x:auto`; el ancho visible es 308 px y el contenido excede el contenedor:
+  - 5.1 grupo 4: `m1_herramientas_necesarias_3.png` (802×260) y `_6.png` (272×260); scrollWidth 1086 px.
+  - 5.2 grupo 1: `m2_i_medidas_de_seguridad_1.png` (462×260), `_2.png` (260×260), `_3.png` (325×260); scrollWidth 1071 px.
+  - 5.4 grupo 2: `m2_prevencion_de_corto_circuito_1.png` (581×260), `_2.png` (796×260), `_3.png` (591×260); scrollWidth 1992 px.
+  - 5.4 grupo 3: `_4.png` (347×260) y `_5.png` (666×260); scrollWidth 1024 px.
+  - 5.4 grupo 5: `_9.png` (284×260) y `_10.png` (385×260); scrollWidth 681 px.
+- En 1440 px, el ancho de contenedor es 988 px y cuatro grupos siguen excediendo ese ancho (scrollWidth 1090, 1079, 2000 y 1028 px); el quinto llega a 988 px.
+- La página fuente p.20 presenta herramientas/materiales distribuidos en la página, y p.36 presenta las figuras de conectores/cables juntas; la web convierte varios grupos en secuencias desplazables. El sitio no presenta overflow global, pero las figuras quedan parcialmente ocultas hasta desplazar el grupo.
+- Clasificación: disposición responsive / scroll horizontal de grupos de imágenes. Estado ABIERTO. La norma del repositorio indica evitar scroll horizontal en grupos de imágenes y adaptar las figuras al ancho disponible; verificar el flujo de cada figura en la fase de corrección.
+
+**MAN-M5-ICON-001 — color del icono de la nota de página 36**
+- Fuente p.36: la nota «Importante» usa triángulo amarillo.
+- Web M5: el bloque equivalente usa `warning_icon1.png` (triángulo rojo) junto al texto sobre cables de funciones delicadas, conectores amarillos y cables trenzados.
+- Clasificación: iconografía / color. Estado ABIERTO para confirmar si el bloque corresponde a nota importante (amarillo) o advertencia de riesgo eléctrico (rojo) según la regla interna; no sustituir por coincidencia visual sin evaluar la consecuencia descrita.
+
+**MAN-M5-EDIT-002 — metatexto y segunda persona**
+- En «Identificación de Cables» se conserva «Aunque este tema se detallará más adelante» y «puedes observar», ambas expresiones presentes también en el texto fuente p.35.
+- La primera remite a la estructura del documento; la segunda utiliza segunda persona. Registrar para revisión editorial sin eliminar contenido de fuente por suposición.
+- Capturas revisadas en 390 y 1440 px; la figura coaxial/fibra y la fotografía del arnés están cargadas, pero el orden visual difiere de la página 35.

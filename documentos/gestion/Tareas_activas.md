@@ -256,3 +256,20 @@
 ## MAN-M5-SRC-001 — avance de cotejo de fuentes M5 (2026-12-08)
 - Páginas fuente 35–36 renderizadas e inspeccionadas. Se corrigió la referencia del diagrama coaxial/fibra a p.35; conectores amarillos y cables entrelazados de p.36 coinciden con recursos M5.
 - Pendiente: captura web M5 de escritorio/móvil y cierre del cotejo visual; MAN-M5-EDIT-002 permanece abierto para revisión editorial.
+
+
+## MAN-M5-IMG-002 / IMG-003 / ICON-001 — diferencias visuales confirmadas (2026-12-08)
+
+- Estado: ABIERTO para fase de corrección autorizada.
+- Fuente p.35: diagrama coaxial/fibra después de la foto del arnés; web M5 los presenta en orden inverso. La foto del relé se distribuye en M7.
+- Fuente p.36: los conectores amarillos y cables entrelazados están presentes en M5; el icono fuente es amarillo y el bloque web usa rojo, pendiente de clasificación conforme a la norma iconográfica.
+- M5 conserva cinco secuencias con scroll horizontal. En 390 px el ancho visible es 308 px y los grupos alcanzan 681–1992 px de contenido; cuatro grupos también exceden 988 px a 1440. 29 imágenes cargadas, cero rotas/alt ausentes y cero overflow global.
+- Capturas web: artifact `qa-visual-manual-477`, ID `16218987177`, viewports 390/1440 px. Fuente renderizada: `manual020.png`, `manual035.png`, `manual036.png`.
+- MAN-M5-EDIT-002: «Aunque este tema se detallará más adelante» y «puedes observar» en §Identificación de Cables; revisar en fase editorial sin retirar contenido fuente por suposición.
+
+## MAN-QA-EXPECTATIONS-002 — discrepancias de suite global run 48162724041
+
+- Estado: ABIERTO — investigación de expectativas y evidencia, sin cambios productivos.
+- Run 48162724041 terminó FAIL con 149 ejecuciones y 57 incidencias. Los fallos se agrupan en M3 (24, tres expectativas de límites de formularios/infografías repetidas en ocho viewports), M6 (8, dos imágenes no alcanzan altura fija 260 px), M7 (24, expectativas antiguas de agrupación e inventario más secuencia GV58LAU con scrollWidth mayor al contenedor) y M10 (1, falta de indicación visible de scroll).
+- Un error de consola adicional proviene del reproductor externo YouTube (`compute-pressure` no permitido); debe distinguirse de errores locales.
+- Las pruebas focalizadas M2/M3/M4/M6/M7/M8/M9/M12 y navegación/teclado reportaron PASS, pero no sustituyen la investigación de las 57 incidencias. Comparar cada expectativa con la fuente y el DOM/captura antes de decidir si es test obsoleto o defecto real.

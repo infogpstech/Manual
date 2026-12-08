@@ -184,3 +184,15 @@
 - `Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`, `Tareas_activas_4.md` y `checkpoint.md`: el ciclo se aclara como auditoría focalizada seguida de implementación inmediata; se registra el resultado M1.
 - Navegación: reutiliza la enumeración existente de acordeones; no se modifica JavaScript.
 - Comparación estructural estática completada; inspección visual responsive pendiente.
+
+
+## 2026-12-08 — MAN-M5-IMG-002/003 / cotejo de páginas 20, 35 y 36
+- Se corrigió la trazabilidad del diagrama coaxial/fibra óptica a página 35.
+- Se registró el orden inverso entre diagrama y fotografía del arnés, cinco grupos de imágenes con scroll horizontal y diferencia de color del triángulo de la nota p.36.
+- Capturas M5 390/1440: 29 imágenes cargadas, cero rotas/alt ausentes/overflow de página; los grupos internos sí presentan scroll horizontal.
+- Sin cambios productivos.
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-002
+- QA global run 48162724041: FAIL, 149 ejecuciones, 57 incidencias. M3 24, M6 8, M7 24, M10 1; error externo de consola YouTube `compute-pressure`.
+- Se registran los grupos de fallos para investigación diferenciada; no se reducen umbrales ni se declaran como obsoletos sin cotejo.
+- Reporte JSON extraído de forma selectiva del artifact 16218987177 con `unzip -p`; sin cambios productivos.
