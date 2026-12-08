@@ -1629,3 +1629,13 @@
 - Se conservan st907_dispositivo_interno.png y st907_orden_trabajo.webp. La foto frontal/posterior adicional del Word continúa pendiente; no se usó st907_dispositivo_interno.jpeg como sustituto.
 - Respaldo HTML previo: 0e46d95da44336d60bf895eec4092595822f8d45. QA M11 renderizado/sticky posterior pendiente.
 - No se modificaron documentos fuente, recursos originales ni main.
+
+
+## Checkpoint MAN-IMPL-M1-M12-006C — ajuste final de navegación QA — 2026-12-08
+
+- HEAD de inicio: 7e1eff2f5064de472a61c8405885317cd133cd9b. Rama redesign/manual-ux-2026-11-30; main protegida.
+- QA run 48153543327: M6/M7/M12 y M2/M3/M4/M8/M9 pasaron. La navegación falló solo por expectedCount: M7 tiene 5 acordeones, M10 tiene 3.
+- Se corrigió navigation-manual.cjs con valores por módulo: M6=7, M7=5, M10=3. No se modificó el contenido ni las relaciones ARIA.
+- M11: figura del arnés integrada; validación renderizada y sticky offset pendientes de confirmar en el run posterior.
+- M12: formulario enmascarado visualmente, pero recurso original público sigue accesible; riesgo de privacidad no cerrado.
+- Re-ejecución automática pendiente. No declarar PASS hasta revisar el nuevo resultado.

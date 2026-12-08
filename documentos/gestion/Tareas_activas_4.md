@@ -72,3 +72,10 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 - Se integró imagen st907_referencia_arnes2.png en el acordeón 11.2, después de la tabla de pines. Alt y pie identifican el pin 87a en azul.
 - No se asigna función a los pines 30/87a; se conserva la advertencia de verificar la variante exacta.
 - Pendiente: foto frontal/posterior original del equipo ST-907 en Word fuente. No sustituir con st907_dispositivo_interno.jpeg sin confirmar correspondencia.
+
+
+## MAN-QA-EXPECTATIONS-002 — conteo de acordeones por módulo (2026-12-08)
+
+- Run 48153543327: M7 tiene cinco acordeones y M10 tres; la prueba corregida anterior aplicó el valor 3 a ambos módulos.
+- Se ajustó navigation-manual.cjs a expectativas específicas: M6=7, M7=5 y M10=3. No se modificó el HTML de los acordeones ni sus relaciones ARIA.
+- Re-ejecución automática pendiente; el run anterior no se declara PASS.

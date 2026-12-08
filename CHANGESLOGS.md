@@ -41,3 +41,8 @@
 - Se restituyó la figura original del arnés ST-907 después de la tabla de pines, con alt y pie que identifican el pin 87a en azul.
 - Se conserva la advertencia: la fuente no especifica la función de los pines 30/87a. La fotografía frontal/posterior adicional del equipo sigue pendiente.
 - QA posterior pendiente.
+
+
+## 2026-12-08 — MAN-QA-EXPECTATIONS-002
+- Se corrigió el conteo de acordeones en navigation-manual.cjs para distinguir M6=7, M7=5 y M10=3. Sin cambios en HTML ni ARIA.
+- Re-ejecución pendiente.
