@@ -374,3 +374,9 @@
 - Los enlaces mantienen los IDs de encabezado y abren todos los paneles antecesores, incluidos los acordeones creados dinámicamente.
 - Se evita repetir la lista global de subtítulos dentro de cada acordeón; los temas M3 aparecen una sola vez y en orden documental.
 - Revisión estática de la construcción del índice; validación funcional en Chromium pendiente.
+
+
+## Asignación de IDs reales a acordeones — 2026-12-08
+
+- Se detectó que el índice generaba IDs en una copia parseada del HTML, pero esos IDs no existían en el documento visible. Se asignan los mismos IDs secuenciales a los acordeones reales al cargar el módulo, para que los enlaces del índice apunten a elementos existentes.
+- En M3, los subtemas usan IDs de encabezado o panel ya presentes; el acordeón exterior mantiene el primer ID secuencial.

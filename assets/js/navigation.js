@@ -6,6 +6,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const currentMatch = window.location.pathname.match(/modulo(\d+)\.html$/i);
   const currentModule = currentMatch ? Number(currentMatch[1]) : 0;
   if (!sidebar || !toc || !toggle || !layout) return;
+  if (currentModule > 0) {
+    document.querySelectorAll(".accordion").forEach((button, index) => {
+      if (!button.id) button.id = `tema-m${currentModule}-${index + 1}`;
+    });
+  }
 
   if (currentModule > 0) {
     const main = document.querySelector("main");

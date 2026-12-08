@@ -11657,3 +11657,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — Índice lateral M3
 - Se corrigió la composición del índice M3 para listar una sola vez, en orden de documento, los temas de recepción, formularios, OT y secciones con acordeones dinámicos.
 - Los enlaces de subtema conservan IDs y expanden paneles antecesores.
+
+
+## 2026-12-08 — IDs de navegación de acordeones
+- navigation.js asigna en el documento visible los IDs secuenciales que el índice genera al analizar cada módulo, evitando enlaces hash sin destino.
+- Los subtemas M3 continúan apuntando a encabezados/paneles con IDs estables.
