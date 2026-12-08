@@ -11883,3 +11883,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El primer Chromium focalizado detectó comillas de cierre ausentes en los atributos `class` de los cinco contenedores M3 añadidos para las imágenes 1–3 y 14–15.
 - Corregidos los cinco atributos. El reporte también confirmó cero overflow horizontal en siete viewports y el icono EPC correctamente inline, cargado y más bajo que la altura de línea.
 - Pendiente re-ejecutar el job tras la corrección.
+
+## 2026-12-08 — corrección del agrupamiento automático MAN-M2-M3-IMG-001
+
+- Chromium detectó que `image-layout.js` convertía las secuencias de imágenes consecutivas en galerías horizontales, anulando el apilado solicitado en M3.
+- Incorporado `data-image-layout="static"` como exclusión explícita del agrupamiento automático; aplicado a imágenes 1–3 y 14–15.
+- EPC ya pasaba y no se detectó overflow horizontal. Re-test focalizado pendiente.

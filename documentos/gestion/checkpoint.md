@@ -902,3 +902,10 @@
 - El primer QA focalizado ejecutó Chromium en siete anchos y detectó que los cinco atributos `class` de los contenedores de materiales/funciones tenían una comilla de cierre ausente.
 - El informe también confirmó: cero overflow horizontal en los siete anchos; EPC cargado inline, dentro del párrafo, sin wrapper y con altura 16 px frente a línea de 26.4 px.
 - Corregidas las comillas en los cinco contenedores. El job focalizado se repetirá sobre el nuevo commit antes de aceptar la tarea.
+
+## MAN-M2-M3-IMG-001 — corregir agrupamiento automático de imágenes (2026-12-08)
+
+- Segunda ejecución Chromium confirmó que, aunque las figuras tenían clases responsive, `assets/js/image-layout.js` agrupaba los contenedores consecutivos en `.image-sequence` horizontal.
+- Causa raíz: agrupamiento automático de cualquier secuencia de dos o más `.img-container` dentro de paneles.
+- Solución: se agregó el atributo `data-image-layout="static"` a los cinco contenedores M3 solicitados y se actualizó el script para excluir explícitamente esos elementos de la creación de galerías.
+- EPC continuó pasando; no hubo overflow horizontal ni imágenes rotas. Repetir QA focalizado para verificar apilado y filas independientes.

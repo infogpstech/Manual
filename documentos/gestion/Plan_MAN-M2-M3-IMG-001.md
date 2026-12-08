@@ -40,3 +40,9 @@
 
 - Corregidas comillas de cierre en cinco atributos `class` detectados por Chromium.
 - Repetir job focalizado y confirmar todas las aserciones antes de cerrar.
+
+
+## Corrección de causa raíz — 2026-12-08
+
+- Añadida exclusión `data-image-layout="static"` en los cinco contenedores objetivo y en el algoritmo de agrupamiento de `image-layout.js`.
+- La secuencia de materiales y las figuras 14–15 quedan fuera de `.image-sequence`; re-test pendiente.

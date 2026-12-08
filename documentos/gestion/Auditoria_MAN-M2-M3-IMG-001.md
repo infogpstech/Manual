@@ -75,3 +75,11 @@
 - Primera ejecución Chromium: FAIL por atributos `class` mal cerrados en los cinco contenedores nuevos. No se detectó overflow horizontal en ninguno de los siete viewports.
 - EPC: cargó en los siete viewports; 16 px de alto frente a 26.4 px de line-height; dentro del párrafo y sin `.img-container`.
 - Se corrigieron las comillas de cierre de los atributos. Repetición de QA pendiente.
+
+
+## Causa raíz del apilado horizontal y corrección
+
+- La segunda prueba Chromium encontró que el JavaScript `assets/js/image-layout.js` envolvía automáticamente cada grupo de dos o más contenedores consecutivos en `.image-sequence`, una galería horizontal con scroll interno. Por eso las figuras compartían la misma coordenada vertical aun cuando sus reglas CSS eran de bloque.
+- Solución: los cinco contenedores objetivo llevan `data-image-layout="static"`; el algoritmo ahora omite esos elementos al formar grupos y los deja en el flujo vertical normal.
+- El CSS ya había confirmado cero overflow de documento en los siete viewports. EPC pasó en todos: cargado, dentro del párrafo, sin wrapper y 16 px de alto frente a line-height de 26.4 px.
+- Re-test Chromium pendiente para verificar que el opt-out mantenga cada figura en su propia fila.

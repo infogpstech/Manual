@@ -26,13 +26,16 @@ document.addEventListener("DOMContentLoaded", () => {
     let index = 0;
 
     while (index < children.length) {
-      if (!children[index].classList.contains("img-container")) {
+      if (!children[index].classList.contains("img-container") ||
+          children[index].dataset.imageLayout === "static") {
         index++;
         continue;
       }
 
       const group = [];
-      while (index < children.length && children[index].classList.contains("img-container")) {
+      while (index < children.length &&
+          children[index].classList.contains("img-container") &&
+          children[index].dataset.imageLayout !== "static") {
         group.push(children[index]);
         index++;
       }
