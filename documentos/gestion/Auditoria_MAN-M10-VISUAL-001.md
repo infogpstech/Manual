@@ -65,3 +65,13 @@ Comparación de `modulos/modulo10.html` con las páginas fuente 66–73 y 94–9
 - El módulo mantiene cuatro acordeones formativos y el glosario de 19 términos.
 - Verificación manual: no queda el encabezado 10.5; 12 div abiertos y 12 cerrados.
 - Commits: historial `f149e3a7e01555f565c3baa65a1133977ad6f651`; módulo `9fad5aca2d5ed5e15ec29ffed88ba2530cb26bad`.
+
+
+
+## Implementación MAN-M10-GLOSSARY-001 — retirar glosario duplicado — 2026-12-08
+
+- El glosario de referencia está en M1: se verificó que los 14 términos originales de la página 8, incluida «Pruebas de Plataforma», permanecen en `modulo1.html`.
+- M10 repetía 19 términos en el acordeón 10.4; se retiró ese bloque completo para evitar duplicación y mantener la ubicación del glosario en M1.
+- Se conservaron los tres apartados de fabricantes. Su trazabilidad sigue abierta porque el HTML fuente contiene ejemplos de fabricantes en otros módulos, pero no se localizaron los tres encabezados con esos nombres.
+- M10 queda con tres acordeones; 9 div abiertos y 9 cerrados.
+- Commit: `7fa73d98fc333d155f296b3704acb4fa1fe92aae`.
