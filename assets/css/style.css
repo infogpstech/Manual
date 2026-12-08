@@ -406,3 +406,32 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  }
  .image-sequence--m7+.image-sequence-hint{display:none}
 }
+
+/* MAN-CORR-C04 — recortes proporcionales del compuesto de modelos M2 */
+.image-sequence>.img-container.m2-model-order-crop{
+ position:relative;
+ flex:0 0 auto;
+ height:var(--manual-editorial-image-height);
+ padding:0;
+ overflow:hidden;
+}
+.image-sequence>.img-container.m2-model-order-crop--front{
+ width:calc(var(--manual-editorial-image-height) * 1.8457);
+}
+.image-sequence>.img-container.m2-model-order-crop--rear{
+ width:calc(var(--manual-editorial-image-height) * .9229);
+}
+.image-sequence>.img-container.m2-model-order-crop img{
+ position:absolute;
+ top:0;
+ left:0;
+ width:calc(var(--manual-editorial-image-height) * 2.7686);
+ height:var(--manual-editorial-image-height);
+ max-width:none;
+ max-height:none;
+ margin:0;
+ object-fit:fill;
+}
+.image-sequence>.img-container.m2-model-order-crop--rear img{
+ left:calc(var(--manual-editorial-image-height) * -1.8457);
+}

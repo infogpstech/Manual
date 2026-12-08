@@ -26,14 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M12-CIERRE-104 (2026-12-07)
-- M12 queda CERRADO mediante QA-VIS-088 tras comparar PDF (15 páginas), Word (16 páginas convertidas) y web en 360/390/768/1366 px.
-- Se expandieron 19 acordeones; 29 referencias de imagen, 28 WebP únicos; 0 imágenes rotas, 0 alt ausentes/vacíos, 0 overflow, 0 errores JS/consola y 0 solicitudes fallidas.
-- Hallazgos QA-VIS-081–087 registrados: tabla de operación ubicada bajo accesorios; todos los estados LED representados en rojo; numeración duplicada en pasos 1–3; pares de imágenes fuente apilados; figura celular duplicada/pixelada y texto alt repetido; encabezado 4.7 fuera de secuencia; sticky superpuesto en 360/390/768 px.
-- Primer artefacto: run 47946450268, artifact 16116716375, SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46. Sus capturas corresponden a M12 aunque sus nombres tienen prefijo m11; se corrigió el auxiliar para próximos renders.
-- No se modificó el manual productivo ni los documentos fuente. Los hallazgos quedan reservados para una fase correctiva con autorización expresa; la aceptación Beta física sigue pendiente.
-- HEAD verificado antes del commit: 62bf8c6986eec29d079fdc18a9d7493d88726894; main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-MAESTRO-105 (2026-12-07)
 - Se actualizó `Tareas_activas.md` para apuntar a `Tareas_activas_50.md`, que es el registro vigente tras el cierre M12. El maestro anterior apuntaba incorrectamente a Tareas_activas_39.md y conservaba M2 como tarea actual.
 - Auditoría visual M1–M12 cerrada observacionalmente; QA-VIS-081–088 quedan en la auditoría única. Incidencias correctivas y aceptación Beta física siguen abiertas.
@@ -340,4 +332,18 @@
 - **Tarea realizada en este commit:** cotejo de la fuente, inventario de pinout/figuras y diseño de orden; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** respaldar modulos/modulo2.html y assets/css/style.css; implementar secuencia y jerarquía; mockup 390/768/1366.
 - **HEAD anterior:** 0b8b5e8f49e73e1d87c27c2c3c1f58baf3c4b15a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-C04-IMPLEMENTACION-135 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-C04 — orden y jerarquía de tablas/figuras M2.
+- **Archivos:** modulos/modulo2.html, assets/css/style.css.
+- **Respaldos:** modulo2.html SHA `3b71d9041546ed7d85c2664e208cc38663b279ef`; style.css SHA `62086804b56d06207cfa23ec0b6f147c87cbadf1`.
+- **Actualizados:** modulo2.html SHA `47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde`; style.css SHA `ce0b1a0907c97e1e2f23bf07b418b1b39c1077d5`.
+- **Jerarquía:** clasificación/capacidades, unidades descontinuadas, galería, protocolo, unidades actuales, figuras actuales y 2.1 funcionalidades en orden fuente.
+- **Imágenes:** GV55/GV100 + GV300, GMT100, CalAmp. El PNG original permanece intacto (SHA `3c632e060a301d3b7bb933e4d1491b59aa8a0cce`); CSS recorta sus primeros 2/3 y último 1/3 para intercalar GMT100.
+- **Pinouts:** listas/diagramas conservados; 16 pines GV300, 6 conductores GV58LAU, 4 GV75W.
+- **Mockup:** Playwright/Chromium 390/768/1366; documentElement.scrollWidth igual a viewport; scroll interno en galerías; sin overflow de página. Capturas revisadas.
+- **Code Review:** PASS; no cambios de datos técnicos ni JS.
+- **Limitación:** render integrado del sitio completo pendiente por limitación de red.
+- **Siguiente tarea:** MAN-CORR-C05 — botón de pánico y figuras de periféricos M2.
+- **HEAD anterior:** 80257408f08e53dae58398bc9cafc9ac31781089. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

@@ -2685,3 +2685,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se definió reutilizar el PNG original con dos recortes CSS, mover las cuatro capacidades al inicio de 2.2 y ordenar las galerías según la fuente.
 - Se verificó que los pinouts GV300 (16), GV58LAU (6) y GV75W (4) están completos en listas; se conservan por legibilidad móvil.
 - Se crearon Auditoria_MAN-CORR-C04.md y Plan_MAN-CORR-C04.md; próximo: respaldo e implementación.
+
+## 2026-12-07 — MAN-CORR-C04: reordenar jerarquía y figuras M2
+- modulos/modulo2.html: clasificación/capacidades movidas al inicio; unidades descontinuadas, galería, protocolo, unidades actuales, figuras y funcionalidades en orden fuente.
+- La galería obsoleta ahora muestra GV55/GV100 + GV300, GMT100 y CalAmp. El PNG compuesto original se reutiliza mediante dos recortes CSS; no se modificó el recurso.
+- assets/css/style.css: estilos scoped de recorte proporcionales al alto editorial de 260px.
+- Se conservaron listas/diagramas de pinout completos: 16 pines GV300, 6 GV58LAU y 4 GV75W.
+- Mockup Playwright/Chromium 390/768/1366 PASS; sin overflow de página y con scroll interno de galerías.
+- Próxima tarea: MAN-CORR-C05 — botón de pánico y figuras de periféricos M2.

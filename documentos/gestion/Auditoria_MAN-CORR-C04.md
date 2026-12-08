@@ -38,3 +38,16 @@ La web separa la introducción en el acordeón 2.1 y la arquitectura/modelos en 
 - La jerarquía interna y la secuencia de imágenes requieren corrección.
 - El pinout no requiere conversión a tabla; la representación actual conserva los datos.
 - La evidencia QA muestra galerías con scroll horizontal interno y sin overflow de página; la corrección debe conservar ese comportamiento.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldos:** modulos/modulo2.html SHA `3b71d9041546ed7d85c2664e208cc38663b279ef`; assets/css/style.css SHA `62086804b56d06207cfa23ec0b6f147c87cbadf1`.
+- **Actualizados:** modulo2.html SHA `47ddd687d21b4f5e2eda7b2bf0591b1ead2c7cde`; style.css SHA `ce0b1a0907c97e1e2f23bf07b418b1b39c1077d5`.
+- **Jerarquía:** clasificación/capacidades → unidades descontinuadas → galería → protocolo → unidades actuales → figuras → 2.1 funcionalidades.
+- **Galería obsoleta:** GV55/GV100 + GV300 (recorte frontal del PNG original), GMT100, CalAmp (recorte posterior). PNG original intacto, SHA `3c632e060a301d3b7bb933e4d1491b59aa8a0cce`.
+- **Recorte:** el recurso original mide 969×350; a altura editorial 260px, se muestran 480px (2/3) y 240px (1/3), con GMT100 de 364px entre ambos.
+- **Pinout:** se conservan las listas/diagramas: 16 pines GV300, 6 conductores GV58LAU y 4 GV75W. La revisión confirma que la adaptación de tabla a lista no elimina los datos y mejora lectura móvil.
+- **Mockup Playwright/Chromium 390/768/1366:** documentElement.scrollWidth igual a viewport. Galería obsoleta scrollWidth 1108/1116, clientWidth 340/678/1010; actual 1096/1100. Scroll horizontal interno y sin overflow de página.
+- **Code Review:** PASS; no se modifican asignaciones técnicas ni recursos fuente; solo HTML M2 y CSS de recorte.
+- **Limitación:** mockup focalizado PASS; render integrado del sitio completo pendiente por limitación de red.

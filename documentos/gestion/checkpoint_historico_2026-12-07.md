@@ -604,3 +604,13 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Coinciden alcance CrediQ, separación del GPS principal, pinout (86 rojo +12 V; 85 negro GND; 30 verde y 87a azul no utilizados), prefijo R2 y pruebas de monitoreo solo ubicación.
 - Hallazgos: diagrama web no muestra etiqueta pin 87a azul que sí aparece en PDF; «\\n» literal en HTML antes de la primera figura; sticky se solapa en 360/390/768; texto justificado se fragmenta en móvil.
 - No se modificó contenido productivo. M12 abierto para auditoría de Dashcam JC371 con PDF/Word fuente.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M12-CIERRE-104 (2026-12-07)
+- M12 queda CERRADO mediante QA-VIS-088 tras comparar PDF (15 páginas), Word (16 páginas convertidas) y web en 360/390/768/1366 px.
+- Se expandieron 19 acordeones; 29 referencias de imagen, 28 WebP únicos; 0 imágenes rotas, 0 alt ausentes/vacíos, 0 overflow, 0 errores JS/consola y 0 solicitudes fallidas.
+- Hallazgos QA-VIS-081–087 registrados: tabla de operación ubicada bajo accesorios; todos los estados LED representados en rojo; numeración duplicada en pasos 1–3; pares de imágenes fuente apilados; figura celular duplicada/pixelada y texto alt repetido; encabezado 4.7 fuera de secuencia; sticky superpuesto en 360/390/768 px.
+- Primer artefacto: run 47946450268, artifact 16116716375, SHA-256 8cf1462c565f5428f786b152caf6ab5869191cb1670870ce635a00a93c400f46. Sus capturas corresponden a M12 aunque sus nombres tienen prefijo m11; se corrigió el auxiliar para próximos renders.
+- No se modificó el manual productivo ni los documentos fuente. Los hallazgos quedan reservados para una fase correctiva con autorización expresa; la aceptación Beta física sigue pendiente.
+- HEAD verificado antes del commit: 62bf8c6986eec29d079fdc18a9d7493d88726894; main: 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
