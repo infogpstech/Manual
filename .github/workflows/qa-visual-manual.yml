@@ -274,7 +274,7 @@ jobs:
           source_dir = Path('documentos/fuentes')
           output = Path('m7-source-media')
           output.mkdir(parents=True, exist_ok=True)
-          terms = ['volvo', 'z125', 'bobina de alta', 'fusilera', 'relay de ignición']
+          terms = ['volvo', 'z125', 'bobina de alta', 'relay de ignición']
           scans, extracted, errors = [], [], []
           for source in sorted(source_dir.glob('Manual Borrador_parte*.docx')):
               try:
