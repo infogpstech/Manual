@@ -65,18 +65,50 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 
 ## MAN-M3-VIS-009 — probador de línea
 
-- Estado: ABIERTO.
-- Requiere decisión técnica sobre la contradicción detectada en el procedimiento. No modificar ni generalizar el uso del probador sin evidencia aprobada.
+- Estado: COMPLETADO.
+- PDF p.34 y Word Parte III confirman que una luz más tenue podría indicar menor voltaje y una más intensa mayor voltaje. Se corrigió la prohibición absoluta, se conservó el multímetro como verificación y se recuperaron las dos fotos fuente mediante SVG recortados de `manual034.png`.
+- Commits: HTML `896eef681d7eb57bce037af85e8b7c3d8c945c2a`; CSS `c175b59325192a674cf1c9d27d1147dd5caaa003`.
 
 ## MAN-IMPL-M1-M12-002 — estado tras esta continuación
 
 - M1: cotejo fuente completo, sin cambio productivo.
 - M2: pendiente OEM de ubicación de micrófono.
-- M3: VIS-005 implementado; QA de recortes pendiente. VIS-009 pendiente.
+- M3: VIS-005 y VIS-009 implementados; QA renderizado de recortes y responsive pendiente.
 - M4–M5: correcciones previas completadas.
 - M6: composición implementada; QA renderizado pendiente.
 - M7: orden GV58LAU corregido; comparación Ford pendiente.
 - M8–M9: correcciones previas completadas.
 - M10: glosario duplicado retirado; fabricantes pendientes de trazabilidad.
-- M11: ST-907 pendiente de documento de origen aprobado.
-- M12: alts completados; diagrama JC450, ubicación de figura de limpiaparabrisas, privacidad de formulario y fuente OEM JC371 pendientes.
+- M11: fuente ST-907 encontrada y pinout corregido; foto frontal/posterior fuente pendiente de incorporar.
+- M12: fuente OEM JC371 cotejada; alts completados; advertencia JC450 conservada; figura de limpiaparabrisas confirmada en fuente; privacidad del formulario pendiente.
+
+
+## MAN-M11-SOURCE-001 — fuente OEM ST-907
+
+- Estado: COMPLETADO.
+- Fuentes consultadas: `GPS Tracker ST.pdf.txt` y `GPS Tracker ST.docx.txt`, recuperadas del paquete de trazabilidad de fuentes.
+- Coincidencias web/fuente: uso exclusivo en vehículos financiados por CrediQ; complemento de GV58LAU/GV310LAU; alimentación +12 V y GND desde puntos distintos; ubicación oculta y separada; prefijo R2 para IMEI y SIM; prueba con Monitoreo limitada a ubicación.
+- Discrepancia corregida en M11: el pin 85 (negro, GND) es el único indicado como no utilizado. Los pines 30 (verde) y 87a (azul) se identifican por color, pero la fuente no especifica su función. Se corrigió la tabla y se retiró del HTML el diagrama web que asignaba incorrectamente «no se utiliza» a 30/87a. El archivo gráfico se conserva en assets.
+- Commit de trazabilidad de código: `862825e693a95e9bb1eacc6d380212f6c3bb0d39`.
+
+## MAN-M11-PINOUT-001 — corrección de asignación ST-907
+
+- Estado: COMPLETADO.
+- Tabla corregida según la fuente OEM: 86 rojo +12 V constante; 85 negro GND no utilizado; 30 verde y 87a azul sin función descrita en la fuente.
+- Se añadió advertencia roja para evitar conexiones por suposición. No se atribuyen funciones no documentadas.
+
+## MAN-M11-VISUAL-001 — fotografía frontal/posterior ST-907
+
+- Estado: PARCIAL.
+- La web conserva la imagen del interior del dispositivo y la orden de trabajo. El Word fuente contiene además una fotografía frontal/posterior del equipo que no está representada en el módulo.
+- La imagen original se extrajo para cotejo, pero la vía actual de escritura GitHub disponible solo admite UTF-8 para archivos nuevos; no se pudo incorporar el JPEG binario sin una vía de árbol/blob segura. No se usó sustituto.
+
+## MAN-M12-SOURCE-001 — cotejo OEM JC371
+
+- Estado: COMPLETADO.
+- Fuentes consultadas: `Dashcam_JC371_Manual_v2.pdf.txt`, `Dashcam_JC371_Manual_v2.docx.txt` y medios extraídos de la guía OEM.
+- Se verificaron accesorios, alimentación, preparación, OBD2, ubicación, diagrama, cámaras opcionales, accesorios no instalables, pruebas, funciones y registro de SIM/IMEI.
+- La figura de limpiaparabrisas es la imagen 20 de la fuente y corresponde al paso de selección de ubicación; MAN-M12-VISUAL-002 queda cerrado.
+- La figura 4.3 es la imagen 8 de la fuente OEM y está rotulada JC450; se conserva con advertencia de verificación del arnés/variante.
+- La contradicción de ubicación (zona inferior central frente a zona superior detrás del retrovisor) existe en la propia fuente; la web la señala sin escoger una por suposición.
+- La orden de trabajo de la fuente contiene datos rellenados; revisión de privacidad sigue abierta.
