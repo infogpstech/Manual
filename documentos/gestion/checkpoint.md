@@ -1065,3 +1065,9 @@
 - Commit de tarea: `52fe5e1b32ab3734921e39a8930f5990f7ae8542`.
 - Se conserva el estado de M2/M3: QA responsive aprobado en sus alcances específicos; M2 mantiene validación OEM de ubicaciones del micrófono pendiente y M3 mantiene VIS-005/VIS-009 abiertos.
 - M4: QA responsive previo vigente; nuevo hallazgo editorial registrado. No se alteró contenido productivo ni la rama `main`.
+
+## Registro de changelog — continuidad M2/M3/M4 (2026-12-08)
+
+- Se agregó el registro incremental de auditoría M2/M3/M4 a `documentos/gestion/CHANGESLOGS.md`.
+- Commit de changelog: `818cdbcfd9253bb0cade1da26ab7f5e23c19758d`.
+- Se mantiene el alcance de auditoría exclusivamente observacional; sin cambios productivos y sin modificaciones a `main`.
