@@ -12146,3 +12146,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se intentó recuperar `ford-territory-2025-fusilera-fisica.png` por rangos base64. Los bloques individuales se leen, pero la concatenación completa excede el límite RPC.
 - No se modificó el PNG ni se reemplazó por el WebP; ambos recursos se conservan.
 - Auditoría y registro de bloqueos actualizados (BLK-017). Comparación visual pendiente.
+
+
+## 2026-12-08 — M12 formulario de orden de trabajo: mitigación parcial de privacidad
+
+- La vista web ahora muestra el formulario mediante SVG con valores personales, vehiculares y de identificación ocultos; se mantienen etiquetas, campos y recuadros de SIM/IMEI.
+- Se retiró el bloque duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo al acordeón final.
+- El WebP original se conserva intacto en assets y sigue accesible por ruta directa; por ello la tarea de privacidad permanece PARCIAL hasta una sustitución/retirada binaria segura o confirmación de datos ficticios.
+- Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4`, `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
