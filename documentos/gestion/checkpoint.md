@@ -1149,3 +1149,11 @@
 - Auditoría M7 agregada a `CHANGESLOGS.md`.
 - Commit de changelog: `1bdf62374ba5a3aa7956635d686769c46ca3b1ae`.
 - No se modificó el código productivo ni la rama protegida `main`.
+
+## Continuidad — M8 (2026-12-08)
+
+- M8 cotejado contra páginas fuente 109–115 según auditoría existente. No hay figuras técnicas adicionales que trasladar; se conservan tres bloques de advertencia con iconos rojos, por riesgo de daños eléctricos/vehículo/instrumento.
+- QA focalizado válido `qa-m8-visual-436` (ID `16201048154`) PASS en siete viewports con acordeones expandidos; tres iconos visibles 34×37.11 px, cero rotas, cero alt ausentes y cero overflow.
+- Run global `48134449441`: job visual M8 y `chromium-responsive` success. Esto reemplaza como evidencia vigente el run anterior que falló.
+- Nuevo hallazgo `MAN-M8-EDIT-001`: referencias editoriales «En la configuración descrita en este manual» (línea 169 aprox.) y «La fuente documenta» (línea 258 aprox.). Mantener las condiciones técnicas, retirar el metatexto en fase autorizada.
+- Commit de auditoría M8: `06a82a70c17bf0f8aef46bb9762212080e72b674`.
