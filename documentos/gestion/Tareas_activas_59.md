@@ -7,7 +7,7 @@
 - **Prioridad:** media.
 - **Rama:** redesign/manual-ux-2026-11-30.
 - **Base protegida:** main — NO MODIFICAR.
-- **Estado:** EN IMPLEMENTACIÓN — fuente cotejada y auditoría completada.
+- **Estado:** IMPLEMENTACIÓN Y PREVISUALIZACIÓN LOCAL COMPLETADAS; integración del sitio completo pendiente de red.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-B01-INICIO-127.
 
 ### Fuentes
@@ -44,6 +44,14 @@ Estas aclaraciones no deben sustituir ni resumir el contenido fuente ni converti
 3. No se añaden procedimientos ni valores técnicos nuevos.
 4. Se compara el contenido final con PDF p.7 y DOCX p.8.
 5. Respaldo exacto, diff, Code Review y previsualización 390/1366 registrados.
+
+### Resultado de implementación y previsualización
+- Respaldo exacto: modulos/modulo1.html SHA 53991a019d890830a71643bf825087b4d9dbe52f; archivo actualizado SHA 445240b1d1557297855a0a066de01fd8778be8c5.
+- Se restauraron los siete títulos y detalles de PDF p.7/DOCX Parte I p.8: V/A/Ω, flujo de energía y sobrecargas; batería/caja de fusibles/arranque y transmisiones manual/automática; alicates/desarmadores/pelacables y multímetro antes de empalmar; diagramas/mapas y puntos B+/ACC/Ignición; cortocircuitos/ECU/accidentes y aislamiento; reporte inicial/OT/fotografías; diagnóstico y continuidad de sistemas originales.
+- Se conservaron como complementos las precauciones para pruebas, referencia M5/probador de línea, no asumir colores universales, procedimiento autorizado/protección de conexiones y detención/solicitud de apoyo.
+- Code Review estático: PASS; 7 competencias, sin valores de voltaje ni pinouts añadidos, sin nuevos pasos de instalación.
+- Mockup Playwright 1.57.0 / Chromium 144.0.7559.96: 390×844 y 1366×900; 7 elementos, scrollWidth igual a viewport, títulos y texto legibles. Capturas revisadas.
+- Comparación fuente: todos los detalles requeridos presentes; PDF/DOCX originales no modificados.
 
 ### Siguiente tarea
 MAN-CORR-B02 — restituir glosario y terminología fuente M1.

@@ -33,3 +33,15 @@ Restituir la formulación fuente completa. Las aclaraciones actuales (probador d
 
 ## Estado
 Auditoría de contenido terminada; implementación autorizada. No se modificó código durante esta auditoría.
+
+
+## Resultado de implementación y previsualización — 2026-12-07
+
+- **Respaldo exacto:** modulos/modulo1.html SHA `53991a019d890830a71643bf825087b4d9dbe52f`.
+- **Archivo actualizado:** modulos/modulo1.html SHA `445240b1d1557297855a0a066de01fd8778be8c5`.
+- **Contenido restaurado:** siete títulos y todos los detalles fuente de PDF p.7/DOCX Parte I p.8: V/A/Ω, flujo de energía, conexiones seguras/sobrecargas; batería, caja de fusibles, arranque/ignición y transmisiones manual/automática para pruebas; alicates, desarmadores, pelacables y multímetro antes de empalmes; diagramas/mapas y puntos B+, ACC, Ignición; prevención de cortocircuitos, daño ECU y accidentes con aislamiento; trato profesional, estado inicial, OT/fotografías; diagnóstico/resolución y continuidad de sistemas originales.
+- **Aclaraciones conservadas:** precauciones para pruebas, referencia al M5/probador de línea, evitar colores universales, procedimiento autorizado/protección de conexiones y detener/solicitar apoyo. Permanecen como complementos, no sustituyen la fuente.
+- **Code Review estático:** PASS; siete elementos, sin valores eléctricos específicos, pinouts adicionales ni pasos de instalación nuevos. Solo se modificó el acordeón 1.3.
+- **Previsualización:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390×844 y 1366×900. Siete competencias; documentElement.scrollWidth coincide con viewport. Capturas móvil y escritorio inspeccionadas.
+- **Fidelidad:** los detalles fuente están representados; no se modificaron PDF/DOCX.
+- **Limitación:** mockup focalizado PASS; render integrado del sitio completo pendiente por falta de red.

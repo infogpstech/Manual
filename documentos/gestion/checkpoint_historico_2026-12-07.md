@@ -546,3 +546,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - Fuentes provisionales: HTML/PDF índices 35, 40–50, 60, 63–72, 80–83, 94–98 y 115; Word Part III/IV/V/VI.
 - Auditar relés, señales, corte de ignición, bomba, BCM, apertura de seguros, motocicletas, imágenes y videos.
 - No modificar código productivo durante la fase observacional.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-CIERRE-097 (2026-12-07)
+- M7 CERRADO por QA-VIS-076. Evidencia: 33 páginas PDF/HTML, 39 páginas Word (Partes III/IV/V/VI), web 360/390/768/1366.
+- Web: 5 acordeones, 53 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores; 6 iframes, 4 IDs únicos. Los reproductores aparecen negros en capturas automatizadas, con enlaces alternativos de YouTube.
+- Sticky se solapa en móvil/tablet y las galerías muestran espacios verticales excesivos. La trazabilidad de relés, L200, Escape, Territory, bomba, BCM, motocicletas y señales se confirma.
+- QA-VIS-072 se cierra: M7 incluye m7_rele_carcasa_sellada.png y m7_reles_prolink_12v_24v.png, relé general 12/24 V.
+- Web artefacto 16113249254 SHA-256 4539762545b83e907d1aca0033ec9ee60aeae70c266d893e3431ecb2039fd5bb. Word artefacto 16114323798 SHA-256 4f84168603bc43dd20ec1fa77acee343b808e339b9ca1ae13db9ed110be69a17.

@@ -26,17 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M7-CIERRE-097 (2026-12-07)
-- M7 CERRADO por QA-VIS-076. Evidencia: 33 páginas PDF/HTML, 39 páginas Word (Partes III/IV/V/VI), web 360/390/768/1366.
-- Web: 5 acordeones, 53 imágenes, 0 rotas, 0 alt ausentes, 1 alt vacío decorativo, 0 overflow, 0 errores; 6 iframes, 4 IDs únicos. Los reproductores aparecen negros en capturas automatizadas, con enlaces alternativos de YouTube.
-- Sticky se solapa en móvil/tablet y las galerías muestran espacios verticales excesivos. La trazabilidad de relés, L200, Escape, Territory, bomba, BCM, motocicletas y señales se confirma.
-- QA-VIS-072 se cierra: M7 incluye m7_rele_carcasa_sellada.png y m7_reles_prolink_12v_24v.png, relé general 12/24 V.
-- Web artefacto 16113249254 SHA-256 4539762545b83e907d1aca0033ec9ee60aeae70c266d893e3431ecb2039fd5bb. Word artefacto 16114323798 SHA-256 4f84168603bc43dd20ec1fa77acee343b808e339b9ca1ae13db9ed110be69a17.
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M8-INICIO-098 (2026-12-07)
 - M8 iniciado; tarea activa Tareas_activas_46.md. Web modulos/modulo8.html.
 - Alcance: diagnóstico inicial, fallas comunes, GPS sin ubicación, reportes retrasados, reclamos, batería, relé, bloqueo, botón de pánico y derivación técnica.
@@ -315,4 +304,17 @@
 - **Tarea realizada en este commit:** auditoría de contenido y cotejo directo PDF/DOCX; checkpoint de inicio. No se modifica HTML todavía.
 - **Siguiente paso inmediato:** crear respaldo exacto de modulos/modulo1.html; reconstruir las siete competencias desde la fuente y comparar línea por línea; mockup/lectura en 390 y 1366 px.
 - **HEAD anterior:** c54635651a8a5ae2fb945c8365ceed787b2bc85a. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-B01-IMPLEMENTACION-128 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-B01 — restitución de las competencias de instalación M1.
+- **Archivo:** modulos/modulo1.html, acordeón 1.3.
+- **Respaldo exacto:** SHA `53991a019d890830a71643bf825087b4d9dbe52f`.
+- **Archivo actualizado:** SHA `445240b1d1557297855a0a066de01fd8778be8c5`.
+- **Contenido:** siete títulos y detalles completos del PDF p.7/DOCX Parte I p.8 restaurados. Se conservan complementos web de seguridad y referencias al M5, sin sustituir la fuente ni introducir procedimientos/valores nuevos.
+- **Code Review estático:** PASS; siete competencias, sin pinouts ni valores añadidos. Solo se modificó el acordeón 1.3.
+- **Mockup:** Playwright 1.57.0 / Chromium 144.0.7559.96 en 390×844 y 1366×900; sin overflow horizontal, siete ítems, capturas revisadas.
+- **Fuentes:** PDF SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; DOCX I SHA `49f85292df0ae2eabe6e7ec538f9025ef462ce84`. Fuentes no modificadas.
+- **Limitación:** render integrado del sitio completo pendiente por falta de red; mockup focalizado PASS.
+- **Siguiente tarea:** MAN-CORR-B02 — restituir glosario y terminología fuente M1.
+- **HEAD anterior:** 71d697d25571b97ccdaa05115af40c76a8d48de6. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 

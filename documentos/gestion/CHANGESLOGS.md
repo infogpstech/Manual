@@ -2639,3 +2639,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se definió restaurar títulos y detalles fuente y mantener las aclaraciones web únicamente como complemento.
 - Se crearon Auditoria_MAN-CORR-B01.md, Plan_MAN-CORR-B01.md y Tareas_activas_59.md; backlog y maestro actualizados.
 - No se modificó código productivo en este commit. Próximo: respaldo exacto y edición del acordeón 1.3.
+
+## 2026-12-07 — MAN-CORR-B01: restituir competencias de instalación M1
+- modulos/modulo1.html, acordeón 1.3: restaurados los siete títulos y detalles de PDF p.7/DOCX Parte I p.8.
+- Se conservaron complementos actuales de seguridad y referencia al M5; no se agregaron procedimientos, valores ni pinouts.
+- Respaldo: 53991a019d890830a71643bf825087b4d9dbe52f; archivo actualizado: 445240b1d1557297855a0a066de01fd8778be8c5.
+- Code Review PASS; comparación fuente PASS; mockup 390/1366 PASS sin overflow.
+- Próxima tarea: MAN-CORR-B02 — glosario y terminología M1.
