@@ -57,3 +57,16 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Run `48162724041`, artifact `qa-m2-peripherals-477`, ID `16218815661`: PASS en 320/360/390/430/768/850/1024/1440 px.
 - 37 imágenes del documento cargadas, 18 figuras en 7 galerías, cinco imágenes de micrófono visibles y decodificadas; cero roturas, overflow o errores JS/consola. Capturas enfocadas de servicio y ubicación en 390/1440 px inspeccionadas.
 - El hallazgo MAN-M2-EDIT-001 es editorial y no afecta el resultado geométrico del QA.
+
+
+## MAN-M2-IMG-003 / MAN-M2-IMG-004 — disposición de modelos y pinout (2026-12-08)
+
+- Estado: IMPLEMENTACIÓN APLICADA; comprobación renderizada comparativa pendiente.
+- Alcance: modulos/modulo2.html y assets/css/style.css.
+- Hallazgo: las figuras m1_modelos_de_gps_y_sus_funciones_5.png y _6.png estaban en contenedores independientes, apiladas en el flujo antes de la lista de pines.
+- Cambio: se agruparon en .m2-pinout-pair, una cuadrícula de dos columnas iguales, con imágenes completas, proporción natural y sin overflow horizontal; se conserva el orden _5 → _6 y su posición antes de la explicación de pines.
+- Cambio complementario: el grupo de modelos actualmente en uso (_3/_4) recibe una clase compacta con altura máxima de 220 px en lugar de 240 px; no se modifica el primer grupo (_1/_2).
+- Respaldo exacto previo de HTML: blob acad51b33026b1ca87dc638201157a8812ec5ed0.
+- Respaldo exacto previo de CSS: blob 4cbe029fe3d43c2589e2fbdc526e89f807207246.
+- Criterio responsive: dos columnas persistentes con minmax(0,1fr); cada imagen limita su ancho al de la columna y mantiene height:auto. No se introduce carrusel ni scroll horizontal.
+- Pendiente: inspección visual comparativa contra la página fuente renderizada en escritorio y móvil; no se declara paridad visual hasta revisar esa evidencia.

@@ -48,3 +48,15 @@ Esta continuación se utiliza porque `Tareas_activas.md` supera el límite de 10
 - M12: validación OEM JC371 y revisión de alt genéricos/duplicados siguen abiertas.
 - Pruebas: inspección manual de fuente, código, orden de recursos y estructura; no se ejecutaron suites automatizadas ni se afirma PASS nuevo.
 - Próximo paso: resolver M2/M3 solo con evidencia suficiente; continuar con pendientes no bloqueados de M6–M12 y completar la inspección renderizada de M6.
+
+
+## MAN-M2-IMG-003 / MAN-M2-IMG-004 — ajuste visual de modelos GPS y pinout (2026-12-08)
+
+- Fase: implementación visual M2.
+- Estado: IMPLEMENTACIÓN APLICADA; revisión renderizada pendiente.
+- Requisitos: mostrar m1_modelos_de_gps_y_sus_funciones_5.png y _6.png lado a lado sin scroll horizontal; conservar orden, proporción y posición antes de la lista de pines. Reducir ligeramente el tamaño del grupo de modelos _3.png/_4.png.
+- Archivos: modulos/modulo2.html, assets/css/style.css.
+- Implementación: nuevo contenedor .m2-pinout-pair de dos columnas; imágenes con ancho máximo de columna, altura automática y object-fit:contain. Segundo grupo .m2-models-overview--compact con altura máxima de 220 px.
+- Backups exactos: HTML acad51b33026b1ca87dc638201157a8812ec5ed0; CSS 4cbe029fe3d43c2589e2fbdc526e89f807207246.
+- QA estático posterior y comparación visual fuente/web pendientes; no se afirma PASS renderizado.
+- main no se modifica.

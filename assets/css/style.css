@@ -734,3 +734,35 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   width:auto!important;
   max-width:432px!important;
 }
+
+/* MAN-M2-IMG-003 — reducir ligeramente el segundo grupo de modelos GPS */
+.m2-models-overview--compact .m2-models-overview__figure img{max-height:220px}
+
+/* MAN-M2-IMG-004 — pareja de conectores/pinout en dos columnas sin scroll */
+.m2-pinout-pair{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ align-items:center;
+ gap:12px;
+ width:100%;
+ max-width:900px;
+ min-width:0;
+ margin:18px auto;
+}
+.m2-pinout-pair__figure{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ min-width:0;
+ max-width:100%;
+ margin:0;
+}
+.m2-pinout-pair__figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:300px;
+ margin:0 auto;
+ object-fit:contain;
+}

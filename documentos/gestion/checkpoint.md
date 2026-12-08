@@ -2166,3 +2166,15 @@
 - M3 p.33: diagramas serie/paralelo deben ir juntos; \`m1_inspeccion_de_vehiculo_8.png\` es un compuesto de dos fotos y debe usarse una sola vez.
 - M3 p.34: reordenar tablero → adaptador → toma → probador bajo/intenso. Sustituir recortes por Word Parte III image19/image18. Relé queda bajo su propio encabezado p.35.
 - Próximo paso: inspeccionar artifact PDF M3 y ejecutar implementación visual de todos estos hallazgos en una sola etapa M3.
+
+
+## Checkpoint MAN-M2-IMG-003-004 — implementación visual adicional M2 (2026-12-08)
+
+- Rama: redesign/manual-ux-2026-11-30; HEAD de inicio: ef5efd72e18407062d7104c689875b3249db7e7f.
+- Se verificó que M2 ya tenía cerrada la corrección previa de los grupos _1–_4; esta intervención es adicional y no revierte ese trabajo.
+- Backups exactos previos: modulos/modulo2.html blob acad51b33026b1ca87dc638201157a8812ec5ed0; assets/css/style.css blob 4cbe029fe3d43c2589e2fbdc526e89f807207246.
+- Implementación: pareja _5.png/_6.png dispuesta en dos columnas sin scroll horizontal, en el mismo punto del DOM y antes de la lista de pines. Grupo _3.png/_4.png reducido ligeramente mediante clase específica (máximo 220 px); el grupo _1.png/_2.png no se altera.
+- Archivos de gestión actualizados: auditoría Auditoria_MAN-M2-PERIF-001.md, Tareas_activas_2.md, CHANGESLOGS.md y este checkpoint.
+- QA pendiente: render comparativo de fuente/web a móvil y escritorio, inspección de carga, proporción y overflow. No se declara PASS visual.
+- Próximo paso: validar la composición renderizada y ajustar solo si la evidencia detecta diferencias; después continuar con el siguiente módulo pendiente.
+- main permanece intacta.

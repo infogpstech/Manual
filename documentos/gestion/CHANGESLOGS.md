@@ -12161,3 +12161,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M6: los ocho recursos referenciados existen; icono amarillo acompaña «Importante» y rojo «PRECAUCIÓN». Los alt vacíos son intencionales porque el texto adyacente comunica el significado. QA render pendiente.
 - M10: la introducción aclara que los apartados son advertencias generales y no procedimientos específicos por fabricante/modelo. Toyota/Lexus y Mini siguen sin respaldo textual localizado en Partes I–VII.
 - Commit M10: `35f2699a5cabd420101d40821574b56b69ce6aee`.
+
+
+## 2026-12-08 — MAN-M2-IMG-003 / MAN-M2-IMG-004
+
+- M2: agrupadas las imágenes del conector GV300 y pinout GV310LAU (m1_modelos_de_gps_y_sus_funciones_5.png y _6.png) en dos columnas sin scroll horizontal, manteniendo orden y posición antes de la explicación de pines.
+- M2: reducido ligeramente el segundo grupo de modelos GPS (_3.png/_4.png) mediante límite de altura de 220 px, conservando proporción.
+- Archivos: modulos/modulo2.html, assets/css/style.css. Backups: HTML acad51b33026b1ca87dc638201157a8812ec5ed0; CSS 4cbe029fe3d43c2589e2fbdc526e89f807207246.
+- Revisión visual renderizada comparativa pendiente; no se declara aprobada.
