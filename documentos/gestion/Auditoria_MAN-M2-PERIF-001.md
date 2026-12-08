@@ -140,3 +140,8 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - El QA focalizado confirma integridad geométrica y carga tras reubicar advertencias. La secuencia de modelos y los recortes se habían inspeccionado en el artifact `qa-m2-peripherals-500` (390 y 1440 px); ambos reportes PASS.
 - La inspección de fuente confirmó que las advertencias GV58LAU/GV75W quedan después de las figuras correspondientes, siguiendo páginas 12–13. No se reemplazaron recursos.
 - M2 sigue abierto hasta completar la comparación Word Parte II de los dos recursos complementarios de arnés GV58LAU y terminar el cotejo visual de todas las figuras del módulo. El fallo de extracción global de fuentes fue ajeno a M2: el workflow se detuvo en `scripts/integrar_infografia_m3.py` por el selector CSS `.img-container.img-area-aseguramiento img` con tres reglas; las etapas específicas M2 de extracción/integración fueron omitidas.
+
+
+### Corrección de trazabilidad de fuente — M2
+- La fuente Word correspondiente al contenido de las páginas 9–13 (M2) es `Manual Borrador_parte I.docx`, no Parte II. La evidencia ya inspeccionada de la composición original es `word/media/image3.png` del documento Parte I (párrafo 227), con el orden GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp.
+- La comparación pendiente de los recursos complementarios del arnés GV58LAU debe hacerse contra Word Parte I y PDF/HTML de páginas 12–13. Se corrige la referencia errónea a Parte II en los registros anteriores; no cambia la implementación visual ya aplicada.
