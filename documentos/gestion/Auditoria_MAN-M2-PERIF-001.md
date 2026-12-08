@@ -131,3 +131,12 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Resultado: 8/8 anchos (320, 360, 390, 430, 768, 850, 1024, 1440 px), 0 fallos, cero overflow horizontal. Cada grupo mantiene exactamente dos etiquetas `img`; los recursos _1, _2, _3 y _4 aparecen una sola vez en DOM. Imágenes cargadas y con proporción correcta.
 - Capturas revisadas: `m2-model-overview-1-390.png` y `m2-model-overview-1-1440.png` muestran GV55/GV100 → GV300/GV300N/GV300L → GMT100 → CalAmp en una fila; se observan completos los cuatro grupos, sin recortes de etiquetas ni modelos. `m2-model-overview-2-390.png` confirma los cuatro modelos actuales en una fila, incluido GV75W.
 - El PASS valida la composición de modelos en los commits `e94bd26a7515992f1f1291607534e99d8d5c1996` y `9c41c20ee9c26aaeda0f71e7dd8decf8321f2fb7`. La reubicación posterior de advertencias en `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0` requiere su propio render/validación final.
+
+
+## MAN-M2-SOURCE-VIS-003 — QA posterior a la reubicación de advertencias (2026-12-08)
+- Estado: PASS focalizado M2 después del commit `11c13746b45c564e02bd02b3ea5658b7d5cbd7a0`.
+- Workflow run `48188779072`, job `Chromium · QA focalizado de periféricos M2`, artifact `qa-m2-peripherals-502`.
+- Ocho viewports: 320/360/390/430/768/850/1024/1440 px; 8 ejecuciones, 0 fallos, cero overflow horizontal; 18/18 imágenes periféricas cargadas, 7 galerías y 18 figuras.
+- El QA focalizado confirma integridad geométrica y carga tras reubicar advertencias. La secuencia de modelos y los recortes se habían inspeccionado en el artifact `qa-m2-peripherals-500` (390 y 1440 px); ambos reportes PASS.
+- La inspección de fuente confirmó que las advertencias GV58LAU/GV75W quedan después de las figuras correspondientes, siguiendo páginas 12–13. No se reemplazaron recursos.
+- M2 sigue abierto hasta completar la comparación Word Parte II de los dos recursos complementarios de arnés GV58LAU y terminar el cotejo visual de todas las figuras del módulo. El fallo de extracción global de fuentes fue ajeno a M2: el workflow se detuvo en `scripts/integrar_infografia_m3.py` por el selector CSS `.img-container.img-area-aseguramiento img` con tres reglas; las etapas específicas M2 de extracción/integración fueron omitidas.
