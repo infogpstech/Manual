@@ -16,8 +16,7 @@ SHA17 = "95ea05805a1dd07ea80b10f4109e0a5242c2d566bb9bd77c868977fb1722666a"
 ALT16 = ("Infografía de cinco verificaciones para asegurar el área de trabajo: vehículo estacionado, "
          "apertura completa de puertas, zona sin tránsito de personas, ausencia de reparaciones, "
          "lavado o instalación de accesorios simultáneos y capacidad de encendido.")
-ALT17 = ("Infografía del protocolo obligatorio de inspección visual interna del vehículo: componentes "
-         "a revisar, pertenencias del cliente y registro fotográfico de daños o faltantes.")
+ALT17 = ("Infografía de inspección visual interior con ocho componentes: tablero de instrumentos; paneles y cubiertas plásticas; empaques de puertas; asientos y alfombrado; consola central y revestimientos; tapicería del techo; palanca de cambios; parabrisas interior. También muestra el registro de pertenencias del cliente y la evidencia fotográfica de daños o faltantes.")
 INSERT16 = (
     '      <div class="img-container img-area-aseguramiento">\n'
     '       <img src="../assets/images/m3_aseguramiento_area_trabajo.webp" alt="' + ALT16 + '"/>\n'
