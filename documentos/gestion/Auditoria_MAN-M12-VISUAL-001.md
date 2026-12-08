@@ -75,7 +75,7 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - El diagrama 4.3 corresponde a la imagen 8 del OEM y la propia guía JC371 lo rotula «Referencia de iconos para JC450». Se actualizó la advertencia para explicar que la figura forma parte de la guía JC371, pero se debe confirmar la correspondencia del arnés/variante y no conectar únicamente por color.
 - La guía OEM presenta dos indicaciones distintas sobre la posición de la unidad (zona inferior central y zona superior detrás del retrovisor). La web conserva la advertencia y no escoge una posición por suposición.
 - La imagen de orden de trabajo procede de la fuente; sus valores personales/vehiculares se ocultan en la presentación web mediante SVG.
-- Resultado: trazabilidad OEM y privacidad completadas; revisión final de render pendiente.
+- Resultado: trazabilidad OEM completada; mitigación visual de privacidad aplicada, pero el original sigue accesible en assets; revisión final de render pendiente.
 
 
 ## MAN-M12-PRIVACY-001 — anonimización de orden de trabajo (2026-12-08)
@@ -86,7 +86,7 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - La figura SVG tiene título y `aria-label`; el alt ya no reproduce ni describe valores sensibles.
 - También se retiró el párrafo duplicado de «Consideraciones finales» del panel de registro y se trasladó el logotipo Tracklink al acordeón final.
 - Commits: HTML `de3077661876f0669c2fef7c8e2c2376a5bc22d4` y ajuste de máscaras `92ff112ceea10c1243088cf091c48d1282003ca4`; CSS `10eaa60f4a96f77a4fe44345513c0315e21e283d`.
-- Estado: COMPLETADO. El recurso OEM original permanece intacto.
+- Estado: PARCIAL. La vista web está enmascarada, pero el recurso original permanece accesible en assets; para cerrar el riesgo residual se requiere reemplazar/retirar esa copia pública mediante una vía binaria segura o confirmar que los datos son ficticios.
 
 
 ## Implementación privacidad y limpieza final — 2026-12-08
@@ -95,4 +95,4 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - El archivo WebP original no se alteró ni eliminó; el SVG lo referencia directamente.
 - Se eliminó el bloque de «Consideraciones finales» duplicado dentro del panel de SIM/IMEI. El logotipo Tracklink se movió al acordeón final, donde corresponde por secuencia.
 - Inventario actualizado: 28 elementos `img` con 28 alt y un SVG accesible con `aria-label`; 29 recursos visuales en total.
-- Resultado: MAN-M12-PRIVACY-001 cerrado; pendiente solo QA de render.
+- Resultado: mitigación web aplicada; MAN-M12-PRIVACY-001 sigue parcial por exposición del recurso original; QA de render pendiente.
