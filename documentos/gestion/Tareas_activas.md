@@ -105,3 +105,5 @@
 - Dependencias: no requiere modificar ni reemplazar imágenes. Evaluar por separado la utilidad de la referencia cruzada a M2 §2.3.3.
 - Restricción: no modificar HTML/CSS/JS/assets durante la etapa actual de observación y registro.
 - Próximo paso: mantener el hallazgo en la consolidación de correcciones autorizadas; continuar el cotejo del siguiente módulo sin cerrar los pendientes independientes de M2/M3.
+
+- Estado actualizado MAN-M10-VISUAL-001: renderizado técnico PASS (run `48134253218`, artifact `16200753919`); cinco acordeones, cero overflow/errores. La correspondencia de las páginas fuente listadas con M10 sigue pendiente; no insertar imágenes de M4/M6/M7 por duplicado.

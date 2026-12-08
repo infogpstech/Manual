@@ -11992,3 +11992,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Revalidado M4: 27 imágenes, correspondencia de figuras de página 40 y QA Chromium PASS en siete viewports; las capturas 390/1440 px ya están revisadas y el HTML/CSS del módulo no cambió después del commit probado.
 - Registrado MAN-M4-EDIT-001 por metatexto sobre el documento/fuente en `modulos/modulo4.html` líneas 81, 138, 495, 542, 548 y 591. No se modificó HTML/CSS/JS/assets; la corrección queda para una fase autorizada.
 - Actualizados `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`, `Tareas_activas.md` y `checkpoint.md`.
+
+## 2026-12-08 — MAN-M10-VISUAL-001 resultado parcial
+
+- Renderizado técnico M10 PASS en cuatro viewports; cinco acordeones, sin overflow/errores.
+- Detectado que el conjunto de páginas fuente de la prueba contiene figuras de M4/M6/M7; queda pendiente mapear páginas correctas de M10 y no duplicar imágenes.

@@ -1071,3 +1071,9 @@
 - Se agregó el registro incremental de auditoría M2/M3/M4 a `documentos/gestion/CHANGESLOGS.md`.
 - Commit de changelog: `818cdbcfd9253bb0cade1da26ab7f5e23c19758d`.
 - Se mantiene el alcance de auditoría exclusivamente observacional; sin cambios productivos y sin modificaciones a `main`.
+
+## MAN-M10-VISUAL-001 — resultado parcial (2026-12-08)
+
+- Renderizado M10 PASS: run `48134253218`, artifact `16200753919`; 13 páginas fuente, cuatro viewports, cinco acordeones, cero imágenes rotas/overflow/errores, sin solapamiento de navegación.
+- El conjunto de páginas fuente 66–73 y 94–98 contiene material que coincide con M4/M6/M7; no se considera fuente exclusiva de M10.
+- M10 HTML sigue texto-only, responsive. Queda pendiente mapear las páginas exactas de VAG, Toyota/Lexus y BMW/Mini en la fuente documental; no se insertan imágenes sin correspondencia.

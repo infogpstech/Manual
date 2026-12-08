@@ -1621,3 +1621,9 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 - El reporte general marcaba ocho fallos por contar la imagen del formulario como una tercera figura hardware. Se separó su clase, conservando los tres recursos.
 - Re-test general pendiente.
+
+
+### MAN-M10-VISUAL-001 — resultado parcial
+
+- Artifact `16200753919`: 13 páginas fuente y cuatro viewports renderizados; cinco acordeones, cero overflow/errores.
+- El conjunto de páginas capturado contiene material visual de M4/M6/M7, no una fuente exclusiva de M10. Mapeo VAG/Toyota/BMW pendiente; no duplicar figuras.
