@@ -80,7 +80,7 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - M8–M9: correcciones previas completadas.
 - M10: glosario duplicado retirado; fabricantes pendientes de trazabilidad.
 - M11: fuente ST-907 encontrada y pinout corregido; foto frontal/posterior fuente pendiente de incorporar.
-- M12: fuente OEM JC371 cotejada; alts completados; advertencia JC450 conservada; figura de limpiaparabrisas confirmada en fuente; privacidad del formulario pendiente.
+- M12: fuente OEM JC371 cotejada; alts completados; advertencia JC450 conservada; figura de limpiaparabrisas confirmada; formulario anonimizado en la vista web.
 
 
 ## MAN-M11-SOURCE-001 — fuente OEM ST-907
