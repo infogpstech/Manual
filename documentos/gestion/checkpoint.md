@@ -1143,3 +1143,9 @@
 
 - Añadidas `MAN-M7-VISUAL-011` (orden/agrupación GV58LAU) y `MAN-M7-EDIT-001` (metatexto de captions) a tareas activas.
 - Commit de tareas: `d039c83599dff96ab93c7ad5316aded150975e3d`.
+
+## Registro changelog M7 (2026-12-08)
+
+- Auditoría M7 agregada a `CHANGESLOGS.md`.
+- Commit de changelog: `1bdf62374ba5a3aa7956635d686769c46ca3b1ae`.
+- No se modificó el código productivo ni la rama protegida `main`.
