@@ -882,3 +882,10 @@
 - Respaldos Git exactos: M3 `987c66e9287149325077c7cd6f786e280efae248`; CSS `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
 - Alcance: M3 imágenes 1–3, icono EPC, imágenes 14–15; proteger HTML y galerías de M2.
 - Fase actual: implementación pendiente; no se han modificado archivos productivos.
+
+## MAN-M2-M3-IMG-001 — implementación aplicada (2026-12-08)
+
+- HTML M3: imágenes 1–3 compactas en filas separadas; imágenes 14–15 en filas independientes a ancho completo; EPC_CHECK.png integrado inline en el párrafo que lo menciona, sin contenedor.
+- CSS: reglas específicas M3; altura máxima de 140 px para materiales, ancho completo/altura automática para figuras 14–15 y altura EPC de 1em.
+- No se modificó HTML M2 ni reglas globales de imágenes/galerías.
+- Revisión estructural realizada; comparación final de diff y captura visual Chromium responsive pendientes.

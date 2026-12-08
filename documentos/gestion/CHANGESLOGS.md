@@ -11870,3 +11870,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Registrados tres hallazgos M3: figuras 1–3 con altura editorial genérica, EPC dentro de un contenedor de cuadrícula y figuras 14–15 sin ancho completo específico.
 - Se documentaron requisitos, dependencias, respaldos Git y criterios de aceptación antes de modificar código.
 - Implementación y verificación visual responsive pendientes.
+
+## 2026-12-08 — MAN-M2-M3-IMG-001 / implementación M3
+
+- `modulos/modulo3.html`: aplicadas clases específicas a las imágenes 1–3 y 14–15; EPC_CHECK.png ahora se muestra inline en el texto que lo menciona.
+- `assets/css/style.css`: reglas específicas para reducir altura de materiales, presentar las figuras 14–15 a ancho completo en filas independientes y limitar EPC a la altura de la línea.
+- Se retiró la cuadrícula independiente de EPC. M2 y las reglas globales de imagen permanecen sin cambios.
+- Revisión estructural completada; captura visual Chromium responsive pendiente.

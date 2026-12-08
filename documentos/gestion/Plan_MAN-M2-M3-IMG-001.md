@@ -28,3 +28,9 @@
 - No modificar `main`, los documentos fuente, los textos técnicos ni la estructura de navegación.
 - No cambiar estilos globales ni galería de periféricos M2.
 - No declarar QA Chromium ni inspección de capturas como realizados si no se ejecutan.
+
+
+## Implementación — 2026-12-08
+
+- Aplicadas las fases 1–3: imágenes 1–3 con altura máxima 140 px y ancho automático; imágenes 14–15 en filas independientes a ancho completo; EPC inline con altura de 1em.
+- Revisión estructural completada. Comparación final del diff y captura Chromium responsive pendientes.

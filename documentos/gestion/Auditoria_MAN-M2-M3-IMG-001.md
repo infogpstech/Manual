@@ -49,3 +49,12 @@
 - `modulos/modulo3.html`: blob `987c66e9287149325077c7cd6f786e280efae248`.
 - `assets/css/style.css`: blob `46a2b85a2c9b89d8ef5bb80ce91a067ef99f959f`.
 - Los blobs anteriores son respaldos inmutables exactos del HEAD inicial y se utilizarán para comparar el diff.
+
+
+## Implementación y revisión estructural — 2026-12-08
+
+- `modulos/modulo3.html`: imágenes 1–3 con `.img-m3-materials`; imágenes 14–15 con `.img-m3-functions`; EPC_CHECK.png integrado en el párrafo «Indicador EPC» como imagen inline.
+- `assets/css/style.css`: materiales con ancho automático y altura máxima 140 px; figuras 14–15 a ancho completo en filas separadas; EPC inline a 1em de alto.
+- Se retiraron las reglas de cuadrícula EPC que dejaron de utilizarse. No se modificaron HTML de M2 ni reglas globales de imágenes o galerías.
+- Revisión estructural: las cinco referencias objetivo permanecen; EPC queda en el párrafo y fuera de un contenedor; las figuras 14 y 15 permanecen en contenedores independientes.
+- La captura visual lado a lado y Chromium móvil/escritorio aún no se han ejecutado; no se declara aprobación visual final.
