@@ -64,3 +64,15 @@ Acción propuesta: describir el contenido real de cada imagen y su función en e
 - Inventario tras el cambio: 29 etiquetas img (28 recursos originales y el icono de advertencia), 29 atributos alt, cero duplicados no vacíos y cero patrones genéricos revisados.
 - Commit: `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`.
 - La guía OEM JC371 continúa sin estar localizada en las fuentes del manual; la auditoría de correspondencia total de figuras permanece abierta.
+
+
+
+## Cotejo con guía OEM JC371 — 2026-12-08
+
+- Se localizaron y revisaron `Dashcam_JC371_Manual_v2.pdf.txt`, `Dashcam_JC371_Manual_v2.docx.txt` y los medios extraídos de la guía.
+- Se cotejaron accesorios, alimentación, advertencia para vehículos de gasolina, preparación, OBD2, ubicación, diagrama, cámaras opcionales, accesorios SOS/relé no instalables, pruebas, funciones y registro de SIM/IMEI. El apartado 6.1 ya contiene los tres escenarios de SIM/IMEI y el prefijo «Dash».
+- La figura de limpiaparabrisas `dashcam_9c5d15ec16c5277e.webp` corresponde a la imagen 20 del OEM; su ubicación junto a la indicación para parabrisas de vehículos grandes es correcta. MAN-M12-VISUAL-002 queda cerrado.
+- El diagrama 4.3 corresponde a la imagen 8 del OEM y la propia guía JC371 lo rotula «Referencia de iconos para JC450». Se actualizó la advertencia para explicar que la figura forma parte de la guía JC371, pero se debe confirmar la correspondencia del arnés/variante y no conectar únicamente por color.
+- La guía OEM presenta dos indicaciones distintas sobre la posición de la unidad (zona inferior central y zona superior detrás del retrovisor). La web conserva la advertencia y no escoge una posición por suposición.
+- La imagen de orden de trabajo procede de la fuente, pero contiene campos rellenados; sigue abierta la revisión para confirmar datos de prueba o anonimizar.
+- Resultado: trazabilidad OEM principal completada; quedan abiertos únicamente privacidad del formulario y revisión final de render.
