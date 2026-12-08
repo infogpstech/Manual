@@ -92,3 +92,7 @@ Continuar MAN-CORR-C05: resolver extracción fiel de las figuras fuente individu
 - 14 archivos fuente añadidos, 6 galerías y 14 figuras referenciadas exactamente una vez.
 - No se altera contenido técnico ni documentos DOCX/PDF.
 - Falta QA visual integrado a 390/768/1366 px, verificación de la posición respecto al sticky y revisión de accesibilidad; C05 permanece abierta hasta completar estas pruebas.
+
+
+### Cobertura de QA por cambios de recursos
+- Se amplió el disparador de QA visual y HTML5 para incluir assets/images/**. Las modificaciones de imágenes ahora ejecutan las pruebas junto con los cambios de HTML/CSS.

@@ -10,6 +10,7 @@ on:
       - documentos/gestion/mockups/**/*.html
       - assets/css/**/*.css
       - assets/css/*.css
+      - assets/images/**
       - assets/js/*.js
       - scripts/qa/html5-conformance.py
       - scripts/qa/stylelint-manual.config.cjs

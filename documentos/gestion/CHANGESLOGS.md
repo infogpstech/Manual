@@ -2744,3 +2744,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El orden de las cuatro figuras del botón de pánico coincide con la fuente.
 - Sin cambios en textos técnicos, pinouts ni documentos fuente.
 - Pendiente QA visual integrado en 390/768/1366 px; C05 sigue abierta.
+
+## 2026-12-08 — MAN-CORR-C05: triggers QA para recursos gráficos
+- qa-visual-manual.yml y qa-html5-manual.yml ahora ejecutan sus verificaciones también cuando cambian assets/images/**.
+- Se evita que nuevas figuras o reemplazos de recursos queden sin validación automatizada.
+- Próximo: revisar el run responsive/HTML5 sobre la integración de M2.

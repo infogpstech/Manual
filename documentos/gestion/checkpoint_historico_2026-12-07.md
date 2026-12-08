@@ -685,3 +685,18 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 - **Tarea principal:** MAN-QA-CORRECTIVO-002, backlog y plan por fases.
 - **Siguiente tarea:** MAN-CORR-A02, inspección focalizada y corrección del solapamiento sticky/encabezados en móvil/tablet, con respaldo y checkpoint de inicio antes de modificar código.
 - HEAD anterior: 7c6b8826839f3b6390f631e0fe4f21956a932c01; main permanece intacta.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-08).
+
+## MAN-CP-MAN-CORR-A02-INICIO-114 (2026-12-07)
+- **Tarea:** MAN-CORR-A02, Fase 1 UX transversal, corrección del solapamiento del control sticky «Contenido» con encabezados en móvil/tablet.
+- **Autorización:** recibida del responsable al indicar «Bien, continua» después de que MAN-CORR-A02 fuera identificada expresamente como siguiente tarea.
+- **Auditoría completada antes de editar:** QA-VIS-070–080 y QA-VIS-087 documentan el solapamiento en módulos 2–12, viewports 360/390/768 px; en 1366 px no aparece el control ni el defecto.
+- **Causa localizada:** `assets/css/style.css` línea 17 aplica `position:sticky; top:8px` a `.manual-nav-toggle` en móvil/tablet; el documento conserva `scroll-padding-top:1rem` en la línea 1 y no define margen de desplazamiento para destinos internos. `assets/js/navigation.js` líneas 145–180 utiliza `scrollIntoView({block:"start"})`; los IDs de acordeones se asignan dinámicamente y los paneles/encabezados tienen IDs directos. El destino queda alineado en el borde superior y pasa debajo del control sticky.
+- **Alcance aprobado:** corrección CSS localizada para reservar un margen superior de desplazamiento en encabezados/targets internos de módulos; no cambiar JavaScript, contenido técnico, navegación de hash, ni la portada.
+- **Archivos auditados:** `assets/css/style.css` (376 líneas, SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`); `assets/js/navigation.js` (456 líneas, SHA `fab8baeb9a876f85f33ad8676973b6a1bedcfcbf`); módulos 1, 2, 3, 9, 11 y 12 confirman estructura común del control y del contenedor.
+- **Respaldo previo a cambios:** pendiente de crear inmediatamente antes de modificar el CSS; no se versionará.
+- **Pruebas disponibles:** inspección de evidencia QA previa en 360/390/768/1366 px; no se ejecutarán suites automatizadas. La vista previa visual real queda pendiente si no hay navegador disponible en el entorno de edición.
+- **Tarea realizada en este commit:** auditoría focalizada, diagnóstico de causa y checkpoint de inicio; todavía no se modifica código.
+- **Siguiente paso inmediato:** crear respaldo exacto de `style.css`, aplicar regla de `scroll-margin-top` solo a destinos internos del contenido de módulos en ≤850 px, comparar el diff y realizar Code Review.
+- **HEAD anterior:** c132b9b42874f5989eb90efdb8c3e513fec2554d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).

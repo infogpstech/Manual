@@ -11,6 +11,7 @@ on:
       - 'scripts/qa/accessibility-manual.cjs'
       - 'modulos/**'
       - 'assets/css/**'
+      - 'assets/images/**'
       - 'assets/js/**'
       - 'documentos/gestion/mockups/**'
   workflow_dispatch:
