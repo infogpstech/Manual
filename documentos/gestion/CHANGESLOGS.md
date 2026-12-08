@@ -12068,3 +12068,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M1: se actualizó el inventario de dos a tres iconos (dos amarillos y uno rojo); responsive global PASS en run 48134449441.
 - M5: se actualizó el estado de QA global tras el run 48134449441; responsive general PASS, con cotejo geométrico focalizado pendiente.
 - Se conservan los hallazgos de contenido/editorial M1 y M5 como tareas abiertas.
+
+
+## 2026-12-08 — inicio MAN-IMPL-M2-M12-001
+
+- Se abrió la fase de implementación para M2–M12, en el orden M2, M3 y luego M4–M12.
+- Se estableció como criterio obligatorio mantener el mismo orden visual de procedimientos, texto e imágenes que en la fuente PDF/Word o `manual.html`.
+- Se documentó revisión manual inicial de M2/M3. No se modificó código productivo: M2 requiere validación OEM específica para ubicaciones del micrófono y M3 requiere contraste de Word Parte III para recepción y decisión técnica aprobada sobre el probador de línea.
+- Se evitó alterar instrucciones técnicas sin fuente suficiente. La implementación productiva continuará al desbloquear esas dependencias.
+- Plan: `Plan_IMPLEMENTACION_CORRECCIONES_M2-M12_001.md`.
+- Commits: plan `78d94555f845935d306442428a724e32e0dbd5b4`; tareas `d693cf4785a4ae0fdcaa260b502ecc8dd59f767a`; checkpoint `5f1b02d87e944ed92d5867e59f19ec5c6ca2000f`.
