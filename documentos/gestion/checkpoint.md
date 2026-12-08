@@ -1046,3 +1046,15 @@
 - No faltaban imágenes: dos figuras son del equipo/arnés y una es el formulario.
 - Se separó la clase del formulario a `.img-container.img-formulario-orden.m11-order-form-figure`; se conservaron los tres recursos y sus descripciones.
 - QA general pendiente de re-ejecución.
+
+## Continuidad — verificación M2/M3 y auditoría M4 (2026-12-08)
+
+- HEAD verificado al inicio: `f01f9d3fd830340b3cfa6e40c36ca2d4a75c17cb`; la comparación de la rama consigo misma confirmó que era el HEAD vigente. Rama: `redesign/manual-ux-2026-11-30`.
+- M2: código actual `modulos/modulo2.html`, blob `c864ab9d27309bfb39b9913a505e0d3285b6bac1`; inventario 36 imágenes/33 rutas y QA focalizado PASS en ocho anchos. Pendiente no bloqueante: validación OEM de las ubicaciones del micrófono; no declarar cierre total de ese asunto.
+- M3: código actual `modulos/modulo3.html`, blob `701002747e2f50d1c36083f7f0b1019aa421c098`; siete figuras de encendido, flujo INICIO→01–06→FIN y orden de preinstalación comprobados por QA PASS en 390/768/1366 px. Permanecen abiertos MAN-M3-VIS-005 (contraste de recepción con Word Parte III) y MAN-M3-VIS-009 (decisión técnica sobre probador de línea). La tarea responsive M2/M3 está cerrada; no equivale al cierre de auditoría general.
+- M4: código actual `modulos/modulo4.html`, blob `a3eb08b526d073d9cf6ee148c36ef1afae4e52c3`; 27 imágenes. La auditoría previa confirma las tres figuras de p.40 recuperadas, secuencia y diagrama en el orden previsto, iconos proporcionales y QA Chromium PASS en siete anchos; no hay cambios posteriores de M4 HTML ni CSS desde el commit probado.
+- Nuevo hallazgo MAN-M4-EDIT-001: metatexto sobre documentos/procedencia en líneas 81, 138, 495, 542, 548 y 591. Registrado en `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`; requiere fase posterior de corrección autorizada. No se modificó contenido productivo.
+- Fuentes cotejadas para M4: `documentos/fuentes/manual/manual.html`, páginas 40–52; p.36 se mantiene en el contexto de M5 y el contenido de relé de p.44–46 está representado en M7, no duplicado en M4. Las páginas 47–52 se corresponden con configuración de motocicleta y empalmes/encintado/terminales de M4.
+- Método/evidencia M4: HTML fuente `manual.html`, imágenes de página y recursos del repositorio; QA existente `qa-m4-visual-429`, ID `16198098516`, capturas móvil 390 px y escritorio 1440 px. No se afirma que la capa PNG de fondo del HTML sustituya por sí sola la renderización del PDF cuando las figuras vectoriales no estén disponibles.
+- No se modificó `main`; ninguna modificación de HTML/CSS/JS/assets en esta etapa. Próximo paso: continuar auditoría visual por módulos según prioridad; conservar los pendientes M2/M3 y el hallazgo editorial M4.
+- Commit del registro de auditoría M4: `708c31fcb56a3bffc8dad5396c9e71e94b1b2084`.
