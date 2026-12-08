@@ -12115,3 +12115,15 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Revisión estática: referencias de imágenes, balance de 54 elementos li y 25 div, y reglas responsive hasta 850 px comprobados. No se ejecutaron suites automatizadas ni se declara PASS de renderizado; queda pendiente la inspección visual web en móvil/escritorio.
 - Registro: `Implementacion_MAN-IMPL-M1-M12-002.md`; tareas adicionales en `Tareas_activas_2.md`.
 - Rama `main` sin modificaciones.
+
+
+## 2026-12-08 — continuación M3, M10 y M12 (MAN-IMPL-M1-M12-002)
+
+- M3: se reemplazó la infografía de recepción por dos recortes SVG independientes de las fotografías originales de PDF p.23; se alineó el texto con los dos pasos fuente y se retiraron pasos adicionales no presentes en esa página. HTML `93201e0b078f20527d7f69f38d84ac078b19ef91`; CSS `c4cd2a860d40a3814eef9276d5ba5083796aa22e`.
+- M10: se retiró el glosario duplicado de 19 entradas; los 14 términos fuente permanecen en M1. Commit `7fa73d98fc333d155f296b3704acb4fa1fe92aae`.
+- M12: 18 alts actualizados; advertencia roja añadida al diagrama identificado como JC450 dentro de la guía JC371. Se registraron para validación la figura de limpiaparabrisas y los datos visibles de la orden de trabajo. Commit `8b9a0288e5332da11c6daa9f2929ba06dbf64a62`.
+- M7: la secuencia GV58LAU coincide con p.45; comparación Ford PNG/WEBP sigue abierta por imposibilidad de recuperar el PNG completo desde el conector.
+- Revisión estática: M3 54 li/64 div balanceados; M10 3 paneles y 9 div balanceados; M12 29 img/29 alt, cero alt duplicados no vacíos y 57 div balanceados.
+- QA visual renderizado M3 pendiente; no se declara PASS de recortes. No se ejecutaron suites automatizadas.
+- Auditorías y registro de bloqueos actualizados; nuevas tareas en `Tareas_activas_3.md`.
+- `main` sin modificaciones.
