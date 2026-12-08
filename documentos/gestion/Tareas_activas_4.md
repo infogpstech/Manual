@@ -235,3 +235,9 @@ Checkpoint: `MAN-IMPL-M1-M12-003`.
 ## MAN-IMG-LAYOUT-004E — preservar ancho natural Volvo M7
 - QA M7 run 48169423135: el nuevo layout eliminó scroll y mantuvo la composición; el único fallo fue ampliar una figura de 432 px naturales a 442 px en 1024 px.
 - CSS específico añadido al final para limitar a 432 px (`width:auto!important; max-width:432px!important`). Backup CSS blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`; re-test pendiente.
+
+
+## MAN-IMG-LAYOUT-004F — M4 y M7 QA responsive
+- M4: el job 48169423135 falló solo porque el test exigía una región desplazable (`role=region`, `tabIndex=0`, `overflow:auto/scroll`). El layout nuevo es un grupo estático accesible (`role=group`, aria-label, sin tab stop y sin scroll); se alinea la prueba y se verifica `scrollWidth <= clientWidth`.
+- M7: se limita también el contenedor de la figura Volvo a 432 px, además de la imagen.
+- Backups: `scripts/qa/m4-visual-layout.cjs` blob `8c28d48aff2ecda5fc78d851792f2d13a4832497`; `assets/css/style.css` blob `e7e60b14f5f0ad07d83814b93c9edd1106f033d9`. Re-test pendiente.

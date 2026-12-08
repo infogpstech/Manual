@@ -728,3 +728,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   max-width:432px!important;
   height:auto;
 }
+
+
+/* M7 — limitar también el contenedor de la figura Volvo a su ancho fuente */
+.img-container.m7-volvo-distribution{
+  width:auto!important;
+  max-width:432px!important;
+}

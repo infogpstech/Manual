@@ -2010,3 +2010,11 @@
 - Artifact M7 `qa-rendered-m7-484` ID `16220807386`: 8 viewports, 58 imágenes cargadas, cero rotas/alt ausentes, cero overflow, 4 secuencias 4/3/2/4 sin scroll interno; la secuencia GV58LAU conserva imagen general arriba y detalles debajo.
 - Único fallo: imagen de distribución Volvo con ancho natural 432 px se amplió a 442 px en 1024 px. Se añadió regla específica `width:auto!important; max-width:432px!important; height:auto` al final de CSS.
 - Re-test M7 pendiente; el test de secuencia ya se actualizó en `.github/workflows/qa-visual-manual.yml` para aceptar wrapping por filas y verificar `scrollWidth <= clientWidth`.
+
+
+## Checkpoint MAN-IMG-LAYOUT-004F — M4/M7 responsive (2026-12-08)
+
+- HEAD previo: `7b46bfa73a3eedec66a347622f2aeb267f7310a4`; backups exactos: `scripts/qa/m4-visual-layout.cjs` blob `8c28d48aff2ecda5fc78d851792f2d13a4832497`; `assets/css/style.css` blob `e7e60b14f5f0ad07d83814b93c9edd1106f033d9`.
+- M4 QA artifact `qa-m4-visual-484` ID `16220522785`: siete fallos, todos por la prueba que aún esperaba un contenedor scrollable (`role=region`, `tabIndex=0`, overflow auto/scroll). El comportamiento nuevo es grupo estático `role=group`, aria-label, `tabIndex=-1`, overflow visible; la prueba se actualiza para verificar que no exista scroll interno.
+- M7 QA artifact `qa-rendered-m7-484` ID `16220807386`: secuencias sin overflow en 8 viewports; imagen Volvo natural 432 px se amplió a 442 px en 1024. Se limita también el contenedor a 432 px.
+- Re-test de ambos módulos pendiente; no se modificó contenido textual.

@@ -59,3 +59,12 @@ Se modifican únicamente `assets/js/image-layout.js` y `assets/css/style.css`. S
 - Causa: las reglas genéricas `.figure-layout-medium img` y `.img-container img` posteriores prevalecían sobre la regla específica `.m7-volvo-distribution img` y permitían ampliar la imagen.
 - Corrección acotada: `width:auto!important; max-width:432px!important; height:auto` al final de `style.css`. Mantiene el tamaño natural máximo y no altera las otras figuras.
 - Backup exacto previo de `assets/css/style.css`: blob `fd34d795ea9e28689d4bab1c2f783a1ea52e9a4e`. QA M7 posterior pendiente.
+
+
+## MAN-IMG-LAYOUT-004F — M4 accesibilidad tras eliminar scroll (2026-12-08)
+
+- QA M4 run `48169423135`, artifact `qa-m4-visual-484` ID `16220522785`: siete fallos idénticos, uno por viewport, todos por una expectativa obsoleta: el test exigía `role=region`, `tabIndex=0` y `overflow:auto/scroll` para la pareja de fotos del arnés.
+- El layout nuevo crea un grupo estático `role=group`, con `aria-label`, `tabIndex=-1` y `overflow:visible`; al no existir desplazamiento horizontal, no debe entrar en el orden de tabulación. Las fotos se ajustan dentro del contenedor.
+- Se actualiza `scripts/qa/m4-visual-layout.cjs` para exigir `role=group`, etiqueta accesible, ausencia de tab stop, `overflow:visible` y `scrollWidth <= clientWidth`.
+- Se amplía el límite de M7 para que tanto figura como imagen Volvo queden limitadas a 432 px, sin ampliar la imagen fuente en 1024 px.
+- Backups exactos: M4 QA `8c28d48aff2ecda5fc78d851792f2d13a4832497`; CSS `e7e60b14f5f0ad07d83814b93c9edd1106f033d9`. Re-test pendiente.
