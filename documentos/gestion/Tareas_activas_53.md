@@ -7,7 +7,7 @@
 - **Prioridad:** alta; defecto transversal documentado en QA-VIS-070–080 y QA-VIS-087.
 - **Rama:** `redesign/manual-ux-2026-11-30`.
 - **Base protegida:** `main` — NO MODIFICAR.
-- **Estado:** EN IMPLEMENTACIÓN.
+- **Estado:** IMPLEMENTACIÓN CSS REALIZADA; inspección visual manual pendiente.
 - **Checkpoint de inicio:** MAN-CP-MAN-CORR-A02-INICIO-114.
 
 ### Requisitos iniciales
@@ -38,10 +38,11 @@
 
 ### Evidencia y resultado
 - Auditoría de código: completada.
-- Respaldo exacto: se crea antes de editar; no se versiona.
-- Comparación de diff y Code Review: pendientes.
-- Inspección visual en navegador: pendiente de disponibilidad.
-- Pruebas automatizadas: no se ejecutarán conforme a la prioridad normativa de QA manual focalizado.
+- Respaldo exacto: creado antes de editar; blob SHA idéntico al original `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`; no se versionó como archivo.
+- Comparación contra respaldo: PASS; único cambio: una regla CSS añadida dentro del breakpoint móvil/tablet.
+- Code Review estático: PASS; selectores cubren encabezado del módulo, IDs dentro de `main` y acordeones (incluidos los IDs dinámicos); no cambia JS, portada ni escritorio.
+- Inspección visual en navegador: PENDIENTE; el entorno de edición no dispone de navegador/previsualizador integrado para renderizar la página real. No se declara PASS visual.
+- Pruebas automatizadas: no ejecutadas conforme a la norma de QA manual focalizado. La evidencia histórica de solapamiento se conserva en QA-VIS-070–080/087.
 
 ### Siguiente tarea
-Tras cerrar MAN-CORR-A02, continuar con **MAN-CORR-A01 — sincronizar navegación activa con scroll** (solo después de auditar ese alcance y crear su checkpoint de inicio).
+**MAN-CORR-A01 — sincronizar navegación activa con scroll**, tras cerrar la inspección visual pendiente de MAN-CORR-A02 cuando haya navegador disponible; iniciar su auditoría y checkpoint de forma independiente.

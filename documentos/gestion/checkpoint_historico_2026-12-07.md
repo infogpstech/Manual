@@ -440,3 +440,12 @@ Registros trasladados desde checkpoint.md para conservar un máximo de 30 regist
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-RENDER-WORD-CODE-REVIEW-083 (2026-12-07)
 - Revisión del nuevo job de render DOCX detectó un escape doble en la expresión regular de normalización antes de aceptar el resultado; se corrige el patrón para reconocer espacios, tabulaciones y saltos de línea en el texto extraído.
 - La ejecución que contiene el patrón previo no se utilizará como evidencia si no localiza los párrafos objetivo; se repetirá con el flujo corregido. El código del manual y los documentos fuente no se modifican.
+
+> Registro trasladado desde checkpoint.md al superar el límite de 30 registros recientes (2026-12-07).
+
+## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-CIERRE-084 (2026-12-07)
+- M2 queda CERRADO en la fase de auditoría visual tras completar QA-VIS-070. Se renderizaron fuente HTML/PDF (15 páginas: índices 9–13, 55–57 y 84–90), Word Parte I (páginas 10–15) y manual web M2 a 390, 768 y 1366 px.
+- Resultados web: cuatro acordeones expandidos, 21 imágenes cargadas, cero imágenes rotas/sin alt, cero overflow horizontal y cero errores JS/consola.
+- Hallazgo nuevo: el control sticky «Contenido» se solapa con el encabezado 2.3.6 en móvil/tablet. Las demás diferencias permanecen en QA-VIS-057/059/061/063/065/066/068/070. No se corrigió código productivo.
+- Evidencia web: run 47936007594, artefacto 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Evidencia Word: artefacto 16111492718, SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84.
+- Los auxiliares scripts/qa/visual-m2.cjs y .github/workflows/qa-visual-m2.yml se retiran después de completar la evidencia. main permanece intacta.

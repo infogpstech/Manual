@@ -2541,3 +2541,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Causa identificada: el control sticky móvil/tablet ocupa la franja superior; los destinos internos se alinean al inicio del viewport y no reservan margen suficiente.
 - Se creó `Auditoria_MAN-CORR-A02.md`, `Plan_MAN-CORR-A02.md` y `Tareas_activas_53.md`.
 - No se modificó código productivo en el commit de inicio. Próximo: respaldo exacto de style.css y aplicación del offset CSS focalizado.
+
+## 2026-12-07 — MAN-CORR-A02: offset de navegación sticky en móvil/tablet
+- Archivo: `assets/css/style.css`, dentro de `@media(max-width:850px)`; añadido `scroll-margin-top:4.5rem` para encabezado del módulo, destinos con ID dentro de main y acordeones.
+- Respaldo exacto SHA: `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`. Comparación PASS: única regla añadida, 376→377 líneas.
+- Code Review estático PASS. No se alteró JavaScript, HTML ni comportamiento desktop.
+- Inspección visual de navegador pendiente por falta de previsualizador en el entorno; no se declara aceptación visual.
+- Próxima tarea: MAN-CORR-A01 después de completar la verificación visual pendiente de A02.

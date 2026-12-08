@@ -8,14 +8,19 @@
 ## Objetivo
 Evitar que los destinos de navegación interna queden debajo del control sticky «Contenido» en pantallas de hasta 850 px, manteniendo intactos el control, el índice, el comportamiento de escritorio y la navegación accesible.
 
+## Estado
+- Regla CSS implementada y comparada con el respaldo.
+- Code Review estático PASS.
+- Inspección visual real pendiente por falta de navegador en el entorno de edición; no marcar aceptación visual hasta verificarla.
+
 ## Ejecución
 1. Auditar el CSS, JS y estructura de módulos. Hecho; causa identificada como offset de desplazamiento insuficiente.
-2. Crear respaldo exacto de `assets/css/style.css` inmediatamente antes de modificarlo; conservarlo fuera del repositorio versionado.
-3. Añadir una regla responsive única con `scroll-margin-top:4.5rem` a encabezado del módulo, destinos internos de `main` y botones accordion.
-4. Comparar el archivo contra el respaldo y confirmar que solo se agregó esa regla.
-5. Code Review de selectores, breakpoint, cobertura de targets y ausencia de efectos sobre portada/escritorio.
-6. Inspección manual focalizada en 360×800, 390×844, 768×1024 y 1366×900. Confirmar anclas, acordeones y paneles visibles; el estado visual solo se marca PASS si se inspecciona el navegador.
-7. Actualizar tarea, auditoría, changelog y checkpoint; limpiar respaldo temporal y registrar commit.
+2. Crear respaldo exacto de `assets/css/style.css` inmediatamente antes de modificarlo; conservarlo fuera del repositorio versionado. **Hecho:** SHA del respaldo `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`.
+3. Añadir una regla responsive única con `scroll-margin-top:4.5rem` a encabezado del módulo, destinos internos de `main` y botones accordion. **Hecho.**
+4. Comparar el archivo contra el respaldo y confirmar que solo se agregó esa regla. **PASS.**
+5. Code Review de selectores, breakpoint, cobertura de targets y ausencia de efectos sobre portada/escritorio. **PASS estático.**
+6. Inspección manual focalizada en 360×800, 390×844, 768×1024 y 1366×900. **Pendiente:** no hay navegador/previsualizador disponible; no se declara PASS visual.
+7. Actualizar tarea, auditoría, changelog y checkpoint; limpiar respaldo temporal y registrar commit. **En curso.**
 
 ## Aceptación
 - En 360/390/768 px, encabezado y target seleccionado quedan por debajo del control sticky.

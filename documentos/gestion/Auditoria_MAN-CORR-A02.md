@@ -37,3 +37,16 @@ con `scroll-margin-top:4.5rem`. Esto cubre el encabezado inicial, los encabezado
 
 ## Estado
 Auditoría terminada; implementación autorizada. Ningún archivo productivo se ha modificado en esta auditoría.
+
+
+## Resultado de implementación — 2026-12-07
+
+- **Respaldo exacto:** blob SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7` (coincide con el SHA original del archivo, sin cambios).
+- **Archivo modificado:** `assets/css/style.css`.
+- **Cambio:** dentro de `@media(max-width:850px)` se añadió una sola regla:
+  ` .manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem} `
+- **Cobertura:** encabezado `#inicio-modulo`, encabezados/secciones/paneles con ID y botones accordion (incluidos los IDs asignados dinámicamente por `navigation.js`).
+- **Comparación con respaldo:** PASS. El archivo pasa de 376 a 377 líneas; solo se añadió la regla indicada. No hay cambios en `navigation.js`, HTML de módulos ni portada.
+- **Code Review estático:** PASS. El selector queda limitado al layout de módulos y al breakpoint móvil/tablet; 4.5rem (72 px con raíz de 16 px) reserva la franja ocupada por el botón (top 8 px, alto observado ~48 px) y una separación adicional aproximada de 16 px. No se altera la navegación hash/foco ni el comportamiento desktop.
+- **Inspección visual posterior:** PENDIENTE. No hay navegador/previsualizador integrado disponible en este entorno para renderizar el sitio real. No se declara validación visual ni se inventan capturas.
+- **Estado:** cambio CSS implementado y revisado estáticamente; aceptación visual final permanece pendiente.

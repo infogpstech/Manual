@@ -26,25 +26,6 @@
 
 > Registro anterior archivado en checkpoint_historico_2026-12-07.md para conservar 30 checkpoints recientes.
 
-## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M2-CIERRE-084 (2026-12-07)
-- M2 queda CERRADO en la fase de auditoría visual tras completar QA-VIS-070. Se renderizaron fuente HTML/PDF (15 páginas: índices 9–13, 55–57 y 84–90), Word Parte I (páginas 10–15) y manual web M2 a 390, 768 y 1366 px.
-- Resultados web: cuatro acordeones expandidos, 21 imágenes cargadas, cero imágenes rotas/sin alt, cero overflow horizontal y cero errores JS/consola.
-- Hallazgo nuevo: el control sticky «Contenido» se solapa con el encabezado 2.3.6 en móvil/tablet. Las demás diferencias permanecen en QA-VIS-057/059/061/063/065/066/068/070. No se corrigió código productivo.
-- Evidencia web: run 47936007594, artefacto 16112901093, SHA-256 b6ea22f2a0f6e6485bb699a22c8eb6e645f7756ed009159613704b49e46ccfed. Evidencia Word: artefacto 16111492718, SHA-256 7d69d53b6188fc4ce9fb08e245c7d6a4945586aec7daef0e778e5f03510f6a84.
-- Los auxiliares scripts/qa/visual-m2.cjs y .github/workflows/qa-visual-m2.yml se retiran después de completar la evidencia. main permanece intacta.
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## MAN-CP-MAN-QA-VISUAL-FUNCIONAL-002-M3-INICIO-085 (2026-12-07)
 - Siguiente etapa iniciada automáticamente: M3, continuación del mismo ciclo de auditoría visual comparativa.
 - Tarea activa: Tareas_activas_41.md. Fuentes previstas: PDF pp.20–35 y DOCX Parte II; web modulos/modulo3.html; utilizar documentos/fuentes/manual/manual.html para localizar y renderizar páginas exactas.
@@ -348,4 +329,13 @@
 - **Tarea realizada en este commit:** auditoría focalizada, diagnóstico de causa y checkpoint de inicio; todavía no se modifica código.
 - **Siguiente paso inmediato:** crear respaldo exacto de `style.css`, aplicar regla de `scroll-margin-top` solo a destinos internos del contenido de módulos en ≤850 px, comparar el diff y realizar Code Review.
 - **HEAD anterior:** c132b9b42874f5989eb90efdb8c3e513fec2554d. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
+
+## MAN-CP-MAN-CORR-A02-IMPLEMENTACION-115 (2026-12-07)
+- **Tarea realizada:** MAN-CORR-A02 — se implementó una corrección CSS focalizada para el solapamiento sticky/encabezados en móvil/tablet.
+- **Archivo:** `assets/css/style.css`; se añadió una única regla dentro de `@media(max-width:850px)`: `.manual-layout .container>header[id],.manual-layout main [id],.manual-layout main .accordion{scroll-margin-top:4.5rem}`.
+- **Respaldo exacto:** SHA `1f0e46677acdb6e7dc0b67785c6d57c8e278d8d7`; comparación PASS, 376→377 líneas y ninguna otra diferencia.
+- **Code Review estático:** PASS; targets cubiertos incluyen encabezado, IDs de contenido y acordeones dinámicos. No se modificó JS, HTML, portada ni estilos de escritorio.
+- **Limitación:** inspección visual real en navegador pendiente por falta de navegador/previsualizador integrado. No declarar aceptación visual ni PASS en 360/390/768/1366 hasta verificar.
+- **Siguiente tarea:** MAN-CORR-A01 — sincronizar navegación activa con scroll, después de completar la inspección visual pendiente de A02. Mantener A02 abierto solo para esa verificación visual.
+- **HEAD anterior:** 12394a0dab8e7690df21f28bce0fd899d0deccaf. **main:** 9371492ebe968f9b4f6913d1d6f5e319c5e063e9 (sin cambios).
 
