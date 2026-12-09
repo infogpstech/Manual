@@ -36,3 +36,40 @@
 - Secuencia y jerarquía: corregidas.
 - Recursos de imagen: referencias y rutas verificadas estáticamente; comparación visual fuente/web pendiente.
 - Pendiente: inspección visual de páginas fuente 23–37 frente al módulo web en escritorio y móvil, y consulta sobre la contradicción Smart Key.
+
+
+## Auditoría visual — MAN-M3-VISUAL-003 (2026-12-08)
+
+La inspección se realizó sobre las páginas rasterizadas originales `manual023.png` a `manual037.png`, contrastadas con la estructura de `modulos/modulo3.html` y las reglas de `assets/css/style.css` y `assets/js/image-layout.js`. Se inspeccionaron directamente las páginas 23–37; los contenidos de páginas 35–37 que pertenecen a otros módulos se comprobaron como destinos y no se duplican en M3.
+
+| Página fuente | Composición de referencia | Hallazgo en M3/CSS | Corrección aplicada |
+|---|---|---|---|
+| 23 | Dos fotografías independientes, alineadas a la izquierda y con proporciones panorámicas distintas | Los recortes SVG ya conservaban la zona de cada foto y el tamaño máximo de 430 px. No se detectó una discrepancia que justificara moverlas | Se conserva el orden, recorte y flujo de texto |
+| 24 | Infografía vertical de identificación del vehículo, centrada y de gran formato | Reglas globales de imagen y el motor JS podían asignar tamaños dinámicos distintos a las reglas editoriales específicas | Se marca el contenedor como estático y se amplía el límite de presentación a 780 px |
+| 25 | Infografía de cinco verificaciones, de gran formato y centrada | Mismo solapamiento de reglas generales/específicas | Se conserva escala proporcional y se evita el redimensionamiento dinámico |
+| 26 | Lámina de inspección interior, centrada y de gran formato | Mismo conflicto de tamaño dinámico frente al tamaño editorial | Se marca estática y se aplica el mismo límite proporcional |
+| 27 | Cuatro grupos de imágenes en distribución alternada: pasos 1 y 3 a la izquierda; pasos 2 y 4 a la derecha. Los grupos dobles deben conservar dos imágenes en paralelo | Los medios se alineaban siempre a la derecha y los grupos dobles quedaban limitados a 270 px | Se alterna la columna de medios según el paso y se amplía el ancho de los grupos dobles a 500 px; en móvil se apilan sin invertir la secuencia |
+| 28 | Lámina compacta de siete testigos, centrada | El ancho máximo de 560 px quedaba por debajo del área ocupada por la lámina en la fuente | Se aumenta el máximo a 640 px y se mantiene la proporción |
+| 29 | Composición de funciones del vehículo en láminas amplias | Los paneles podían ocupar todo el ancho disponible del contenedor, sin límite editorial específico | Se limita cada lámina a 760 px, centrada y sin deformación |
+| 30 | Tres fotografías de inspección interior escalonadas en diagonal y una composición de diagramas al final | La galería uniforme de dos columnas convertía la distribución fuente en una cuadrícula regular | Se alternan las figuras entre columna derecha e izquierda; la última composición ocupa el ancho de su columna. En móvil se presenta una columna en orden de lectura |
+| 31 | Dos fotografías exteriores, una debajo de la otra, con anchos aproximados de 406–430 px | El contenedor de 900 px permitía ampliar las fotografías muy por encima de su escala fuente | Se limita cada figura a 430 px y se conserva la disposición vertical |
+| 32 | Fotografía de comunicación con el cliente, pequeña y alineada a la derecha | La figura genérica se centraba y podía adoptar el tamaño común | Se asigna ancho máximo de 360 px y alineación derecha; en móvil queda centrada |
+| 33 | Diagramas serie/paralelo con anchos fuente diferentes (aprox. 265 px y 152 px), seguidos de fotografías reales en pareja | La cuadrícula de dos columnas iguales ampliaba el diagrama estrecho y uniformaba proporciones que en la fuente son distintas | Se fijan anchos máximos diferenciados, separación entre diagramas y ancho máximo de 760 px para la composición fotográfica; en móvil los diagramas se apilan manteniendo su escala |
+| 34 | Indicador de tablero ancho; adaptador y toma en escala menor; dos fotografías del probador en paralelo | Los cuatro tipos de figura compartían una cuadrícula y un ancho máximo común | Se diferencian los límites: tablero 720 px, referencias pequeñas 300 px y pareja del probador 410 px por imagen |
+| 35 | Fotografía de relés en la zona superior derecha; los bloques de cableado continúan en M5 | La imagen de relés en M3 carecía de una regla propia de alineación y tamaño | Se asigna ancho máximo de 260 px y alineación derecha. El contenido de cables permanece en M5 |
+| 36–37 | Contenido de tipos de cables y de higiene/limpieza | Estos temas no corresponden al desarrollo de M3 | Se conserva su destino en M5 y M6, respectivamente; no se duplican |
+
+### Conflicto transversal de presentación detectado
+Las reglas comunes de `.img-container img` fijan una altura editorial general y `image-layout.js` puede añadir clases y estilos en línea calculados según el ancho del texto. En M3 esto se superponía con reglas específicas de infografías, formularios y testigos. Se añadió `data-image-layout="static"` a los contenedores de esos recursos para que mantengan sus dimensiones CSS específicas. Los grupos anidados de baterías, inspección y voltaje permanecen bajo sus propios contenedores de composición.
+
+### Archivos y respaldos
+- `modulos/modulo3.html`: respaldo blob `f1492f184fdc7ab57fc635c148e3cff74fd6c8b2`; blob actualizado `110d4ad921016864912e96f0e9116752432af842`.
+- `assets/css/style.css`: respaldo blob `81470f1b1602f8550ff8e1d8522c35bf33ebe3f8`; blob actualizado `292dba2295d7dcfcf67d60c57c4e82f7e70bd9a6`.
+- Commits de implementación: `aee4880eec2871802446066c9c4a33c2472c0aba` (CSS) y `eddac2c7f5f601e9024aadb61351a3bb626313b2` (HTML).
+
+### Estado de verificación
+- Inspección de las imágenes fuente 23–37: realizada.
+- Orden de referencias en M3: se conserva; no se añadieron ni eliminaron recursos.
+- Cambios de botones, acordeones y panel lateral: ninguno.
+- Renderizado real de M3 en navegador de escritorio/móvil: pendiente de ejecutar; no se declara PASS visual hasta revisar capturas.
+- Smart Key: la discrepancia fuente de una/dos pulsaciones permanece abierta y sin modificación.
