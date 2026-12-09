@@ -12340,3 +12340,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 ## 2026-12-09 — ajuste tipográfico de M4
 - `modulos/modulo4.html`: se separa el rótulo «Importante:» del texto de la nota de distribución. Corrección tipográfica sin cambio funcional.
+
+## 2026-12-09 — MAN-M2-GPS-PIN-003
+- `modulos/modulo2.html`: se añadió «Guía de conexión rápida» en §2.2 con la información de la fuente sobre funciones nativas no utilizadas, entradas/salidas programables, aislamiento de conductores y configuración adicional.
+- Se conservaron las imágenes existentes y no se modificaron M4 ni M7.
+- Commit: `96baddfcbedc271cd5059104d00c4608f8cbfc87`. QA posterior pendiente.
