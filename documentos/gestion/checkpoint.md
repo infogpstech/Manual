@@ -3046,3 +3046,11 @@
 - QA estático: orden DOM y presencia única del procedimiento PASS; checklist final conservado; controles y estructura base preservados. No se declara una nueva captura renderizada de navegador en esta sesión.
 - Pendiente independiente: la auditoría MAN-M4-VISUAL-002 conserva la localización/cotejo del recurso fotográfico de página 51 como pendiente; no se sustituyó ni recreó ningún recurso.
 - Estado MAN-M4-CONTENT-ORDER-004: COMPLETADO en su alcance de orden de contenido. `main` no modificada.
+
+
+### Corrección de integridad de marcado — MAN-M4-CONTENT-ORDER-004 — 2026-12-09
+- En la revisión del commit `7ed40495a04e31b681143d2239f3c948f364098a` se detectó un carácter de apertura perdido al reubicar la sección de higiene, antes del bloque «Ensamble del arnés».
+- Se restaura el contenedor `<div class="text-block">` y se compara la estructura con la versión base anterior al cambio.
+- Los conteos de `div` y controles coinciden con la base; se agrega un único contenedor `section` para aislar el procedimiento reubicado.
+- Se conserva el orden implementado y el respaldo original blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c`.
+- `main` permanece intacta.

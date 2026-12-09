@@ -12596,3 +12596,4 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Sin cambios de producción en este commit documental.
 
 | 2026-12-09 | modulos/modulo4.html, documentos/gestion/Auditoria_MAN-M4-CONTENT-ORDER-004.md, documentos/gestion/Plan_MAN-M4-CONTENT-ORDER-004.md, documentos/gestion/Tareas_activas_5.md, documentos/gestion/checkpoint.md | MAN-M4-CONTENT-ORDER-004 | Se reubica el procedimiento de higiene y limpieza (fuente p.37) antes del ensamble del arnés, conservando el checklist final y los cuatro acordeones. QA estático de orden DOM PASS; sin nueva captura de navegador. Recurso de p.51 continúa como pendiente visual independiente. |
+| 2026-12-09 | modulos/modulo4.html, documentos/gestion/checkpoint.md | MAN-M4-CONTENT-ORDER-004-QA | Se restaura el contenedor de texto alrededor del ensamble después de mover la sección de higiene; conteos estructurales de div y controles coinciden con la base. |
