@@ -97,3 +97,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-ORDER-002: retirar el fragmento duplicado «intención cortar al realizar un remache o un corte.» al inicio del bloque de técnicas de 5.3; conservar el contenido que sigue y verificar ausencia del fragmento en QA.
+
+
+- MAN-M5-ORDER-002: IMPLEMENTADO. Se eliminó solo el fragmento duplicado «intención cortar al realizar un remache o un corte.» después de las imágenes 1–3; se conserva la oración completa antes de las imágenes y el texto de técnicas posterior.

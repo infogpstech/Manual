@@ -414,3 +414,7 @@
 
 ## 2026-12-09 — MAN-M5-ORDER-002 · fragmento residual detectado
 - Se detectó un fragmento duplicado de la oración sobre cortes accidentales después de las imágenes 1–3 de 5.3. Se registró su eliminación puntual y la verificación automatizada para conservar el flujo de lectura.
+
+
+## 2026-12-09 — MAN-M5-ORDER-002 · corrección del flujo de lectura
+- Retirado el fragmento duplicado de la oración de prevención de cortes que quedaba después de las imágenes 1–3. Se conserva la oración completa antes de las imágenes y el contenido de técnicas; integrador y QA verifican que el fragmento no reaparezca.

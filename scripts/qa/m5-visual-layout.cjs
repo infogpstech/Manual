@@ -13,6 +13,7 @@ if(m.imageCount!==EXPECTED_IMAGES||m.broken.length||m.missingAlt.length)failures
 if(m.warningCount!==3||m.batteryWarningCount!==1||m.outsideWarningCount!==0||!m.batteryHasDetails||m.suspensionWarningCount!==1||!m.suspensionHasCriteria)failures.push(width+'px: avisos de batería duplicados, incompletos o fuera de panel');
 if(m.warningIcons.some(x=>!x.loaded||Math.abs(x.height-x.expected)>2))failures.push(width+'px: proporción de iconos de advertencia incorrecta '+JSON.stringify(m.warningIcons));
 if(!m.sentenceComplete)failures.push(width+'px: oración de prevención de cortes no está completa antes del grupo de imágenes');
+if(fs.readFileSync(path.join(process.cwd(),'modulos/modulo5.html'),'utf8').includes('intención cortar al realizar un remache o un corte.'))failures.push(width+'px: fragmento duplicado residual después de las imágenes de prevención');
 const expectedColumns=width>700?2:1;if(m.pair.count!==2||m.pair.columns!==expectedColumns||m.pair.scrollWidth>m.pair.width+1||!m.pair.insideM5||!m.pair.order[0]?.endsWith('_9.png')||!m.pair.order[1]?.endsWith('_10.png'))failures.push(width+'px: galería p.36 fuera de orden o composición incorrecta '+JSON.stringify(m.pair));
 if(m.overflow)failures.push(width+'px: overflow horizontal '+m.documentWidth+'>'+width);
 if(pageErrors.length||consoleErrors.length)failures.push(width+'px: errores JS/consola '+JSON.stringify({pageErrors,consoleErrors}));
@@ -23,3 +24,4 @@ const m7=fs.readFileSync(path.join(process.cwd(),'modulos/modulo7.html'),'utf8')
 if(!m7.includes('Selección del relé según el voltaje')||!m7.includes('12 V o 24 V'))failures.push('M7: falta criterio de selección del relé por voltaje');
 if(!m3.includes('<h1>3. Recepción y preparación para la instalación</h1>')||m3.includes('m3-tools-module'))failures.push('M3: encabezado/clase obsoletos tras el traslado de herramientas');
 const report={generatedAt:new Date().toISOString(),module:'M5 — seguridad y prevención',viewports:WIDTHS,executions:results.length,failures:failures.length,status:failures.length?'FAIL':'PASS',failureDetails:failures,results};fs.writeFileSync(path.join(OUT,'report.json'),JSON.stringify(report,null,2));console.log('QA visual M5 '+report.status+': '+results.length+' viewports, '+failures.length+' incidencias.');if(failures.length)process.exitCode=1})().catch(e=>{console.error(e);process.exitCode=1});
+// MAN-M5-ORDER-002: prevent a dangling duplicate sentence fragment after figures 1–3.

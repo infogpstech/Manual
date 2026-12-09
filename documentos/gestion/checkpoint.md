@@ -3250,3 +3250,6 @@
 
 
 - MAN-M5-ORDER-002: se detectó un fragmento residual duplicado («intención cortar al realizar un remache o un corte.») después de las imágenes 1–3 de 5.3. La oración completa ya está antes de las imágenes; se registró retirar solo el fragmento, preservando el apartado de técnicas. Backup M5 `177cd2f4d272d86d13654e53dacb0489f2d70f26` y QA `19e6bd8e91a300307baad4ca7099ad9fe52264b8`.
+
+
+- MAN-M5-ORDER-002: retirado el fragmento residual de la oración de prevención de cortes; el apartado de técnicas permanece íntegro. QA e integrador incluyen una aserción para evitar que vuelva a aparecer.

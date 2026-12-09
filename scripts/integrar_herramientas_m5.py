@@ -48,6 +48,7 @@ if h5.count('class="warning-box"')!=3 or "RIESGOS DE DESCONEXIÓN DE BATERÍA" i
 for term in ("criterios para suspender la intervención","documentación suficiente","can/lin","alta tensión","personal autorizado"):
  if term not in h5.lower():raise SystemExit("BLOCKING: criterio de suspensión M5 ausente: "+term)
 if "cortar accidentalmente un cable que no teníamos la intención de cortar durante el remachado o el corte." not in h5:raise SystemExit("BLOCKING: frase de prevención de cortes incompleta")
+if "intención cortar al realizar un remache o un corte." in h5:raise SystemExit("BLOCKING: fragmento residual duplicado en M5")
 if "m5-cable-image-pair" not in h5 or h5.index("m2_prevencion_de_corto_circuito_9.png")>h5.index("m2_prevencion_de_corto_circuito_10.png"):raise SystemExit("BLOCKING: galería M5 p.36 ausente o fuera de orden")
 if "Selección del relé según el voltaje" not in (ROOT/"modulos/modulo7.html").read_text(encoding="utf-8"):raise SystemExit("BLOCKING: selección de relé por voltaje no cubierta en M7")
 if ".m1-tools-module .m1-tool-figure" not in css:raise SystemExit("BLOCKING: CSS responsive M1 ausente")
