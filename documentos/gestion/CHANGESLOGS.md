@@ -12345,3 +12345,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo2.html`: se añadió «Guía de conexión rápida» en §2.2 con la información de la fuente sobre funciones nativas no utilizadas, entradas/salidas programables, aislamiento de conductores y configuración adicional.
 - Se conservaron las imágenes existentes y no se modificaron M4 ni M7.
 - Commit: `96baddfcbedc271cd5059104d00c4608f8cbfc87`. QA posterior pendiente.
+
+## 2026-12-09 — QA final MAN-M2-GPS-PIN-003
+- QA Chromium focalizado M2 PASS (run `48204610295`, job `147965213456`) en ocho viewports; 16/16 imágenes cargadas por viewport; cero overflow y errores de navegador.
+- HTML5 conformance PASS (run `48204610189`).
+- Capturas 390/1440 px revisadas; diff limitado al encabezado y tres párrafos añadidos en M2 §2.2.
+- Tarea MAN-M2-GPS-PIN-003 completada.
