@@ -476,7 +476,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  display:block;
  box-sizing:border-box;
  width:100%;
- max-width:900px;
+ max-width:100%;
  min-width:0;
  margin:20px auto;
 }
