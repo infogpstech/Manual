@@ -12367,3 +12367,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo2.html`: se retiró el acordeón «2.3. Extensión del arnés» y la figura asociada porque la fuente lo ubica en la página 41, fuera de la sección M2 «Modelos de GPS y sus funciones» (páginas 9–13).
 - Se conserva el contenido para reubicarlo en el módulo correcto; M2 queda abierto para cotejo completo de texto e imágenes.
 - Commit: `9e398e8b487c8f3354448db1d595863a84acfedd`.
+
+
+## 2026-12-09 — reubicación de extensión del arnés
+- `modulos/modulo2.html`: retirado el bloque de extensión del arnés por pertenecer a otra sección fuente.
+- `modulos/modulo4.html`: incorporado el bloque completo en §4.1, conservando cuatro puntos de conexión y la figura `m4_puntos_conexion_arnes.jpg`.
+- Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
+- QA visual y verificación de ausencia de duplicados pendientes.
