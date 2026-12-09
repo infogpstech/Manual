@@ -139,3 +139,9 @@
 - Corregido: grupo GV300W/GV310LAU/GV58LAU arriba y GV75W debajo, en una sola columna para escritorio y móvil, conforme a la distribución de la fuente.
 - CSS commit: `27754d132ba88437f26f49761aee68712a755d52`.
 - Pendiente inspección visual renderizada y QA posterior.
+
+
+## QA focalizado M2/M4 — resultado intermedio (2026-12-09)
+- M2: run `48206987637`, job `Chromium · QA focalizado de periféricos M2`: PASS en 8 viewports, 0 incidencias, con M2 ya sin extensión de arnés y con el inicio de sección alineado.
+- M4: run `48206938767`, job `Chromium · auditoría visual M4`: PASS en 7 viewports, 0 incidencias; incluye el bloque de extensión y la figura única en M4.
+- Estos resultados anteceden al ajuste final de distribución vertical de los modelos en M2 (página fuente 10). La nueva ejecución run `48207359726` (555) debe confirmar ese cambio y la aserción geométrica añadida; no se cierra M2 antes de su resultado y revisión visual.
