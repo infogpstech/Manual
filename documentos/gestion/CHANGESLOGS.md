@@ -12465,3 +12465,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se conserva el límite de 780 px y la respuesta móvil. Conteo estático: 3 ocurrencias por selector.
 - CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`.
 - CSS parser/grammar PASS (`48212190295`). Extracción y QA visual focalizado pendientes de reejecución sobre el estado consolidado.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — revalidación final M3
+
+- Se consolidaron los selectores CSS de las infografías para cumplir el límite de tres capas; CSS commit `d09cf2a90c052a99249710964aa27ce90183c962`.
+- Se precisó el nombre accesible de la pareja de fotografías exteriores; HTML commit `19ac0d41957163871f179d2d8389c111e8457f41`.
+- Integración de infografías, recepción, seguridad y recursos vectoriales M3: validaciones PASS.
+- QA de imágenes M3: PASS en 7 viewports (`48212333108`, job `147991426294`); QA de secuencia/composición: PASS en 390/768/1366 px (`48212333108`, job `147991426147`).
+- 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola. CSS parser y HTML5 conformance PASS.
+- La extracción global falló posteriormente en el paso de M11 ST-907; se documenta por separado y no invalida los pasos M3 PASS.
