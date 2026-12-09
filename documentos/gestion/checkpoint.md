@@ -2600,3 +2600,9 @@
 - Se alinearon los rótulos 1.1, 2.2 y 2.3 con el índice de la sección fuente; el encabezado «2.3. Pines que se utilizan comúnmente» antecede al listado GV300.
 - Commit HTML: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
 - M2 continúa abierto hasta cotejar todo el contenido y revisar capturas de QA posteriores.
+
+
+## M2 — distribución de modelos fuente (2026-12-09)
+- Corregida la composición de página 10: GV300W/GV310LAU/GV58LAU arriba y GV75W debajo, en una columna tanto en escritorio como en móvil. Commit CSS `27754d132ba88437f26f49761aee68712a755d52`.
+- El test focalizado M2 ahora verifica que la segunda figura quede debajo de la primera y que ambas mantengan proporción. Commit test `70ce1dd0cd4e22f5b3636d9f1483651d80b3fc6c`.
+- QA renderizado y revisión de capturas posteriores pendientes.
