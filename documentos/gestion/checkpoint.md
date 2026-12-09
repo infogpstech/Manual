@@ -2567,3 +2567,12 @@
 - No se modificaron imágenes ni se borraron procedimientos completos.
 - Commits: M7 `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`; M4 `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`.
 - Estado: corrección aplicada; siguiente paso inmediato: QA M4/M7 y verificación de duplicaciones restantes en el alcance botón/periféricos.
+
+
+## Continuidad — MAN-M2-SOURCE-ORDER-003 (2026-12-09)
+- Rama activa: `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin modificaciones.
+- Se inició la corrección solicitada de fidelidad fuente en M2. El cotejo del índice/HTML paginado sitúa la sección «Modelos de GPS y sus funciones» en páginas 9–13 y la extensión del arnés en página 41.
+- Implementación aplicada: se retiró de M2 el acordeón «2.3. Extensión del arnés» y su figura, sin eliminar el contenido de su destino futuro. Commit HTML: `9e398e8b487c8f3354448db1d595863a84acfedd`.
+- Respaldo exacto previo registrado en la auditoría; se conserva como respaldo temporal mientras se completa la comparación.
+- Pendiente inmediato: ubicar extensión del arnés en el módulo correcto, revisar íntegramente textos/tablas/figuras de M2 contra fuente y Word Parte I, implementar las discrepancias restantes y revisar la salida visual en móvil/escritorio. M2 sigue ABIERTO.
+- Limitación: en esta sesión no se consiguió renderizar el PDF binario directamente; la comparación inicial se apoya en el HTML paginado derivado del PDF y registros visuales anteriores. No se declara el cotejo completo ni QA final.
