@@ -2863,3 +2863,7 @@
 
 ### MAN-M3-PAPER-FORMS-001 — checkpoint documental
 - Registro actualizado en `documentos/gestion/Plan_MAN-M3-SOURCE-SEQ-004.md`, commit `d610cf2ee110f3b8923193da77080913d552a6d2`.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint documental
+- Registro actualizado en `documentos/gestion/CHANGESLOGS.md`, commit `b7179d432ec5b0ddbe225aef68a48cc907c5285e`.
