@@ -130,3 +130,13 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Informe de batería final: 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola.
 - La ejecución global de extracción terminó FAIL posteriormente en el script de M11 `integrar_st907_sin_pdf.py` («No se encontró figura ST-907 para reemplazo»); el propio script indica que conserva la figura ya validada de M11. No corresponde a M3 ni invalida los pasos M3 anteriores que finalizaron PASS.
 - La suite global responsive y axe-core de este último run aún estaban en ejecución al registrar la nota; QA focalizado M3 completado.
+
+
+### MAN-M3-PAPER-FORMS-001 — auditoría de órdenes tipo hoja (2026-12-08)
+- Archivos auditados: `modulos/modulo3.html` (bloques de orden de instalación y orden de trabajo) y `assets/css/style.css` (reglas específicas de formularios y reglas generales de imágenes).
+- Hallazgo: las dos hojas compartían un selector de imagen con `width:auto`; la orden de instalación usa un recurso PNG de 429 × 589 px, por lo que se mostraba en su ancho intrínseco y no como una hoja grande en escritorio. Los límites globales de altura también podían reducir la superficie visible de las infografías verticales.
+- Respaldo previo: HTML `4166b260b3e983cd2f26af112a90e4bf28cc5a76`; CSS `7c6438543cb786f2797a7dec37686f7d2f675bdb`.
+- Corrección HTML: clases separadas `img-orden-instalacion` y `img-orden-trabajo`; se añadió acceso de ampliación a la orden de instalación y se conservó el de la orden de trabajo. Commit HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`.
+- Corrección CSS: hojas blancas centradas, borde y sombra discretos, ancho máximo 780 px y 100 % del ancho útil en móvil; imágenes a 100 % del marco, altura automática y sin límite vertical; enlaces de ampliación visibles. Commit CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
+- Recursos originales sin modificación ni recreación. No se alteraron botones, acordeones ni panel lateral.
+- Estado de auditoría: revisión estática completada; inspección renderizada de escritorio/móvil y comparación visual final pendientes.
