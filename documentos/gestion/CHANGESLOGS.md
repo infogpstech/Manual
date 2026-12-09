@@ -12587,3 +12587,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se mantienen las comprobaciones de recogida de herramientas y residuos. El uso técnico de herramientas permanece en M5.
 - Sin cambios en imágenes, CSS, JavaScript, botones, acordeones o panel lateral.
 - Respaldo previo en `documentos/gestion/backups/modulo4_pre_MAN-M4-SOURCE-FIDELITY-003.html`.
+
+
+## 2026-12-09 — MAN-M4-CONTENT-ORDER-004 — auditoría y plan de reorganización
+- Se verificó el HEAD `dd781c19df8c40d09aab257d8a27c42f1608d71a` en `redesign/manual-ux-2026-11-30` y se creó respaldo exacto del HTML M4 (blob `de65747b6334a4585d38b3d936344957140cc891`).
+- Se registró la discrepancia de secuencia: la identificación de voltaje/relé y tipos de cables (fuente pp. 32–36) aparecen después del ensamble en el HTML.
+- Se planificó ubicar el uso del probador de línea dentro del procedimiento de identificación de voltaje y separar las advertencias de batería y circuitos sensibles.
+- Sin cambios de producción en este commit documental.

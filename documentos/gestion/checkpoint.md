@@ -3023,3 +3023,14 @@
 - No se modifican imágenes, estilos, botones, acordeones, panel lateral ni navegación.
 - Respaldo previo: `documentos/gestion/backups/modulo4_pre_MAN-M4-SOURCE-FIDELITY-003.html`.
 - QA estático: verificar el nuevo título, los cinco puntos del checklist y los controles intactos. QA visual de navegador pendiente de captura comparativa.
+
+
+## Inicio MAN-M4-CONTENT-ORDER-004 — 2026-12-09
+- HEAD verificado: `dd781c19df8c40d09aab257d8a27c42f1608d71a`; rama exclusiva `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
+- Fuente cotejada: `documentos/fuentes/manual/manual.html`, páginas 32–36, 37, 40–52 y páginas relacionadas con restricciones/viabilidad.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-CONTENT-ORDER-004.md`.
+- Plan: `documentos/gestion/Plan_MAN-M4-CONTENT-ORDER-004.md`.
+- Respaldo exacto del HTML antes de la implementación: blob `de65747b6334a4585d38b3d936344957140cc891`.
+- Hallazgo principal: la identificación de voltaje/relé y tipos de cables (págs. 32–36) aparecen en el HTML después del ensamble; la secuencia fuente los sitúa antes de la página 40.
+- Herramientas: la referencia al probador de línea se incorporará dentro del procedimiento de identificación de voltaje; su prohibición de uso en coaxial/fibra permanecerá con los circuitos sensibles.
+- Siguiente paso: aplicar los movimientos y la separación de advertencias, sin alterar botones, acordeones, panel lateral, CSS, JS ni otros módulos.

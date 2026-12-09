@@ -176,3 +176,17 @@
 - Corregir el encabezado del bloque 5 del checklist post-instalación a «Higiene y limpieza», coherente con el apartado 4.4 de la fuente.
 - Mantener el punto de recogida de herramientas y materiales como verificación de limpieza; no trasladar el procedimiento de uso de herramientas desde M5.
 - Conservar estructura y controles. QA estático y responsive pendiente.
+
+
+## MAN-M4-CONTENT-ORDER-004 — ordenar contenido y herramientas por procedimiento (2026-12-09)
+- Fase: auditoría e implementación correctiva.
+- Estado: EN IMPLEMENTACIÓN.
+- Alcance exclusivo: `modulos/modulo4.html`.
+- Requisito: ordenar los bloques de identificación de voltaje/relé y tipos de cables/circuitos sensibles conforme a la secuencia fuente de las páginas 32–36, antes del ensamble de la página 40.
+- Requisito: ubicar la referencia de uso del probador de línea dentro del procedimiento de identificación de voltaje, como referencia complementaria; mantener el multímetro para confirmar el voltaje y conservar la prohibición de usar el probador en coaxial/fibra.
+- Requisito: separar la advertencia de batería de la advertencia sobre airbags/sensores y mantener cada una junto a su contexto.
+- Requisito: conservar el orden de imágenes corregido en MAN-M4-VISUAL-002; no reemplazar ni recrear la secuencia de p. 51 sin localizar el recurso original.
+- Restricciones: no modificar CSS, JavaScript, otros módulos, botones, acordeones ni panel lateral.
+- Auditoría: `Auditoria_MAN-M4-CONTENT-ORDER-004.md`. Plan: `Plan_MAN-M4-CONTENT-ORDER-004.md`.
+- Respaldo previo: blob `de65747b6334a4585d38b3d936344957140cc891`; HEAD de inicio `dd781c19df8c40d09aab257d8a27c42f1608d71a`.
+- Próximo paso: implementar los movimientos, comparar el diff y verificar estructura/orden de contenido.
