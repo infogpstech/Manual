@@ -168,3 +168,10 @@
 3. Aplicar reglas CSS locales para figuras centradas de 180 px de alto, ancho automático y `object-fit:contain`, con límites adaptables al ancho disponible.
 4. Retirar referencia a la composición antigua del paso 4 sin borrar el recurso original del repositorio.
 5. Verificar orden, rutas, frases, dimensiones CSS, proporción, responsive y que el paso 5 y Smart Key sigan intactos.
+
+
+### Ejecución MAN-M3-IGNITION-IMAGES-004 — 2026-12-09
+- Se respaldaron los dos archivos antes de editarlos.
+- Se sustituyó la figura compuesta por dos figuras independientes dentro del contenido del paso 4, cada una inmediatamente después de su texto relacionado.
+- CSS local: ambas imágenes a 180 px de alto, ancho automático, máximo 100%, `object-fit:contain`; figuras con máximo 340 px.
+- Verificación estática PASS: nombres y orden correctos, figura compuesta retirada del paso 4, paso 5 y Smart Key conservados. QA visual responsive pendiente.

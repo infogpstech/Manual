@@ -1159,9 +1159,41 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  grid-template-columns:minmax(0,1fr);
  max-width:720px;
 }
-.m3-ignition-flow .procedure-step__media--ignition .procedure-step__figure--composite{
+.m3-ignition-flow .procedure-step--ignition .m3-ignition-action{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ justify-items:center;
+ gap:8px;
+ margin:0 0 12px;
+}
+.m3-ignition-flow .procedure-step--ignition .m3-ignition-action:last-child{
+ margin-bottom:0;
+}
+.m3-ignition-flow .procedure-step--ignition .m3-ignition-action__figure{
+ box-sizing:border-box;
  width:100%;
- max-width:680px;
+ max-width:340px;
+ margin:0 auto;
+ padding:10px;
+ border:1px solid var(--border);
+ border-radius:8px;
+ background:var(--surface,#fff);
+}
+.m3-ignition-flow .procedure-step--ignition .m3-ignition-action__figure img{
+ display:block;
+ width:auto;
+ max-width:100%;
+ height:180px;
+ max-height:180px;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m3-ignition-flow .procedure-step--ignition .m3-ignition-action__figure figcaption{
+ margin:7px 0 0;
+ color:var(--muted);
+ font-size:.82rem;
+ line-height:1.35;
+ text-align:center;
 }
 .m3-ignition-flow .procedure-step__media--ignition .procedure-step__figure--smart-key{
  width:min(100%,340px);

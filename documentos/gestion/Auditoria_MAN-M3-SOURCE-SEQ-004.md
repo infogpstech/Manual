@@ -232,3 +232,12 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Presentación: figuras independientes, centradas, con altura CSS de 180 px, ancho automático, máximo 100% y `object-fit:contain`; mantener la proporción original y el estilo visual de las demás figuras del flujo.
 - Alcance: únicamente el paso 4 de `modulos/modulo3.html` y reglas CSS acotadas a ese paso en `assets/css/style.css`; no alterar los otros pasos, el apartado Smart Key, los controles ni el panel lateral.
 - Riesgo: el layout compartido puede hacer que imágenes insertadas dentro del contenido afecten el ancho; se encapsulan con clase propia y estilos locales para conservar el comportamiento responsive.
+
+
+### Implementación MAN-M3-IGNITION-IMAGES-004 — 2026-12-09
+- El paso 4 ahora tiene dos bloques de instrucción/figura: «Coloque la llave en posición de ignición» seguido de `m3_giro_llave_y_testigos1.jpg`; y la comprobación de testigos seguida de `m3_giro_llave_y_testigos2.jpg`.
+- Se retiró la referencia HTML a la composición `m3_giro_llave_y_testigos.webp` sin borrar el recurso del repositorio.
+- Ambas figuras tienen ancho máximo de 340 px, altura fija/máxima de 180 px, ancho automático y `object-fit:contain`, manteniendo la proporción. Estilos acotados a `.procedure-step--ignition`.
+- Paso 5, apartado Smart Key, demás pasos y controles conservados.
+- Respaldo HTML: blob `9cba064a20b49cea2378472623020858be64d528`; respaldo CSS: blob `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
+- QA estático: PASS en rutas, orden texto/imagen, ausencia de la imagen compuesta en el paso 4, dimensiones CSS y conservación de paso 5/Smart Key. QA visual responsive pendiente de resultados del workflow.

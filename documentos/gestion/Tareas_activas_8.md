@@ -45,3 +45,10 @@
 - Mantener Smart Key y los demás pasos sin cambios.
 - Verificar orden, nombres, dimensiones originales, estilos responsive, diff y QA HTML/visual.
 - Estado inicial: auditoría completada; implementación pendiente.
+
+
+### Resultado MAN-M3-IGNITION-IMAGES-004 — 2026-12-09
+- Implementado: imagen de llave inmediatamente después de la instrucción de posición de ignición; imagen del odómetro inmediatamente después de la comprobación de testigos.
+- Ambas imágenes usan 180 px de alto, ancho proporcional y `object-fit:contain`; ancho máximo de figura 340 px.
+- La composición antigua ya no se usa en el paso 4. Paso 5 y Smart Key sin cambios.
+- QA estático PASS; QA visual responsive pendiente de la ejecución de GitHub Actions.

@@ -2965,3 +2965,11 @@
 - Respaldo íntegro del HTML previo: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`.
 - Implementación: paso 4 con posición de ignición y verificación de testigos; paso 5 con arranque del motor; Smart Key/Push to Start en apartado independiente. Diagrama C1 y tabla conservados.
 - QA estático PASS; captura visual de navegador pendiente. `main` sin modificaciones.
+
+
+
+## MAN-M3-IGNITION-IMAGES-004 — 2026-12-09
+- Rama: `redesign/manual-ux-2026-11-30`; implementación iniciada desde commit documental `806d0bbf30899325d39181b2988376c6c18cb4cb`.
+- Respaldos previos: HTML `9cba064a20b49cea2378472623020858be64d528`; CSS `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
+- Paso 4 actualizado con dos imágenes independientes, alineadas con sus instrucciones y altura de 180 px. Paso 5 y Smart Key conservados.
+- QA estático PASS; QA visual responsive pendiente. `main` permanece intacta.

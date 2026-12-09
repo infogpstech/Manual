@@ -12544,3 +12544,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se elimina la introducción metatextual, se precisa la acción de los pedales y se corrige la nota posterior al arranque.
 - Respaldo HTML: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`; nuevo HTML: blob `9cba064a20b49cea2378472623020858be64d528`.
 - QA estático PASS en contenido, secuencia, referencias y estructura. QA visual de navegador pendiente.
+
+
+
+## 2026-12-09 — MAN-M3-IGNITION-IMAGES-004 — imágenes independientes en el paso 4
+- `modulos/modulo3.html`: imagen de llave `m3_giro_llave_y_testigos1.jpg` después de la instrucción de ignición; imagen de odómetro `m3_giro_llave_y_testigos2.jpg` después de la comprobación de testigos.
+- `assets/css/style.css`: figuras centradas con máximo de 340 px e imágenes de 180 px de alto, ancho proporcional y sin recorte.
+- La composición antigua deja de usarse en el paso 4. Paso 5 y apartado Smart Key sin cambios.
+- Respaldos: HTML `9cba064a20b49cea2378472623020858be64d528`; CSS `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
+- QA estático PASS; QA visual responsive pendiente.
