@@ -15,8 +15,8 @@ SHA14 = "28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0"
 SHA15 = "3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3"
 ALT14 = ("Infografía del procedimiento de recepción del vehículo: acercamiento cordial al cliente, "
          "saludo y presentación, solicitud de llaves o control y acompañamiento durante la inspección visual.")
-ALT15 = ("Infografía de identificación del vehículo con marca, modelo, color, año de fabricación, "
-         "número de placa y VIN, y regla de comparar los datos con la orden de trabajo.")
+ALT15 = ("Infografía de los seis datos para confirmar la identidad del vehículo: marca, modelo, color, año, "
+         "placa y VIN, con la indicación de comparar la Orden de Trabajo con el vehículo físico.")
 INSERT14 = NL.join([
     '      <div class="img-container img-procedimiento-recepcion">',
     '       <img src="../assets/images/m3_procedimiento_recepcion_vehiculo.webp" alt="' + ALT14 + '"/>',
@@ -24,9 +24,10 @@ INSERT14 = NL.join([
     ''
 ])
 ANCHOR14 = NL.join([
-    '      </p>',
-    '      <div class="text-block">',
-    '       <h2 id="m3-protocolo-inspeccion-visual-interior"'
+    '      </ol>',
+    '</div>',
+    '<div class="text-block">',
+    '      <h2 id="m3-identificacion-vehiculo"'
 ])
 INSERT15 = NL.join([
     '      <div class="img-container img-identificacion-vehiculo">',
@@ -35,8 +36,8 @@ INSERT15 = NL.join([
     ''
 ])
 ANCHOR15 = NL.join([
-    '      <h3>I. Confirmación de Identidad del Vehículo:</h3>',
-    '      <p>'
+    '      <ul><li>Marca o fabricante.</li><li>Modelo o línea específica.</li><li>Color del vehículo.</li><li>Año de fabricación.</li><li>Número de placa.</li><li>Número de identificación vehicular (VIN).</li></ul>',
+    '      <p>Si alguno de estos datos no coincide'
 ])
 RULE14 = (
     NL + NL + '/* MAN-UX-RECEPTION-IMG-009C — infografía del procedimiento de recepción */' + NL
@@ -81,8 +82,8 @@ def valid_webp(asset, expected_size):
         return False
 
 already_integrated = (
-    original_html.count(INSERT14) == 1
-    and original_html.count(INSERT15) == 1
+    original_html.count("../assets/images/m3_procedimiento_recepcion_vehiculo.webp") == 1
+    and original_html.count("../assets/images/m3_identificacion_vehiculo.webp") == 1
     and selector14 in original_css
     and selector15 in original_css
     and valid_webp(ASSET14, (842, 1264))
@@ -90,22 +91,24 @@ already_integrated = (
 )
 html = original_html
 html_additions = []
-if INSERT14 not in html:
+src14 = "../assets/images/m3_procedimiento_recepcion_vehiculo.webp"
+src15 = "../assets/images/m3_identificacion_vehiculo.webp"
+if src14 not in html:
     if html.count(ANCHOR14) != 1:
         raise SystemExit("BLOCKING: ancla de recepción image14 ausente o duplicada")
-    replacement = '      </p>' + NL + INSERT14 + '      <div class="text-block">' + NL + '       <h2 id="m3-protocolo-inspeccion-visual-interior"'
+    replacement = '      </ol>' + NL + '</div>' + NL + INSERT14 + '<div class="text-block">' + NL + '      <h2 id="m3-identificacion-vehiculo"'
     html = html.replace(ANCHOR14, replacement, 1)
     html_additions.append(INSERT14)
-elif html.count(INSERT14) != 1:
+elif html.count(src14) != 1:
     raise SystemExit("BLOCKING: image14 duplicada en M3")
 
-if INSERT15 not in html:
+if src15 not in html:
     if html.count(ANCHOR15) != 1:
         raise SystemExit("BLOCKING: ancla de identidad image15 ausente o duplicada")
-    replacement = '      <h3>I. Confirmación de Identidad del Vehículo:</h3>' + NL + INSERT15 + '      <p>'
+    replacement = '      <ul><li>Marca o fabricante.</li><li>Modelo o línea específica.</li><li>Color del vehículo.</li><li>Año de fabricación.</li><li>Número de placa.</li><li>Número de identificación vehicular (VIN).</li></ul>' + NL + INSERT15 + '      <p>Si alguno de estos datos no coincide'
     html = html.replace(ANCHOR15, replacement, 1)
     html_additions.append(INSERT15)
-elif html.count(INSERT15) != 1:
+elif html.count(src15) != 1:
     raise SystemExit("BLOCKING: image15 duplicada en M3")
 
 reverted_html = html
