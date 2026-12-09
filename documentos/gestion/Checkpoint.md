@@ -150,3 +150,16 @@
 - **Validación estática:** PASS — se inspeccionaron las tres tablas del módulo; no quedan menciones a 8–32 V ni a consultar etiquetas/fichas técnicas para confirmar el rango dentro de ellas.
 - **Commit HTML:** `a4c89d7c39c972204f8ba01852a4e1424a97e077`.
 - **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin cambios.
+
+## Cierre técnico — MAN-M2-GV75W-CABLE-TABLE-001
+- **Tarea:** convertir «Configuración de Cables GV75W» en tabla con el mismo estilo de las tablas anteriores del módulo 2.
+- **Implementación:** tabla semántica de dos columnas (Color y Función) con clase compartida `.m2-other-pins-table` y clase específica `.m2-gv75w-table`.
+- **Asignaciones:** Rojo/Positivo (+), Negro/Negativo (-), Blanco/Ignición y Azul/Bloqueo de Motor.
+- **CSS responsive:** anchos 30/70 en escritorio y 34/66 en móvil; reglas limitadas a la tabla GV75W.
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 13, apartado 2.5 GV75W.
+- **Integridad:** el HTML fuera del bloque objetivo coincide con el respaldo; 14 referencias de imagen idénticas; imagen, texto alternativo, ubicación y advertencia posterior sin cambios.
+- **Validación estática:** PASS — dos encabezados, cuatro filas, asignaciones completas y CSS balanceado. Code Review estático PASS.
+- **Pendiente:** inspección visual real en navegador. No se declara aprobación visual en escritorio o móvil.
+- **Respaldos exactos previos:** HTML `8d8cb43a03778a11581367888038f707bc767f64`; CSS `d4908392d4cafc3004427dd7513befd57bc696ec`.
+- **Commits:** auditoría inicial `8819d325cc581101dd9081a5224293018ffcb70b`; HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
