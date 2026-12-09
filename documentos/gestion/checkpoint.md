@@ -3054,3 +3054,11 @@
 - Los conteos de `div` y controles coinciden con la base; se agrega un único contenedor `section` para aislar el procedimiento reubicado.
 - Se conserva el orden implementado y el respaldo original blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c`.
 - `main` permanece intacta.
+
+
+### Ajuste visual — advertencia de soldadura dentro del modal — 2026-12-09
+- Se atendió el reporte: «POR QUÉ EVITAR LA SOLDADURA EN AUTOMOTRIZ» aparecía fuera del modal central.
+- Se trasladó el bloque completo de advertencia al interior del panel/acordeón `4.2. Técnicas de Empalme y Encintado`, después del contenido de técnicas de encintado y antes del enlace «Volver al inicio del módulo».
+- No se alteró el texto, imagen, icono ni las recomendaciones de la advertencia; tampoco botones, acordeones, panel lateral o comportamiento del modal.
+- QA estático: advertencia presente una sola vez y dentro del panel 4.2; cuatro botones acordeón y cuatro paneles conservados.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` no modificada.
