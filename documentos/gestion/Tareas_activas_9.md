@@ -60,3 +60,6 @@ No modificar `main`. Al completar la revisión visual, cerrar esta tarea y conti
 - Accesibilidad: el acordeón 3.1 tiene ID estable y el panel está asociado mediante `aria-labelledby` y `role="region"`.
 - Commit de pruebas: `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
 - Backup previo a ajuste de accesibilidad M3: `43fc67a37d4923251b612bd45fa496d416b7f280`.
+
+- Corrección de auto-layout: las siete figuras de herramientas quedan marcadas como estáticas para impedir agrupación automática; el collage se limita a 560 px. Test ampliado para comprobar ancho del contenedor y atributo static.
+- Backups previos: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; script QA `219b0c47cebac8e315b508462dd536577a455270`.

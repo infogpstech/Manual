@@ -72,7 +72,8 @@ const results = [];
               containerWidth: container ? Math.round(container.width) : 0,
               top: Math.round(rect.top + scrollY),
               maxHeight: getComputedStyle(image).maxHeight,
-              objectFit: getComputedStyle(image).objectFit
+              objectFit: getComputedStyle(image).objectFit,
+              dataLayout: image.closest('.m3-tool-figure')?.getAttribute('data-image-layout') || ''
             };
           });
           const functions = Array.from(document.querySelectorAll('.img-container.img-m3-functions'));
@@ -181,8 +182,8 @@ const results = [];
         }
         if (metrics.tools.some((image, index, all) =>
           !image.loaded || !image.alt.trim() || image.width <= 0 || image.height <= 0 ||
-          image.width > Math.min(560, metrics.contentWidth) || image.height > 420 ||
-          image.objectFit !== 'contain' || (index > 0 && image.top <= all[index - 1].top))) {
+          image.width > Math.min(560, metrics.contentWidth) || image.containerWidth > Math.min(560, metrics.contentWidth) || image.height > 420 ||
+          image.objectFit !== 'contain' || image.dataLayout !== 'static' || (index > 0 && image.top <= all[index - 1].top))) {
           failures.push(`${width}px: figuras de herramientas sin cargar, desproporcionadas o no apiladas ${JSON.stringify(metrics.tools)}`);
         }
         if (metrics.materials.length !== 3) failures.push(`${width}px: se esperaban 3 imágenes de materiales; hay ${metrics.materials.length}`);

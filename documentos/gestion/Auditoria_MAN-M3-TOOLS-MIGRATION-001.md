@@ -78,3 +78,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - Accesibilidad del nuevo acordeón de herramientas: botón identificado y panel con `role="region"` y `aria-labelledby`; añadido para navegación asistida sin alterar la presentación.
 - Commit de pruebas actualizado: `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
+
+- La primera ejecución de la nueva aserción de herramientas detectó que el auto-layout aplicaba tamaños distintos a figuras individuales y permitía que el collage de otras herramientas llegara a 790 px. Se añadió `data-image-layout="static"` a las siete figuras para evitar agrupación automática y limitar cada contenedor a 560 px; la prueba ahora valida también contenedor y atributo static.
+- Backup previo a esta corrección: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; QA `219b0c47cebac8e315b508462dd536577a455270`.

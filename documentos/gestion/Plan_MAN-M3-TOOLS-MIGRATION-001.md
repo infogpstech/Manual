@@ -42,3 +42,5 @@ Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las d
 - Pendiente: reejecutar el workflow después del cambio de pruebas y cerrar sus resultados.
 
 - Añadida asociación accesible entre el botón 3.1 y su región de contenido; el workflow se reejecutará al publicarse el cambio.
+
+- Ajuste responsive adicional: las siete figuras tienen `data-image-layout="static"`; el test verifica contenedor ≤560 px, imagen ≤560 px/420 px, object-fit contain y secuencia vertical.

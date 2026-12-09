@@ -12620,3 +12620,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Pendiente reejecutar workflow y resolver la extracción exacta de la figura de relé de página 20.
 
 - Añadida asociación accesible entre el control del nuevo acordeón 3.1 y su panel. Tests actualizados en commit `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
+
+- Ajustado auto-layout: las siete figuras de herramientas se presentan individualmente y el collage se limita a 560 px; QA ampliado para validar tamaño del contenedor y atributo static.

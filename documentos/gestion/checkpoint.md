@@ -3125,3 +3125,10 @@
 - El nuevo acordeón 3.1 incorpora ID, `role=region` y `aria-labelledby` para asociar control y panel.
 - Backup exacto de M3 antes del ajuste accesible: `43fc67a37d4923251b612bd45fa496d416b7f280`.
 - Workflow de validación posterior al cambio: pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — corrección de auto-layout — 2026-12-09
+- El test responsive detectó el collage de otras herramientas a 790 px en 1440 px y auto-layout distinto entre figuras. Se marcaron las siete imágenes con `data-image-layout=static`; el CSS limita cada figura a 560 px y 420 px de alto.
+- El test `m3-image-layout.cjs` valida ahora `data-image-layout`, ancho de contenedor, ancho/alto de imagen, carga, alt, object-fit y orden vertical.
+- Backups exactos: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; script QA `219b0c47cebac8e315b508462dd536577a455270`.
+- Workflow de verificación posterior a esta corrección: pendiente.
