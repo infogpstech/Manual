@@ -12509,3 +12509,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Integridad del módulo: PASS. Se conservaron los tres acordeones existentes, el panel lateral y la figura Smart Key; no se modificaron CSS, imágenes ni estructura de controles.
 - No se ejecutó una nueva captura visual ni una suite de navegador: el cambio es exclusivamente textual y no altera la presentación. El QA visual M3 anterior sigue siendo válido para los elementos visuales sin cambios.
 - Estado: DISCREPANCIA SMART KEY CERRADA. MAN-M3-IGNITION-CLARIFICATION-001 COMPLETADA.
+
+
+## 2026-12-09 — MAN-M3-IGNITION-FLOW-001 — flujo visual de encendido
+
+- `modulos/modulo3.html`: sección 3.1.7 organizada como flujo vertical de cuatro etapas numeradas; imágenes relacionadas inmediatamente con cada paso; se conservan recursos y texto Smart Key.
+- `assets/css/style.css`: estilos específicos para conectores, tarjetas, alternativas de transmisión y presentación ampliada de la composición de llave/testigos; imagen Smart Key independiente.
+- Respaldos previos: HTML blob `4d7ba1595f6e19c935944e68f2f09ec9c9c26ba2`; CSS blob `9e77a05b57cc3c4d1129d9836e2f7d0505ac18ca`.
+- QA de estructura y diff en curso; revisión visual de navegador pendiente de evidencia.

@@ -2929,3 +2929,9 @@
 - Respaldos íntegros previos a edición: HTML blob `4d7ba1595f6e19c935944e68f2f09ec9c9c26ba2`; CSS blob `9e77a05b57cc3c4d1129d9836e2f7d0505ac18ca`.
 - Se mantiene `main` fuera del alcance. No se alteran controles ni panel lateral.
 - Próximo paso: implementar flujo vertical y escala diferenciada para composición doble.
+
+
+## Implementación MAN-M3-IGNITION-FLOW-001 — 2026-12-09
+- HTML blob actualizado: `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`; CSS blob actualizado: `2161d0eb5489fb4466a087c10e69e8fec958a7ce`.
+- Flujo vertical con cuatro pasos numerados y conectores; imagen compuesta de llave/testigos ampliada en fila propia; Smart Key independiente.
+- Recursos originales conservados. Pendiente de revisión final del diff y QA renderizado; no declarar aprobación visual sin evidencia.

@@ -180,3 +180,11 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - No se detectó necesidad de crear ni sustituir recursos gráficos: se puede resolver mediante estructura semántica existente y reglas CSS específicas.
 - Dependencias: estilos globales de `.img-container`, media queries existentes y comportamiento de carga de imágenes. Riesgo principal: cascada CSS heredada que conserva la alternancia en tablet/escritorio.
 - Fuera de alcance: modificar controles, acordeones, panel lateral, pasos técnicos, Smart Key o las imágenes originales.
+
+
+### Resultado de implementación MAN-M3-IGNITION-FLOW-001
+- Se reemplazó la alternancia lateral por tarjetas secuenciales verticales con número visible y conector entre etapas.
+- La pareja de transmisión automática/manual se conserva en dos columnas equilibradas.
+- La composición de llave/testigos ocupa un renglón de hasta 680 px con altura natural; la imagen Smart Key se presenta por separado, centrada y con límite propio de 340 px.
+- Los recursos originales y la referencia de posiciones de llave se mantienen; no se sustituyeron imágenes.
+- Pendiente: inspección renderizada en navegador. No se declara QA visual hasta contar con captura verificable.

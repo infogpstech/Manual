@@ -1042,3 +1042,153 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   max-height:none
  }
 }
+
+
+
+/* MAN-M3-IGNITION-FLOW-001 — flujo vertical del procedimiento de encendido */
+.m3-ignition-flow__intro{
+ margin:10px 0 18px;
+ color:var(--muted);
+}
+.m3-ignition-flow .procedure-steps{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ gap:24px;
+ margin:18px 0 24px;
+ padding:0;
+ list-style:none;
+ counter-reset:m3-ignition-step;
+}
+.m3-ignition-flow .procedure-step{
+ position:relative;
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ gap:12px;
+ min-width:0;
+ margin:0;
+ padding:18px 20px 18px 68px;
+ border:1px solid var(--border);
+ border-radius:10px;
+ background:var(--surface-soft);
+ counter-increment:m3-ignition-step;
+}
+.m3-ignition-flow .procedure-step::before{
+ content:counter(m3-ignition-step);
+ position:absolute;
+ z-index:1;
+ top:16px;
+ left:16px;
+ display:grid;
+ width:34px;
+ height:34px;
+ place-items:center;
+ border:2px solid var(--accent,#64748b);
+ border-radius:50%;
+ background:var(--surface,#fff);
+ color:var(--text);
+ font-weight:700;
+ font-size:1rem;
+}
+.m3-ignition-flow .procedure-step:not(:last-child)::after{
+ content:"";
+ position:absolute;
+ z-index:0;
+ left:31px;
+ bottom:-25px;
+ width:2px;
+ height:24px;
+ background:var(--border-strong,var(--border));
+}
+.m3-ignition-flow .procedure-step__content{
+ min-width:0;
+ text-align:left;
+}
+.m3-ignition-flow .procedure-step__heading{
+ margin:0 0 5px;
+ font-size:1.04rem;
+ line-height:1.35;
+}
+.m3-ignition-flow .procedure-step__content p{
+ margin:0;
+}
+.m3-ignition-flow .procedure-step__media{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ align-items:start;
+ justify-items:center;
+ gap:12px;
+ width:100%;
+ max-width:100%;
+ margin:2px auto 0;
+}
+.m3-ignition-flow .procedure-step__media figure{
+ box-sizing:border-box;
+ width:100%;
+ min-width:0;
+ max-width:340px;
+ margin:0;
+ padding:10px;
+ border:1px solid var(--border);
+ border-radius:8px;
+ background:var(--surface,#fff);
+}
+.m3-ignition-flow .procedure-step__media img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:none;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m3-ignition-flow .procedure-step__media figcaption{
+ margin:7px 0 0;
+ color:var(--muted);
+ font-size:.82rem;
+ line-height:1.35;
+ text-align:center;
+}
+.m3-ignition-flow .procedure-step__media--transmission{
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ max-width:620px;
+}
+.m3-ignition-flow .procedure-step__media--transmission figure{
+ max-width:300px;
+}
+.m3-ignition-flow .procedure-step__media--ignition{
+ grid-template-columns:minmax(0,1fr);
+ max-width:720px;
+}
+.m3-ignition-flow .procedure-step__media--ignition .procedure-step__figure--composite{
+ width:100%;
+ max-width:680px;
+}
+.m3-ignition-flow .procedure-step__media--ignition .procedure-step__figure--smart-key{
+ width:min(100%,340px);
+ justify-self:center;
+}
+.m3-ignition-flow .m3-ignition-reference{
+ margin-top:22px;
+}
+@media(max-width:520px){
+ .m3-ignition-flow .procedure-step{
+  padding:14px 12px 14px 54px;
+  gap:10px;
+ }
+ .m3-ignition-flow .procedure-step::before{
+  top:14px;
+  left:10px;
+  width:30px;
+  height:30px;
+ }
+ .m3-ignition-flow .procedure-step:not(:last-child)::after{
+  left:24px;
+ }
+ .m3-ignition-flow .procedure-step__media--transmission{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+ }
+ .m3-ignition-flow .procedure-step__media figure{
+  padding:7px;
+ }
+}

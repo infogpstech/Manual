@@ -8,4 +8,5 @@
 - Responsive: flujo vertical en móvil y escritorio; imágenes dobles con separación y tamaño legible; sin desbordamiento horizontal.
 - Conservación: no modificar botones, acordeones, panel lateral, texto técnico aprobado de Smart Key ni recursos originales.
 - Verificación: revisar HTML/CSS, orden de pasos, referencias de imágenes, accesibilidad básica, reglas responsive y diff contra respaldos. La comparación visual renderizada debe declararse solo si existe captura/evidencia real.
-- Estado inicial: AUDITORÍA Y PLAN REGISTRADOS; implementación en curso.
+- Implementación: flujo vertical numerado con conectores, medios asociados a cada etapa, comparativa automática/manual en dos columnas y composición llave/testigos en una fila amplia; Smart Key en figura independiente.
+- Estado: IMPLEMENTACIÓN APLICADA; revisión estática, diff y verificación de cascada en curso.

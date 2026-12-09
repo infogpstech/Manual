@@ -130,3 +130,9 @@
 4. Dar a `m3_giro_llave_y_testigos.webp` una fila de ancho amplio y altura natural; ubicar `m3_boton_start_stop.webp` en una figura independiente centrada. Mantener el diagrama y tabla de posiciones después del flujo.
 5. Añadir reglas CSS específicas al bloque de encendido, anulando la alternancia histórica solo dentro de esta sección; no alterar otros procedimientos M3.
 6. Verificar estructura, recursos, cascada, media queries y diff contra respaldos. Revisar captura real si existe mecanismo de navegador disponible; de lo contrario, documentar el límite sin declarar QA visual PASS.
+
+
+### Ejecución MAN-M3-IGNITION-FLOW-001
+- HTML actualizado en `modulos/modulo3.html`; CSS específico añadido al final de `assets/css/style.css` y acotado a `.m3-ignition-flow`.
+- Se mantiene semántica `ol/li`, cuatro etapas y secuencia de lectura; no se alteran otros procedimientos ni controles globales.
+- La composición doble se amplía de forma independiente de la imagen Smart Key.
