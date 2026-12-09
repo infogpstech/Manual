@@ -2712,3 +2712,7 @@
 
 ### MAN-M3-VISUAL-003 — estado de QA en tareas
 - `Tareas_activas_7.md` registra el primer FAIL, las correcciones responsive y la condición de retest: commit `df944a59e362377e88f2ad02d16ea5a9d1636b69`.
+
+
+### MAN-M3-VISUAL-003 — plan responsive actualizado
+- Plan de implementación ampliado con las correcciones derivadas del primer QA y los criterios de retest; commit `b5530960a2b4b9ef87131ac964f04b66c95976b9`.
