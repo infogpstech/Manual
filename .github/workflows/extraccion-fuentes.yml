@@ -449,6 +449,7 @@ jobs:
           path: extraccion/seleccionada/parte-iii-media/
           if-no-files-found: error
           retention-days: 5
+      # M3-only path: sync to the latest work branch before media integration.
       - name: Validate original M3 tester photos
         if: ${{ contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: |
