@@ -100,3 +100,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-ORDER-002: IMPLEMENTADO. Se eliminó solo el fragmento duplicado «intención cortar al realizar un remache o un corte.» después de las imágenes 1–3; se conserva la oración completa antes de las imágenes y el texto de técnicas posterior.
+
+
+- MAN-M5-SOURCE-004: verificar procedencia de 5.1/5.2 incluyendo Word Parte I; cotejar contexto de medios image21/image22/image24/image25 en Parte III para documentar cualquier diferencia con la composición visual del PDF p.35–36.

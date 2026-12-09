@@ -150,3 +150,10 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 
 - Se retiró el fragmento residual duplicado «intención cortar al realizar un remache o un corte.» que aparecía después de las tres figuras de prevención. La oración completa se conserva antes de las figuras y el bloque «Técnicas en la utilización de herramientas» inicia ahora con su encabezado íntegro.
 - El test Chromium y el integrador comprueban la ausencia del fragmento.
+
+
+## MAN-M5-SOURCE-004 — ampliación del cotejo Word (2026-12-09)
+
+- Se amplió la extracción focalizada para incluir Partes I, II y III del DOCX, no solo II/III, porque los apartados 5.1/5.2 pueden proceder de la Parte I.
+- Para Parte III se imprimen también los contextos de las referencias de medios `image21`, `image22`, `image24` y `image25`, con el fin de documentar la discrepancia de orden Word/PDF sin asumir que el orden de relaciones OOXML equivale al orden visual de la página.
+- El cotejo visual PDF p.36 mantiene la secuencia conectores amarillos → cables entrelazados; el orden de referencias Word queda sujeto a comprobación contextual.

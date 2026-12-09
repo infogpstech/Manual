@@ -3253,3 +3253,6 @@
 
 
 - MAN-M5-ORDER-002: retirado el fragmento residual de la oración de prevención de cortes; el apartado de técnicas permanece íntegro. QA e integrador incluyen una aserción para evitar que vuelva a aparecer.
+
+
+- MAN-M5-SOURCE-004: se amplió el paso de extracción dirigida a Partes I–III para determinar la procedencia de 5.1/5.2 y se añadió salida contextual de referencias de imagen21/22/24/25 de Parte III para cotejar discrepancias de orden Word/PDF.

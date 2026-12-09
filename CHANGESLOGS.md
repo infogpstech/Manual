@@ -418,3 +418,7 @@
 
 ## 2026-12-09 — MAN-M5-ORDER-002 · corrección del flujo de lectura
 - Retirado el fragmento duplicado de la oración de prevención de cortes que quedaba después de las imágenes 1–3. Se conserva la oración completa antes de las imágenes y el contenido de técnicas; integrador y QA verifican que el fragmento no reaparezca.
+
+
+## 2026-12-09 — MAN-M5-SOURCE-004 · ampliar cotejo Word
+- El extractor focalizado ahora incluye Partes I, II y III para verificar cobertura de 5.1/5.2 y registra contexto de las referencias de medios de Parte III asociadas a páginas 35–36. La decisión de orden visual se basará en la página renderizada del PDF y quedará documentada frente al orden de referencias Word.

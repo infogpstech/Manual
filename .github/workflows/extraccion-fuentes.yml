@@ -111,7 +111,7 @@ jobs:
               "prevención de accidentes y cortocircuito": r"prevención de accidentes|corto ?circuito|herramientas en óptimas condiciones|guardas aisladoras|cinta aislante|ductos de goma|protección de superficies",
               "selección del relé": r"selección del rel[eé]|voltaje operativo|12\s?V|24\s?V",
           }
-          for part in ("II", "III"):
+          for part in ("I", "II", "III"):
               path = Path(f"extraccion/Manual Borrador_parte {part}.docx.txt")
               if not path.exists():
                   print(f"SOURCE_M5 {path.name}: NOT_FOUND")
@@ -125,6 +125,14 @@ jobs:
                       start = content.rfind("[PARRAFO ", 0, match.start())
                       end = min(len(content), match.start() + 700)
                       print("  --- " + content[max(0, start):end].replace("\n", " ") + " ---")
+              if part == "III":
+                  for media in ("image21", "image22", "image24", "image25"):
+                      matches = list(re.finditer(r"\[IMAGEN EN PARRAFO [^\]]*word/media/" + media + r"\.[^\]]+\]", content, flags=re.I))
+                      print(f"  {media} source references: {len(matches)}")
+                      for match in matches:
+                          start = content.rfind("[PARRAFO ", 0, match.start())
+                          end = min(len(content), match.end() + 350)
+                          print("  --- " + content[max(0, start):end].replace("\n", " ") + " ---")
           PY
       - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
