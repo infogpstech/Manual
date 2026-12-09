@@ -3062,3 +3062,5 @@
 - No se alteró el texto, imagen, icono ni las recomendaciones de la advertencia; tampoco botones, acordeones, panel lateral o comportamiento del modal.
 - QA estático: advertencia presente una sola vez y dentro del panel 4.2; cuatro botones acordeón y cuatro paneles conservados.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` no modificada.
+
+- Registro de tarea: `MAN-M4-VISUAL-WARNING-001` — COMPLETADA. La advertencia «POR QUÉ EVITAR LA SOLDADURA EN AUTOMOTRIZ» está dentro del panel central 4.2; QA de ubicación y conservación de controles PASS. Commit de implementación: `05c33d8da2c3bc2cc4f604c93fafff23f8aa37bf`.
