@@ -12239,3 +12239,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Script `5a9070e7933e57700e714b47d046ca07f442e8db`; HTML `47b539609cc717948aaad59426d01cc7141a5ffa`.
 
 - QA de imágenes M3 ahora valida probadores en una misma fila también en móvil; el grupo de probadores recibe etiqueta accesible. Commits `9403388e7e98dcd01c5554ebcc4c39080e25f73f` y `38317466bdf1db3191e305ea18b39ef86bc3b721`.
+
+
+## 2026-12-08 — MAN-M3-VIS-014
+- Se corrigió el script de integración de las infografías de recepción e identidad para utilizar anclas actuales y evitar duplicar image15 ya presente.
+- Script `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`; HTML aria-label `f585cfe28a2848dd8da02814c66deba50a33994a`.
+- Nuevo QA y extracción pendientes.
