@@ -73,3 +73,10 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Cambios de botones, acordeones y panel lateral: ninguno.
 - Renderizado real de M3 en navegador de escritorio/móvil: pendiente de ejecutar; no se declara PASS visual hasta revisar capturas.
 - Smart Key: la discrepancia fuente de una/dos pulsaciones permanece abierta y sin modificación.
+
+
+### Revisión posterior del responsive y primer QA
+- El primer QA focalizado de baterías (`48210569119`, job `147985415676`) terminó FAIL en 390, 768 y 1366 px. El script requiere dos columnas para la galería interior y el par de diagramas de batería; la primera versión de la corrección había apilado ambos grupos a un solo carril en móvil. Se ajustó el CSS para conservar dos columnas con anchos proporcionales en todos los viewports.
+- La misma lectura del script detectó que el apilado de los pasos impares del procedimiento se había extendido hasta 850 px; se restringió a 700 px para mantener las dos columnas en tablet.
+- Commits de refinamiento: `46acbda12d3d5bd27e9b84a8daa46df21db88ecd` (filas explícitas y anchos escalonados), `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` (dos columnas en móvil) y `6fb8081b265f4e73b9d9d7885d0766197858999c` (tablet).
+- Estado: la reejecución focalizada está pendiente; el FAIL inicial queda registrado y no se declara corregido hasta obtener PASS.
