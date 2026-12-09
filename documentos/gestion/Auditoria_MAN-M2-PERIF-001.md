@@ -374,3 +374,9 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - IMPLEMENTADO en `assets/css/style.css`: `.m2-models-overview--compact` pasa a una sola columna en escritorio y móvil; la figura GV75W queda debajo de la composición de los tres modelos, sin cambiar archivos de imagen ni proporciones.
 - Commit: `27754d132ba88437f26f49761aee68712a755d52`.
 - Pendiente: revisar capturas renderizadas 390/1440 px y verificar que la figura vertical no produzca overflow ni pérdida de proporción.
+
+
+## QA focalizado M2/M4 — resultado intermedio (2026-12-09)
+- M2: run `48206987637`, job `Chromium · QA focalizado de periféricos M2`: PASS en 8 viewports, 0 incidencias, con M2 ya sin extensión de arnés y con el inicio de sección alineado.
+- M4: run `48206938767`, job `Chromium · auditoría visual M4`: PASS en 7 viewports, 0 incidencias; incluye el bloque de extensión y la figura única en M4.
+- Estos resultados anteceden al ajuste final de distribución vertical de los modelos en M2 (página fuente 10). La nueva ejecución run `48207359726` (555) debe confirmar ese cambio y la aserción geométrica añadida; no se cierra M2 antes de su resultado y revisión visual.
