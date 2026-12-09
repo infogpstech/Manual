@@ -67,3 +67,17 @@
 
 ### Ajuste editorial final M4 (2026-12-09)
 - Se corrigió el espacio después del rótulo «Importante:» en la nota de distribución; sin cambios en el procedimiento.
+
+## MAN-M2-GPS-PIN-003 — completar guía de conexión rápida GV300
+
+- Fase: corrección documental focalizada y QA responsive.
+- Estado: IMPLEMENTACIÓN APLICADA; QA posterior al cambio pendiente.
+- Alcance: únicamente `modulos/modulo2.html`; no modificar M4, M7 ni imágenes no relacionadas.
+- Requisitos: conservar en M2 la clasificación funcional y la identificación de señales/pines que pertenecen a los modelos GPS; mantener los procedimientos completos del botón en M4 §4.3 y los periféricos adicionales en M7 §7.6; incorporar la información omitida de la página 11 sobre entradas/salidas programables, aislamiento de conductores no utilizados y configuración desde plataforma/comandos del fabricante.
+- Fuente: `documentos/fuentes/manual/manual.html`, página 11, dentro de §2 Modelos de GPS y sus funciones.
+- Implementación: agregado «Guía de conexión rápida» dentro de M2 §2.2, antes de las figuras del pinout GV300. No se movieron ni alteraron imágenes.
+- Respaldo de HTML: blob SHA `51e02ef1007dff263b30f9ac271c0d7e467f406d`.
+- Commit de implementación: `96baddfcbedc271cd5059104d00c4608f8cbfc87`.
+- QA previo: artefacto `qa-m2-peripherals-542`, PASS en ocho anchos; no sustituye el QA del texto recién incorporado.
+- QA posterior: workflow `48204610295` en ejecución; revisar resultado M2, capturas 390/1440 px, orden de lectura y overflow.
+- Criterio de cierre: texto de página 11 presente una sola vez, sin duplicar el procedimiento del botón ni el bloque de periféricos; imágenes M2 intactas; QA focalizado PASS.
