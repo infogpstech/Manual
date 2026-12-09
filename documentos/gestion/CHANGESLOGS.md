@@ -12260,3 +12260,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA visual responsive y cotejo completo de las figuras pendientes; no declarar M2 cerrado hasta finalizar.
 
 - QA focalizado inicial M2 run `48194875533`: falló por dos expectativas obsoletas del script (selector del micrófono aún apuntaba a 2.3.3). Se actualizó el test para comprobar el orden completo y el encabezado 2.3.2; también se alinearon los aria-labels. Nueva ejecución QA run `48195173669` en cola al registrar este cambio.
+
+
+## 2026-12-08 — MAN-M3-ORIGINAL-TESTER-002
+- Sustituidos los dos recortes SVG del probador de p.34 por PNG originales de Word Parte III, image19 (tenue) e image18 (intensa), en ese orden. Los archivos se conservan sin recomprimir y se validaron por hash/dimensiones.
+- Workflow run `48195018781`; assets blobs `718db5d2b7ee8c56851086a07c0836124656233d` y `31b736f81c47c7cf89495bba79455f5c1972cd07`.
+- Se corrigieron rutas de registro antiguas del integrador de recepción/identidad, script `4ff4e51f777c9d0a7d07765cf629ad166668a042`; reintento en curso.
