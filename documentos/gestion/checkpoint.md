@@ -3256,3 +3256,6 @@
 
 
 - MAN-M5-SOURCE-004: se amplió el paso de extracción dirigida a Partes I–III para determinar la procedencia de 5.1/5.2 y se añadió salida contextual de referencias de imagen21/22/24/25 de Parte III para cotejar discrepancias de orden Word/PDF.
+
+
+- MAN-SOURCE-MIGRATION-NO-PDF-003: el extractor detectó que el integrador ST-907 exigía una clase HTML histórica para el formulario, aunque ya está integrado y validado en M11. Se ajustó el script para reconocer las figuras de dispositivo y formulario existentes y actuar de forma idempotente. Backup del integrador: `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.

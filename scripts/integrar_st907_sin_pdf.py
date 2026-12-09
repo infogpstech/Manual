@@ -18,7 +18,7 @@ if hashlib.sha256(PDF_DEVICE.read_bytes()).hexdigest()!=PDF_DEVICE_SHA256: raise
 if not PDF_DEVICE_OUT.is_file() or hashlib.sha256(PDF_DEVICE_OUT.read_bytes()).hexdigest()!=PDF_DEVICE_SHA256:
  shutil.copy2(PDF_DEVICE,PDF_DEVICE_OUT)
 device_figure='<figure class="source-image-figure"><img src="../assets/images/st907_dispositivo_interno.jpeg" alt="Vista del interior del dispositivo GPS ST-907 con su placa electrónica y carcasa." loading="lazy"><figcaption>Vista interna del equipo ST-907</figcaption></figure>'
-if device_figure not in html:
+if device_figure not in html and not re.search(r'st907_dispositivo_interno(?:\\.png|\\.jpeg)', html):
  intro='<p>El ST-907 debe instalarse exclusivamente en vehículos financiados por <strong>CrediQ</strong>, como complemento de una unidad GPS principal de los modelos <strong>GV58LAU</strong> o <strong>GV310LAU</strong>. No sustituye la unidad principal.</p>'
  if intro not in html: raise SystemExit("No se encontró el párrafo de alcance para insertar la figura del equipo")
  html=html.replace(intro,intro+'\\n'+device_figure,1)
@@ -37,6 +37,9 @@ for index,(pattern,replacement) in enumerate(items):
   if not (SOURCE/"image2.jpeg").is_file():
    raise SystemExit("Falta medio DOCX independiente: "+str(SOURCE/"image2.jpeg"))
   print("Se conserva la figura de arnés ST-907 ya validada en M11.")
+  continue
+ if index==1 and re.search(r"""<figure\\b[^>]*>.*?src=["']../assets/images/st907_orden_trabajo\\.webp["'].*?</figure>""", html, flags=re.S):
+  print("Se conserva el formulario de orden de trabajo ST-907 ya integrado en M11.")
   continue
  html,count=re.subn(pattern,replacement,html,count=1,flags=re.S)
  if count!=1:raise SystemExit("No se encontró figura ST-907 para reemplazo.")

@@ -422,3 +422,7 @@
 
 ## 2026-12-09 — MAN-M5-SOURCE-004 · ampliar cotejo Word
 - El extractor focalizado ahora incluye Partes I, II y III para verificar cobertura de 5.1/5.2 y registra contexto de las referencias de medios de Parte III asociadas a páginas 35–36. La decisión de orden visual se basará en la página renderizada del PDF y quedará documentada frente al orden de referencias Word.
+
+
+## 2026-12-09 — robustez idempotente del integrador ST-907
+- `scripts/integrar_st907_sin_pdf.py` reconoce las figuras de dispositivo y formulario ya integradas en M11, aunque utilicen las clases actuales, y evita duplicarlas o fallar por una clase histórica. Backup exacto: `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
