@@ -579,3 +579,11 @@
 - Se identificaron once viñetas; se preservarán sus textos, orden y agrupación de los pines 9–10. Las referencias repetidas a pines ya descritos se mantienen porque incluyen observaciones adicionales.
 - Se respaldaron antes de la implementación los blobs de `modulos/modulo2.html` (`213a1c5847610e3b2fdf53bc99e80d2bb874a9de`) y `assets/css/style.css` (`0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`).
 - Implementación pendiente: tabla compacta y responsive con estilos exclusivos del apartado.
+
+
+## 2026-12-09 — MAN-M2-OTHER-PINS-TABLE-001 / implementación
+- `modulos/modulo2.html`: se reemplazaron once viñetas de «Otros pines del conector» por una tabla semántica de cuatro columnas (Pin, Color, Señal y Función/observación), manteniendo orden, once descripciones y agrupación de pines 9–10.
+- Se conservaron las menciones de pines 8, 9–10, 11, 13 y 14 porque incluyen observaciones complementarias; no se descartó información.
+- `assets/css/style.css`: se añadió `.m2-other-pins-table`, con encabezado oscuro, badges numéricos, filas alternas, padding compacto y reglas móviles. No se fuerza ancho mínimo ni desplazamiento horizontal.
+- Se verificó la integridad de las referencias de imágenes del módulo contra el respaldo previo.
+- Validación estática: PASS. Revisión visual en navegador pendiente.

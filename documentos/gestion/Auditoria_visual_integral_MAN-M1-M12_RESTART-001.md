@@ -159,3 +159,14 @@
 - **Dependencias/impacto:** solo el bloque HTML de esta lista y reglas CSS específicas de M2. La figura GV300 posterior, el apartado GV58LAU, imágenes y demás contenido no deben cambiar.
 - **Pruebas previstas:** conteo de las once entradas, verificación de textos y orden, integridad de referencias de imagen, llaves CSS balanceadas y diff contra los blobs de respaldo. No se declarará prueba visual de navegador si no se ejecuta.
 - **Estado:** auditoría concluida; implementación pendiente.
+
+
+#### Resolución MAN-M2-OTHER-PINS-TABLE-001
+
+- **Implementación:** las once viñetas se convirtieron en una tabla semántica de cuatro columnas: Pin, Color, Señal y Función/observación. Se mantiene el orden original y la fila agrupada de pines 9–10.
+- **Conservación:** se verificaron las once descripciones originales completas. Se mantienen las referencias repetidas a pines 8, 9–10, 11, 13 y 14, ya que contienen información complementaria y no se autorizó su eliminación.
+- **Diseño:** clase exclusiva `.m2-other-pins-table`; encabezado oscuro contrastante, distintivos compactos para los números, filas alternas, bordes discretos y hover suave. La tabla usa distribución fija y ajuste de texto; en móvil reduce tipografía y padding, sin ancho mínimo ni scroll horizontal impuesto.
+- **Integridad:** referencias de imágenes del módulo comparadas contra el respaldo previo: 14 antes y 14 después, idénticas.
+- **Validación estática:** PASS — encabezado único, once filas, cuatro columnas, once descripciones conservadas, agrupación 9–10, lista retirada, estilo específico y regla móvil presentes, CSS balanceado.
+- **Prueba visual:** no se ejecutó navegador real; la validación visual en móvil/escritorio queda pendiente.
+- **Archivos productivos:** `modulos/modulo2.html` y `assets/css/style.css`. También se actualizan auditoría, checkpoint y changelog.

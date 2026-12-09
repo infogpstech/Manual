@@ -76,3 +76,13 @@
 - **Alcance:** convertir las once viñetas actuales en tabla de cuatro columnas, preservando textos, orden y agrupación de pines 9–10; no retirar las menciones de pines repetidos porque contienen notas adicionales.
 - **Estilo:** tabla exclusiva, compacta, encabezado contrastante, filas alternas, números destacados, tipografía y padding reducidos; responsive sin scroll horizontal.
 - **Estado:** auditoría registrada; implementación pendiente. La rama protegida `main` no se modifica.
+
+
+## Implementación — MAN-M2-OTHER-PINS-TABLE-001
+- **Commit de auditoría:** `ec0b47f9cc4c427b39cd611393c132fcb1b6df00`.
+- **Commit intermedio conservado:** `22edd3477a63c909613d569cf9ba9fa6644a583b`; su actualización independiente del pie de figura del arnés se mantuvo sin sobrescribirla.
+- **Respaldos previos a esta implementación:** HTML `b503aceecff187ebd3847b5f82ae28b66a18f9b2`; CSS `0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`.
+- **Cambio:** las once viñetas de «Otros pines del conector» se convirtieron en tabla de cuatro columnas, conservando textos, orden y fila agrupada de pines 9–10.
+- **Estilo:** encabezado oscuro, badges numéricos, filas alternas y espaciado compacto; responsive con ajuste de texto, sin ancho mínimo ni scroll horizontal forzado.
+- **Pruebas estáticas:** PASS — once filas, cuatro encabezados, once descripciones originales, referencias de imágenes idénticas (14), CSS balanceado.
+- **Pendiente:** prueba visual de navegador en escritorio y móvil. La rama base main permanece intacta.
