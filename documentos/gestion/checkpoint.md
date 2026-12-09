@@ -2350,3 +2350,13 @@
 - M3 permanece abierto hasta integrar y validar las imágenes originales en ocho viewports.
 
 - Auditoría de medios originales del probador añadida en commit `c91beea27a391c6f3e2327897693054d97158d68`.
+
+
+## Checkpoint MAN-M2-PERIF-002 — reordenamiento de periféricos (2026-12-08)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece intacta.
+- Tarea: restablecer la progresión de periféricos según la sección 6.10 del manual fuente.
+- Implementación: `modulos/modulo2.html` actualizado. Secuencia: antena GPS externa → micrófono → parlante → buzzer → botón de pánico → sensores. El contenido existente del botón de pánico y sensores se conserva; no se eliminó información.
+- Redacción: se retiró la referencia editorial «Parte VI» y etiquetas «referencia de la fuente/material fuente» del texto publicado.
+- Commits HTML: `42d89d67faea423e2bd958328dfce43a49803fa8` y `cb842835c6b05c1061c9064dd2bc05a224747824`.
+- Verificación estática: orden de encabezados 2.3.1–2.3.6 confirmado; 17 referencias de imágenes periféricas detectadas.
+- Estado: implementación inicial aplicada; pendiente previsualización/QA Chromium responsive y cotejo visual de todas las figuras contra las páginas fuente. No cerrar tarea todavía.
