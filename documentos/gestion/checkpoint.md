@@ -2720,3 +2720,10 @@
 
 ### MAN-M3-VISUAL-003 — changelog de QA responsive
 - Refinamientos responsive y resultado del primer QA registrados en `CHANGESLOGS.md`, commit `77e2b7bb174656ddf7780761fe4dfe489b592115`.
+
+
+### MAN-M3-VISUAL-003 — ajuste fino de escala fuente (2026-12-08)
+- Se aproximaron los anchos de las fotografías de p.23 (410 px), comunicación p.32 (320 px) y relé p.35 (240 px) a su tamaño relativo en las páginas fuente.
+- Los grupos dobles del procedimiento de encendido ahora disponen de una columna de medios del 48 % en escritorio/tablet; las imágenes individuales conservan el límite propio de 270 px.
+- CSS commit: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`; blob previo `7ee9a267cb868351172adcbe0f8e2b3966100a1f`; blob nuevo `d26f448bdac4400711d6180942de59f419b17d3c`.
+- QA de este último ajuste pendiente.
