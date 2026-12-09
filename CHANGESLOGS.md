@@ -429,3 +429,6 @@
 
 
 - Corrección del detector idempotente ST-907: regex de extensión y etiqueta figure con escapes literales correctos; backup previo `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
+
+
+- Corrección de escapes regex del detector idempotente ST-907 (extensiones .png/.jpeg/.webp y límite de palabra figure); backup previo `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.

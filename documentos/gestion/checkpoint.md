@@ -3262,3 +3262,6 @@
 
 
 - Corrección del integrador ST-907: se normalizó el escape de las expresiones regulares añadidas para reconocer el dispositivo `.png/.jpeg` y el formulario `.webp`; el detector usa límites de palabra y puntos literales correctos. La versión previa del script permanece respaldada en `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
+
+
+- El detector idempotente ST-907 quedó con escapes de regex normalizados para extensión de imagen y etiqueta figure. Backup previo: `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
