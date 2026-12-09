@@ -2339,3 +2339,12 @@
 - Nuevo workflow extracción run `48193217183` y QA run `48193217235` pendientes.
 
 - Auditoría M3 actualizada con integración de recepción/identidad en commit `f14b04f93ea419a9b91079528d4d579b5b46755e`.
+
+
+## Checkpoint MAN-M3-ORIGINAL-TESTER-001 — integración de fotos originales de Word Parte III (2026-12-08)
+- Evidencia de medios originales: artifact `parte-iii-media-selective`, run `48192544881`. `image19.png` (796×325, SHA-256 `cc6f9355…75a1cb`) es el probador con luz tenue; `image18.png` (1607×656, SHA-256 `6dca5536…c8cb8e9`) es el probador con luz intensa.
+- Script de integración creado: `scripts/integrar_probador_original_m3.py`, commit `a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`. Verifica tamaño, dimensiones y SHA-256, sustituye los dos recortes SVG de p.34 por originales PNG y registra checkpoint/auditoría/tareas/changelog.
+- QA actualizado para verificar los dos PNG en orden tenue → intensa, commit `8710043396435d925cc5ae397d9eb100b43970bd`.
+- Workflow `.github/workflows/extraccion-fuentes.yml` añade ejecución y commit aislado con marcador `[part-iii-m3-tester-only]`; también evita tocar M4/M7 durante esta tarea. Commit `599e8a37b848d16cc339a256736d51243fe79cb0`.
+- Marcador activado en HTML commit `9e901124293d55f81774e1bb4db2155da167865f`. Run de extracción `48194325699` y QA responsive `48194325658` en cola.
+- M3 permanece abierto hasta integrar y validar las imágenes originales en ocho viewports.
