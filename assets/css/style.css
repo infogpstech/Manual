@@ -1227,3 +1227,36 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   padding:7px;
  }
 }
+
+
+/* MAN-M5-VISUAL-004 — secuencias de herramientas y figuras sin desplazamiento horizontal */
+.m5-module .image-sequence{
+ display:grid!important;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
+ align-items:start;
+ gap:14px;
+ width:100%!important;
+ max-width:100%!important;
+ margin:18px auto!important;
+ overflow:visible!important;
+}
+.m5-module .image-sequence>.img-container{
+ box-sizing:border-box;
+ width:100%!important;
+ max-width:100%!important;
+ min-width:0!important;
+ flex:none!important;
+ margin:0!important;
+}
+.m5-module .image-sequence>.img-container img{
+ display:block;
+ width:100%!important;
+ max-width:100%!important;
+ height:auto!important;
+ max-height:260px;
+ object-fit:contain;
+ margin-inline:auto;
+}
+@media(max-width:520px){
+ .m5-module .image-sequence{grid-template-columns:minmax(0,1fr);gap:12px}
+}
