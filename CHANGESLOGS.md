@@ -595,3 +595,9 @@
 - GitHub Actions: QA responsive, conformidad HTML5 y QA visual M11 queued; extracción de fuentes pending al momento de la consulta.
 - Render real en navegador pendiente; no se declara aprobación visual.
 - Commit de implementación: `b7adc7799f232ded1de1e46d826bb89c245b029d`.
+
+
+## 2026-12-09 — MAN-M2-CAPTION-001
+- `modulos/modulo2.html`: se simplificó el pie de `m2_arnes_gv300_conexiones_fuente.png` a «Arnés de las unidades serie GV300 y sus variantes».
+- Se retiró la afirmación general sobre igualdad de funciones y colores; el caption ahora identifica la figura sin añadir declaraciones que puedan cuestionar la autoridad del manual.
+- Imagen, ruta, texto alternativo, ubicación y estructura se conservaron. Cambio puntual registrado; `main` no se modifica.
