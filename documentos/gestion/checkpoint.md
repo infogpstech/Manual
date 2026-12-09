@@ -2623,3 +2623,19 @@
 - Verificación estática: una referencia única y orden 3.1.10 → imagen → 3.1.11. No se ejecutó inspección renderizada responsive.
 - Auditoría: `Auditoria_MAN-M2-M3-SCOPE-002.md`; plan: addendum en `Plan_MAN-M2-M3-IMG-001.md`; tarea: `Tareas_activas_6.md`.
 - Próximo paso: inspección visual focalizada de M3 en móvil y escritorio; después continuar con el siguiente módulo según prioridad.
+
+
+## MAN-M3-SOURCE-SEQ-004 — implementación textual y estructural
+
+- Fecha: 2026-12-09.
+- Rama: `redesign/manual-ux-2026-11-30`. `main` no fue modificada.
+- Fuente cotejada: `documentos/fuentes/manual/manual.html`, páginas 23–37 (secciones V y VI).
+- M3: añadida la solicitud de documentos del vehículo; reubicado el registro de orden después del inicio de instalación; añadidos encabezados explícitos para testigos, funciones eléctricas y aspectos/funcionalidades; restaurados los detalles de inspección física interior; alineadas numeraciones de inspección interior/exterior, comunicación, inicio de instalación y jerarquía de preinstalación.
+- Cables de páginas 35–36 confirmados en M5; higiene/limpieza de página 37 confirmada en M6. No se duplicaron en M3.
+- Imagen de comunicación al cliente permanece después de la confirmación y firma, dentro de su apartado.
+- Respaldos HTML: `2c4eb83d75e6a5868de55e1e4e1fdaf427280851` y `9d91617695afc9544d39e71fc1656d4506a86d1b`.
+- Commits M3: `77dbbcad59d9a5ae8417fab9936347b1aec0b6c2`, `8df0fdc2d7b0e3b35a3473c167f52527eead740f`, `58dceeedb2667a280dd58dfcf397b84f8ea73a59`.
+- Registros: auditoría `Auditoria_MAN-M3-SOURCE-SEQ-004.md`; tarea `Tareas_activas_7.md`; plan `Plan_MAN-M3-SOURCE-SEQ-004.md`.
+- Verificación estática: 40 referencias de imagen, 39 recursos únicos, cero rutas inexistentes, cero IDs duplicados.
+- Pendiente: comparación visual directa con páginas fuente rasterizadas 24–26 y QA renderizado escritorio/móvil. La página 27 contiene contradicción Smart Key (una pulsación en texto y dos en secuencia ilustrada); pendiente confirmación, sin resolver por suposición.
+- Estado: cambios textuales/estructurales aplicados; auditoría visual y consulta Smart Key abiertas.
