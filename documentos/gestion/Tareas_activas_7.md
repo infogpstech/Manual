@@ -91,3 +91,12 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - Implementación: clases semánticas diferenciadas y CSS de hoja hasta 780 px; enlace de ampliación en ambas. Commits HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`, CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
 - Respaldo y hallazgo en `Auditoria_MAN-M3-SOURCE-SEQ-004.md`.
 - Estado: implementación aplicada; comparación de diff y QA renderizado en escritorio/móvil pendientes antes de cierre.
+
+
+### Cierre MAN-M3-PAPER-FORMS-001 — 2026-12-09
+- Implementación HTML/CSS completada para orden de instalación y orden de trabajo; ambas se presentan como hojas blancas grandes, centradas, sin recorte/deformación, con ampliación directa.
+- QA visual Chromium M3 PASS: run `48214406158`, job `147998436274`; 7 viewports (320–1440 px), 0 fallos, 0 imágenes rotas, 0 alt ausentes, 0 overflow y 0 errores JS/consola.
+- Capturas revisadas manualmente: escritorio 1440 px y móvil 390 px, artefacto `qa-m3-image-layout-570`.
+- CSS conformance y HTML5 conformance PASS. QA de orden de baterías M3 PASS.
+- Estado: COMPLETADA. No se modificaron botones, acordeones, panel lateral ni recursos originales.
+- Pendiente general del Módulo 3 que permanece separado: consulta Smart Key de p.27; no se cierra por suposición. Suites globales responsive y axe-core estaban aún en ejecución al registrar este cierre.
