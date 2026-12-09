@@ -67,3 +67,11 @@
 - CSS parser, HTML5 conformance y axe-core WCAG: PASS.
 - Capturas renderizadas de escritorio y móvil revisadas.
 - Implementación y QA focalizado M3: completados. La suite global responsive permanece en ejecución al registrar este estado.
+
+
+### Revalidación de extracción — 2026-12-08
+- Se consolidaron las capas CSS de las infografías para cumplir el límite de tres ocurrencias de selector exigido por `integrar_infografia_m3.py`; los límites de 780 px se trasladaron a las reglas base existentes.
+- El parser CSS pasó en run `48212190295`.
+- Se ajustó el nombre accesible de la pareja de fotografías exteriores y se generó un nuevo commit HTML para volver a activar extracción y QA M3.
+- Commits: CSS `d09cf2a90c052a99249710964aa27ce90183c962`; HTML `19ac0d41957163871f179d2d8389c111e8457f41`.
+- Pendiente: extracción PASS y QA visual M3 repetido sobre el estado consolidado.
