@@ -2791,3 +2791,9 @@
 
 ### MAN-M3-VISUAL-003 — changelog de consolidación CSS
 - La corrección de capas CSS y el PASS del parser se registraron en `CHANGESLOGS.md`, commit `269760857e4d83573ccd6a40df2474a117800beb`.
+
+
+### MAN-M3-VISUAL-003 — HTML posterior a consolidación CSS
+- Se hizo más descriptivo el nombre accesible del grupo de dos fotografías exteriores, sin alterar su orden ni presentación.
+- HTML commit: `19ac0d41957163871f179d2d8389c111e8457f41`; blob previo `1b609360167932bc8f6dbc83f62d20be268ea60b`; blob nuevo `4166b260b3e983cd2f26af112a90e4bf28cc5a76`.
+- Este commit vuelve a activar extracción, HTML5 y QA focalizado M3 sobre el CSS consolidado.
