@@ -29,3 +29,24 @@
 - Comparación visual directa de las páginas rasterizadas 24–26 y de la secuencia completa de imágenes fuente/web.
 - QA renderizado escritorio/móvil.
 - Confirmación de la instrucción Smart Key por la contradicción interna de la página 27.
+
+
+## Fase visual — MAN-M3-VISUAL-003 (2026-12-08)
+
+1. Cotejar las páginas rasterizadas 23–37 en orden y asociar cada composición con sus recursos web.
+2. Auditar las reglas globales `.img-container img`, `image-layout.js` y los estilos específicos de M3 para localizar conflictos de dimensiones.
+3. Corregir la presentación responsive sin alterar botones, acordeones, panel lateral, contenido textual ni recursos fuente.
+4. Aplicar escalas y distribuciones por contexto: imágenes de paso, infografías, láminas de funciones, galería interior/exterior, comunicación, diagramas de batería y referencias de voltaje.
+5. Mantener los temas de p.35–37 en sus módulos de destino (M5/M6) y no duplicarlos en M3.
+6. Registrar respaldo blob, commit, diferencias y resultados de QA.
+
+### Implementación aplicada
+- `assets/css/style.css`: reglas específicas al final del archivo para alternancia de medios del procedimiento de encendido, galería interior diagonal, límites de inspección exterior, comunicación, diagramas de batería, composición de voltaje, funciones y relé.
+- `modulos/modulo3.html`: atributos `data-image-layout="static"` para evitar que el motor global sobrescriba las dimensiones específicas; clases de presentación para la foto de comunicación y la imagen del relé.
+- Commits: CSS `aee4880eec2871802446066c9c4a33c2472c0aba`; HTML `eddac2c7f5f601e9024aadb61351a3bb626313b2`.
+- Auditoría visual documentada en `Auditoria_MAN-M3-SOURCE-SEQ-004.md`, commit `ac56ae3ee0d26bf5eccc0356220f655f061f9b47`.
+
+### Verificación pendiente
+- Revisión de renderizado en 390 px y escritorio (aprox. 1440 px), incluyendo carga de imágenes, overflow, proporciones y orden de lectura.
+- Comparar capturas reales del módulo con las páginas fuente. No declarar aprobación visual a partir únicamente de la inspección CSS.
+- Mantener abierta la consulta Smart Key de p.27.
