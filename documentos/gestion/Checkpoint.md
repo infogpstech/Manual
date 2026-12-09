@@ -163,3 +163,14 @@
 - **Respaldos exactos previos:** HTML `8d8cb43a03778a11581367888038f707bc767f64`; CSS `d4908392d4cafc3004427dd7513befd57bc696ec`.
 - **Commits:** auditoría inicial `8819d325cc581101dd9081a5224293018ffcb70b`; HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
 - **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
+
+
+## Cierre técnico — MAN-M2-GV75W-NEGATIVE-CONNECTOR-001
+- **Tarea:** corregir la nota de advertencia al final del apartado GV75W para documentar el defecto del pin negativo del conector del arnés.
+- **Cambio:** la nota indica realizar derivaciones o puentes para sortear el contacto negativo defectuoso y mantener instalado el conector.
+- **Integridad:** únicamente cambió el párrafo de la advertencia; icono, estructura, ubicación, imagen y contenido restante preservados.
+- **Validación estática:** PASS — comparación exacta con el respaldo confirma que la única sustitución corresponde al texto solicitado.
+- **Pendiente:** inspección visual real en navegador; no se declara aprobación visual.
+- **Respaldo exacto:** `modulos/modulo2.html` blob `4e5ec6d0b569caca423612064c028dadcb07447b`.
+- **Commit HTML:** `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
