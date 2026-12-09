@@ -173,7 +173,7 @@ const results = [];
             };
           });
           const microphoneImages = allImages.filter(image => (image.src || '').includes('m2_microfono_'));
-          const caption = document.querySelector('.m2-peripheral-gallery[aria-label="Figura fuente del sensor de temperatura"] figcaption');
+          const caption = document.querySelector('.m2-peripheral-gallery[aria-label="Figura del sensor de temperatura"] figcaption');
           const temperatureText = Array.from(document.querySelectorAll('.text-block p')).find(paragraph =>
             paragraph.textContent.includes('La integración de este periférico requiere un módulo adicional')
           );
