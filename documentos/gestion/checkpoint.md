@@ -2756,3 +2756,7 @@
 - CSS parser: run `48211244047` PASS; HTML5: run `48211545705` PASS; axe-core WCAG: run `48211545664`, job `147988749756` PASS.
 - Capturas de escritorio 1366 px y móvil 390 px revisadas. La suite global `chromium-responsive` todavía estaba en ejecución; su resultado se registrará si finaliza.
 - Último commit de código: HTML `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`; CSS `ba85b4e7ad8088af2954512cd3bab93ef5e47626`. HEAD actual del branch antes de este checkpoint: `dda3c47df149e377224edb3ab4d1e9eaf28d568b`.
+
+
+### MAN-M3-VISUAL-003 — estado de tarea tras QA
+- `Tareas_activas_7.md` actualizada: implementación y QA focalizado M3 completados; suite general responsive pendiente, commit `f9153b55a1e67a2e13046f10c29e5b330d8f86a1`.
