@@ -100,3 +100,11 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - CSS conformance y HTML5 conformance PASS. QA de orden de baterías M3 PASS.
 - Estado: COMPLETADA. No se modificaron botones, acordeones, panel lateral ni recursos originales.
 - Pendiente general del Módulo 3 que permanece separado: consulta Smart Key de p.27; no se cierra por suposición. Suites globales responsive y axe-core estaban aún en ejecución al registrar este cierre.
+
+
+### MAN-M3-IGNITION-CLARIFICATION-001 — aclaración Smart Key (2026-12-09)
+- Se incorpora al paso «Encendido del vehículo» la variación real del modo de ignición en sistemas Push to Start: dos pulsaciones en muchos modelos, una pulsación en otros y activación únicamente al arrancar el motor en ciertos vehículos.
+- Se elimina la lectura ambigua de «no aplicar un número universal» como única orientación y se explica qué hacer: seguir el procedimiento del fabricante para la variante exacta y verificar el estado en el tablero; si solo aparece con el motor en marcha, revisar entonces los testigos.
+- Cambio limitado al texto del paso de encendido. Sin cambios en imágenes, orden, CSS, botones, acordeones o panel lateral.
+- Respaldo HTML previo: blob `aac6e22c683e518904590b4479176799750d4f4f`. Implementación y diff acotado registrados en auditoría.
+- Estado: ACLARACIÓN INCORPORADA; discrepancia editorial Smart Key cerrada. QA focalizado de contenido y estructura pendiente de confirmación posterior al commit.

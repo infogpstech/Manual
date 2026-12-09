@@ -104,3 +104,11 @@
 - Capturas revisadas manualmente en 1440 px y 390 px desde `qa-m3-image-layout-570`.
 - QA focalizado M3 PASS en 7 viewports (run `48214406158`, job `147998436274`); 0 fallos, 0 recursos rotos, 0 overflow horizontal y 0 errores JS/consola. CSS y HTML5 conformance PASS.
 - Estado de esta tarea: COMPLETADA. La consulta Smart Key de p.27 permanece como pendiente independiente del Módulo 3.
+
+
+### MAN-M3-IGNITION-CLARIFICATION-001 — resolución Smart Key (2026-12-09)
+- Se amplía el paso de encendido para reflejar los tres comportamientos confirmados por el responsable: dos pulsaciones, una pulsación o modo de ignición disponible únicamente con el motor en marcha.
+- El texto instruye consultar el procedimiento del fabricante para la variante exacta y comprobar el estado en el tablero; para el tercer caso, los testigos se revisan con el motor en marcha.
+- Se modifica únicamente el párrafo explicativo de «Encendido del vehículo». Se conservan estructura, figuras, botones, acordeones, panel lateral y CSS.
+- Respaldo HTML: blob `aac6e22c683e518904590b4479176799750d4f4f`. La discrepancia editorial queda resuelta con la aclaración del responsable; no se presenta como una secuencia universal.
+- Estado: implementación aplicada; revisión del diff y comprobación focalizada de HTML/contenido pendientes.

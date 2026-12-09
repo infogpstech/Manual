@@ -151,3 +151,12 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - CSS conformance: workflow `48214406136`, SUCCESS. HTML5 conformance: workflow `48214406155`, SUCCESS.
 - Evidencia visual: `m3-images-1440.png` y `m3-images-390.png`, dentro del artefacto `qa-m3-image-layout-570`; recortes revisados manualmente en la zona de formularios.
 - Estado: implementación y QA visual focalizado de las dos hojas completados. Suite general `chromium-responsive` y axe-core seguían en ejecución al momento del registro; no se atribuye PASS a esas suites.
+
+
+### MAN-M3-IGNITION-CLARIFICATION-001 — hallazgo resuelto (2026-12-09)
+- Hallazgo previo: el paso «Encendido del vehículo» remitía al manual OEM pero no explicaba los tres comportamientos de sistemas Push to Start, por lo que la orientación quedaba incompleta.
+- Criterio confirmado por el responsable del proyecto: muchos modelos alcanzan ignición con dos pulsaciones; otros con una; en ciertos modelos el estado solo se alcanza al arrancar el motor.
+- Corrección aplicada en `modulos/modulo3.html`: se incorporan los tres escenarios, se mantiene la indicación de seguir el procedimiento del fabricante para la variante exacta y se aclara que, si el estado solo aparece con el motor en marcha, los testigos se comprueban en esa condición.
+- Respaldo íntegro previo: blob `aac6e22c683e518904590b4479176799750d4f4f`. Diff previsto y aplicado: sustitución de una oración por una explicación de alcance equivalente; sin modificación de medios, secuencia visual, CSS ni controles.
+- Resultado: discrepancia editorial Smart Key resuelta según la aclaración expresa del responsable. No se afirma que todos los modelos sigan el mismo patrón.
+- QA posterior al cambio: revisión estática de HTML, unicidad de la frase nueva, preservación de las figuras y controles; inspección visual de navegador no ejecutada en esta operación.

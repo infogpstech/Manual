@@ -2902,3 +2902,13 @@
 - Se conservarán botones, acordeones, panel lateral, imágenes y estilos. No se impondrá una secuencia universal.
 - Respaldo íntegro del HTML previo: blob SHA `aac6e22c683e518904590b4479176799750d4f4f` (contenido original preservado como objeto Git antes de la edición).
 - `main` protegida: no modificar.
+
+
+## Cierre MAN-M3-IGNITION-CLARIFICATION-001 — 2026-12-09
+- Commit de inicio/checkpoint: `f08ec6e70f3b0b59e22af9537a17ff84dfe4d703`.
+- HEAD de inicio verificado: `e41b2df1e636a41c42a7b3c68de27e90af51086d`; rama: `redesign/manual-ux-2026-11-30`.
+- Se implementa la aclaración Smart Key en `modulos/modulo3.html`: dos pulsaciones en muchos modelos, una pulsación en otros y modo de ignición únicamente al arrancar el motor en ciertos modelos. Se mantiene la instrucción de consultar el procedimiento OEM de la variante exacta y verificar los testigos según el estado alcanzado.
+- Respaldo íntegro del HTML anterior: blob `aac6e22c683e518904590b4479176799750d4f4f`.
+- Archivos de gestión actualizados: tarea, plan, auditoría, changelog y este checkpoint. No se alteran los registros previos.
+- No se modificaron botones, acordeones, panel lateral, CSS ni imágenes. `main` permanece fuera del alcance.
+- Estado: aclaración incorporada; comprobaciones focalizadas de HTML y diff se ejecutan antes de confirmar el commit final.

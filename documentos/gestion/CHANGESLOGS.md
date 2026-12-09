@@ -12492,3 +12492,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA focalizado M3 PASS en 7 viewports, 0 fallos; sin imágenes rotas, alt ausentes, overflow horizontal ni errores JS/consola.
 - CSS conformance, HTML5 conformance y QA de secuencia de baterías M3 PASS.
 - Tarea de presentación tipo hoja completada. Se conserva pendiente independiente la consulta Smart Key de p.27 y el resultado final de las suites globales que seguían ejecutándose.
+
+
+## 2026-12-09 — MAN-M3-IGNITION-CLARIFICATION-001 — aclaración de sistemas Push to Start
+
+- Se amplió el texto del paso «Encendido del vehículo» en `modulos/modulo3.html` para explicar las tres variantes confirmadas: dos pulsaciones, una pulsación o modo de ignición que solo se activa al arrancar el motor.
+- Se indicó seguir el procedimiento del fabricante para la variante exacta y verificar el estado en el tablero; cuando el estado solo se activa con el motor en marcha, comprobar los testigos en esa condición.
+- Cambio limitado al texto del procedimiento. No se modificaron imágenes, CSS, botones, acordeones ni panel lateral.
+- Respaldo HTML previo: blob `aac6e22c683e518904590b4479176799750d4f4f`.
+- Estado: implementación aplicada; revisión focalizada de diff y estructura registrada en el checkpoint.
