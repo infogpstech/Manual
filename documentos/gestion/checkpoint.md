@@ -2390,3 +2390,5 @@
 - Se conserva dentro del bloque del botón de pánico la explicación de su funcionamiento y sus ubicaciones; no se debe confundir esa lista con la ubicación del GPS.
 - HTML: `645805d744b8bd194e12c1c24c796bfdbffc2fc0`; QA: `e4378dc6251eb74d04fc097f29ef16c81ef1f245`.
 - Verificación estática contra `manual.html`: el botón de pánico precede al encabezado 6.10; los seis encabezados web aparecen en el orden final. QA Chromium pendiente.
+
+- Auditoría de las fotos originales integradas actualizada en commit `db10c134d72cad86bbd9474c359728e6dab284b2`.
