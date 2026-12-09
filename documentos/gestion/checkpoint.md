@@ -2315,3 +2315,5 @@
 - QA script commit `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`: espera dos columnas para esos pares en móvil y escritorio, y valida el orden visual.
 - HTML commit `afdc38c16526434859a9e29e3ade3b9b87ee66f7`: aria-label de la secuencia actualizado para describir tablero → adaptador → toma → probador.
 - QA de los cambios nuevos pendiente; no cerrar M3 sin capturas y medición de overflow.
+
+- Auditoría M3 actualizada para pares horizontales responsive en commit `c31f0a9bd6cd325d260f2d3265d980fdb30520ff`.
