@@ -2732,3 +2732,7 @@
 ### MAN-M3-VISUAL-003 — dimensiones finas documentadas
 - La auditoría incorpora los anchos máximos refinados para fotografías p.23, p.32 y p.35 y el ancho de medios de los pasos dobles p.27; commit `8d17c1e045ae9d15dd0307cc71ee581eec9aec6b`.
 - CSS base de estos ajustes: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
+
+
+### MAN-M3-VISUAL-003 — changelog de escala fina
+- Ajustes de tamaño contextual registrados en `CHANGESLOGS.md`, commit `bee55164c696ca1ce322dedeb917848e83ab49ef`.
