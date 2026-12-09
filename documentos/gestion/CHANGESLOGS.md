@@ -12226,3 +12226,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió el alt del relé para describir tensiones nominales distintas y se actualizó el extractor para validar alts por términos semánticos.
 - Commits: QA `08bae8a9f5649037e8b2d9a4a4b725374ac988a0`, HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9` / `5a4c958809926e00476c360d0ad75d3c04771be7`, extractor `a116844a166a14973a5fad72e90e921b6a5f4e78`.
 - Nuevas pruebas Chromium y extracción de fuentes pendientes.
+
+
+## 2026-12-08 — MAN-M3-VIS-012
+- Diagramas de baterías, adaptador/toma y probadores se presentan en pares horizontales también en móvil, con gaps compactos y sin scroll horizontal.
+- QA actualizado para verificar la disposición en todos los viewports; aria-label de la secuencia de voltaje mejorado.
+- CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`; QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`; HTML `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
