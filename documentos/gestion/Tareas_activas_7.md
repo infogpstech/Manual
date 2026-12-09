@@ -73,3 +73,13 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - Se corrigió también el nombre accesible del grupo de fotografías exteriores.
 - CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`; HTML commit: `19ac0d41957163871f179d2d8389c111e8457f41`.
 - Estado actual: revalidación de extracción, CSS/HTML y QA visual focalizado pendiente sobre el CSS consolidado. Los PASS anteriores corresponden al estado anterior de CSS.
+
+
+### Resultado de revalidación sobre CSS consolidado — 2026-12-08
+- Extracción/integración M3: PASS para infografía image16/image17, imágenes de recepción 14/15, imágenes de seguridad y figuras vectoriales. No se generaron recursos duplicados.
+- QA imágenes M3: run `48212333108`, job `147991426294`: PASS en 7 viewports.
+- QA secuencia/composición: run `48212333108`, job `147991426147`: PASS en 390/768/1366 px.
+- CSS parser PASS (`48212190295`); HTML5 PASS (`48212333211`).
+- 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola.
+- El workflow de extracción global terminó FAIL posteriormente en el paso M11 ST-907; el script informa que no encontró figura para reemplazo y conserva la figura ya validada. No afecta las validaciones M3 que finalizaron PASS.
+- Estado: IMPLEMENTACIÓN M3 Y QA FOCALIZADO COMPLETADOS. Suite global responsive/axe-core pendiente de finalización.
