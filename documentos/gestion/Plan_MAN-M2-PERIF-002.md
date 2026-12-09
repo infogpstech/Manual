@@ -86,3 +86,15 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 ## Ajuste de navegación tras añadir M7 7.6 (2026-12-09)
 - La validación de navegación encontró que M7 tiene seis acordeones y el test aún esperaba cinco. No se detectaron IDs duplicados ni fallos ARIA.
 - Se actualiza la expectativa a seis y se repetirá la suite de navegación/teclado.
+
+
+### Cierre de implementación y QA visual (2026-12-09)
+
+- Correspondencia final: M2 §2.3 extensión del arnés; M4 §4.3 botón de pánico; M7 §7.6 periféricos después de la identificación de cables/señales; M4 §4.4 calidad y entrega.
+- Se conservaron las explicaciones ampliadas de antena, micrófono, parlante, buzzer y sensores, además de las 16 imágenes del bloque de periféricos. Los procedimientos completos de botón y periféricos no se duplican en M2.
+- Composición visual: las galerías muestran una columna en móvil y dos columnas en escritorio; figuras impares quedan centradas. Se limpiaron pies de imagen y textos que mencionaban la fuente editorialmente.
+- Revisión visual de capturas completada en M2, M4 y M7 para 390 px y 1440 px. Se comprobó orden de lectura, ubicación de figuras, proporciones, alineación y presentación responsive.
+- QA focalizado: M2 PASS, 8 viewports, 0 incidencias (run 48202370441, job 147957667000); M4 PASS, 7 viewports, 0 incidencias (job 147957666903); M7 PASS, 8 viewports, 0 incidencias (job 147957666843).
+- Conformidad: CSS PASS (run 48202370403); HTML5 PASS (run 48202370477).
+- La suite global responsive run 48202370441 seguía en ejecución al registrar este cierre; no se utiliza como sustituto de los QA focalizados ya aprobados.
+- Estado: COMPLETADA en el alcance MAN-SEQ-M2-M4-001.

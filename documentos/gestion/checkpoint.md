@@ -2500,3 +2500,24 @@
 
 - La suite global de navegación/teclado reportó 232/233; el único fallo fue `expectedCount=5` para M7, aunque el nuevo acordeón 7.6 eleva el total correcto a 6. El reporte confirma 6 IDs únicos y ninguna incidencia ARIA.
 - `scripts/qa/navigation-manual.cjs` se actualiza para esperar seis acordeones en M7. Repetir navegación y teclado en la siguiente ejecución.
+
+
+### Cierre de implementación y QA visual (2026-12-09)
+
+- Correspondencia final: M2 §2.3 extensión del arnés; M4 §4.3 botón de pánico; M7 §7.6 periféricos después de la identificación de cables/señales; M4 §4.4 calidad y entrega.
+- Se conservaron las explicaciones ampliadas de antena, micrófono, parlante, buzzer y sensores, además de las 16 imágenes del bloque de periféricos. Los procedimientos completos de botón y periféricos no se duplican en M2.
+- Composición visual: las galerías muestran una columna en móvil y dos columnas en escritorio; figuras impares quedan centradas. Se limpiaron pies de imagen y textos que mencionaban la fuente editorialmente.
+- Revisión visual de capturas completada en M2, M4 y M7 para 390 px y 1440 px. Se comprobó orden de lectura, ubicación de figuras, proporciones, alineación y presentación responsive.
+- QA focalizado: M2 PASS, 8 viewports, 0 incidencias (run 48202370441, job 147957667000); M4 PASS, 7 viewports, 0 incidencias (job 147957666903); M7 PASS, 8 viewports, 0 incidencias (job 147957666843).
+- Conformidad: CSS PASS (run 48202370403); HTML5 PASS (run 48202370477).
+- La suite global responsive run 48202370441 seguía en ejecución al registrar este cierre; no se utiliza como sustituto de los QA focalizados ya aprobados.
+- Estado: COMPLETADA en el alcance MAN-SEQ-M2-M4-001.
+
+
+### Respaldos previos al cierre final
+- `documentos/gestion/Auditoria_MAN-M2-PERIF-001.md`: `cd9ffd598fa650eaab997c1f7ad40938b28de35c`
+- `documentos/gestion/Plan_MAN-M2-PERIF-002.md`: `6d64e1cdf8e855d8ac68a3cdfad30e874811e156`
+- `documentos/gestion/Tareas_activas_5.md`: `facc9b92a842434391bcc34bd5651eb419848374`
+- `documentos/gestion/checkpoint.md`: `83f741bd2631cf1d24f09dfae9585576b0b6e6a2`
+- `documentos/gestion/CHANGESLOGS.md`: `21260ca1cb94ade0fb24a32b63e67cfc94f4c86b`
+- `documentos/gestion/Registro_maestro_tareas_planes.md`: `338592eaf5d58577708c11bcd9f25d87ded62dbc`

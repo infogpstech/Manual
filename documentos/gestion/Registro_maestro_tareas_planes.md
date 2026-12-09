@@ -1652,3 +1652,13 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 ## MAN-SEQ-M2-M4-001 — validación de navegación M7
 - M7 contiene seis acordeones tras añadir §6.10 como 7.6; los seis IDs son únicos y las relaciones ARIA no presentan incidencias.
 - La suite reportó 232/233 únicamente porque esperaba cinco acordeones. Test actualizado a seis; repetir la suite antes de cerrar.
+
+
+## MAN-SEQ-M2-M4-001 — estado: COMPLETADA
+
+- Tarea: `Tareas_activas_5.md`.
+- Plan: `Plan_MAN-M2-PERIF-002.md`.
+- Auditoría: `Auditoria_MAN-M2-PERIF-001.md`.
+- Checkpoint: `checkpoint.md`.
+- Correspondencia final: §2.3 → M2 §2.3; §5.5 → M4 §4.3; §6.1–6.9 → M7 §7.1–7.5; §6.10 → M7 §7.6.
+- QA focalizado M2/M4/M7 y revisión visual 390/1440 px aprobados. CSS y HTML5 conformance aprobados.

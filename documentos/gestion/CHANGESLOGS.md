@@ -12326,3 +12326,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Suite de navegación: 232/233; único fallo por expectativa obsoleta de 5 acordeones en M7 tras agregar 7.6. Se verificaron 6 IDs únicos y cero incidencias ARIA.
 - `scripts/qa/navigation-manual.cjs` actualiza el conteo esperado a 6. Repetir suite de navegación/teclado.
+
+
+## 2026-12-09 — cierre MAN-SEQ-M2-M4-001
+
+- QA focalizado M2: PASS, 8 viewports, 0 incidencias (run 48202370441, job 147957667000).
+- QA focalizado M4: PASS, 7 viewports, 0 incidencias (job 147957666903).
+- QA focalizado M7 periféricos: PASS, 8 viewports, 0 incidencias (job 147957666843).
+- CSS conformance PASS (run 48202370403) y HTML5 conformance PASS (run 48202370477).
+- Se revisaron capturas móviles y de escritorio de M2/M4/M7; se corrigió la composición de galerías a una columna en móvil y dos en escritorio, se eliminaron referencias editoriales a la fuente y se verificó el orden visual.
+- Tarea completada. La suite global responsive run 48202370441 permanecía en ejecución al momento del registro.
