@@ -2736,3 +2736,10 @@
 
 ### MAN-M3-VISUAL-003 — changelog de escala fina
 - Ajustes de tamaño contextual registrados en `CHANGESLOGS.md`, commit `bee55164c696ca1ce322dedeb917848e83ab49ef`.
+
+
+### MAN-M3-VISUAL-003 — limpieza editorial del módulo publicado (2026-12-08)
+- La inspección de la captura de escritorio mostró pies de imagen que mencionaban explícitamente Word Parte III y un párrafo que aludía a «la fuente». Se eliminaron esas referencias editoriales, conservando el significado técnico y los pies de imagen funcionales.
+- Se retiró también un comentario de cotejo interno del HTML; la trazabilidad permanece en los registros de gestión.
+- HTML commit: `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`; blob previo `110d4ad921016864912e96f0e9116752432af842`; blob nuevo `1b609360167932bc8f6dbc83f62d20be268ea60b`.
+- No se alteraron imágenes, botones, acordeones ni panel lateral.
