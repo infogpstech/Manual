@@ -2365,3 +2365,5 @@
 ## Nota de integridad de rama — helper M3 (2026-12-08)
 - La primera creación del helper `scripts/integrar_probador_original_m3.py` se ejecutó sin indicar la rama y cayó en `main`; se eliminó inmediatamente mediante commit de restauración `391840e5a02f20e17d76816d2086cdd09504bdcc`.
 - Verificación posterior: archivo NOT_FOUND en `main`; presente en `redesign/manual-ux-2026-11-30` (blob `8ce0a549ad58c447a7712206ecfc1d78f63909a4`). No quedan cambios productivos del helper en la rama protegida.
+
+- Workflow M3 aislado refinado: el paso de validación sincroniza la rama antes de ejecutar el helper y se añadió un commit final limitado a HTML/CSS/medios/documentación M3; se excluyen M4/M5/M7/M12 del marcador exclusivo. Workflow commit `79c9cb24f611cf16d4a4f3839639617d7174c03c`.
