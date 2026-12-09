@@ -1342,3 +1342,9 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m2-other-pins-table.m2-pin-table th:nth-child(3),.m2-other-pins-table.m2-pin-table td:nth-child(3){width:24%}
 .m2-other-pins-table.m2-pin-table th:nth-child(4),.m2-other-pins-table.m2-pin-table td:nth-child(4){width:48%}
 @media(max-width:700px){.m2-other-pins-table.m2-pin-table th:nth-child(1),.m2-other-pins-table.m2-pin-table td:nth-child(1){width:12%}.m2-other-pins-table.m2-pin-table th:nth-child(2),.m2-other-pins-table.m2-pin-table td:nth-child(2){width:20%}.m2-other-pins-table.m2-pin-table th:nth-child(3),.m2-other-pins-table.m2-pin-table td:nth-child(3){width:24%}.m2-other-pins-table.m2-pin-table th:nth-child(4),.m2-other-pins-table.m2-pin-table td:nth-child(4){width:44%}}
+
+
+/* MAN-M2-GV58LAU-COLOR-TABLE-001 — proporciones de la tabla de colores */
+.m2-gv58lau-table th:nth-child(1),.m2-gv58lau-table td:nth-child(1){width:30%}
+.m2-gv58lau-table th:nth-child(2),.m2-gv58lau-table td:nth-child(2){width:70%}
+@media(max-width:700px){.m2-gv58lau-table th:nth-child(1),.m2-gv58lau-table td:nth-child(1){width:34%}.m2-gv58lau-table th:nth-child(2),.m2-gv58lau-table td:nth-child(2){width:66%}}
