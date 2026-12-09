@@ -165,3 +165,11 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Capturas de modelos revisadas en móvil 390 px y escritorio 1440 px; ambos grupos caben en una sola fila y conservan proporción.
 - Estado: **M2 CERRADO**. No se reemplazaron recursos gráficos; se reubicaron y se retiraron únicamente elementos suplementarios que no pertenecían a la secuencia fuente.
 - Siguiente módulo: M3, continuar con auditoría visual por páginas fuente y corrección productiva de los hallazgos pendientes.
+
+
+## MAN-M2-PERIF-002 — hallazgo e implementación (2026-12-08)
+- Fuente cotejada: `documentos/fuentes/manual/manual.html`, apartado 6.10 «Periféricos Adicionales», páginas 8–13 del capítulo de instalación (páginas renderizadas 84–90). La secuencia de ese apartado comienza con antena GPS externa, continúa con servicio de micrófono, servicio de parlante y buzzer/zumbador.
+- Hallazgo: el módulo web colocaba botón de pánico antes de la antena, alterando el orden de presentación de los periféricos respecto a la fuente. Además, la explicación del micrófono incluía una referencia editorial a «Parte VI», y varias figuras/textos exponían etiquetas internas como «referencia de la fuente».
+- Corrección aplicada: 2.3 renombrado a «Periféricos adicionales»; orden de los cuatro periféricos principales restablecido a antena → micrófono → parlante → buzzer. El botón de pánico y los sensores existentes se conservan después, sin borrar contenido. Se limpiaron las referencias editoriales del texto visible.
+- Cambios HTML: `42d89d67faea423e2bd958328dfce43a49803fa8`, `cb842835c6b05c1061c9064dd2bc05a224747824`.
+- Validación estática: los seis encabezados 2.3.1–2.3.6 aparecen en orden y se conservan las referencias a imágenes de los periféricos. Pendiente QA visual Chromium en móvil/escritorio y cotejo completo de figuras con fuente.
