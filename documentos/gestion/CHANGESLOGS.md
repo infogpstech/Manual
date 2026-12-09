@@ -12266,3 +12266,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Sustituidos los dos recortes SVG del probador de p.34 por PNG originales de Word Parte III, image19 (tenue) e image18 (intensa), en ese orden. Los archivos se conservan sin recomprimir y se validaron por hash/dimensiones.
 - Workflow run `48195018781`; assets blobs `718db5d2b7ee8c56851086a07c0836124656233d` y `31b736f81c47c7cf89495bba79455f5c1972cd07`.
 - Se corrigieron rutas de registro antiguas del integrador de recepción/identidad, script `4ff4e51f777c9d0a7d07765cf629ad166668a042`; reintento en curso.
+
+- Cotejo ampliado del orden fuente: botón de pánico aparece antes del apartado 6.10 (capítulo 5, páginas 56–57); 6.10 continúa con antena GPS externa, micrófono, parlante y buzzer. Se corrigió el orden web definitivo a botón de pánico → antena → micrófono → parlante → buzzer → sensores. HTML `645805d744b8bd194e12c1c24c796bfdbffc2fc0`; QA `e4378dc6251eb74d04fc097f29ef16c81ef1f245`.
