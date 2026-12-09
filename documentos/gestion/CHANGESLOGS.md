@@ -12397,3 +12397,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2: QA Chromium PASS en 8 viewports, 0 incidencias (run `48206987637`), antes del ajuste final de distribución vertical de página 10.
 - M4: QA Chromium PASS en 7 viewports, 0 incidencias (run `48206938767`), con el bloque de extensión del arnés reubicado.
 - El ajuste posterior de CSS M2 requiere QA adicional.
+
+
+## 2026-12-09 — cotejo de contenido M2 y ubicación de imagen M3
+- M2: cotejadas las páginas fuente 9–13 con `modulos/modulo2.html`; no se detectaron temas o bloques de información faltantes. No se modificó el módulo.
+- M3: movido el contenedor de `m1_inspeccion_de_vehiculo_23.png` desde después de 3.1.11 al final de 3.1.10, después de la confirmación y firma del cliente. Recurso, alt y demás contenido sin cambios.
+- Respaldo previo de `modulos/modulo3.html`: blob `26c94f02a4b305f84cb2bbf4fe77ce1cfbb28693`.
+- Inspección estática completada; QA renderizado responsive pendiente.

@@ -54,3 +54,13 @@
 - Chromium M3 PASS en siete anchos; Chromium M2 PASS en ocho anchos.
 - Capturas 390 px y 1440 px inspeccionadas; HTML5 y despliegue PASS.
 - Criterios de aceptación cumplidos. MAN-M2-M3-IMG-001 cerrada.
+
+
+## Addendum MAN-M2-M3-IMG-002 — imagen de comunicación con el cliente (2026-12-09)
+
+- Alcance: mover únicamente `m1_inspeccion_de_vehiculo_23.png` en `modulos/modulo3.html`.
+- Posición anterior: después del encabezado y párrafo de «3.1.11. Inicio de la instalación».
+- Posición nueva: inmediatamente después de «Confirmación y firma del cliente», dentro del bloque «3.1.10. Comunicación de resultados al cliente» y antes del encabezado 3.1.11.
+- No se cambia el archivo, alt, tamaño, clases, texto ni ninguna otra referencia de imagen.
+- Respaldo exacto previo: blob `26c94f02a4b305f84cb2bbf4fe77ce1cfbb28693`.
+- Verificación: la referencia permanece una sola vez; el bloque queda entre los límites 3.1.10/3.1.11; el diff debe mostrar únicamente el traslado del contenedor.

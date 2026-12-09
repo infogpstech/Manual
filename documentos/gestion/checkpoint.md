@@ -2612,3 +2612,14 @@
 - M2 PASS: run `48206987637`, 8 viewports, 0 incidencias; corresponde a la versión previa al último ajuste de distribución vertical de modelos.
 - M4 PASS: run `48206938767`, 7 viewports, 0 incidencias; valida extensión del arnés y figura única dentro de M4.
 - QA posterior al ajuste de distribución M2 y a la aserción correspondiente sigue pendiente (run 555).
+
+
+
+## MAN-M2-M3-SCOPE-002 — verificación de alcance y ajuste de imagen (2026-12-09)
+- Rama: `redesign/manual-ux-2026-11-30`.
+- M2: cotejadas páginas fuente 9–13 contra `modulos/modulo2.html`; no se encontraron omisiones de temas o bloques de información que requieran migración. No se modificó M2. Se deja anotada una diferencia de rotulación/numeración fuera del alcance.
+- M3: `m1_inspeccion_de_vehiculo_23.png` trasladada desde después de 3.1.11 al cierre de 3.1.10, después de «Confirmación y firma del cliente».
+- Respaldo exacto M3: blob `26c94f02a4b305f84cb2bbf4fe77ce1cfbb28693`.
+- Verificación estática: una referencia única y orden 3.1.10 → imagen → 3.1.11. No se ejecutó inspección renderizada responsive.
+- Auditoría: `Auditoria_MAN-M2-M3-SCOPE-002.md`; plan: addendum en `Plan_MAN-M2-M3-IMG-001.md`; tarea: `Tareas_activas_6.md`.
+- Próximo paso: inspección visual focalizada de M3 en móvil y escritorio; después continuar con el siguiente módulo según prioridad.
