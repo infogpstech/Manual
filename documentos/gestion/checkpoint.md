@@ -2337,3 +2337,5 @@
 - Script `integrar_imagenes_recepcion_m3.py` corregido en commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`: ancla de image14 ubicada después de la lista de recepción; image15 se reconoce por su src ya existente y no se duplica; ALT15 sincronizado con el texto actual.
 - HTML commit `f585cfe28a2848dd8da02814c66deba50a33994a`: se añadió etiqueta accesible al contenedor de identidad para disparar nuevo workflow con el script corregido.
 - Nuevo workflow extracción run `48193217183` y QA run `48193217235` pendientes.
+
+- Auditoría M3 actualizada con integración de recepción/identidad en commit `f14b04f93ea419a9b91079528d4d579b5b46755e`.
