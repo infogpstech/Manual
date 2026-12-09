@@ -136,3 +136,9 @@
 - HTML actualizado en `modulos/modulo3.html`; CSS específico añadido al final de `assets/css/style.css` y acotado a `.m3-ignition-flow`.
 - Se mantiene semántica `ol/li`, cuatro etapas y secuencia de lectura; no se alteran otros procedimientos ni controles globales.
 - La composición doble se amplía de forma independiente de la imagen Smart Key.
+
+
+### Ajuste y QA final MAN-M3-IGNITION-FLOW-001
+- En anchos de 520 px o menos, las imágenes de transmisión pasan a una columna para conservar tamaño legible. La composición doble de llave/testigos mantiene ancho completo y altura natural; Smart Key permanece en figura separada.
+- Verificaciones estáticas PASS: cuatro pasos, referencias gráficas, estructura de figuras/lista, CSS balanceado, controles y panel lateral preservados.
+- La inspección renderizada queda pendiente por falta de un navegador verificable en esta sesión; no se declara PASS visual.

@@ -2935,3 +2935,10 @@
 - HTML blob actualizado: `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`; CSS blob actualizado: `2161d0eb5489fb4466a087c10e69e8fec958a7ce`.
 - Flujo vertical con cuatro pasos numerados y conectores; imagen compuesta de llave/testigos ampliada en fila propia; Smart Key independiente.
 - Recursos originales conservados. Pendiente de revisión final del diff y QA renderizado; no declarar aprobación visual sin evidencia.
+
+
+### Cierre de implementación MAN-M3-IGNITION-FLOW-001 — 2026-12-09
+- Commit de implementación: `4ca862def505f0742b26da6b3810597215474cd0`; ajuste responsive final incluido en el commit de cierre documental siguiente.
+- QA estático PASS: 4 etapas, imágenes conservadas, lista/figuras balanceadas, CSS balanceado, controles y panel lateral intactos.
+- Limitación: sin navegador verificable en esta sesión, no se declara QA visual renderizado. La inspección de escritorio/móvil en navegador queda como validación pendiente, no como bloqueo de la implementación.
+- Rama `redesign/manual-ux-2026-11-30`; `main` no modificada.

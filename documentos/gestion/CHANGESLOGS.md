@@ -12517,3 +12517,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `assets/css/style.css`: estilos específicos para conectores, tarjetas, alternativas de transmisión y presentación ampliada de la composición de llave/testigos; imagen Smart Key independiente.
 - Respaldos previos: HTML blob `4d7ba1595f6e19c935944e68f2f09ec9c9c26ba2`; CSS blob `9e77a05b57cc3c4d1129d9836e2f7d0505ac18ca`.
 - QA de estructura y diff en curso; revisión visual de navegador pendiente de evidencia.
+
+
+#### Verificación MAN-M3-IGNITION-FLOW-001 — 2026-12-09
+- QA estático PASS: cuatro pasos, recursos gráficos conservados, etiquetas estructurales balanceadas, CSS con llaves balanceadas y reglas responsive acotadas.
+- En móvil, el par de transmisión se apila para mantener escala de lectura. La composición de llave/testigos se presenta en una fila amplia; Smart Key en figura independiente.
+- Tres acordeones, panel lateral y texto Smart Key conservados.
+- No se ejecutó navegador ni captura renderizada; la validación visual de navegador queda explícitamente pendiente.

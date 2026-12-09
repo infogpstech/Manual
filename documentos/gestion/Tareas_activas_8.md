@@ -9,4 +9,7 @@
 - Conservación: no modificar botones, acordeones, panel lateral, texto técnico aprobado de Smart Key ni recursos originales.
 - Verificación: revisar HTML/CSS, orden de pasos, referencias de imágenes, accesibilidad básica, reglas responsive y diff contra respaldos. La comparación visual renderizada debe declararse solo si existe captura/evidencia real.
 - Implementación: flujo vertical numerado con conectores, medios asociados a cada etapa, comparativa automática/manual en dos columnas y composición llave/testigos en una fila amplia; Smart Key en figura independiente.
-- Estado: IMPLEMENTACIÓN APLICADA; revisión estática, diff y verificación de cascada en curso.
+- QA estático PASS: cuatro pasos presentes y ordenados; 7 referencias gráficas originales conservadas una vez cada una; lista y figuras balanceadas; CSS con llaves balanceadas; reglas de medios acotadas al flujo; en móvil, las alternativas de transmisión se apilan para mantener legibilidad.
+- Integridad PASS: tres acordeones y panel lateral preservados; el texto Smart Key y el diagrama de posiciones permanecen.
+- QA de navegador/captura no ejecutado: no se dispone en esta sesión de una herramienta de renderizado verificable. No se declara PASS visual.
+- Estado: IMPLEMENTACIÓN Y QA ESTÁTICO COMPLETADOS; pendiente únicamente inspección renderizada si se habilita un entorno de navegador.

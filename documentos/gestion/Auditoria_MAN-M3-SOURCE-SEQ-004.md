@@ -188,3 +188,12 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - La composición de llave/testigos ocupa un renglón de hasta 680 px con altura natural; la imagen Smart Key se presenta por separado, centrada y con límite propio de 340 px.
 - Los recursos originales y la referencia de posiciones de llave se mantienen; no se sustituyeron imágenes.
 - Pendiente: inspección renderizada en navegador. No se declara QA visual hasta contar con captura verificable.
+
+
+### Verificación final MAN-M3-IGNITION-FLOW-001
+- Conteo estático: 4 pasos; referencias a las 7 imágenes del flujo y referencia de llave presentes; no se perdió ni duplicó ninguna de las referencias objetivo.
+- Integridad HTML focalizada: elementos `li` y `figure` balanceados; un único identificador de sección 3.1.7.
+- Integridad CSS: llaves balanceadas; reglas de flujo limitadas al contenedor de 3.1.7. En móvil, el par automático/manual se apila para evitar miniaturas estrechas.
+- Integridad funcional: 3 acordeones y panel lateral conservados; texto de Smart Key y tabla de posiciones intactos.
+- Diff revisado: solo el bloque 3.1.7 en HTML y las reglas nuevas del flujo en CSS, además de esta documentación. No se modifican botones ni recursos.
+- Límite de QA: no se dispone de navegador/captura renderizada en esta sesión; no se afirma una inspección visual real ni un PASS de navegador.
