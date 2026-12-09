@@ -55,3 +55,9 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - Script QA actualizado en commit `08bae8a9f5649037e8b2d9a4a4b725374ac988a0` para validar la fuente p.30–34 y la foto _8 una sola vez.
 - Se añadió etiqueta accesible al compuesto y se corrigió el alt del relé para reflejar que las dos unidades tienen tensiones nominales distintas: HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9`, `5a4c958809926e00476c360d0ad75d3c04771be7`.
 - Extractor actualizado a validación semántica de alt, commit `a116844a166a14973a5fad72e90e921b6a5f4e78`; nuevos QA/extracción pendientes.
+
+
+## MAN-M3-VIS-012 — ajuste horizontal responsive
+- La fuente p.33 presenta los diagramas de baterías en paralelo; p.34 presenta adaptador/toma y probadores en pares. Se ajustó el CSS para mantener dos columnas también en móvil, con gaps compactos y sin scroll horizontal.
+- CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`; script QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`; HTML aria-label `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
+- Pendiente: QA Chromium posterior y revisión de legibilidad en 320/390 px.
