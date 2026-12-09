@@ -12645,3 +12645,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Validación estática PASS: siete figuras de herramientas, tres de materiales, numeración continua M3, estructura HTML balanceada.
 - QA renderizado M1/M3, inspección de capturas e índice lateral pendientes; no se declara QA visual PASS.
 - Commit de implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
+
+
+- Corrección de revisión post-commit: actualizado el H1 de M3 a «3. Recepción y preparación para la instalación» y retirado el wrapper heredado `m3-tools-module`, ya que el catálogo está en M1. No cambia el contenido técnico.

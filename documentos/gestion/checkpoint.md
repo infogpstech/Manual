@@ -3191,3 +3191,11 @@
 - Commit de implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
 - Validación estática: panel 1.4 después del contenido M1, 7 figuras de herramientas, 3 de materiales, M3 sin catálogo, numeración 3.1/3.2, CSS y test actualizados, balance de tags M1/M3: PASS.
 - QA renderizado M1/M3 a 390/1440 px, ejecución del integrador y revisión del índice lateral: PENDIENTES; no declarar QA visual aprobado sin inspección de capturas.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — ajuste de encabezado M3 — 2026-12-09
+
+- Revisión post-commit detectó que el encabezado principal y la clase heredada del wrapper M3 no habían cambiado junto con el traslado.
+- Corregido el título a «3. Recepción y preparación para la instalación» y retirado `m3-tools-module` del wrapper, ya que el estilo de herramientas corresponde ahora a M1.
+- Commit de implementación de contenido: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`; commit documental previo: `e0fda06c3066dbf3b8de5544bde4a9d79ea0ed95`.
+- No se modifica `main`. QA renderizado sigue pendiente de inspección.
