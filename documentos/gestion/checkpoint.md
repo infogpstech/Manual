@@ -2652,3 +2652,11 @@
 - Pendiente inmediato: asociar clases específicas de M3 a la fotografía de comunicación y al relé; completar registros de auditoría, plan, tareas y changelog; ejecutar verificación estática y QA visual disponible.
 - No modificar botones, acordeones ni panel lateral. No resolver la discrepancia Smart Key sin confirmación.
 - Estado: implementación visual en curso; no declarar QA visual aprobado.
+
+
+### MAN-M3-VISUAL-003 — implementación estructural de figuras (2026-12-08)
+- Commit HTML: `eddac2c7f5f601e9024aadb61351a3bb626313b2`; blob previo `f1492f184fdc7ab57fc635c148e3cff74fd6c8b2`; blob nuevo `110d4ad921016864912e96f0e9116752432af842`.
+- Se marcaron como estáticas las infografías/formularios/testigos que deben conservar su escala editorial, evitando que el motor global les asigne dimensiones según el ancho del texto.
+- Se identificaron las figuras de comunicación con el cliente y selección del relé con clases de presentación propias; no se cambió el contenido, orden de imágenes ni elementos interactivos.
+- CSS de composición asociado: commit `aee4880eec2871802446066c9c4a33c2472c0aba`.
+- Pendiente: actualizar auditoría/plan/tareas/changelog y completar QA responsive; revisión visual del navegador no ejecutada todavía.
