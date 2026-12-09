@@ -81,3 +81,8 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 - M4 §4.4: calidad y entrega.
 - M7 §7.6: periféricos después de identificación de cables y señales.
 - QA responsive final pendiente para el commit `8f5c87243118ae0b8e6b1872f2ebd313796881ea`.
+
+
+## Ajuste de navegación tras añadir M7 7.6 (2026-12-09)
+- La validación de navegación encontró que M7 tiene seis acordeones y el test aún esperaba cinco. No se detectaron IDs duplicados ni fallos ARIA.
+- Se actualiza la expectativa a seis y se repetirá la suite de navegación/teclado.

@@ -46,3 +46,8 @@
 - M7 §7.6: periféricos completos después de la identificación de cables/señales (7.1–7.5); se conservan las explicaciones ampliadas y las 16 imágenes del bloque.
 - QA M2 previo PASS en 8 viewports; M4/M7 deben repetir después del commit `8f5c87243118ae0b8e6b1872f2ebd313796881ea`. Workflow de QA responsive run `48201387232` en cola.
 - Estado: implementación aplicada; no cerrar hasta PASS de M2/M4/M7 y revisión de capturas 390/1440 px.
+
+
+### MAN-SEQ-M2-M4-001 — navegación del nuevo 7.6 (2026-12-09)
+- El índice y el runtime detectaron correctamente 6 acordeones en M7, con IDs únicos y relaciones ARIA correctas; el único fallo era la expectativa anterior de 5.
+- Se actualizó `scripts/qa/navigation-manual.cjs` para esperar 6. Pendiente repetir navegación y teclado.

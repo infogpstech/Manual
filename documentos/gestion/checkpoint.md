@@ -2494,3 +2494,9 @@
 - `documentos/gestion/checkpoint.md`: `42ea29e5d622dc7f824cfd806e954f5641310896`
 - `documentos/gestion/CHANGESLOGS.md`: `ef4af61b21eac1091c9e2da40f7894afc952b002`
 - `documentos/gestion/Registro_maestro_tareas_planes.md`: `bc7b65a94b2bd6dc11ea585c38f5d93972db6ece`
+
+
+## Navegación M7 — ajuste de expectativa (2026-12-09)
+
+- La suite global de navegación/teclado reportó 232/233; el único fallo fue `expectedCount=5` para M7, aunque el nuevo acordeón 7.6 eleva el total correcto a 6. El reporte confirma 6 IDs únicos y ninguna incidencia ARIA.
+- `scripts/qa/navigation-manual.cjs` se actualiza para esperar seis acordeones en M7. Repetir navegación y teclado en la siguiente ejecución.

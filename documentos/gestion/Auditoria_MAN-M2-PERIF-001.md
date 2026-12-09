@@ -257,3 +257,8 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - `documentos/gestion/checkpoint.md`: `42ea29e5d622dc7f824cfd806e954f5641310896`
 - `documentos/gestion/CHANGESLOGS.md`: `ef4af61b21eac1091c9e2da40f7894afc952b002`
 - `documentos/gestion/Registro_maestro_tareas_planes.md`: `bc7b65a94b2bd6dc11ea585c38f5d93972db6ece`
+
+
+## Navegación del nuevo apartado M7 7.6 — 2026-12-09
+- El job de navegación verificó seis acordeones M7, seis IDs únicos y relaciones ARIA sin incidencias; el único fallo fue la expectativa obsoleta de cinco.
+- Se actualiza el test a seis y se repetirá la suite para confirmar navegación, enlaces profundos y teclado con el nuevo apartado.

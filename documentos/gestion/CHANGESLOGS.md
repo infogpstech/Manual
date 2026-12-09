@@ -12320,3 +12320,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M4 §4.3: se agrupan las cinco imágenes del botón de pánico con su procedimiento.
 - M4 §4.4 conserva calidad/entrega; M7 §7.6 contiene los periféricos después de la identificación de cables/señales.
 - QA responsive del commit `8f5c87243118ae0b8e6b1872f2ebd313796881ea` pendiente.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 — ajuste de navegación M7
+
+- Suite de navegación: 232/233; único fallo por expectativa obsoleta de 5 acordeones en M7 tras agregar 7.6. Se verificaron 6 IDs únicos y cero incidencias ARIA.
+- `scripts/qa/navigation-manual.cjs` actualiza el conteo esperado a 6. Repetir suite de navegación/teclado.
