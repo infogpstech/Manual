@@ -345,3 +345,15 @@
 - Se retiró `st907_referencia_arnes.webp` del HTML porque procede del documento complementario `GPS Tracker ST`, no de las fuentes autorizadas para esta auditoría.
 - El dispositivo y diagrama de conexiones ya están representados con recursos que corresponden al Manual Borrador. Se conserva el archivo de imagen en assets sin referencia productiva.
 - HTML restaurado byte a byte al blob previo `5d028464557f6e45ca16f10a2675da4a00f9760f`; QA posterior pendiente.
+
+
+## MAN-SEQ-M2-M4-001 — restablecer secuencia fuente de extensión, botón y periféricos
+
+- Fase: implementación correctiva y QA visual.
+- Estado: IMPLEMENTACIÓN APLICADA; QA Chromium responsive y revisión de capturas pendientes.
+- Rama: `redesign/manual-ux-2026-11-30`; `main` protegida e intacta.
+- Requisitos: reflejar el orden real del PDF/Word, conservar explicaciones web más extensas, ubicar cada procedimiento completo una sola vez y preservar las imágenes asociadas.
+- Evidencia fuente: `manual.html`, PDF p.41–42 (§2.3 Extensión de arnés), p.55–57 (§5.5 Botón de pánico) y p.83 en adelante (§6.10 Periféricos adicionales).
+- Implementación: M2 §2.3 recupera extensión del arnés con cuatro puntos y figura; M4 §4.3 incorpora el botón de pánico; M4 §4.4 reúne antena, micrófono, parlante, buzzer y sensores; M4 §4.5 contiene calidad y entrega.
+- Duplicaciones corregidas: la figura/lista de puntos del arnés aparece una vez; los procedimientos completos de botón y periféricos se retiraron de M2 después de trasladarlos a M4. M6 conserva la referencia distinta para localizar el GPS durante desmontaje.
+- QA actualizado: `scripts/qa/m2-peripherals.cjs` (8 viewports) y `scripts/qa/m4-visual-layout.cjs` (7 viewports). Ejecución Chromium pendiente.

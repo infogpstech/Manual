@@ -33,3 +33,16 @@ La fuente ubica el botón de pánico antes del apartado 6.10. El orden web final
 - QA M2 ahora comprueba el orden global de los periféricos y la presencia de las instrucciones/ubicaciones del botón de pánico. Commit del test `ce63592376dcd733190d79cdba02ca7c13862196`.
 - HTML `bb30bd2042a770bf37151cf735f9ab09cdb52a05`, `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`, `cfb8abcf884951a0bed67ff7e8d46c954a18146f`.
 - Pendiente: resultado de QA Chromium en ocho anchos y revisión de capturas antes de cierre.
+
+
+## Addendum correctivo de ubicación y secuencia (2026-12-09)
+
+La interpretación anterior queda corregida tras revisar las páginas fuente:
+1. M2 §2.3 corresponde a «Extensión del arnés» (PDF p.41–42), no a «Periféricos adicionales».
+2. El botón de pánico se ubica después de «Uso de terminales remachables», en la secuencia equivalente a la fuente §5.5 (p.55–57).
+3. Los periféricos adicionales corresponden a la secuencia §6.10 (desde p.83); se presentan en M4 antes de los controles de calidad/entrega.
+4. Las ampliaciones web se conservan íntegramente, pero cada procedimiento completo queda en su ubicación temática única.
+5. La figura de puntos de conexión del arnés se conserva una sola vez en M2 §2.3; M4 §4.1 mantiene la explicación de preparación y tendido sin repetir la lista ilustrada.
+6. El QA M2 valida extensión del arnés; el QA M4 valida botón/periféricos, orden, imágenes y responsive.
+
+No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4 en móvil y escritorio.

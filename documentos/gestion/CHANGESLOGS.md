@@ -12274,3 +12274,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se completó el bloque del botón de pánico según páginas 55–57: pulso negativo momentáneo, conexión a entrada de pánico y negativo constante, criterio de colores, botón oculto/accesible y cuatro ubicaciones (incluido debajo del volante). Se retiró «Configuración de instalación estándar», bloque ausente de la fuente y no correspondiente al botón. Se limpiaron referencias editoriales del texto de micrófono y parlante. HTML `bb30bd2042a770bf37151cf735f9ab09cdb52a05`, `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`, `cfb8abcf884951a0bed67ff7e8d46c954a18146f`; QA ampliado `ce63592376dcd733190d79cdba02ca7c13862196`.
 
 - Validación HTML5: PASS en workflow run `48195867266` (commit `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`). QA visual responsive focalizado de M2 permanece en cola (`48195944196`, commit `cfb8abcf884951a0bed67ff7e8d46c954a18146f`); no cerrar hasta obtener resultado y revisar capturas.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001
+
+- Archivos: `modulos/modulo2.html`, `modulos/modulo4.html`, `scripts/qa/m2-peripherals.cjs`, `scripts/qa/m4-visual-layout.cjs` y registros de gestión.
+- M2 §2.3 recupera «Extensión del arnés» y sus cuatro puntos; la figura asociada se reubica aquí desde M4.
+- M4 incorpora el botón de pánico después de terminales remachables; los periféricos completos quedan antes de calidad/entrega. Calidad se renumera de 4.4 a 4.5.
+- Se conservan las ampliaciones técnicas y las figuras; QA responsive actualizado, ejecución pendiente.

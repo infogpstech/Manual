@@ -2409,3 +2409,28 @@
 - Punto pendiente de trazabilidad: el apartado 2.3.6 incluye sensor de temperatura y sensor de nivel de combustible. El HTML/PDF fuente consultado contiene explicación del sensor de temperatura, pero no se encontró mención al sensor de nivel de combustible en la búsqueda textual. Se conserva el contenido existente y no se elimina ni reubica hasta cotejar los Word fuente correspondientes.
 
 - Validación HTML5: PASS en workflow run `48195867266` (commit `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`). QA visual responsive focalizado de M2 permanece en cola (`48195944196`, commit `cfb8abcf884951a0bed67ff7e8d46c954a18146f`); no cerrar hasta obtener resultado y revisar capturas.
+
+
+## Checkpoint MAN-SEQ-M2-M4-001 — corrección de secuencia fuente (2026-12-09)
+
+- Rama: `redesign/manual-ux-2026-11-30`; `main` sin modificar.
+- Fuente cotejada: `manual.html`, p.41 (§2.3 Extensión de arnés), p.55–57 (§5.5 Botón de pánico) y p.83 en adelante (§6.10 Periféricos adicionales).
+- M2 §2.3 vuelve a ser «Extensión del arnés»; se incorporan los cuatro puntos de referencia y la figura `m4_puntos_conexion_arnes.jpg`.
+- M4 §4.3 incorpora el procedimiento completo del botón de pánico; los periféricos ampliados pasan a 4.4 y calidad/entrega se renumera a 4.5.
+- Se conservan las ampliaciones técnicas y las imágenes. La figura de puntos de conexión queda una sola vez en M2.
+- M6 mantiene únicamente el uso del botón como referencia para localizar el GPS durante desmontaje.
+- Archivos: `modulos/modulo2.html`, `modulos/modulo4.html`, QA M2/M4 y registros de gestión.
+- QA responsive actualizado para 8 viewports en M2 y 7 en M4; no se declara PASS hasta ejecutar y revisar capturas.
+- Estado: IMPLEMENTACIÓN APLICADA; QA visual pendiente.
+
+
+### Respaldos exactos previos (blob SHA)
+- `modulos/modulo2.html`: `9e6cf3c2f5198edd7cc83099c77c9e6ed4570cd6`
+- `modulos/modulo4.html`: `37f4d05f29d8118191ebf0690a4ba5974ed4f520`
+- `scripts/qa/m2-peripherals.cjs`: `e814df16c02f02a269f654f1a7c9c3b1fd31a7e9`
+- `scripts/qa/m4-visual-layout.cjs`: `7fc55745806ff1ba109911c921ce96a8e3caf957`
+- `documentos/gestion/Auditoria_MAN-M2-PERIF-001.md`: `5d4349dcc47755224ab436b8fcaa72f5191ab1bf`
+- `documentos/gestion/Plan_MAN-M2-PERIF-002.md`: `dff758b64c6b7de0c67b188d550fec74f2585a7f`
+- `documentos/gestion/Tareas_activas.md`: `cade0d35efd0b82aad209f2a82ea2612d72310fd`
+- `documentos/gestion/checkpoint.md`: `3842d9573bbab4bc6bca900ee4e56d44fc18472f`
+- `documentos/gestion/CHANGESLOGS.md`: `14428128732885730d23f4927b626237fcd0fd80`
