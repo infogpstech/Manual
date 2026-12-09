@@ -2330,3 +2330,10 @@
 - QA M3 complementario actualizado: `scripts/qa/m3-image-layout.cjs` ahora exige que los dos probadores estén en la misma fila y dos columnas también en móvil, commit `9403388e7e98dcd01c5554ebcc4c39080e25f73f`. HTML agrega etiqueta accesible al par de probadores, commit `38317466bdf1db3191e305ea18b39ef86bc3b721`.
 
 - Auditoría de la nueva expectativa de probadores en móvil actualizada en `7dd76bc6ddcf53d8e92655acf00496198156d1f6`.
+
+
+## Checkpoint MAN-M3-VIS-014 — integración de infografías de recepción/identidad
+- Workflow de extracción run `48192544881` completó la integración image16/17, pero falló en image14 por ancla HTML obsoleta. La causa: el script esperaba un párrafo y encabezado de protocolo que ya no corresponden a la estructura vigente del módulo.
+- Script `integrar_imagenes_recepcion_m3.py` corregido en commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`: ancla de image14 ubicada después de la lista de recepción; image15 se reconoce por su src ya existente y no se duplica; ALT15 sincronizado con el texto actual.
+- HTML commit `f585cfe28a2848dd8da02814c66deba50a33994a`: se añadió etiqueta accesible al contenedor de identidad para disparar nuevo workflow con el script corregido.
+- Nuevo workflow extracción run `48193217183` y QA run `48193217235` pendientes.
