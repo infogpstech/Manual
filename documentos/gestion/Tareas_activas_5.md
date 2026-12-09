@@ -88,3 +88,13 @@
 - Capturas 390/1440 px revisadas; texto nuevo en secuencia y sin cambios en las imágenes.
 - Diff comparado contra el respaldo: solo un encabezado y tres párrafos agregados en M2 §2.2.
 - Estado: COMPLETADA.
+
+ 
+### Corrección de contenido duplicado M2/M4/M7 — 2026-12-09
+
+- [x] M2: conservar solo la mención funcional del botón SOS y el pinout del equipo correspondiente a la sección fuente; no trasladar a M2 el procedimiento de instalación.
+- [x] M4: mantener el procedimiento completo del botón de pánico y retirar la línea repetida de Pin 13 del resumen general del arnés.
+- [x] M7: mantener los procedimientos completos de periféricos y reemplazar la repetición de pines/colores del arnés GPS en micrófono y parlante por una referencia al pinout de M2.
+- [x] Preservar imágenes y explicaciones específicas de los accesorios.
+- [ ] Ejecutar QA focalizado de M4 y M7, revisar orden y comprobar que las referencias cruzadas funcionan.
+- Estado: corrección de contenido aplicada; QA pendiente.
