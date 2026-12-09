@@ -12441,3 +12441,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se aproximaron a la escala fuente las fotografías de recepción (410 px), comunicación (320 px) y relé (240 px); se amplió al 48 % la columna de medios de los pasos dobles de encendido y se mantuvo el límite de 270 px para figuras individuales.
 - CSS commit: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
 - QA renderizado de la versión final pendiente.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — limpieza de referencias editoriales
+
+- `modulos/modulo3.html`: se retiraron de los pies de imagen las menciones a Word Parte III y del texto/aria-label las referencias editoriales a «la fuente». Se eliminó el comentario de cotejo interno; la trazabilidad se conserva en auditoría y checkpoint.
+- Se conservaron los pies técnicos de intensidad de luz, el significado del párrafo y todas las imágenes.
+- Commit HTML: `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`.
