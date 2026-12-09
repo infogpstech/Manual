@@ -95,3 +95,12 @@
 5. Comparar el diff contra los blobs de respaldo y verificar que solo se modificaron los dos bloques y las reglas CSS asociadas.
 6. Revisar el resultado en escritorio y móvil antes de declarar completada la tarea.
 - Implementación: HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`; CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
+
+
+### Cierre de implementación MAN-M3-PAPER-FORMS-001 — 2026-12-09
+- HTML: clases semánticas para orden de instalación y orden de trabajo y ampliación directa en ambas.
+- CSS: hoja blanca centrada hasta 780 px, ancho útil completo en móvil, altura natural y sin límite vertical; proporción original preservada.
+- Revisión de diff: cambios acotados a los dos bloques de formulario, estilos dedicados y registros de gestión; sin cambios en botones, acordeones o panel lateral.
+- Capturas revisadas manualmente en 1440 px y 390 px desde `qa-m3-image-layout-570`.
+- QA focalizado M3 PASS en 7 viewports (run `48214406158`, job `147998436274`); 0 fallos, 0 recursos rotos, 0 overflow horizontal y 0 errores JS/consola. CSS y HTML5 conformance PASS.
+- Estado de esta tarea: COMPLETADA. La consulta Smart Key de p.27 permanece como pendiente independiente del Módulo 3.
