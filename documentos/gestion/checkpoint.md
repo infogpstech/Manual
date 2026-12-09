@@ -3139,3 +3139,10 @@
 - El script ahora valida el vector fuente `image18.wmf` y las dos salidas JPEG vigentes; también mantiene validación de `image21.emf` y su WebP.
 - Backup exacto del script: `e5e3fded26e0a5f9e5ae7f77abb954c852a87149`.
 - Workflow tras la corrección: pendiente.
+
+
+## MAN-M4-CONTENT-ORDER-004 — corrección de test obsoleto — 2026-12-09
+- QA M4 run `48332105898`: las 7 incidencias se debieron a que el test exigía el antiguo título `4.4.5. Higiene y limpieza`. El HTML vigente y la auditoría fuente ubican el bloque de p.37 después de cables sensibles y antes del ensamble, con el título `Higiene y limpieza durante y después de la instalación`.
+- Se actualizó `m4-visual-layout.cjs` para comprobar el título vigente y el orden DOM sensible → higiene → ensamble; se mantienen las validaciones de icono amarillo y figuras estáticas.
+- Backup del test: `f74d39057a2014432054e1b35dc750aa9075713d`. HTML M4 sin cambios.
+- Reejecución del QA M4 pendiente.

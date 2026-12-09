@@ -40,3 +40,10 @@ Revisar exclusivamente el orden del contenido del Módulo 4, el contexto de las 
 - Sin cambios en los cuatro acordeones, botones, panel lateral, CSS, JavaScript, imágenes ni otros módulos.
 - Respaldo: blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c`. QA estático PASS; no se obtuvo nueva captura renderizada de navegador.
 - Pendiente independiente: recurso fotográfico de página 51 continúa abierto en MAN-M4-VISUAL-002.
+
+
+## Corrección de prueba focalizada — 2026-12-09
+- El run `48332105898` detectó 7 fallos idénticos en la aserción de título de higiene. La prueba buscaba el título antiguo `4.4.5. Higiene y limpieza`, aunque la implementación MAN-M4-CONTENT-ORDER-004 ya había colocado el bloque de página 37 antes del ensamble y normalizado el encabezado a `Higiene y limpieza durante y después de la instalación`.
+- La fuente y el orden vigente confirman: cables especiales → higiene/limpieza → ensamble del arnés. No se debe exigir el número 4.4.5 ni mover el bloque al final.
+- Se actualizó el test para comprobar el título actual y su posición entre `#m4-sensitive-cables` y el encabezado `Ensamble del arnés`. El icono amarillo y las cinco figuras estáticas ya pasaban.
+- Backup del test anterior: `f74d39057a2014432054e1b35dc750aa9075713d`. No se modificó el HTML de M4.

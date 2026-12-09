@@ -38,3 +38,8 @@ Reorganizar exclusivamente el contenido del Módulo 4 para que los procedimiento
 - Fase 5: PASS. Se conservan los cuatro acordeones, IDs y navegación; sin cambios de CSS/JS u otros módulos.
 - QA: orden DOM y unicidad del bloque de higiene PASS; checklist final conservado. Captura de navegador no ejecutada.
 - Estado: implementación de orden completada.
+
+
+## Ajuste de QA — 2026-12-09
+- Se corrigió la expectativa obsoleta del test focalizado: ahora valida el encabezado de higiene vigente y su posición después de cables sensibles y antes del ensamble, de acuerdo con la página 37.
+- Se conserva la comprobación del icono amarillo de calibre y las cinco figuras estáticas.

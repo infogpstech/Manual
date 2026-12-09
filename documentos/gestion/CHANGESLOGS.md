@@ -12624,3 +12624,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Ajustado auto-layout: las siete figuras de herramientas se presentan individualmente y el collage se limita a 560 px; QA ampliado para validar tamaño del contenedor y atributo static.
 
 - Actualizado el verificador de extracción M3 para comprobar las dos imágenes JPEG separadas del paso 4 y no exigir el WebP conjunto retirado.
+
+- Actualizada la prueba visual M4 para validar el título y la posición fuente del bloque de higiene/limpieza (p.37), en lugar del antiguo número 4.4.5.
