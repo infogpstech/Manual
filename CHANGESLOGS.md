@@ -622,3 +622,9 @@
 - Se conservaron las seis asignaciones y la aclaración de alimentación 8–32 V con confirmación en la etiqueta y ficha técnica de la revisión exacta. Imagen, advertencia posterior y demás contenido permanecen intactos.
 - Validación estática y Code Review: PASS. Las 14 referencias de imágenes son idénticas al respaldo previo. Inspección visual real en navegador pendiente.
 
+
+## 2026-12-09 — MAN-M2-POWER-RANGE-001
+- `modulos/modulo2.html`: se eliminaron de las tres tablas del Módulo 2 las referencias a consultar etiquetas o fichas técnicas para confirmar el rango de alimentación.
+- Las filas de alimentación de GV300 y GV58LAU ahora indican el rango general de **12–36 V DC**, sin advertencias ni condiciones adicionales de verificación documental.
+- Se conservaron las demás descripciones funcionales de las filas. No se modificaron imágenes, estilos ni estructura de las tablas.
+- Validación estática: PASS — tres tablas inspeccionadas; cero referencias obsoletas a 8–32 V o a confirmaciones en etiqueta/ficha técnica dentro de ellas.
