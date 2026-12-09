@@ -2307,3 +2307,11 @@
 - QA y extracción nuevos pendientes en el último commit. M3 sigue abierto.
 
 - Auditoría MAN-M3-VIS-011 actualizada en commit `f26f79ecf4537ef0e53c4a6a8ea53640a2e12b21`; pendientes de re-test quedan registrados.
+
+
+## Checkpoint MAN-M3-VIS-012 — pares horizontales en móvil (2026-12-08)
+- Revisión de la fuente p.33/p.34 y criterio del usuario: diagramas de baterías, adaptador/toma y probadores pueden verse en paralelo sin desplazamiento horizontal incluso en móvil.
+- CSS commit `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`: se mantienen dos columnas para diagramas de serie/paralelo, adaptador/toma y probadores en todos los anchos; se reducen gaps en móvil. Dashboard y pareja de probadores ocupan fila completa dentro de la secuencia.
+- QA script commit `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`: espera dos columnas para esos pares en móvil y escritorio, y valida el orden visual.
+- HTML commit `afdc38c16526434859a9e29e3ade3b9b87ee66f7`: aria-label de la secuencia actualizado para describir tablero → adaptador → toma → probador.
+- QA de los cambios nuevos pendiente; no cerrar M3 sin capturas y medición de overflow.
