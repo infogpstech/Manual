@@ -3290,3 +3290,6 @@
 
 
 - La prueba de navegación/teclado aún apuntaba al antiguo panel de herramientas en M3. Se actualizó para abrir y verificar M1 §1.4 (`m1-herramientas-equipamiento`) y después navegar a M3 para probar recepción y ampliación de formularios. Backup de la prueba previa: `d35b567e31e207736d18285f11ee6bb34eaecca9`.
+
+
+- La prueba de navegación ya verifica M1 §1.4 y luego M3; el siguiente timeout se debió a que el test seleccionaba el primer enlace `image-zoom-link` («Ver orden ampliada») en lugar del enlace específico del formulario de recepción. Se restringió el selector al href `m3_formato_orden_trabajo_recepcion.webp`. Backup de la prueba: `2ba6515fe4f32b7f33ca858006c73d7cfa471340`.

@@ -133,7 +133,7 @@ const record=(name,pass,detail='')=>{checks.push({name,pass,detail});if(!pass)fa
   await formAccordion.waitFor({state:'visible',timeout:15000});
   await formAccordion.scrollIntoViewIfNeeded();
   await formAccordion.click();
-  await zoomPage.waitForFunction(()=>{const a=document.querySelector('a.image-zoom-link');const r=a?.getBoundingClientRect(),s=a?getComputedStyle(a):null;return !!a&&r.width>0&&r.height>0&&s.display!=='none'&&s.visibility!=='hidden'&&s.opacity!=='0'&&a.innerText.trim()==='Ver formulario ampliado';},{timeout:15000});
+  await zoomPage.waitForFunction(()=>{const a=document.querySelector('a.image-zoom-link[href="../assets/images/m3_formato_orden_trabajo_recepcion.webp"]');const r=a?.getBoundingClientRect(),s=a?getComputedStyle(a):null;return !!a&&r.width>0&&r.height>0&&s.display!=='none'&&s.visibility!=='hidden'&&s.opacity!=='0'&&a.innerText.trim()==='Ver formulario ampliado';},{timeout:15000});
   const zoomLink=zoomPage.locator('a.image-zoom-link[href="../assets/images/m3_formato_orden_trabajo_recepcion.webp"]');
   record('M3 ofrece enlace de ampliación',await zoomLink.count()===1);
   const zoomAttrs=await zoomLink.evaluate(a=>({target:a.target,rel:a.rel,aria:a.getAttribute('aria-label'),text:a.innerText.trim(),tabIndex:a.tabIndex}));

@@ -121,3 +121,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M1-TOOLS-RELOCATION-002: actualizado `navigation-manual.cjs` para verificar el panel de herramientas en M1 §1.4 y luego continuar con las pruebas de recepción en M3. Corrige el selector obsoleto que causaba timeout tras la migración.
+
+
+- QA navegación: selector de ampliación corregido para apuntar al enlace exacto del formulario de recepción en M3, evitando confundirlo con el enlace anterior «Ver orden ampliada». El test ya verifica primero el panel de herramientas en M1 §1.4.

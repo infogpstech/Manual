@@ -464,3 +464,7 @@
 
 ## 2026-12-09 — QA navegación tras traslado de herramientas
 - La prueba de navegación ya no busca el antiguo acordeón de herramientas en M3. Verifica el panel `m1-herramientas-equipamiento` en M1 y luego abre M3 para comprobar recepción y ampliación de formularios. Backup: `d35b567e31e207736d18285f11ee6bb34eaecca9`.
+
+
+## 2026-12-09 — corrección del selector de ampliación M3 en QA
+- El test de navegación seleccionaba el primer `a.image-zoom-link` y encontraba «Ver orden ampliada», no el enlace del formulario. Ahora filtra por el href específico `m3_formato_orden_trabajo_recepcion.webp`. Backup: `2ba6515fe4f32b7f33ca858006c73d7cfa471340`.
