@@ -110,3 +110,13 @@
 - **Integridad:** se conserva el recurso, `src`, `alt`, posición y estructura del elemento `figure`; solo cambia el texto de `figcaption`.
 - **Validación estática:** el caption anterior se encontró una sola vez; sustitución exacta realizada. Revisión visual del render no ejecutada en esta tarea.
 - **Siguiente paso:** continuar con la siguiente observación del módulo 2.
+
+
+## Norma permanente — CAPTION-001
+- **Documento:** `documentos/gestion/Norma_editorial_pies_imagen.md`.
+- **Alcance:** captions de todas las imágenes de todos los módulos del manual web.
+- **Regla:** identificar la figura con una frase breve, directa y neutral; evitar metacomentarios, expresiones que pongan en duda la autoridad del manual y generalizaciones técnicas innecesarias o no verificadas. La explicación técnica adicional debe ir en el cuerpo del contenido.
+- **Integridad:** una corrección limitada al caption debe conservar imagen, ruta, texto alternativo, ubicación y estructura HTML.
+- **Origen:** corrección MAN-M2-CAPTION-001 del pie de m2_arnes_gv300_conexiones_fuente.png.
+- **Normativa protegida:** NORMAS_DESARROLLO.md no se modificó; la nueva regla se documenta en un archivo independiente, conforme a su prohibición expresa de edición.
+- **Rama:** redesign/manual-ux-2026-11-30; main permanece sin cambios.
