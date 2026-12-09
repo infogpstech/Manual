@@ -2855,3 +2855,7 @@
 
 ### MAN-M3-PAPER-FORMS-001 — checkpoint de auditoría
 - Auditoría registra hallazgo, respaldo, cambios y QA visual pendiente; commit `ffc6f324ae60ec7c4a957c3e2872a82d474ee999`.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint documental
+- Registro actualizado en `documentos/gestion/Tareas_activas_7.md`, commit `b007102235a8e7ba132093e4a42e299a334e5ad3`.
