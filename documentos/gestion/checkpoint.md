@@ -2367,3 +2367,10 @@
 - Verificación posterior: archivo NOT_FOUND en `main`; presente en `redesign/manual-ux-2026-11-30` (blob `8ce0a549ad58c447a7712206ecfc1d78f63909a4`). No quedan cambios productivos del helper en la rama protegida.
 
 - Workflow M3 aislado refinado: el paso de validación sincroniza la rama antes de ejecutar el helper y se añadió un commit final limitado a HTML/CSS/medios/documentación M3; se excluyen M4/M5/M7/M12 del marcador exclusivo. Workflow commit `79c9cb24f611cf16d4a4f3839639617d7174c03c`.
+
+
+## Checkpoint MAN-M2-PERIF-002 — QA iterativo (2026-12-08/09)
+- QA M2 run `48194875533` detectó dos incidencias de expectativas desactualizadas en el script (selector del micrófono aún apuntaba a 2.3.3 tras renumerar a 2.3.2). No se reportaron fallos de carga de imágenes ni de overflow en el resumen de ejecución.
+- Script actualizado para comprobar el orden 2.3.1–2.3.6 y el nuevo encabezado del micrófono; expresión regular corregida y selector del aria-label del sensor alineado. Commits QA `c576c1762ca4d702a4ed66744996c99cf8801ee0`, `079981be8a17d71c44da0cac158d789da1cd1213`, `73a43827911eebf787447fea9b8cf7296cbe7c0f`.
+- HTML actualiza aria-labels sin referencias editoriales, commit `6cf3cc752e729278d76917a0b7a531f081cae28e`.
+- Nueva ejecución `48195173669` en cola; pendiente resultado y revisión de capturas antes de cerrar MAN-M2-PERIF-002.
