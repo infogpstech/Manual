@@ -2525,3 +2525,21 @@
 
 ## Ajuste editorial menor M4 — 2026-12-09
 - Se añadió el espacio tipográfico después de «Importante:» en la nota de distribución del sistema para evitar que el rótulo y la explicación aparezcan unidos. No cambia el sentido ni el procedimiento.
+
+## MAN-M2-GPS-PIN-003 — reauditoría y corrección GV300
+
+- Fecha de trabajo: 2026-12-09 (zona horaria del repositorio/Actions).
+- Rama: `redesign/manual-ux-2026-11-30`. La rama protegida `main` no fue modificada.
+- Alcance ejecutado: módulo 2. M4 y M7 se consultaron únicamente para confirmar los destinos de contenido ya migrado; no se editaron.
+- Cotejo de fuente: `documentos/fuentes/manual/manual.html`, páginas 9–13 para modelos/funciones GPS; páginas 41–42 para extensión de arnés; páginas 55–57 para botón de pánico; página 83 en adelante para periféricos adicionales.
+- Clasificación confirmada: M2 conserva la clasificación funcional del botón SOS y la identificación de la entrada de pánico/pines del GPS, porque forman parte de la arquitectura del dispositivo. El procedimiento completo del botón está en M4 §4.3; los periféricos ampliados están en M7 §7.6. No se deben retirar de M2 las menciones funcionales ni el pinout que la fuente ubica en páginas 9–13.
+- M2 §2.3 corresponde a extensión del arnés y cuatro puntos de conexión; su figura permanece en esa sección. El bloque de instalación del botón y el de periféricos no están duplicados en M2.
+- Hallazgo M2-GPS-PIN-003: faltaba el contenido fuente de página 11 sobre funciones nativas que no siempre se utilizan, entradas/salidas programables, aislamiento de conductores no utilizados y configuración adicional desde plataforma o comandos del fabricante.
+- Implementación: agregado «Guía de conexión rápida» y tres párrafos dentro de M2 §2.2, junto a la descripción GV300 y antes de las figuras de pinout. Solo se modificó `modulos/modulo2.html`; no se movió ni alteró ninguna imagen.
+- Respaldo exacto del HTML anterior: blob SHA `51e02ef1007dff263b30f9ac271c0d7e467f406d`. Nuevo blob: `b1700753737acd6194be587d07ee287169ef9aaa`. Commit de implementación: `96baddfcbedc271cd5059104d00c4608f8cbfc87`.
+- Registros: auditoría actualizada en commit `91d1b4686297cae15424d2260ca19b45f6d06560`; tarea añadida en `cbedffc40bd31b1d65e789326bfa345dc591978a`; changelog actualizado en `15fa9203a121b57c1548ec322343a74377bfb23a`; plan nuevo `Plan_MAN-M2-GPS-PIN-003.md` creado en commit `040b6a05a168566983011ce02fb85215be7c8e9b`.
+- Evidencia visual previa del M2: artefacto `qa-m2-peripherals-542`; informe PASS en ocho viewports (320, 360, 390, 430, 768, 850, 1024 y 1440 px), cero fallos, cero errores de página/consola, cero overflow y 16 imágenes cargadas por viewport. Se inspeccionaron visualmente las capturas de 390 y 1440 px. Esta evidencia antecede al nuevo texto y no sustituye el QA posterior.
+- HTML5 conformance del nuevo commit: PASS, run `48204610189`.
+- QA visual del nuevo commit: run `48204610295`; job focalizado M2 `147965213456` estaba en ejecución al registrar este checkpoint. No declarar cierre hasta confirmar PASS y revisar las capturas nuevas.
+- Estado: contenido fuente omitido incorporado; validación visual posterior pendiente.
+- Siguiente paso: completar la revisión del job/capturas del M2 para el commit `96baddfcbedc271cd5059104d00c4608f8cbfc87`; corregir únicamente defectos dentro de M2 si los hubiera. No avanzar a otro módulo en esta etapa.
