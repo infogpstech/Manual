@@ -12634,3 +12634,14 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Corregido el parser del validador de migración: ahora lee `data-image-layout=static` desde el contenedor de cada figura y verifica la pertenencia al panel M3.
 - Backup del validador: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.
+
+
+## 2026-12-09 — MAN-M1-TOOLS-RELOCATION-002
+
+- Reubicado el catálogo de herramientas desde M3 al apartado 1.4 de M1, después de los presaberes/contenidos introductorios, por instrucción expresa del responsable. La numeración de la fuente no determina la arquitectura web.
+- M3 se reorganiza como 3.1 recepción y 3.2 consideraciones de preinstalación; se conserva el contenido y las figuras de ambos apartados.
+- Se mantiene íntegro el catálogo, sus advertencias, checklist y figuras; se conserva el orden gráfico cotejado con la fuente.
+- Estilos responsive trasladados a M1; test Chromium e integrador de migración actualizados para validar el nuevo destino.
+- Validación estática PASS: siete figuras de herramientas, tres de materiales, numeración continua M3, estructura HTML balanceada.
+- QA renderizado M1/M3, inspección de capturas e índice lateral pendientes; no se declara QA visual PASS.
+- Commit de implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.

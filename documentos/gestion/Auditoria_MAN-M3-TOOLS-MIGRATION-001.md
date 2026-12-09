@@ -93,3 +93,16 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - La ejecución del validador heredado falló porque el parser leía `data-image-layout` desde la etiqueta `img`, aunque la norma lo asigna al contenedor `.m3-tool-figure`. El test Chromium confirmó que las siete figuras sí tienen el atributo static. Se corrigió el parser para propagar el estado del contenedor a cada imagen; no se modificó el HTML.
 - Backup del validador previo: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — corrección de ubicación por estructura web (2026-12-09)
+
+- El responsable confirmó que la numeración romana/ordinal de la fuente no determina la numeración ni la agrupación de los módulos web.
+- Se corrige la decisión anterior de ubicar el catálogo en M3 por corresponder a la sección III de la fuente. La coincidencia numérica no era criterio suficiente para definir el módulo web.
+- Nueva ubicación autorizada: después del conjunto de presaberes/contenidos introductorios de M1, como apartado 1.4 «Herramientas y equipamiento técnico».
+- Se conserva íntegro el contenido trasladado: explicaciones, precauciones, checklist logístico y figuras del catálogo/materiales. No se eliminan ni recrean recursos.
+- M3 queda dedicado a recepción y preparación para la instalación: 3.1 recepción y 3.2 consideraciones de preinstalación. M5 conserva sus tres apartados de seguridad.
+- El orden visual de las figuras continúa cotejado con las páginas fuente 14–20; la ubicación web responde a la estructura didáctica solicitada, no a la numeración romana de la fuente.
+- Respaldos exactos: M1 `2c7d407de1311f8c44a5849c3a411febe73e3d14`; M3 `71e8f84baa96a019f33c4049e13e0df6282a2549`; CSS `ce033d28222146d0d195edd847cb541ab4937190`.
+- Commit de implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
+- Revisión renderizada M1/M3 en 390/1440 px y ejecución del verificador actualizado: pendientes de inspección; no se declara QA visual PASS.

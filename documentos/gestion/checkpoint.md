@@ -3179,3 +3179,15 @@
 - Test de imágenes actualizado para revisar herramientas en M1 y recepción en M3; integrador heredado valida el nuevo destino.
 - Inspección visual M1/M3 a 390/1440 px y ejecución del verificador pendientes; no declarar QA visual aprobado sin capturas inspeccionadas.
 - Rama de trabajo exclusiva: `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — checkpoint de implementación — 2026-12-09
+
+- Rama: `redesign/manual-ux-2026-11-30`; base protegida `main` sin cambios.
+- Confirmación del responsable: la numeración fuente no tiene que coincidir con la del manual web; la ubicación se determina por la estructura didáctica web.
+- M1 incorpora 1.4 «Herramientas y equipamiento técnico» después de los presaberes/contenidos introductorios. Se conservan las explicaciones, precauciones, checklist y recursos gráficos.
+- M3 queda como 3.1 recepción y 3.2 preinstalación. M5 mantiene sus apartados de seguridad.
+- Backups: M1 `2c7d407de1311f8c44a5849c3a411febe73e3d14`; M3 `71e8f84baa96a019f33c4049e13e0df6282a2549`; CSS `ce033d28222146d0d195edd847cb541ab4937190`.
+- Commit de implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
+- Validación estática: panel 1.4 después del contenido M1, 7 figuras de herramientas, 3 de materiales, M3 sin catálogo, numeración 3.1/3.2, CSS y test actualizados, balance de tags M1/M3: PASS.
+- QA renderizado M1/M3 a 390/1440 px, ejecución del integrador y revisión del índice lateral: PENDIENTES; no declarar QA visual aprobado sin inspección de capturas.

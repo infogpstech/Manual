@@ -28,3 +28,38 @@ El test `m4-visual-layout.cjs` esperaba el título antiguo `4.4.5. Higiene y lim
 - Pendiente: localizar el recurso original de la secuencia fotográfica de página 51 y completar cotejo visual.
 - En la prueba de navegación general se corrigió otra expectativa obsoleta: el primer acordeón de M3 ahora es herramientas, no recepción. El test verifica 3.1 explícitamente y abre recepción por su ID.
 - Backup del test de navegación: `293f19ba0c5414465ef303a78d85a8602004563e`.
+
+
+# MAN-M1-TOOLS-RELOCATION-002 — herramientas después de presaberes M1
+
+- Fecha: 2026-12-09. Rama: `redesign/manual-ux-2026-11-30`; `main` protegida.
+- Estado: IMPLEMENTACIÓN ESTRUCTURAL APLICADA; revisión renderizada y verificador focalizado pendientes.
+
+## Requisito confirmado
+La numeración del manual fuente y la numeración/agrupación del manual web son independientes. El catálogo de herramientas debe aparecer después de los presaberes/contenidos introductorios del módulo 1.
+
+## Cambios
+- M1 incorpora el apartado 1.4 «Herramientas y equipamiento técnico», conservando íntegramente explicaciones, precauciones, checklist logístico y figuras.
+- M3 queda organizado como 3.1 «Recepción y preparación para la instalación» y 3.2 «Consideraciones de preinstalación».
+- M5 conserva sus tres apartados de seguridad.
+- Se actualizan IDs accesibles, CSS responsive, test Chromium e integrador de migración.
+
+## Respaldos
+- M1 previo: `2c7d407de1311f8c44a5849c3a411febe73e3d14`.
+- M3 previo: `71e8f84baa96a019f33c4049e13e0df6282a2549`.
+- CSS previo: `ce033d28222146d0d195edd847cb541ab4937190`.
+
+## Validación estática previa al commit
+- Panel 1.4 presente después de M1: PASS.
+- Siete figuras del catálogo y tres figuras de materiales: PASS.
+- M3 sin catálogo y con numeración 3.1/3.2: PASS.
+- CSS M1 actualizado y referencias del test a M1: PASS.
+- Balance de etiquetas `div` y `button` en M1/M3: PASS.
+
+## Pendientes
+- Inspeccionar capturas M1/M3 en 390/1440 px.
+- Confirmar orden, proporción, alineación y legibilidad de figuras en la vista renderizada.
+- Ejecutar el verificador actualizado y revisar navegación lateral.
+
+## Commit
+- Implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
