@@ -2556,3 +2556,14 @@
 - Distribución de contenido confirmada: la mención funcional del SOS y el pinout permanecen en M2; el procedimiento completo del botón permanece en M4 §4.3; los periféricos ampliados permanecen en M7 §7.6. M4/M7 fueron consultados en modo lectura y no modificados.
 - Registros finales: auditoría commit `8fe161f9549e749ff3a033e46beb70e0ffa027be`; tareas commit `4b4ed96048bc392c8a2cf8800f1f83ac6da80eb0`; plan commit `26c916d39ed973662061a2724762a928b4c0646a`; changelog commit `28973b89ca90e7adf0f425df9aea4b372846af96`.
 - Estado: MAN-M2-GPS-PIN-003 COMPLETADA. El alcance de esta revisión de M2 queda cerrado con pruebas aprobadas. No avanzar a otro módulo en esta sesión.
+
+ 
+## Corrección de duplicaciones M2/M4/M7 — 2026-12-09
+
+- Criterio operativo: mantener el orden del PDF/HTML fuente; una mención funcional breve en M2 es válida, pero la explicación/procedimiento completo aparece una sola vez y en su módulo correspondiente.
+- M2 conserva la mención funcional SOS y la asignación de pines GV300 por ser parte de la arquitectura del equipo en la sección fuente.
+- M4 conserva la explicación e instalación del botón de pánico; se eliminó del resumen del arnés la repetición del renglón de Pin 13.
+- M7 conserva el desarrollo de antena, micrófono, parlante, buzzer y sensores. En micrófono y parlante se retiró la repetición de pines/colores del arnés GPS y se remite al pinout GV300 de M2. La información propia de los accesorios permanece.
+- No se modificaron imágenes ni se borraron procedimientos completos.
+- Commits: M7 `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`; M4 `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`.
+- Estado: corrección aplicada; siguiente paso inmediato: QA M4/M7 y verificación de duplicaciones restantes en el alcance botón/periféricos.
