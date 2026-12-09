@@ -239,3 +239,21 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 
 - Los ocho anchos completaron la inspección de estructura, encabezados, 16 imágenes en orden, carga, proporción y overflow sin defectos de contenido.
 - Se registró un único mensaje de consola `compute-pressure`, emitido por el reproductor YouTube. Se documenta como externo y el test lo clasificará así únicamente cuando la URL de origen sea un dominio YouTube; no se omiten otros errores de consola.
+
+
+## Estado final de la reorganización — 2026-12-09
+
+- M2 §2.3 ahora conserva la redacción completa de los cuatro puntos fuente, incluida la ubicación de la fusilera en el lado del conductor y el cableado de la bomba de combustible en el estribo izquierdo.
+- M4 §4.1 ya no repite la explicación de extensión del arnés. La nota de distribución se movió antes del bloque de tendido y se acompaña del icono amarillo de Importante.
+- M4 §4.3 agrupa las cinco imágenes del botón de pánico con su procedimiento; la imagen 5 ya no aparece dentro del ensamble del arnés.
+- M4 §4.4 mantiene calidad/entrega. M7 §7.6 conserva los periféricos después de 7.1–7.5.
+- Commit de contenido: `8f5c87243118ae0b8e6b1872f2ebd313796881ea`. QA responsive del commit en ejecución; revisar resultado antes de cerrar.
+
+
+### Respaldos exactos previos al cierre de gestión
+- `documentos/gestion/Auditoria_MAN-M2-PERIF-001.md`: `9c4697bab5b822848f6c34735374be0644b0a4f7`
+- `documentos/gestion/Plan_MAN-M2-PERIF-002.md`: `e6ed3aee2c81578f1b51c0db4fd251709ee6c34d`
+- `documentos/gestion/Tareas_activas.md`: `877ca2a423283627600b2ce5c0b1166003c7bd12`
+- `documentos/gestion/checkpoint.md`: `42ea29e5d622dc7f824cfd806e954f5641310896`
+- `documentos/gestion/CHANGESLOGS.md`: `ef4af61b21eac1091c9e2da40f7894afc952b002`
+- `documentos/gestion/Registro_maestro_tareas_planes.md`: `bc7b65a94b2bd6dc11ea585c38f5d93972db6ece`

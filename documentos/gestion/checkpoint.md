@@ -2475,3 +2475,22 @@
 - El test focalizado validó correctamente en los 8 viewports: orden de acordeones, siete encabezados de periféricos, 16 imágenes en secuencia, texto técnico ampliado, proporciones y ausencia de overflow.
 - La única incidencia fue `Permissions policy violation: compute-pressure is not allowed in this document.`; el mensaje procede del reproductor YouTube integrado y ya estaba registrado como externo en la auditoría global. Se ajusta el test para clasificarlo como aviso externo solo cuando el origen sea un dominio YouTube; los errores de consola locales y cualquier otro error siguen provocando FAIL.
 - Repetir QA M7 con la clasificación de origen y revisar las capturas de 390/1440 px.
+
+
+## Checkpoint MAN-SEQ-M2-M4-001 — refinamiento de contenido y figuras (2026-12-09)
+
+- Commit: `8f5c87243118ae0b8e6b1872f2ebd313796881ea`.
+- M2 §2.3: se completó el texto de los cuatro puntos según p.41–42; se conserva la figura una sola vez.
+- M4 §4.1: retirado el resumen duplicado de extensión; nota de distribución reubicada antes del tendido y marcada con icono amarillo.
+- M4 §4.3: imagen 5 del botón movida desde el ensamble del arnés al procedimiento del botón; cinco figuras agrupadas.
+- M4 §4.4: calidad/entrega. M7 §7.6: periféricos después de 7.1–7.5.
+- QA M2 previo PASS en 8 viewports; repetir M2/M4/M7 tras este commit. Workflow responsive run `48201387232` en cola.
+
+
+### Respaldos exactos previos al cierre de gestión
+- `documentos/gestion/Auditoria_MAN-M2-PERIF-001.md`: `9c4697bab5b822848f6c34735374be0644b0a4f7`
+- `documentos/gestion/Plan_MAN-M2-PERIF-002.md`: `e6ed3aee2c81578f1b51c0db4fd251709ee6c34d`
+- `documentos/gestion/Tareas_activas.md`: `877ca2a423283627600b2ce5c0b1166003c7bd12`
+- `documentos/gestion/checkpoint.md`: `42ea29e5d622dc7f824cfd806e954f5641310896`
+- `documentos/gestion/CHANGESLOGS.md`: `ef4af61b21eac1091c9e2da40f7894afc952b002`
+- `documentos/gestion/Registro_maestro_tareas_planes.md`: `bc7b65a94b2bd6dc11ea585c38f5d93972db6ece`

@@ -71,3 +71,13 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 ## Ajuste final de QA M7 (2026-12-09)
 - La prueba verificó el contenido y la presentación en ocho viewports. El único mensaje de consola corresponde al reproductor externo YouTube (`compute-pressure`).
 - El script registra ese mensaje como externo solo si la URL de origen es YouTube; los demás errores de consola siguen siendo bloqueantes. Repetir la prueba y revisar capturas antes de cerrar.
+
+
+## Estado final de reorganización (2026-12-09)
+
+- M2 §2.3: texto completo de extensión de arnés conforme a páginas 41–42.
+- M4 §4.1: retirada la explicación redundante de extensión; nota de distribución presentada con el icono amarillo.
+- M4 §4.3: procedimiento del botón con cinco imágenes en contexto.
+- M4 §4.4: calidad y entrega.
+- M7 §7.6: periféricos después de identificación de cables y señales.
+- QA responsive final pendiente para el commit `8f5c87243118ae0b8e6b1872f2ebd313796881ea`.

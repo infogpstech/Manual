@@ -12311,3 +12311,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La validación M7 comprobó contenido, orden, 16 imágenes, proporciones y overflow en ocho anchos. El único FAIL fue el mensaje externo del reproductor YouTube sobre `compute-pressure`.
 - `scripts/qa/m7-peripherals.cjs` ahora registra ese aviso como externo únicamente si la ubicación de consola pertenece a `youtube.com` o `youtube-nocookie.com`. Los errores locales, errores de página y cualquier otro mensaje de consola continúan siendo bloqueantes.
 - Reejecutar y revisar capturas antes del cierre.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 / ajuste final de fidelidad
+
+- M2 §2.3: se restituyen los detalles completos de los cuatro puntos de conexión según p.41–42.
+- M4 §4.1: se elimina el resumen duplicado de extensión y se presenta la nota de distribución con el icono amarillo de Importante.
+- M4 §4.3: se agrupan las cinco imágenes del botón de pánico con su procedimiento.
+- M4 §4.4 conserva calidad/entrega; M7 §7.6 contiene los periféricos después de la identificación de cables/señales.
+- QA responsive del commit `8f5c87243118ae0b8e6b1872f2ebd313796881ea` pendiente.

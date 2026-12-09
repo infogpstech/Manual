@@ -1637,3 +1637,13 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 ### MAN-M11-VISUAL-001 — cierre
 - Artifact `16202350469`: cuatro viewports, tres imágenes cargadas, dos hardware diferenciadas del formulario; tabla y R2 validados; PASS.
+
+
+## MAN-SEQ-M2-M4-001 — secuencia de extensión, botón y periféricos
+
+- Tarea activa: `Tareas_activas_5.md`.
+- Plan: `Plan_MAN-M2-PERIF-002.md`.
+- Auditoría: `Auditoria_MAN-M2-PERIF-001.md`.
+- Checkpoint: `checkpoint.md`.
+- Correspondencia final: §2.3 extensión → M2 §2.3; §5.5 botón → M4 §4.3; §6.1–6.9 identificación de cables/señales → M7 §7.1–7.5; §6.10 periféricos → M7 §7.6.
+- Estado: implementación aplicada; QA responsive final pendiente.
