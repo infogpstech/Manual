@@ -12232,3 +12232,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Diagramas de baterías, adaptador/toma y probadores se presentan en pares horizontales también en móvil, con gaps compactos y sin scroll horizontal.
 - QA actualizado para verificar la disposición en todos los viewports; aria-label de la secuencia de voltaje mejorado.
 - CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`; QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`; HTML `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
+
+
+## 2026-12-08 — MAN-M3-VIS-013
+- El extractor M3 ahora identifica infografías por ruta de recurso y evita duplicarlas cuando sus etiquetas incluyen atributos lazy/decoding. Se añade etiqueta accesible al contenedor de aseguramiento del área.
+- Script `5a9070e7933e57700e714b47d046ca07f442e8db`; HTML `47b539609cc717948aaad59426d01cc7141a5ffa`.
