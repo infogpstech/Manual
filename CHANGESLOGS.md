@@ -488,3 +488,11 @@
 - Se conservaron el texto técnico, el orden de usos, tipos, limitaciones, precauciones y criterios de suspensión, además de la ruta y el texto alternativo de la imagen.
 - Se reutiliza el CSS existente de `.m1-tool-intro`; no se modifican hojas de estilo ni JavaScript.
 - Revisión prevista: sintaxis y alcance del diff únicamente, sin pruebas locales/visuales.
+
+
+### Cierre de revisión — MAN-M1-IMG-FLOW-002
+- Sintaxis del fragmento HTML: PASS (etiquetas anidadas balanceadas y etiqueta de imagen cerrada).
+- Integridad: PASS (una referencia a la imagen; texto técnico y criterios de seguridad conservados).
+- Alcance del diff: PASS (traslado de la figura y actualización de documentación contextual/seguimiento).
+- Pruebas locales y visuales: omitidas por instrucción expresa del usuario.
+- Commit: `f5a5b7b237d87606c8379a4795d24c2bc22fdd76`.

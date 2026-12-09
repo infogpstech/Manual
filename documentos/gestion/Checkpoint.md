@@ -14,4 +14,6 @@
 - **Implementación:** reutilizar `.m1-tool-intro`/ `.m1-tool-copy` ya existentes; no se requieren cambios CSS/JS.
 - **Límite del cambio:** mover solo la figura del probador al lado de su introducción. Mantener intactos los textos y su orden desde «Usos en la Instalación de GPS» en adelante, las advertencias, las precauciones y las demás herramientas.
 - **Validación:** únicamente sintaxis y revisión del diff. No ejecutar pruebas locales ni visuales por instrucción expresa.
-- **Siguiente paso:** completar la revisión de sintaxis/diff de MAN-M1-IMG-FLOW-002 y, si pasa, registrar el commit y continuar la siguiente tarea de M1.
+- **Resultado:** MAN-M1-IMG-FLOW-002 aprobado según el criterio solicitado. La estructura HTML del bloque nuevo tiene etiquetas `div` y `p` balanceadas; la etiqueta `img` está cerrada; la imagen aparece una sola vez; se conservan los textos introductorios, usos y criterios de seguridad. La comparación contra el respaldo confirma que el contenido técnico se mantiene; el diff se limita al traslado de la figura y los registros relacionados. No se ejecutaron pruebas locales ni visuales.
+- **Commit de implementación:** `f5a5b7b237d87606c8379a4795d24c2bc22fdd76`.
+- **Siguiente paso:** continuar la revisión de las imágenes de referencia restantes de M1 aplicando VIS-REF-001.
