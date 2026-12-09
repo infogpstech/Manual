@@ -3013,3 +3013,13 @@
 - Se actualizó el test M4 para el conteo de 33 y para comprobar el orden de las figuras y bloques.
 - Respaldos: HTML deae01b8aa70acb92b86186d3003e64b535300f4; script QA 27963484f2764f66695edf0e6e222bbd21f1695b.
 - Próximo paso: re-ejecutar workflow, revisar capturas y cerrar checkpoint con resultados.
+
+
+## MAN-M4-SOURCE-FIDELITY-003 — normalización del checklist de higiene — 2026-12-09
+- HEAD verificado al iniciar: `46fab59914259c943c90aefea3c382d74decda53`; rama exclusiva `redesign/manual-ux-2026-11-30`.
+- El último cambio visual ya había corregido el encabezado de §4.4.5 a «Higiene y limpieza», pero el bloque 5 del checklist post-instalación aún aparecía como «Herramientas y limpieza».
+- La fuente del apartado 4.4 (manual.html, página 37) organiza el contenido como higiene y limpieza durante y después de la instalación; las herramientas solo se mencionan como elementos que deben mantenerse organizados y retirarse antes de entregar el vehículo.
+- Se corrige el título del bloque 5 a «Higiene y limpieza». Se conservan todos los puntos del checklist que verifican la recogida de herramientas y materiales, porque son requisitos operativos de limpieza de la fuente. No se traslada ni duplica el procedimiento de uso de herramientas: ese contenido permanece en M5.
+- No se modifican imágenes, estilos, botones, acordeones, panel lateral ni navegación.
+- Respaldo previo: `documentos/gestion/backups/modulo4_pre_MAN-M4-SOURCE-FIDELITY-003.html`.
+- QA estático: verificar el nuevo título, los cinco puntos del checklist y los controles intactos. QA visual de navegador pendiente de captura comparativa.

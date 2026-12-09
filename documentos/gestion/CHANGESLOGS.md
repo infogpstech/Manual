@@ -12580,3 +12580,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - scripts/qa/m4-visual-layout.cjs: conteo esperado actualizado de 32 a 33 por el nuevo triángulo amarillo; se añaden aserciones de orden de imágenes, bloque GV300, advertencia de distribución, aviso de calibre y figuras estáticas.
 - Run inicial 48311976262: HTTP 200 en 7 viewports; 0 imágenes rotas, 0 alt ausentes y el único fallo fue el conteo esperado desactualizado (32 vs. 33). Re-test tras el ajuste.
 - Respaldos: HTML deae01b8aa70acb92b86186d3003e64b535300f4; test 27963484f2764f66695edf0e6e222bbd21f1695b.
+
+
+## 2026-12-09 — MAN-M4-SOURCE-FIDELITY-003 — encabezado del checklist
+- `modulos/modulo4.html`: el bloque 5 del checklist post-instalación pasa de «Herramientas y limpieza» a «Higiene y limpieza», alineado con §4.4 de la fuente.
+- Se mantienen las comprobaciones de recogida de herramientas y residuos. El uso técnico de herramientas permanece en M5.
+- Sin cambios en imágenes, CSS, JavaScript, botones, acordeones o panel lateral.
+- Respaldo previo en `documentos/gestion/backups/modulo4_pre_MAN-M4-SOURCE-FIDELITY-003.html`.

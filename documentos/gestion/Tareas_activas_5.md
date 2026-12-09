@@ -170,3 +170,9 @@
 - Se actualiza el test focalizado para esperar 33 imágenes y validar explícitamente orden de páginas 42–50, ubicación del bloque GV300/advertencia y disposición estática.
 - Resultado de esta ejecución: FAIL por expectativa de conteo desactualizada. Re-test pendiente.
 - Respaldo del HTML: blob deae01b8aa70acb92b86186d3003e64b535300f4; respaldo del test: blob 27963484f2764f66695edf0e6e222bbd21f1695b.
+
+
+## MAN-M4-SOURCE-FIDELITY-003 — checklist de higiene y herramientas (2026-12-09)
+- Corregir el encabezado del bloque 5 del checklist post-instalación a «Higiene y limpieza», coherente con el apartado 4.4 de la fuente.
+- Mantener el punto de recogida de herramientas y materiales como verificación de limpieza; no trasladar el procedimiento de uso de herramientas desde M5.
+- Conservar estructura y controles. QA estático y responsive pendiente.
