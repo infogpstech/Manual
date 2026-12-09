@@ -26,3 +26,10 @@ Implementación inicial aplicada. QA visual y cotejo completo de figuras pendien
 
 ## Corrección de orden global
 La fuente ubica el botón de pánico antes del apartado 6.10. El orden web final es: botón de pánico → antena GPS externa → micrófono → parlante → buzzer → sensores. El bloque de ubicaciones se conserva dentro de la explicación del botón de pánico. Cambios: HTML `645805d744b8bd194e12c1c24c796bfdbffc2fc0`; test `e4378dc6251eb74d04fc097f29ef16c81ef1f245`. QA responsive pendiente.
+
+## Fase de contenido del botón de pánico
+- Comparación páginas 55–57: se completó la explicación de funcionamiento y conexión, se incorporó el punto 1 de ubicación (debajo del volante) y se conservaron las cuatro ubicaciones. Se retiró el bloque «Configuración de instalación estándar» al no aparecer en la sección fuente y no corresponder al botón.
+- Se limpiaron etiquetas editoriales en explicaciones de micrófono/parlante.
+- QA M2 ahora comprueba el orden global de los periféricos y la presencia de las instrucciones/ubicaciones del botón de pánico. Commit del test `ce63592376dcd733190d79cdba02ca7c13862196`.
+- HTML `bb30bd2042a770bf37151cf735f9ab09cdb52a05`, `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`, `cfb8abcf884951a0bed67ff7e8d46c954a18146f`.
+- Pendiente: resultado de QA Chromium en ocho anchos y revisión de capturas antes de cierre.
