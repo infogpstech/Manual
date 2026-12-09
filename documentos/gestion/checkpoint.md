@@ -2956,3 +2956,12 @@
 - El marco de la composición sigue siendo ancho, la imagen conserva su proporción y no se recorta.
 - Respaldo previo del CSS: blob `7465752335703b4179a3e6edbe70354693c80a9f`.
 - Rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+
+
+
+## MAN-M3-IGNITION-EDITORIAL-003 — 2026-12-09
+- Auditoría y plan registrados en commit `6c11fe9822b6efa21eda7788841b61ec70f6493b`.
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD de inicio de implementación: `6c11fe9822b6efa21eda7788841b61ec70f6493b`.
+- Respaldo íntegro del HTML previo: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`.
+- Implementación: paso 4 con posición de ignición y verificación de testigos; paso 5 con arranque del motor; Smart Key/Push to Start en apartado independiente. Diagrama C1 y tabla conservados.
+- QA estático PASS; captura visual de navegador pendiente. `main` sin modificaciones.

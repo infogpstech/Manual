@@ -29,3 +29,10 @@
 - Smart Key/Push to Start: separar explicación e imagen en un apartado propio, fuera del contenedor del paso 5.
 - Conservar el diagrama de posiciones de llave, la tabla, las imágenes originales, los controles y la presentación responsive. Verificar texto, estructura, referencias y diff.
 - Estado inicial: auditoría y plan registrados; implementación en curso.
+
+
+### Resultado MAN-M3-IGNITION-EDITORIAL-003 — 2026-12-09
+- Paso 4 con dos instrucciones separadas y la imagen de llave/testigos; paso 5 dedicado al arranque del motor; Smart Key/Push to Start en apartado independiente con su imagen.
+- Se retiró texto genérico y metatextual, se precisó la acción del pedal y se simplificó la nota posterior al arranque.
+- Verificación estática de texto, orden, estructura y recursos: PASS. Captura de navegador pendiente.
+- Estado: IMPLEMENTACIÓN Y QA ESTÁTICO COMPLETADOS; inspección renderizada pendiente.

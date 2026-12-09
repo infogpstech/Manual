@@ -12534,3 +12534,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 #### 2026-12-09 — MAN-M3-IGNITION-FLOW-002
 - Ajuste de `assets/css/style.css`: altura uniforme de 180 px para todas las imágenes del flujo 3.1.7; ancho automático, contención proporcional y sin recorte.
 - Se conserva el ancho diferenciado de la figura compuesta y la figura Smart Key independiente.
+
+
+
+## 2026-12-09 — MAN-M3-IGNITION-EDITORIAL-003 — corrección del flujo y redacción
+- `modulos/modulo3.html`: paso 4 limitado a posición de ignición y comprobación de testigos; imagen compuesta asociada a esa etapa.
+- Se crea paso 5 «Arranque del motor» con la acción explícita de girar la llave hasta Start o presionar el botón de encendido.
+- La explicación y fotografía Smart Key/Push to Start se trasladan a un apartado independiente, fuera del contenedor del paso 5.
+- Se elimina la introducción metatextual, se precisa la acción de los pedales y se corrige la nota posterior al arranque.
+- Respaldo HTML: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`; nuevo HTML: blob `9cba064a20b49cea2378472623020858be64d528`.
+- QA estático PASS en contenido, secuencia, referencias y estructura. QA visual de navegador pendiente.

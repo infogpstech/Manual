@@ -213,3 +213,13 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Criterio de corrección: paso 4 limitado a «Coloque la llave en posición de ignición» y a la comprobación de los testigos; paso 5 dedicado al arranque del motor con llave en posición Start o botón de encendido; Smart Key trasladado a un apartado independiente, con imagen y explicación propias.
 - Dependencias: estilos acotados a `.m3-ignition-flow`, numeración automática de `.procedure-step`, referencia de posiciones de llave y contenido de 3.1.8. Riesgo: duplicar instrucciones de registro de testigos ya desarrolladas en 3.1.8; se conserva la sección existente y no se amplía su alcance.
 - Fuera de alcance: imágenes originales, CSS global, otros pasos del módulo, acordeones, botones y panel lateral.
+
+
+### Verificación MAN-M3-IGNITION-EDITORIAL-003 — 2026-12-09
+- Paso 4 limitado a posición de ignición y comprobación de testigos; `m3_giro_llave_y_testigos.webp` queda asociado únicamente a ese paso.
+- Se añade paso 5 «Arranque del motor» con la instrucción concreta de girar la llave hasta Start o presionar el botón de encendido.
+- La explicación Smart Key/Push to Start y `m3_boton_start_stop.webp` pasan a un bloque independiente, hermano de la lista y separado del paso 5.
+- Se elimina la introducción metatextual, se simplifica la instrucción del pedal y se corrige la nota posterior al arranque para retirar la indicación confusa de «apagar el testigo conduciendo».
+- Se conserva el diagrama C1, la tabla de posiciones, los recursos originales y los controles del módulo.
+- Respaldo íntegro previo del HTML: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`. Blob HTML actualizado: `9cba064a20b49cea2378472623020858be64d528`.
+- QA estático PASS en frases objetivo, ausencia de frases retiradas, orden de cinco pasos, separación del bloque Smart Key y asociación de imágenes. QA visual de navegador no ejecutado; no se declara PASS visual.

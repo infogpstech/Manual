@@ -151,3 +151,12 @@
 4. Extraer la explicación y la imagen Smart Key a un apartado hermano e independiente del listado de pasos.
 5. Mantener el diagrama C1 y la tabla de posiciones después de la secuencia; no alterar controles ni CSS global.
 6. Verificar orden, textos exactos, unicidad de imágenes, balance HTML, numeración y diff; no declarar QA visual sin captura real.
+
+
+### Ejecución y verificación MAN-M3-IGNITION-EDITORIAL-003 — 2026-12-09
+- Paso 4: «Coloque la llave en posición de ignición.» y «Antes de arrancar el motor, compruebe que los testigos del tablero se enciendan.»; imagen compuesta asociada a esta etapa.
+- Paso 5: «Arranque el motor del vehículo girando la llave hasta la posición Start o presionando el botón de encendido.»
+- Smart Key/Push to Start: apartado separado con explicación concisa y fotografía propia.
+- Se conserva el diagrama C1 y la tabla. Se retira la introducción metatextual y se limpia la nota confusa posterior al arranque.
+- QA estático PASS: frases objetivo, orden de cinco pasos, figura compuesta dentro del paso 4 y figura Smart Key fuera del paso 5; HTML y figuras balanceados.
+- QA visual de navegador pendiente; no se declara PASS visual.
