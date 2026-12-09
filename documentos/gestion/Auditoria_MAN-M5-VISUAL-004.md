@@ -119,3 +119,13 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 7. Hacer que el workflow de extracción registre fragmentos localizados de Partes II/III para cotejar 5.1/5.2, sin imprimir documentos completos ni exponer datos ajenos al alcance.
 
 **Estado de inicio:** auditoría registrada; respaldos creados; implementación aún no iniciada.
+
+
+## MAN-M5-SRC-003 — restaurar criterios de suspensión de intervención (2026-12-09)
+
+- Revisión del HTML actual detectó que el bloque de criterios de suspensión previamente incorporado no está presente en M5. El texto actual prohíbe cortes/pruebas en conductores de función no confirmada y advierte sobre SRS/comunicaciones, pero no reúne la falta de diagrama, documentación insuficiente, método no autorizado, sistemas críticos/redes ni acceso a alta tensión.
+- Evidencia de implementación previa: `modulos/modulo5.html` en commit `cf4bf829fb7897cba62b4a18409714aead2bccac`, dentro de «Uso y precauciones» / «Criterios para suspender la intervención». Ese bloque ya había sido aceptado en `MAN-SRC-097` y se perdió en la estructura vigente.
+- Acción: recuperar el criterio de suspensión en 5.3 como advertencia roja, manteniendo los límites: no intervención en alta tensión/propulsión, no pruebas exploratorias en airbags/CAN/LIN/salidas de módulos, detener y derivar a personal autorizado cuando corresponda. No añadir pinouts, valores, puntos de prueba ni pasos de intervención OEM.
+- Backup previo a restauración: M5 HTML `a734ad739172e21407234a12ffd0afaaeff0306d`; QA M5 `f88d0a806363e039ddab09fd9fcf71e6c904cb01`.
+- El QA focalizado deberá esperar tres avisos (batería, criterios de suspensión y nota importante), 17 imágenes totales y cero avisos fuera de los paneles.
+- Estado: hallazgo confirmado; restauración pendiente.

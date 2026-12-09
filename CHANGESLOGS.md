@@ -397,3 +397,7 @@
 
 ## 2026-12-09 — MAN-M5-CLOSE-001 · precisión del inventario QA
 - El test focalizado se ajusta a 16 etiquetas img vigentes: al consolidar la advertencia global de batería en 5.2 se elimina su segundo icono duplicado, no una figura de contenido. Se conservan 14 imágenes de contenido y dos iconos de aviso.
+
+
+## 2026-12-09 — MAN-M5-SRC-003 · brecha de seguridad detectada
+- Se comprobó que M5 5.3 no conserva los criterios de suspensión previamente aprobados en MAN-SRC-097. Se registró la restauración de esos criterios en el módulo 5, con backup exacto de HTML y QA en auditoría/checkpoint. Sin cambio productivo en esta fase.

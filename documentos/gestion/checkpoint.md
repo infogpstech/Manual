@@ -3238,3 +3238,6 @@
 
 
 - MAN-M5-CLOSE-001: corrección del umbral del inventario en el test focalizado tras consolidar el aviso global de batería: M5 queda con 16 etiquetas img (14 imágenes de contenido + 2 iconos de advertencia), tres acordeones/tres paneles y dos avisos. No se eliminó ninguna figura fuente; se retiró únicamente el icono duplicado del aviso global consolidado en 5.2.
+
+
+- MAN-M5-SRC-003: la revisión del HTML vigente detectó la ausencia de los criterios de suspensión previamente aprobados en MAN-SRC-097 (falta de diagrama/documentación, señal desconocida, método no autorizado, sistemas críticos/redes y alta tensión). Se registró restauración en 5.3 con respaldo M5 `a734ad739172e21407234a12ffd0afaaeff0306d` y QA `f88d0a806363e039ddab09fd9fcf71e6c904cb01`; sin implementar todavía.

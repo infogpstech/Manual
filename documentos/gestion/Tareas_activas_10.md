@@ -84,3 +84,10 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 - Hallazgo adicional: el CSS anterior de `.m5-module .image-sequence` no aplicaba porque el HTML no tenía ese wrapper.
 - Backups inmutables: M5 `e9f79d106d664a7a7232f41ae04163b039d90ab4`; M7 `d389d52c87faba67c525a59fa073ee2c212e8dfc`; M3 `0271c8d1e0c935d90c1af0df9af4deb4e254dbc0`; CSS `8d42d4af2896706ef0758d0a25352dc750089d6d`; integrador `9c65b95d612583ae730e39466379431809401441`; workflows extracción `09fcb76be3941b76eee2f3cd6f21b37473abda1f` y QA `1fc7f451f2afc80ef33864b8ef69d0d63286b9dd`.
 - Próxima fase: implementar correcciones controladas, cotejar DOCX Partes II/III mediante el extractor del repositorio, ejecutar pruebas focalizadas y cerrar hallazgos con evidencia.
+
+
+## MAN-M5-SRC-003 — recuperar criterios de suspensión de intervención
+- Estado: HALLAZGO CONFIRMADO; implementación pendiente.
+- M5 5.3 no conserva los criterios de suspensión aprobados previamente en MAN-SRC-097. Debe recuperar la falta de diagrama/documentación, señal desconocida o multiplexada, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
+- No añadir procedimientos OEM, valores, pinouts ni puntos de prueba. Detener y derivar cuando corresponda.
+- Backup previo M5: `a734ad739172e21407234a12ffd0afaaeff0306d`; QA M5: `f88d0a806363e039ddab09fd9fcf71e6c904cb01`.
