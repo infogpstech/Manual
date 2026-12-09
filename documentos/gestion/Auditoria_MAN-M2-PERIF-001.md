@@ -320,3 +320,14 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - No se eliminaron los procedimientos completos ni imágenes de botón/periféricos. No se cambiaron imágenes. Los cambios productivos afectan únicamente el texto redundante.
 - Archivos modificados: `modulos/modulo4.html` (commit `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`) y `modulos/modulo7.html` (commit `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`).
 - Estado: corrección editorial aplicada; pendiente QA focalizado de M4/M7 y comprobación final de referencias cruzadas.
+
+
+## MAN-M2-SOURCE-ORDER-003 — retirar contenido de otra sección fuente (2026-12-09)
+
+- Criterio vigente del usuario: M2 debe conservar el contenido de su sección fuente, en el mismo orden y con la misma distribución de imágenes. Las explicaciones ampliadas solo se mantienen cuando desarrollan un tema que pertenece a esa sección; no se incorporan temas de etapas posteriores.
+- La inspección del índice fuente y del HTML paginado ubica «Extensión de arnés» en la página 41, separada de la sección «Modelos de GPS y sus funciones» que corresponde a M2 (páginas 9–13; el capítulo siguiente inicia en la página 14). Por tanto, el acordeón «2.3. Extensión del arnés» no pertenece a M2.
+- IMPLEMENTADO: retirado de `modulos/modulo2.html` el acordeón completo de extensión del arnés (2.997 caracteres), incluida su figura `m4_puntos_conexion_arnes.jpg`; no se elimina el contenido fuente del repositorio ni se modifica su destino en otro módulo en este cambio.
+- Respaldo temporal exacto previo: `documentos/gestion/.tmp-backup-modulo2-source-fidelity.html`, creado desde blob `b1700753737acd6194be587d07ee287169ef9aaa`. Commit de respaldo: `9c478e677cf745921c950d24a2eab8d48d955d9e`.
+- Implementación: commit `9e398e8b487c8f3354448db1d595863a84acfedd`; nuevo blob HTML `3f0dc114bcca70edb03c0d0abe7a51d66312cb5e`.
+- Pendiente: identificar el módulo de destino correcto de la extensión del arnés; cotejar el resto de M2, incluidos párrafos, tablas, imágenes y su posición, contra páginas 9–13 y Word Parte I; validar render móvil/escritorio. M2 permanece ABIERTO.
+- Limitación de esta pasada: el PDF binario está disponible en el repositorio y su SHA fue verificado, pero no se logró abrir/renderizar el binario directamente en esta sesión; se utilizó el HTML paginado derivado del PDF y los registros de inspección visual previos. No se declara una nueva comparación visual del PDF.
