@@ -176,6 +176,7 @@ const results = [];
           button.classList.add('active'); button.setAttribute('aria-expanded', 'true');
           const panel = button.nextElementSibling; if (panel?.classList.contains('panel')) panel.style.display = 'block';
         }));
+        await toolsPage.locator('img').evaluateAll(images => images.forEach(image => { image.loading = 'eager'; }));
         const relocatedTools = await toolsPage.evaluate(async () => {
           const panel = document.querySelector('#m1-herramientas-equipamiento');
           const images = Array.from(panel?.querySelectorAll('.m1-tool-figure img') || []);

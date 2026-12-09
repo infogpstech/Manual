@@ -12651,3 +12651,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 
 - Ajuste responsive MAN-M1-TOOLS-RELOCATION-002: actualizado el selector de las tres imágenes de materiales de `.img-m3-materials` a `.img-m1-materials` para conservar su altura máxima de 140 px después del traslado a M1.
+
+
+- QA de la reubicación: el test Chromium ahora fuerza carga eager de las imágenes M1 antes de validar sus dimensiones y capturas, evitando falsos fallos por lazy loading.

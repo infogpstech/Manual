@@ -3208,3 +3208,10 @@
 - La verificación automatizada de layout en Chromium ya contempla las tres figuras en M1. No se modifica el contenido ni las imágenes.
 - Commit de implementación de ubicación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`; encabezado M3: `7f53e474d1c49d1552ad50e32dbe45ee4fdcc9bb`.
 - Capturas visuales M1/M3 pendientes de inspección.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — carga explícita de imágenes en QA — 2026-12-09
+
+- Se ajustó el test Chromium para forzar carga eager de imágenes M1 antes de medir y capturar el panel 1.4. Así la comprobación no depende de que las figuras con carga diferida entren previamente al viewport.
+- Se mantiene la verificación de orden, dimensiones, alt, atributo static, overflow y las tres imágenes de materiales.
+- Commit CSS responsive: `2aa2c49b491c0b7dd3f9fb4514171b27d2cc68a9`.
