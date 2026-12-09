@@ -367,3 +367,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - La subsección 2.3 se añadió antes de la lista de asignaciones de pines GV300; no se modificaron los datos de conexión ni las imágenes.
 - Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
 - Pendiente: revisar secuencia exacta y capturas tras el cambio; M2 sigue abierto.
+
+
+## MAN-M2-SOURCE-ORDER-003 — distribución vertical de modelos actuales (2026-12-09)
+- La revisión de la página fuente 10 confirma que GV300W/GV310LAU/GV58LAU se presentan arriba y GV75W debajo. La distribución horizontal aplicada anteriormente no coincide con esa composición y queda reemplazada por el criterio más reciente del usuario: conservar la distribución fuente.
+- IMPLEMENTADO en `assets/css/style.css`: `.m2-models-overview--compact` pasa a una sola columna en escritorio y móvil; la figura GV75W queda debajo de la composición de los tres modelos, sin cambiar archivos de imagen ni proporciones.
+- Commit: `27754d132ba88437f26f49761aee68712a755d52`.
+- Pendiente: revisar capturas renderizadas 390/1440 px y verificar que la figura vertical no produzca overflow ni pérdida de proporción.
