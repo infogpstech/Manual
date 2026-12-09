@@ -12427,3 +12427,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldos: HTML blob `f1492f184fdc7ab57fc635c148e3cff74fd6c8b2`; CSS blob `81470f1b1602f8550ff8e1d8522c35bf33ebe3f8`.
 - Commits: CSS `aee4880eec2871802446066c9c4a33c2472c0aba`; HTML `eddac2c7f5f601e9024aadb61351a3bb626313b2`.
 - QA visual de navegador móvil/escritorio pendiente; no declarar PASS hasta inspeccionar capturas renderizadas.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — refinamiento responsive tras QA
+
+- Se fijaron filas explícitas para la galería interior escalonada, se mantuvieron dos columnas en móvil para la galería y los diagramas de baterías, y se corrigió el breakpoint de los pasos de encendido para tablet.
+- CSS commits: `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`, `62b82858a1a09668491fc0866ea9ca6aa5ec33d1`, `6fb8081b265f4e73b9d9d7885d0766197858999c`.
+- El primer QA de baterías (`48210569119`) falló en tres viewports; la causa fue una expectativa de dos columnas que no coincidía con la primera regla responsive. Retest posterior pendiente; no declarar aprobado.
