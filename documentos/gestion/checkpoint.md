@@ -3244,3 +3244,6 @@
 
 
 - MAN-M5-SRC-003: restaurados en M5 §5.3 los criterios de suspensión aprobados previamente en `cf4bf829fb7897cba62b4a18409714aead2bccac`. Incluyen señales desconocidas/multiplexadas, falta de diagrama/documentación, método no autorizado, CAN/LIN, airbags, salidas de módulos y alta tensión en híbridos/eléctricos; derivación a personal autorizado. QA M5 ahora espera 3 avisos y 17 imágenes.
+
+
+- Ajuste del integrador M1/M3/M5: las verificaciones de los criterios de suspensión M5 se hacen sin distinguir mayúsculas/minúsculas, ya que el título visible de la advertencia se presenta en versales. No cambia el contenido ni el criterio.

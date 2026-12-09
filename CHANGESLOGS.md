@@ -406,3 +406,7 @@
 ## 2026-12-09 — MAN-M5-SRC-003 · recuperación de criterios de suspensión
 - Se restauró en M5 §5.3 la advertencia roja de seguridad previamente aprobada: suspender ante señal desconocida, falta de diagrama/documentación, método no autorizado o posible afectación de sistemas críticos; no probar CAN/LIN, airbags ni salidas de módulos; no intervenir alta tensión en híbridos/eléctricos y derivar a personal autorizado.
 - Se amplió el QA focalizado para comprobar el bloque, tres avisos y 17 imágenes.
+
+
+## 2026-12-09 — MAN-M5-CLOSE-001 · robustez de validación de advertencia
+- El integrador ahora valida en minúsculas el encabezado «CRITERIOS PARA SUSPENDER LA INTERVENCIÓN», evitando un falso negativo por versales. Se mantienen las comprobaciones de contenido técnico.
