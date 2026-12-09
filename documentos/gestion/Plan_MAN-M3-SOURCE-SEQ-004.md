@@ -50,3 +50,11 @@
 - Revisión de renderizado en 390 px y escritorio (aprox. 1440 px), incluyendo carga de imágenes, overflow, proporciones y orden de lectura.
 - Comparar capturas reales del módulo con las páginas fuente. No declarar aprobación visual a partir únicamente de la inspección CSS.
 - Mantener abierta la consulta Smart Key de p.27.
+
+
+### Ajustes derivados de QA
+- La composición diagonal de p.30 mantiene dos columnas en móvil y tablet, con filas explícitas para impedir que CSS Grid coloque dos figuras en la misma fila.
+- Los diagramas de batería conservan dos columnas en todos los anchos, usando una relación proporcional 1.74:1 para evitar que el diagrama estrecho se amplíe como si tuviera el mismo ancho que el primero.
+- Los pasos impares de encendido se apilan únicamente hasta 700 px; desde tablet mantienen dos columnas alternadas.
+- QA inicial de baterías falló en tres viewports; los ajustes correctivos están en commits `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`, `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
+- Retest sobre el último commit y revisión de capturas: pendiente.
