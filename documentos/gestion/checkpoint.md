@@ -2660,3 +2660,10 @@
 - Se identificaron las figuras de comunicación con el cliente y selección del relé con clases de presentación propias; no se cambió el contenido, orden de imágenes ni elementos interactivos.
 - CSS de composición asociado: commit `aee4880eec2871802446066c9c4a33c2472c0aba`.
 - Pendiente: actualizar auditoría/plan/tareas/changelog y completar QA responsive; revisión visual del navegador no ejecutada todavía.
+
+
+### MAN-M3-VISUAL-003 — auditoría visual documentada (2026-12-08)
+- Auditoría ampliada: `Auditoria_MAN-M3-SOURCE-SEQ-004.md`, commit `ac56ae3ee0d26bf5eccc0356220f655f061f9b47`.
+- Se registraron hallazgos por página 23–37, incluyendo orden, posición, escala, proporción, alineación y distribución. Se identificaron ajustes para páginas 27–34 y 35; se conservaron los recursos de p.23 que ya respetaban el recorte y flujo.
+- Las páginas 35–36 de cableado permanecen en M5; página 37 de higiene/limpieza permanece en M6.
+- Pendiente: actualizar plan, tarea y changelog; revisar sintaxis/diff y ejecutar QA renderizado cuando haya un medio disponible.
