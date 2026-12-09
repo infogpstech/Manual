@@ -601,3 +601,10 @@
 - `modulos/modulo2.html`: se simplificó el pie de `m2_arnes_gv300_conexiones_fuente.png` a «Arnés de las unidades serie GV300 y sus variantes».
 - Se retiró la afirmación general sobre igualdad de funciones y colores; el caption ahora identifica la figura sin añadir declaraciones que puedan cuestionar la autoridad del manual.
 - Imagen, ruta, texto alternativo, ubicación y estructura se conservaron. Cambio puntual registrado; `main` no se modifica.
+
+
+## 2026-12-09 — CAPTION-001 / norma editorial de pies de imagen
+- Se crea `documentos/gestion/Norma_editorial_pies_imagen.md` como norma permanente para todos los módulos del manual web.
+- Los captions deben identificar la imagen de forma breve, directa y neutral; no deben incluir metacomentarios, dudas editoriales, afirmaciones generales innecesarias ni explicaciones técnicas que correspondan al cuerpo del contenido.
+- Se establece preservar imagen, ruta, texto alternativo, ubicación y estructura al corregir únicamente un caption.
+- La norma complementa CONTEXT-001 y VIS-REF-001. `NORMAS_DESARROLLO.md` permanece sin modificaciones por su restricción expresa.
