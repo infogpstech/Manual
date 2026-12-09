@@ -2672,3 +2672,8 @@
 ### MAN-M3-VISUAL-003 — plan visual actualizado (2026-12-08)
 - Plan ampliado con fase de fidelidad visual, criterios por grupo de imágenes y QA pendiente: `Plan_MAN-M3-SOURCE-SEQ-004.md`, commit `e7a25859c65b7b31fff0e651749a11070acf58c0`.
 - Continúa pendiente ejecutar renderizado de navegador y revisar capturas reales en escritorio y móvil.
+
+
+### MAN-M3-VISUAL-003 — tarea de seguimiento actualizada (2026-12-08)
+- Tarea añadida en `Tareas_activas_7.md`, commit `6c62b4d9fcc231522cc3c8cad4827dd71a180bc0`.
+- Estado: implementación CSS/HTML aplicada; QA renderizado real pendiente. No cerrar la tarea hasta revisar capturas en escritorio y móvil.
