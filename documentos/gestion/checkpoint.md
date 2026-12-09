@@ -2781,3 +2781,9 @@
 - CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`; blob previo `d26f448bdac4400711d6180942de59f419b17d3c`; blob nuevo `7c6438543cb786f2797a7dec37686f7d2f675bdb`.
 - Conteo estático posterior: 3 ocurrencias por selector para ambos recursos; cumple el máximo de tres capas previstas.
 - Reejecutar workflow de extracción y CSS conformance sobre el último CSS.
+
+
+### MAN-M3-VISUAL-003 — consolidación de selectores CSS
+- Auditoría registra la falla de extracción por cuarta ocurrencia y la corrección de consolidación; commit `78859db05925266097c36cdf42148ca8951a4043`.
+- CSS parser del nuevo estado PASS en run `48212190295`.
+- Pendiente: repetir extracción con HTML commit posterior y volver a ejecutar QA visual focalizado sobre CSS consolidado.
