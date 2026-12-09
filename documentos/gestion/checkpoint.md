@@ -3064,3 +3064,12 @@
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` no modificada.
 
 - Registro de tarea: `MAN-M4-VISUAL-WARNING-001` — COMPLETADA. La advertencia «POR QUÉ EVITAR LA SOLDADURA EN AUTOMOTRIZ» está dentro del panel central 4.2; QA de ubicación y conservación de controles PASS. Commit de implementación: `05c33d8da2c3bc2cc4f604c93fafff23f8aa37bf`.
+
+
+## Inicio MAN-M5-VISUAL-004 — 2026-12-09
+- HEAD verificado: `910f6928336bffd581d5d2dfd8da15dec6499127`; rama `redesign/manual-ux-2026-11-30`; `main` protegida y fuera del alcance.
+- Fuentes inspeccionadas: `documentos/fuentes/manual/manual.html`, páginas 20, 35, 36, 38 y 39; páginas 35, 36, 20, 38 y 39 renderizadas e inspeccionadas.
+- Respaldos exactos previos: HTML M5 blob `6d8a6f8d083d4171bc65685772ecbe54a2843cd6`; CSS blob `530a9d0d1c1d82ded59f5a35687fa7ec1cb764e4`.
+- Hallazgos: orden p.36 invertido (conector amarillo/cables entrelazados); icono rojo donde la fuente usa amarillo; metatexto en identificación de cables; duplicación de herramientas plásticas p.38–39 en M5 respecto de M6 §6.1; secuencias de imágenes con scroll horizontal en móvil/escritorio.
+- Implementación preparada: corregir orden e iconografía, neutralizar metatexto, retirar duplicación M5 ya cubierta por M6, y aplicar grid responsive limitado a M5. El orden p.35 (foto del arnés antes del diagrama coaxial/fibra) se conserva porque ya coincide con la fuente renderizada.
+- Estado al inicio: implementación en curso; no declarar QA visual hasta revisar capturas renderizadas posteriores al commit.
