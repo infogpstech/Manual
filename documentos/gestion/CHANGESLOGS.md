@@ -12380,3 +12380,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo2.html`: retirado el acordeón genérico «Introducción Técnica» y renombrado el bloque principal a «2.1. Modelos de GPS y sus funciones» para iniciar el módulo en la secuencia de la sección fuente.
 - Commit: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
 - Cotejo integral y QA renderizado de M2 pendientes.
+
+
+## 2026-12-09 — numeración de subsecciones M2
+- `modulos/modulo2.html`: numeración alineada con el índice fuente para las subsecciones 1.1 (unidades obsoletas), 2.2 (guía de conexión rápida) y 2.3 (pines utilizados comúnmente). Sin cambios en las asignaciones ni en las imágenes.
+- Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
