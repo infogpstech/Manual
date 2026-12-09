@@ -2815,3 +2815,7 @@
 - CSS parser run `48212190295` PASS; HTML5 run `48212333211` PASS.
 - El workflow global de extracción falló después en el script de M11 ST-907, que indica que conserva la figura ya validada; no es un fallo de M3. Suite global responsive y axe-core seguían en ejecución.
 - CSS consolidado: blob `7c6438543cb786f2797a7dec37686f7d2f675bdb`; HTML: blob `4166b260b3e983cd2f26af112a90e4bf28cc5a76`.
+
+
+### MAN-M3-VISUAL-003 — tareas con retest PASS
+- `Tareas_activas_7.md` actualizada con PASS de M3 sobre CSS consolidado y fallo ajeno de M11 documentado; commit `80998e703d138079f5787395cac2f2247564c674`.
