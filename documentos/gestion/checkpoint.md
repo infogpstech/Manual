@@ -2846,3 +2846,8 @@
 ### MAN-M3-PAPER-FORMS-001 — checkpoint de commit HTML
 - HTML de las dos órdenes identificado con clases independientes y ampliación directa en ambas hojas; commit `ec214d4c375b3b1a38d003d200efbb0760fad41b`.
 - Respaldo HTML anterior: `4166b260b3e983cd2f26af112a90e4bf28cc5a76`. CSS aún sin modificar; no se altera contenido de controles.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint de commit CSS
+- CSS implementa marco blanco tipo hoja, ancho adaptable hasta 780 px, escala de imagen al ancho completo, altura natural sin límite vertical y acceso a ampliación; commit `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
+- Respaldo CSS anterior: `7c6438543cb786f2797a7dec37686f7d2f675bdb`. Pendiente inspección visual renderizada y diff.
