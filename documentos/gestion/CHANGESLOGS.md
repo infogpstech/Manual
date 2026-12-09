@@ -12555,3 +12555,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA estático PASS; QA visual responsive pendiente.
 
 - Revisión de formato del HTML: separación entre los pasos 4 y 5 normalizada; contenido y estilos sin cambios adicionales.
+
+
+## 2026-12-09 — MAN-M3-TESTIGOS-WEBP-005 — restauración del recurso de testigos
+- `assets/images/m3_testigos_tablero_compacto.webp`: restaurada una versión histórica del mismo recurso porque el blob anterior tenía un tamaño RIFF declarado superior a los bytes almacenados.
+- Se conserva la ruta, nombre, referencia HTML y presentación CSS; no se recreó ni sustituyó la imagen.
+- Respaldo previo: `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`; fuente recuperada: commit `4ea9075e4526c013d906962ad38e29384a91d086`.
+- QA estático de cabecera y referencia: PASS. Captura renderizada de navegador pendiente.

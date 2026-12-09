@@ -54,3 +54,12 @@
 - QA estático PASS; QA visual responsive pendiente de la ejecución de GitHub Actions.
 
 - Ajuste final de formato HTML: se restableció el salto de línea entre el cierre del paso 4 y el paso 5; no cambia contenido ni estilos.
+
+
+## MAN-M3-TESTIGOS-WEBP-005 — restaurar imagen de testigos del tablero (2026-12-09)
+- Solicitud: corregir `m3_testigos_tablero_compacto.webp`, que aparece en blanco en el manual web.
+- Hallazgo: la ruta existe y el HTML la referencia correctamente; el blob vigente tenía una cabecera RIFF que declaraba un tamaño mayor que el contenido almacenado.
+- Fuente recuperada: versión histórica del mismo archivo, localizada en el commit `4ea9075e4526c013d906962ad38e29384a91d086`.
+- Acción: restaurar el recurso en la misma ruta y conservar HTML/CSS sin cambios.
+- Respaldo del blob reemplazado: `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`.
+- Estado: recurso restaurado; QA estático de referencia y cabecera PASS; captura renderizada pendiente.

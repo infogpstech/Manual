@@ -2978,3 +2978,12 @@
 ### Cierre MAN-M3-IGNITION-IMAGES-004
 - Commit de implementación: `51c638c5ed70eee916d4a41c02f78c16b3e5fe59`; commit de normalización del marcado: pendiente de confirmar.
 - QA estático de rutas, orden de las dos imágenes, altura de 180 px y conservación del paso 5/Smart Key: PASS. No se obtuvo ejecución de workflow asociada en la consulta; no se declara QA visual.
+
+
+## MAN-M3-TESTIGOS-WEBP-005 — 2026-12-09
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD previo: `2494aca6c59079392c86e739b701f35dba2b5a29`.
+- Diagnóstico: el archivo existía, pero el contenedor RIFF/WebP declaraba un tamaño superior al contenido del blob actual (blob anterior `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`).
+- Se recuperó la versión histórica del mismo recurso desde el commit `4ea9075e4526c013d906962ad38e29384a91d086` y se restauró en la misma ruta.
+- HTML `modulos/modulo3.html` y CSS `assets/css/style.css` sin cambios.
+- QA estático de referencia y estructura WebP: PASS. No se declara QA visual de navegador sin captura renderizada.
+- `main` permanece intacta.
