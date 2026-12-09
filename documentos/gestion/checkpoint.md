@@ -2594,3 +2594,9 @@
 ## Incidencia de rama y ajuste de QA (2026-12-09)
 - Los tests M2/M4 estaban desactualizados tras mover extensión del arnés. Se ajustaron las expectativas: M2 sin bloque de extensión (15 imágenes/1 acordeón) y M4 con una única figura de puntos de conexión (32 imágenes totales esperadas). Commit QA M4: `c3f82dec4d0496e75372b5b0fa99c5219ba44afd`; QA run 552 pendiente.
 - Incidencia: un respaldo temporal del test M4 se creó accidentalmente en el branch predeterminado por omitir `branch`; se eliminó inmediatamente (commit `ee0c0e020d1e3a4ab9f646ef52d5cfb24b076b6c`). El archivo temporal no permanece, pero el historial del branch predeterminado sí recibió commits de creación/eliminación. No se reescribirá la rama protegida. Todas las operaciones siguientes deben indicar explícitamente la rama de trabajo.
+
+
+## M2 — ajuste de numeración fuente (2026-12-09)
+- Se alinearon los rótulos 1.1, 2.2 y 2.3 con el índice de la sección fuente; el encabezado «2.3. Pines que se utilizan comúnmente» antecede al listado GV300.
+- Commit HTML: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
+- M2 continúa abierto hasta cotejar todo el contenido y revisar capturas de QA posteriores.
