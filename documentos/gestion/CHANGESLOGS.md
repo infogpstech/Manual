@@ -12361,3 +12361,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - No se eliminaron imágenes ni procedimientos completos.
 - Commits: M7 `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`; M4 `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`.
 - QA focalizado posterior pendiente.
+
+
+## 2026-12-09 — MAN-M2-SOURCE-ORDER-003
+- `modulos/modulo2.html`: se retiró el acordeón «2.3. Extensión del arnés» y la figura asociada porque la fuente lo ubica en la página 41, fuera de la sección M2 «Modelos de GPS y sus funciones» (páginas 9–13).
+- Se conserva el contenido para reubicarlo en el módulo correcto; M2 queda abierto para cotejo completo de texto e imágenes.
+- Commit: `9e398e8b487c8f3354448db1d595863a84acfedd`.
