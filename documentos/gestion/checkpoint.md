@@ -2716,3 +2716,7 @@
 
 ### MAN-M3-VISUAL-003 — plan responsive actualizado
 - Plan de implementación ampliado con las correcciones derivadas del primer QA y los criterios de retest; commit `b5530960a2b4b9ef87131ac964f04b66c95976b9`.
+
+
+### MAN-M3-VISUAL-003 — changelog de QA responsive
+- Refinamientos responsive y resultado del primer QA registrados en `CHANGESLOGS.md`, commit `77e2b7bb174656ddf7780761fe4dfe489b592115`.
