@@ -2161,3 +2161,14 @@ La cobertura textual de las fuentes I–VII y los manuales de dispositivo se con
 - Las imágenes de las páginas 38–39 sobre molduras, retiro de cubiertas, panel de fusibles y desmontaje de tablero se reubicaron de M5 a M6, donde corresponde al procedimiento.
 - M6: seis imágenes después de la reubicación; QA responsive pendiente.
 - Auditorías: `Auditoria_imagenes_M5_MAN-IMG-M5-001.md`, `Auditoria_imagenes_M6_MAN-IMG-M6-001.md`.
+
+
+## Trazabilidad específica M5 — cierre 2026-12-09
+
+- **M5 §5.1:** medidas de seguridad personal/vehicular como complemento editorial del manual web. La búsqueda de términos equivalentes en Word Partes I–VII no localizó una sección fuente directa; se conserva como contenido adicional y no se atribuye a las páginas de higiene.
+- **M5 §5.2:** prevención de lesiones/daños por herramientas cotejada con Word Parte II, párrafos 65–70; advertencia de batería con Parte III, párrafo 56.
+- **M5 §5.3:** precauciones de herramientas y cortocircuitos con Parte II, párrafos 65–70; identificación de coaxial/fibra y conductores con Parte III, párrafos 111–117. Los criterios de suspensión se fundamentan en MAN-SRC-097.
+- **M1 §1.4:** destino del detalle de herramientas, multímetro y probador de línea de la Parte I/II.
+- **M7:** selección de relé por tensión habitual 12 V/24 V, conforme a Parte III, párrafo 54.
+- Parte III párrafos 141–146 e imágenes image24/image25/image28 son higiene/limpieza y permanecen trazados a M4 §4.4.5; no son evidencia para ordenar los cables de M5.
+- PDF p.36: conectores amarillos antes de cables entrelazados; web conserva `_9` antes de `_10`.

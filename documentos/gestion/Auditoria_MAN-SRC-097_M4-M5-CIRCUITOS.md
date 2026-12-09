@@ -31,3 +31,10 @@ Revisión estática de los bloques M4 y M5. Sin navegador ni QA visual.
 
 - El uso y precauciones detalladas de multímetro y probador de línea están en M1 §1.4. M5 mantiene solo el resumen de suspensión de intervención como advertencia de seguridad, evitando duplicar el procedimiento de instrumentos.
 - La matriz de trazabilidad refleja ahora M1 §1.4 para herramientas y M7 para selección de relé por tensión 12/24 V.
+
+
+## Cierre de aplicación en M5 — 2026-12-09
+
+- Los criterios de suspensión aprobados en MAN-SRC-097 se mantienen en M5 §5.3 como advertencia roja resumida: conductor/señal no identificados, documentación insuficiente, método no autorizado, posible afectación de airbags/CAN/LIN/módulos y acceso a alta tensión en híbridos/eléctricos.
+- El detalle de uso del multímetro y probador de línea se ubica en M1 §1.4 tras la migración del catálogo de herramientas. M5 conserva solo el resumen de seguridad para no duplicar el procedimiento.
+- QA focalizado M5 run 48349571762 PASS en siete viewports.

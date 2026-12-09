@@ -54,3 +54,10 @@ Implementación aplicada. No cerrar M5 hasta revisar evidencia renderizada y com
 
 - Recuperar en M5 §5.3 los criterios de suspensión ya aprobados en MAN-SRC-097: circuito/señal no identificados, documentación insuficiente, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
 - Presentar como advertencia roja; detener y derivar a personal autorizado. No añadir procedimientos, valores ni pinouts universales.
+
+
+## Cierre final — 2026-12-09
+
+**Estado: COMPLETADO.** M5 quedó verificado con 3 acordeones/paneles, 17 imágenes/16 rutas, iconografía diferenciada, texto estructurado y grupos responsive 3/2/1 y 2/1. La oración partida de 5.3, el título desactualizado, la advertencia duplicada de batería y los grupos con scroll quedaron corregidos. La matriz refleja herramientas en M1 §1.4 y selección de relé en M7.
+
+QA Chromium M5 run 48349571762: PASS en 7 viewports, 0 incidencias; capturas 390/1440 inspeccionadas. HTML5 48347387579 PASS, CSS 48347387512 PASS, Pages build 48349569224 PASS y navegación/teclado 48349571762 PASS. Los hallazgos Word de 5.1 se clasifican como complemento web; 5.2/5.3 y la selección de relé se trazan a Partes II/III. Los fallos externos M7/Dashcam quedan documentados en la auditoría y no bloquean el cierre de M5.

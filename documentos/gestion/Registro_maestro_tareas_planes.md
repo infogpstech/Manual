@@ -1671,3 +1671,12 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 ### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios PDF independientes
 - Estado: imagen interna del ST-907 incorporada desde un recurso incrustado independiente del PDF; QA visual pendiente.
 - M11 conserva el diagrama de arnés y el formulario de orden de trabajo; la imagen de unidad interna se verifica por SHA-256.
+
+
+## Cierre de M5 — índice de auditoría y plan (2026-12-09)
+
+- Auditoría final: `documentos/gestion/Auditoria_MAN-M5-VISUAL-004.md`.
+- Plan cerrado: `documentos/gestion/Plan_MAN-M5-VISUAL-004.md`.
+- Inventario de imágenes y correcciones: `documentos/gestion/Auditoria_imagenes_M5_MAN-IMG-M5-001.md`.
+- Matriz actualizada: `documentos/gestion/Matriz_trazabilidad_fuentes_web.md`.
+- Estado: M5 COMPLETADO en la rama de trabajo; QA focalizado PASS en siete viewports.

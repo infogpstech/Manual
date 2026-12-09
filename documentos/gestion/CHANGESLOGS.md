@@ -12654,3 +12654,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 
 - QA de la reubicación: el test Chromium ahora fuerza carga eager de las imágenes M1 antes de validar sus dimensiones y capturas, evitando falsos fallos por lazy loading.
+
+
+## 2026-12-09 — cierre MAN-M5-VISUAL-004
+- M5 completado: estructura 3/3, 17 imágenes/16 rutas, grids responsive sin scroll, subtítulos/listas, advertencias y trazabilidad revisadas. QA M5 y navegación PASS en run 48349571762; Pages build 48349569224 PASS.
+- Se actualizan auditoría, plan, matriz y listas de tareas. Las fallas separadas de M7/Dashcam quedan documentadas sin atribuirlas a M5.

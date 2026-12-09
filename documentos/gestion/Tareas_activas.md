@@ -359,3 +359,17 @@ Continuación de tareas activas: consultar `Tareas_activas_10.md`.
 - CSS responsive aislado a M5: cuadrícula adaptable en secuencias de imágenes, sin scroll horizontal ni deformación.
 - Cuatro acordeones, cuatro paneles y panel lateral conservados. QA estático PASS; capturas web Chromium pendientes.
 - Auditoría: `Auditoria_MAN-M5-VISUAL-004.md`. Plan: `Plan_MAN-M5-VISUAL-004.md`.
+
+
+## Cierre definitivo de tareas M5 — 2026-12-09
+
+**Estado: COMPLETADO en la rama `redesign/manual-ux-2026-11-30`.** Este registro sustituye los estados ABIERTO/PENDIENTE de las anotaciones históricas siguientes:
+
+- MAN-M5-SRC-001 / SRC-002: cotejo p.35–36 cerrado; foto de arnés antes del diagrama; orden p.36 conector antes de cables; corrección de la falsa atribución Word image24/25.
+- MAN-M5-IMG-002 / IMG-003 / ICON-001: grupos de imágenes responsive, sin scroll horizontal; icono amarillo para IMPORTANTE y rojo para riesgo; 17 imágenes/16 rutas vigentes.
+- MAN-M5-EDIT-002: metatexto «Aunque este tema se detallará más adelante» y segunda persona «puedes observar» retirados; texto 5.1/5.3 organizado con subtítulos y listas.
+- MAN-M5-VISUAL-004: 3 acordeones/paneles, título correcto, advertencia de batería única, oración de 5.3 completa, contenido y recursos ordenados.
+- QA Chromium M5 run 48349571762 PASS en siete viewports; capturas 390/1440 revisadas. Navegación/teclado run 48349571762 PASS.
+- M5 5.1 queda clasificado como contenido complementario web; 5.2/5.3 tienen trazabilidad a Word II/III. Herramientas a M1 §1.4; selección de relé a M7.
+
+Los fallos separados de M7 periféricos y del integrador Dashcam JC371 se documentan como tareas fuera del alcance de M5; no se presentan como defectos ni aprobaciones de M5.

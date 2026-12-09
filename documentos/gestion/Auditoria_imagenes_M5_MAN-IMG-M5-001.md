@@ -184,3 +184,14 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - El par `m2_prevencion_de_corto_circuito_4–5` usa dos columnas en escritorio y una en móvil. El par `_9–10` de página 36 mantiene la misma regla.
 - La cuadrícula evita el scroll horizontal de grupos; no cambia archivos fuente ni recorta las figuras. El antiguo grupo de herramientas `m1_herramientas_necesarias_3/_6` pertenece ahora a M1 §1.4 y se audita por separado.
 - La estructura editorial de M5 §5.1/5.3 se limpió con subtítulos y listas; en móvil se alinea el texto a la izquierda.
+
+
+## Corrección final de trazabilidad y cierre responsive — 2026-12-09
+
+- El inventario vigente de M5 es 17 elementos img / 16 rutas únicas; el conteo anterior de 29 img/26 rutas corresponde al estado anterior a las migraciones de herramientas y de imágenes de desmontaje a M6.
+- Se cerraron los grupos que antes tenían desplazamiento horizontal: seguridad personal `m2_i_medidas_de_seguridad_1–3`, cortocircuito `m2_prevencion_de_corto_circuito_1–3`, técnica `_4–5` y p.36 `_9–10`. Tríos 3/2/1 columnas según ancho; pares 2/1; no hay scroll horizontal.
+- Corrección de la nota Word: Parte III image24/image25/image28 aparecen en párrafo 131 de higiene/limpieza, no representan cables/conectores. El bloque de cableado está en párrafos 111–117 con image21/image23/image22. La higiene p.141–146 corresponde a M4 §4.4.5. La anotación histórica que atribuía image24/25 a cables se considera errónea y queda sustituida por este cotejo.
+- El PDF p.36 es la evidencia visual del par de conectores amarillos y cables entrelazados: conector primero (`_9`), cables después (`_10`), como se conserva en web.
+- La nota IMPORTANTE usa triángulo amarillo y las advertencias de riesgo triángulo rojo. Los iconos mantienen su proporción.
+- Capturas Chromium 390/1440 inspeccionadas; QA M5 run 48349571762 PASS en siete viewports, cero incidencias.
+- El antiguo grupo de herramientas de M5 se trasladó a M1 §1.4; el detalle del probador/multímetro ya no pertenece a este inventario.

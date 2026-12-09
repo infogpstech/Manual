@@ -124,3 +124,8 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - QA navegación: selector de ampliación corregido para apuntar al enlace exacto del formulario de recepción en M3, evitando confundirlo con el enlace anterior «Ver orden ampliada». El test ya verifica primero el panel de herramientas en M1 §1.4.
+
+
+## Cierre final MAN-M5 — 2026-12-09
+
+**COMPLETADO.** Este estado sustituye los registros históricos ABIERTO/PENDIENTE de MAN-M5-IMG-002/003/ICON-001, MAN-M5-EDIT-002, MAN-M5-SRC-001/002 y MAN-M5-VISUAL-004. M5 queda con tres acordeones/paneles, 17 imágenes/16 rutas, grids 3/2/1 y 2/1, iconos amarillo/rojo correctos, advertencia de batería única, oración completa y contenido estructurado. QA M5 run 48349571762 PASS en siete viewports; navegación/teclado PASS. El detalle de herramientas está en M1 §1.4; selección de relé en M7. Hallazgos externos M7/Dashcam quedan separados.

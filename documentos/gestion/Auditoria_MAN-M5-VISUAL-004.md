@@ -195,3 +195,45 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - Las capturas del primer pase de cuadrículas (390 y 1440 px) muestran los grupos de seguridad personal y prevención de cortocircuitos en filas ordenadas en escritorio y en una columna en móvil; los pares de destornillador y cables también se adaptan sin scroll horizontal. La alineación izquierda en móvil mejora la lectura.
 - Las métricas de columnas, carga de 17 imágenes, 3 avisos y overflow pasaron en los siete anchos. El único fallo del primer test fue una aserción de frase que aún esperaba la redacción anterior; el texto actual está completo con «cortar accidentalmente un conductor durante el remachado o el corte». Se actualizó la aserción para reflejar el texto final.
 - Backups previos QA `ec79a281d169a77d7bfd458fe2fd5ba697b97f5b`; integrador `1e79d2e716a15ee32ccc531c1bd0d295d8c3268d`.
+
+
+## CIERRE FINAL — MAN-M5-VISUAL-004 / MAN-M5-IMG-003 (2026-12-09)
+
+<badge>COMPLETADO</badge>
+
+### Estado final de M5
+
+- Estructura final: **3 acordeones y 3 paneles** (5.1–5.3). El catálogo de herramientas no permanece en M5; su contenido está en M1 §1.4.
+- Inventario: **17 elementos de imagen** (14 figuras de contenido y 3 iconos de advertencia), 16 rutas únicas. Las rutas cargan, las figuras tienen texto alternativo y los iconos decorativos mantienen alt vacío con texto adyacente.
+- Grupos responsive: seguridad personal `m2_i_medidas_de_seguridad_1–3` y prevención de cortocircuitos `m2_prevencion_de_corto_circuito_1–3`: 3 columnas en escritorio amplio, 2 en tablet y 1 en móvil. Técnica de destornillador `_4–5` y cables/conectores `_9–10`: 2 columnas en escritorio y 1 en móvil. Sin scroll horizontal.
+- M5 §5.1: subtítulos y párrafos claros para espacio de trabajo, información del modelo, guantes/gabacha y vestimenta; imágenes agrupadas.
+- M5 §5.2: prevención de accidentes y una sola advertencia de batería, con consecuencias de desconexión y recomendación de seguir el procedimiento del fabricante.
+- M5 §5.3: prevención de cortocircuitos, uso de herramientas, protección de superficies e identificación de cables ordenados con subtítulos, párrafos y listas. La oración sobre cortes accidentales está completa y no queda un fragmento duplicado después de las imágenes.
+- El título de página refleja «Seguridad y prevención de riesgos». La nota IMPORTANTE utiliza triángulo amarillo; las advertencias de riesgo usan triángulo rojo con proporción conservada.
+- En móvil, los bloques de texto se alinean a la izquierda para evitar espacios excesivos de la justificación.
+
+### Cotejo de fuentes y ubicación entre módulos
+
+- Parte I/II: el detalle de herramientas, multímetro y probador de línea se conserva en M1 §1.4. M5 mantiene solo el resumen de criterios para suspender una intervención; no duplica el procedimiento de instrumentos.
+- M5 §5.1 es contenido complementario de seguridad del manual web: la búsqueda dirigida en Word Partes I–VII no encontró un apartado fuente equivalente directo. Se conserva como complemento y no se atribuye a una sección Word inexistente.
+- M5 §5.2: la prevención de lesiones/daños por herramientas corresponde a los contenidos de Parte II, párrafos 65–70; la advertencia de batería se relaciona con Parte III, párrafo 56.
+- M5 §5.3: prevención y uso seguro de herramientas se cotejó con Parte II, párrafos 65–70; los tipos de cable coaxial/fibra óptica con Parte III, párrafos 111–117. Los criterios de suspensión siguen MAN-SRC-097.
+- Parte III, párrafo 54: selección de relé según tensión habitual de 12 V en vehículos ligeros y 24 V en pesados; la explicación se ubica en M7 y exige comprobar el marcado/diagrama del relé específico.
+- Corrección de trazabilidad: las referencias Word Parte III `image24`, `image25` y `image28` aparecen en el párrafo 131 de higiene/limpieza, no son la pareja de cables/conectores. Los medios de cableado aparecen en párrafos 111–117 (image21/image23/image22); la higiene p.141–146 corresponde a M4 §4.4.5. Se retira la afirmación histórica que atribuía image24/25 al orden de cables.
+- La página PDF p.36 muestra conectores amarillos antes de cables entrelazados; M5 conserva ese orden visual con `_9` antes de `_10`.
+
+### Evidencia de verificación
+
+- Chromium M5, run **48349571762**: **PASS**, 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 incidencias. Incluye verificación de grupos, columnas, carga/alt, advertencias, proporciones y overflow.
+- Capturas renderizadas 390 y 1440 px inspeccionadas: grids ordenados en escritorio y una columna en móvil; sin scroll horizontal.
+- HTML5 conformance run **48347387579**: PASS. CSS conformance run **48347387512**: PASS. Pages build run **48349569224**: PASS.
+- Prueba de navegación/teclado run **48349571762**: PASS; ahora verifica herramientas en M1 §1.4 y recepción/formulario en M3.
+- El integrador focalizado de herramientas confirmó M1 §1.4, M3 recepción/preinstalación y M5 seguridad en run **48348014993** antes de fallar en un paso independiente de Dashcam JC371.
+
+### Límites fuera del cierre M5
+
+- La suite general mantiene una comprobación de periféricos M7 fallida por falta de explicaciones adicionales sobre GV310LAU, pines MICP/AGND, pines 9/10 y velocidad máxima. No es un defecto de M5 ni se alteró ese contenido en este cierre.
+- El workflow de extracción de fuentes run **48348014993** completó la extracción/cotejo y pasó el integrador M5, pero terminó fallando después en `scripts/integrar_dashcam_jc371.py` por falta de `documentos/gestion/Tareas_activas_36.md`. No afecta los archivos ni el QA de M5.
+- La rama base `main` permanece sin cambios.
+
+**Resultado:** M5 queda cerrado y listo en la rama de trabajo. Los fallos externos de M7/Dashcam quedan identificados por separado y no se presentan como aprobaciones.

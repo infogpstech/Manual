@@ -3293,3 +3293,12 @@
 
 
 - La prueba de navegación ya verifica M1 §1.4 y luego M3; el siguiente timeout se debió a que el test seleccionaba el primer enlace `image-zoom-link` («Ver orden ampliada») en lugar del enlace específico del formulario de recepción. Se restringió el selector al href `m3_formato_orden_trabajo_recepcion.webp`. Backup de la prueba: `2ba6515fe4f32b7f33ca858006c73d7cfa471340`.
+
+
+## Checkpoint de cierre MAN-M5 — 2026-12-09
+
+- M5 cerrado en rama `redesign/manual-ux-2026-11-30`; no se modificó `main`.
+- Implementación: M5 §5.1 con subtítulos y grupo de seguridad 3/2/1; §5.2 con advertencia de batería única; §5.3 con estructura semántica, criterios de suspensión, grupos de imágenes 3/2/1 y pares 2/1. Grupos sin desplazamiento horizontal. M5 mantiene 3 acordeones/paneles, 17 imágenes/16 rutas.
+- Trazabilidad: herramientas y medición en M1 §1.4; selección de relé 12/24 V en M7; M5 5.1 como contenido complementario; 5.2 Parte II p65–70/Parte III p56; 5.3 Parte II p65–70/Parte III p111–117; imagen24/25/28 de Parte III corresponde a higiene p131 y M4, no al cableado.
+- QA M5 run 48349571762 PASS: siete viewports, cero incidencias; capturas 390/1440 revisadas. HTML5 48347387579 PASS, CSS 48347387512 PASS, Pages build 48349569224 PASS, navegación/teclado 48349571762 PASS.
+- Fallos externos: prueba M7 periféricos solicita detalles GV310LAU/pines/velocidad que siguen fuera de alcance; extracción de fuentes run 48348014993 falló después del integrador M5 por falta de `Tareas_activas_36.md` en el integrador Dashcam. No bloquean el cierre focalizado de M5.
