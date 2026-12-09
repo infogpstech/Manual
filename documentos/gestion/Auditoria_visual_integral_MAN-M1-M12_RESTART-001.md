@@ -183,3 +183,11 @@
 - **Pruebas estáticas:** PASS — estructura, filas, encabezados, contenido, CSS balanceado e integridad de imágenes.
 - **GitHub Actions:** QA visual responsive, conformidad HTML5 y QA visual M11 en cola; extracción de fuentes pendiente. No se marcan como aprobados.
 - **Estado:** implementación y Code Review estático aprobados; verificación visual en navegador pendiente.
+
+
+### MAN-M2-CAPTION-001 — ajuste del pie de figura del arnés GV300
+
+- **Hallazgo:** el pie anterior afirmaba que las unidades compartían las mismas funciones y colores de cables de forma general. Esa formulación excedía lo que debe comunicar un caption y podía generar dudas innecesarias sobre la validez del contenido.
+- **Corrección:** se sustituye por «Arnés de las unidades serie GV300 y sus variantes», una identificación breve y neutral del recurso visual.
+- **Alcance:** únicamente el texto del `figcaption` asociado a `assets/images/m2_arnes_gv300_conexiones_fuente.png`; se conservan imagen, ruta, texto alternativo, ubicación y estructura.
+- **Validación:** coincidencia exacta y única del texto anterior antes del cambio; comprobación posterior de la nueva frase y de la integridad del elemento `figure`. Sin cambios en `main`.
