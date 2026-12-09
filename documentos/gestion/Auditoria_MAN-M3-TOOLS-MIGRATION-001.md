@@ -84,3 +84,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - El workflow de extracción detectó un segundo test obsoleto: `integrar_imagenes_vectoriales_m3.py` aún exigía el WebP combinado del paso 4. Se actualizó para validar el hash del vector fuente `image18.wmf` y las dos salidas JPEG actuales, con formato, alt, figura semántica y referencia única. El recurso combinado ya no es un requisito de publicación.
 - Backup del script previo: `e5e3fded26e0a5f9e5ae7f77abb954c852a87149`.
+
+- El extractor validó el vector original y las dos imágenes JPEG separadas. Después falló el integrador heredado porque aún exigía los recursos en M5. Se reemplazó su lógica por una validación de solo lectura: orden, panel, `static`, alt y archivos en M3; ausencia del catálogo en M5; permanencia de los tres apartados de seguridad.
+- El paso del workflow se renombró para reflejar su función. Backups: script `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.

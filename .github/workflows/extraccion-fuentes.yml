@@ -766,7 +766,7 @@ jobs:
             git commit -m "M3: commit source media and layout updates"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
-      - name: Integrate and organize tool images in M5
+      - name: Validate M3 tools migration (legacy M5 integrator)
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: python scripts/integrar_herramientas_m5.py
       - name: Integrate Sleep Mode and engine-warning icons into M7

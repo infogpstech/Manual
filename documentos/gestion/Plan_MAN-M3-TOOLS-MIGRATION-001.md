@@ -46,3 +46,5 @@ Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las d
 - Ajuste responsive adicional: las siete figuras tienen `data-image-layout="static"`; el test verifica contenedor ≤560 px, imagen ≤560 px/420 px, object-fit contain y secuencia vertical.
 
 - Se actualizó el verificador de extracción vectorial para validar las dos imágenes JPEG separadas del paso 4, conservando la validación del vector fuente y del diagrama de cambios.
+
+- Integración automatizada M5→M3 alineada: el script heredado ahora valida la ubicación nueva y no reinserta contenido en M5; el workflow identifica el paso como validación de migración.

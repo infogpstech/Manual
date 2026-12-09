@@ -3146,3 +3146,11 @@
 - Se actualizó `m4-visual-layout.cjs` para comprobar el título vigente y el orden DOM sensible → higiene → ensamble; se mantienen las validaciones de icono amarillo y figuras estáticas.
 - Backup del test: `f74d39057a2014432054e1b35dc750aa9075713d`. HTML M4 sin cambios.
 - Reejecución del QA M4 pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — alineación del integrador heredado — 2026-12-09
+- El workflow validó las dos imágenes JPEG separadas y el diagrama de cambios. Después falló `integrar_herramientas_m5.py` porque aún esperaba el catálogo en M5.
+- Se sustituyó por validación de solo lectura del orden, panel, atributo static, alt y existencia de las siete imágenes en M3; también confirma ausencia del catálogo en M5 y presencia de las tres secciones de seguridad.
+- El paso del workflow se renombró para reflejar que valida la migración, no reinserta herramientas en M5.
+- Backups: script `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.
+- Workflow tras esta corrección: pendiente.
