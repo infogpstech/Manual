@@ -3073,3 +3073,14 @@
 - Hallazgos: orden p.36 invertido (conector amarillo/cables entrelazados); icono rojo donde la fuente usa amarillo; metatexto en identificación de cables; duplicación de herramientas plásticas p.38–39 en M5 respecto de M6 §6.1; secuencias de imágenes con scroll horizontal en móvil/escritorio.
 - Implementación preparada: corregir orden e iconografía, neutralizar metatexto, retirar duplicación M5 ya cubierta por M6, y aplicar grid responsive limitado a M5. El orden p.35 (foto del arnés antes del diagrama coaxial/fibra) se conserva porque ya coincide con la fuente renderizada.
 - Estado al inicio: implementación en curso; no declarar QA visual hasta revisar capturas renderizadas posteriores al commit.
+
+
+## Resultado de implementación MAN-M5-VISUAL-004 — 2026-12-09
+- Commits en la rama `redesign/manual-ux-2026-11-30`: inicio/checkpoint `ca62f63965759e3f92ddc6090f3b5333e110679d`; HTML M5 `0bc6be91597e24f7065dbb5f64bdb552197068f6`; CSS M5 `47644c23a1f7b55569e7f9c9a464e856c3c430b2`; auditoría `24efd2cd9975e69576b0c77584277a887bb3bae8`; plan `49a96bc02c7f78421a1624e1dafea4cbad67be59`; tarea activa `f0e12989df58b15ffb14511d518b81949ead9dca`; changelog `c34d0ce4c36025b3d1ecb92268ff9b655767f8be`.
+- Implementación HTML: p.36 ahora muestra conector amarillo → cables entrelazados; se conserva foto del arnés → diagrama coaxial/fibra de p.35. La nota de p.36 usa triángulo amarillo y «IMPORTANTE»; los avisos de riesgo permanecen rojos.
+- Se retira metatexto y se elimina de M5 la duplicación de herramientas plásticas ya desarrollada en M6 §6.1. M6 permanece intacto.
+- CSS: grid responsive aislado a `.m5-module` para las secuencias de imágenes; no se modificó `image-layout.js` ni estilos de otros módulos.
+- QA estático PASS: cuatro acordeones y cuatro paneles; contenedores balanceados; orden de imágenes correcto; nota amarilla; metatexto ausente; referencias duplicadas de herramientas retiradas. La inspección de la fuente se hizo con páginas renderizadas 20, 35, 36, 38 y 39.
+- QA Chromium/capturas posteriores al cambio: no se encontró ejecución de workflow asociada al HEAD actual (`fetch_commit_workflow_runs` para evento push devolvió lista vacía; combined status sin checks). Por tanto, QA visual renderizado queda PENDIENTE; no declarar M5 cerrado ni equivalencia visual aprobada.
+- Auditoría y plan: `Auditoria_MAN-M5-VISUAL-004.md` y `Plan_MAN-M5-VISUAL-004.md`; tarea actualizada en `Tareas_activas.md`; changelog actualizado.
+- Estado: implementación focalizada aplicada; M5 permanece abierto hasta ejecutar/revisar capturas responsive y code review. `main` no fue modificada.
