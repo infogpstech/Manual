@@ -90,3 +90,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - El QA de navegación falló porque el test seleccionaba el primer acordeón de M3 suponiendo que era recepción. Con la nueva sección 3.1, el primer acordeón es herramientas. Se actualizó el test para abrir y verificar explícitamente 3.1 y después abrir recepción por su `aria-controls` estable. No se detectó fallo funcional de navegación; era una expectativa de orden obsoleta.
 - Backup del test de navegación: `293f19ba0c5414465ef303a78d85a8602004563e`.
+
+- La ejecución del validador heredado falló porque el parser leía `data-image-layout` desde la etiqueta `img`, aunque la norma lo asigna al contenedor `.m3-tool-figure`. El test Chromium confirmó que las siete figuras sí tienen el atributo static. Se corrigió el parser para propagar el estado del contenedor a cada imagen; no se modificó el HTML.
+- Backup del validador previo: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.

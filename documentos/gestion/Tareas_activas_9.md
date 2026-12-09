@@ -70,3 +70,5 @@ No modificar `main`. Al completar la revisión visual, cerrar esta tarea y conti
 - Backups: integrador `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.
 
 - QA M3: imágenes de herramientas PASS en 7 viewports; orden de baterías PASS. Test de navegación actualizado para abrir 3.1 explícitamente antes de recepción. Backup: `293f19ba0c5414465ef303a78d85a8602004563e`.
+
+- Validador de migración: corregida la lectura de `data-image-layout=static` desde el contenedor `.m3-tool-figure`; Chromium ya había confirmado las siete figuras en modo static. Backup: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.

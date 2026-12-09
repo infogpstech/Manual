@@ -12631,3 +12631,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 - Corregida la prueba de navegación M3: abre el nuevo acordeón de herramientas por ID y después recepción, sin asumir que recepción sigue siendo el primer acordeón.
 - QA focalizado M4 PASS tras corregir la expectativa obsoleta del título de higiene.
+
+- Corregido el parser del validador de migración: ahora lee `data-image-layout=static` desde el contenedor de cada figura y verifica la pertenencia al panel M3.
+- Backup del validador: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.

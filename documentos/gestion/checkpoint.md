@@ -3160,3 +3160,10 @@
 - QA run `48333274186`: M3 imágenes PASS, M3 baterías PASS, M4 visual PASS, axe-core PASS. La prueba de navegación falló porque usaba `.first()` para abrir recepción, asumiendo que era el primer acordeón. Ahora abre 3.1 por `aria-controls=m3-herramientas-equipamiento` y luego recepción por `aria-controls=m1_inspeccion_de_vehiculo`.
 - Se añadió verificación de apertura del panel de herramientas y de su región accesible.
 - Backup del test: `293f19ba0c5414465ef303a78d85a8602004563e`. Reejecución pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — ajuste del parser del integrador — 2026-12-09
+- El validador de migración falló al buscar `data-image-layout` en la etiqueta `img`; el atributo está correctamente en el contenedor `.m3-tool-figure`. QA Chromium ya había confirmado el atributo static en las siete figuras.
+- El parser ahora conserva el stack de contenedores y valida el atributo desde el wrapper y la pertenencia al panel desde su ID. HTML M3 sin cambios.
+- Backup del validador: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.
+- Reejecución de extracción pendiente.

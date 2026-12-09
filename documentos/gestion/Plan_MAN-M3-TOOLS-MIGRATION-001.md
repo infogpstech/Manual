@@ -50,3 +50,5 @@ Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las d
 - Integración automatizada M5→M3 alineada: el script heredado ahora valida la ubicación nueva y no reinserta contenido en M5; el workflow identifica el paso como validación de migración.
 
 - QA navegación: el test ahora verifica apertura del panel 3.1 y selecciona recepción por ID, sin asumir que recepción sigue siendo el primer acordeón.
+
+- Corregido el parser del integrador: la condición static y la pertenencia al panel se derivan del stack de contenedores, no de atributos inexistentes en la etiqueta img.

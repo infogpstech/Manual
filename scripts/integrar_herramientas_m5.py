@@ -36,13 +36,13 @@ class Audit(HTMLParser):
         if attrs.get("id"):
             self.ids.append(attrs["id"])
         if tag == "div":
-            self.div_stack.append(attrs.get("id", ""))
+            self.div_stack.append({"id": attrs.get("id", ""), "image_layout": attrs.get("data-image-layout", "")})
         if tag == "img" and attrs.get("src"):
             self.images.append({
                 "name": Path(attrs["src"]).name,
                 "alt": attrs.get("alt", "").strip(),
-                "static": attrs.get("data-image-layout") == "static",
-                "inside_tools": "m3-herramientas-equipamiento" in self.div_stack,
+                "static": any(node["image_layout"] == "static" for node in self.div_stack),
+                "inside_tools": any(node["id"] == "m3-herramientas-equipamiento" for node in self.div_stack),
             })
 
     def handle_endtag(self, tag):
