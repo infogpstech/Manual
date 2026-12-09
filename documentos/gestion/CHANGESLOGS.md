@@ -12391,3 +12391,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `assets/css/style.css`: el grupo GV300W/GV310LAU/GV58LAU y GV75W vuelve a una distribución vertical; GV75W queda debajo de la composición superior en móvil y escritorio.
 - `scripts/qa/m2-peripherals.cjs`: nueva aserción de posición vertical y proporción de ambas figuras.
 - Commits: CSS `27754d132ba88437f26f49761aee68712a755d52`; QA `70ce1dd0cd4e22f5b3636d9f1483651d80b3fc6c`.
+
+
+## 2026-12-09 — QA intermedio M2/M4
+- M2: QA Chromium PASS en 8 viewports, 0 incidencias (run `48206987637`), antes del ajuste final de distribución vertical de página 10.
+- M4: QA Chromium PASS en 7 viewports, 0 incidencias (run `48206938767`), con el bloque de extensión del arnés reubicado.
+- El ajuste posterior de CSS M2 requiere QA adicional.
