@@ -154,3 +154,11 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Workflow `48192544881` integró image16/17 y falló al ubicar image14 por ancla HTML obsoleta. Se actualizó `integrar_imagenes_recepcion_m3.py` para usar el DOM vigente, insertar image14 después de recepción y reconocer image15 ya existente por src, evitando duplicación. Commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`.
 - HTML añade aria-label al contenedor de identidad, commit `f585cfe28a2848dd8da02814c66deba50a33994a`.
 - Repetir extracción y QA; pendientes resultados.
+
+
+## MAN-M3-ORIGINAL-TESTER-001 — integración de fotos originales
+- Fuente: Word Parte III media image19 (luz tenue) e image18 (luz intensa), validadas por SHA-256 y dimensiones en artifact `parte-iii-media-selective`.
+- Script `integrar_probador_original_m3.py` creado (`a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`); sustituye recortes SVG p.34 por los dos PNG originales, orden tenue → intensa.
+- QA `m3-image-layout.cjs` actualizado para comprobar archivos originales (`8710043396435d925cc5ae397d9eb100b43970bd`).
+- Workflow con marcador exclusivo M3, evitando tocar M4/M7 (`599e8a37b848d16cc339a256736d51243fe79cb0`); activado en commit `9e901124293d55f81774e1bb4db2155da167865f`.
+- Pendiente: resultado de integración y QA responsive.
