@@ -216,3 +216,18 @@
 - **Code Review estático:** PASS; no se detectaron problemas bloqueantes en el alcance revisado. La modificación productiva se limita a la clase/distintivos de la tabla 2.3 y a sus anchos CSS.
 - **Prueba visual real en navegador:** pendiente; no se declara validación de render ni aprobación visual en dispositivos.
 - **Commits:** auditoría `806524a34a0c659bb358f52c01dfcbd549cc615c`; HTML `ada1d8482bfbfd7227d6c5c7d07c0ee7cfe5249b`; CSS `525d8c88458c7b09d19dedc6b87971edb063ce59`.
+
+
+### MAN-M2-GV58LAU-COLOR-TABLE-001 — auditoría
+
+- **Módulo/sección:** Módulo 2, apartado «Modelo GV58LAU», subsección «Código de Colores GV58LAU».
+- **Archivos inspeccionados:** `modulos/modulo2.html`, `assets/css/style.css`, `documentos/gestion/NORMAS_DESARROLLO.md`, `README.txt`, `documentos/gestion/Norma_editorial_pies_imagen.md` y `documentos/gestion/Regla_visual_imagenes_referencia.md`.
+- **Respaldo de referencia (blobs íntegros):** HTML `84e86abf29625102f1a8a5bfe705bbc5d6d89020`; CSS `44e5bd5a15b02b75447a545a477135e22d2c7c12`.
+- **Hallazgo:** la asignación de los seis conductores del GV58LAU se presenta como una lista de dos columnas dentro de un bloque gris con estilos en línea. Su tratamiento visual no coincide con las tablas técnicas ya normalizadas en el mismo módulo.
+- **Datos que deben conservarse literalmente en su sentido:** Blanco — Ignición; Rojo — Positivo (+), con la aclaración de rango 8–32 V y confirmación en etiqueta/ficha técnica de la revisión exacta; Negro — Negativo (-); Naranja — Pánico; Amarillo — Apertura; Verde — Bloqueo.
+- **Acción definida:** sustituir únicamente la lista y su contenedor visual por una tabla semántica de dos columnas («Color» y «Función»), reutilizando `.m2-other-pins-table` para compartir encabezado oscuro, filas alternas, bordes, radios, tipografía compacta y adaptación móvil.
+- **Estilo complementario:** aplicar una clase específica para las proporciones de dos columnas; no reutilizar los anchos de cuatro columnas ni modificar la tabla de pines anterior. Mantener los nombres de color como texto para no añadir muestras cromáticas que puedan interpretarse como especificación física del aislamiento.
+- **Límites:** no modificar el párrafo introductorio, la imagen del GV58LAU, la advertencia posterior, otras tablas ni asignaciones. No validar ni ampliar por cuenta propia la especificación eléctrica.
+- **Verificaciones previstas:** seis filas y dos encabezados; conservación de las seis asignaciones y de la aclaración 8–32 V; referencia de imagen, texto alternativo y posición sin cambios; diff acotado; CSS balanceado.
+- **Normativa del repositorio:** `NORMAS_DESARROLLO.md` está protegido y no se modifica. El archivo `Normas_repositorio.md` y el documento `Tareas_Activas.md` no aparecen en el árbol de esta rama; no se inventa su contenido ni se reemplazan por archivos homónimos.
+- **Estado:** auditoría concluida; implementación pendiente.
