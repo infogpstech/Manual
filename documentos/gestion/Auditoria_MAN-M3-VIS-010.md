@@ -76,3 +76,10 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - La integración de image16/17 ya pasa y omite commit duplicado. La siguiente etapa falló porque `integrar_imagenes_recepcion_m3.py` esperaba una estructura anterior del HTML para insertar image14.
 - Se actualizó el script para insertar image14 tras la lista de recepción, reconocer image15 existente por src y validar el alt vigente: commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`.
 - HTML agrega aria-label al contenedor de identidad: `f585cfe28a2848dd8da02814c66deba50a33994a`. Nuevo workflow pendiente.
+
+
+## MAN-M3-ORIGINAL-TESTER-001 — medios originales Word Parte III
+- Artifact `parte-iii-media-selective` confirma image19.png (796×325, SHA-256 cc6f9355…75a1cb) para luz tenue e image18.png (1607×656, SHA-256 6dca5536…c8cb8e9) para luz intensa.
+- Se creó el integrador `scripts/integrar_probador_original_m3.py` para sustituir los dos recortes SVG de p.34 por PNG originales en el orden tenue → intensa; verifica integridad, dimensiones y alt/caption. Commit `a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`.
+- Workflow aislado M3 para aplicar el cambio sin modificar M4/M7: `599e8a37b848d16cc339a256736d51243fe79cb0`; activación `9e901124293d55f81774e1bb4db2155da167865f`.
+- QA actualizado para comprobar los originales, commit `8710043396435d925cc5ae397d9eb100b43970bd`. Resultado pendiente.
