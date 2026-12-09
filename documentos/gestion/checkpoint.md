@@ -2667,3 +2667,8 @@
 - Se registraron hallazgos por página 23–37, incluyendo orden, posición, escala, proporción, alineación y distribución. Se identificaron ajustes para páginas 27–34 y 35; se conservaron los recursos de p.23 que ya respetaban el recorte y flujo.
 - Las páginas 35–36 de cableado permanecen en M5; página 37 de higiene/limpieza permanece en M6.
 - Pendiente: actualizar plan, tarea y changelog; revisar sintaxis/diff y ejecutar QA renderizado cuando haya un medio disponible.
+
+
+### MAN-M3-VISUAL-003 — plan visual actualizado (2026-12-08)
+- Plan ampliado con fase de fidelidad visual, criterios por grupo de imágenes y QA pendiente: `Plan_MAN-M3-SOURCE-SEQ-004.md`, commit `e7a25859c65b7b31fff0e651749a11070acf58c0`.
+- Continúa pendiente ejecutar renderizado de navegador y revisar capturas reales en escritorio y móvil.
