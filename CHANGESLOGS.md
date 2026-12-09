@@ -1,3 +1,7 @@
+## 2026-12-09 — MAN-M2-CONTEXT-001 / ajuste final de jerarquía y ancho
+- Se establece el encabezado 1.1 como subapartado de «1. Clasificación y capacidades» y se amplía la galería inicial al 100 % del ancho disponible del panel, manteniendo límites responsivos.
+- Se corrige un delimitador de formato en la referencia al archivo del checkpoint. Sin cambios adicionales de contenido o recursos.
+
 ## 2026-12-09 — MAN-M2-CONTEXT-001 / implementación
 - `modulos/modulo2.html`: se integró la introducción y clasificación de capacidades con el desarrollo existente de localización, telemetría, sensores, control, seguridad y comunicación.
 - Se corrigió la jerarquía: 1. Clasificación y capacidades; 1.1. Unidades descontinuadas y reemplazo técnico; 1.2. Protocolo ante unidades obsoletas; 2. Unidades actualmente en uso.

@@ -6,7 +6,7 @@
 - **HEAD de partida de implementación:** `34010c8e2f696082a31b2d2ce4aae5a006b92d73`.
 - **Norma permanente:** CONTEXT-001 en `documentos/gestion/Norma_contextual_contenido.md`. Cuando se detecte contenido fuera de su tema contextual, debe reubicarse e integrarse en la explicación correspondiente, corregir jerarquía/numeración y registrarse; no modificar `NORMAS_DESARROLLO.md`.
 - **Tarea:** MAN-M2-CONTEXT-001 — completar contenido de modelos GPS y corregir presentación de imágenes de generaciones anteriores.
-- **Fuentes cotejadas:** `documentos/fuentes/manual/manual.html`, páginas 9–10; contenido actual de `modulos/modulo2.html); imagen compuesta y recurso GMT100.
+- **Fuentes cotejadas:** `documentos/fuentes/manual/manual.html`, páginas 9–10; contenido actual de `modulos/modulo2.html`; imagen compuesta y recurso GMT100.
 - **Cambio textual:** se integró la introducción «II - Modelos de GPS y sus funciones», selección por arquitectura eléctrica y requerimientos del servicio, síntesis de capacidades y sus detalles con el contenido existente. Se conserva la explicación de localización, telemetría, sensores, control, seguridad y audio.
 - **Jerarquía:** 1. Clasificación y capacidades; 1.1. Unidades descontinuadas y reemplazo técnico; 1.2. Protocolo ante unidades obsoletas; 2. Unidades actualmente en uso.
 - **Cambio gráfico:** imagen 1 se presenta completa y adaptable al ancho disponible, sin recorte ni desbordamiento horizontal. Se retira imagen 2 porque duplica el GMT100 ya incluido en la imagen compuesta 1.
