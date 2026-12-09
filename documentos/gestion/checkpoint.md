@@ -2382,3 +2382,11 @@
 - El workflow falló después en el script de recepción/identidad por rutas de gestión inexistentes (`Auditoría.md`, `Tareas_activas_6.md`, `Plan_implementacion_UX058.md`). Se corrigieron a los registros vigentes M3 en script commit `4ff4e51f777c9d0a7d07765cf629ad166668a042`.
 - Workflow de reintento activado con marcador en commit `888878fee71d7d47ba1e01e9c227937e765641aa`; run nuevo pendiente.
 - QA Chromium de imágenes originales pendiente; M3 permanece abierto.
+
+
+## Corrección MAN-M2-PERIF-002 — secuencia global del manual (2026-12-09)
+- La lectura completa del índice y páginas fuente confirmó que el botón de pánico aparece antes del apartado 6.10; por eso debe permanecer antes de antena, micrófono, parlante y buzzer.
+- Orden final implementado: botón de pánico → antena GPS externa → servicio de micrófono → servicio de parlante → buzzer → sensores.
+- Se conserva dentro del bloque del botón de pánico la explicación de su funcionamiento y sus ubicaciones; no se debe confundir esa lista con la ubicación del GPS.
+- HTML: `645805d744b8bd194e12c1c24c796bfdbffc2fc0`; QA: `e4378dc6251eb74d04fc097f29ef16c81ef1f245`.
+- Verificación estática contra `manual.html`: el botón de pánico precede al encabezado 6.10; los seis encabezados web aparecen en el orden final. QA Chromium pendiente.
