@@ -2702,3 +2702,9 @@
 - La revisión de expectativas del QA identificó que la regla de apilado de pasos impares se aplicaba hasta 850 px, mientras que el test espera dos columnas en 768 px. El apilado de esos pasos se restringió a 700 px; tablet conserva la alternancia de imagen/texto.
 - CSS commit: `6fb8081b265f4e73b9d9d7885d0766197858999c`; blob previo `81c3191a14fab538cd0d3c85af06ffeb08b9fd8c`; blob nuevo `7ee9a267cb868351172adcbe0f8e2b3966100a1f`.
 - QA de batería/responsive debe validarse sobre este último estado.
+
+
+### MAN-M3-VISUAL-003 — reauditoría de QA responsive
+- Auditoría complementada con el FAIL inicial y sus causas verificadas en el script: commit `dfcbcb4dab3c78441bb07e0675c21619344d3769`.
+- Correcciones responsive ya incorporadas en CSS commits `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
+- Reejecución de QA focalizado y suite responsive sobre el último commit aún pendiente.
