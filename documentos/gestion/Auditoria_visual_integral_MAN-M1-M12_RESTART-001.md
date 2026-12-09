@@ -289,3 +289,12 @@
 - **Alcance:** sustituir únicamente el texto del párrafo de advertencia. Conservar el icono, la estructura, la ubicación y el resto del contenido del módulo.
 - **Respaldo previo:** blob exacto de `modulos/modulo2.html`: `4e5ec6d0b569caca423612064c028dadcb07447b`.
 - **Estado:** hallazgo auditado; implementación en curso.
+
+#### Resolución MAN-M2-GV75W-NEGATIVE-CONNECTOR-001
+
+- **Implementación:** se reemplazó únicamente el párrafo de la advertencia final del GV75W. El texto ahora identifica el defecto en el contacto del pin negativo, indica realizar derivaciones o puentes para sortearlo y prohíbe retirar/eliminar el conector.
+- **Conservación:** se mantuvieron el icono de advertencia, la estructura HTML, la ubicación, la imagen GV75W y el resto del contenido del módulo.
+- **Comparación:** PASS — el archivo resultante coincide exactamente con el respaldo previo tras aplicar solo la sustitución del párrafo solicitado.
+- **Prueba visual en navegador:** no realizada; no se declara validación visual.
+- **Respaldo exacto previo:** `modulos/modulo2.html` blob `4e5ec6d0b569caca423612064c028dadcb07447b`.
+- **Commit HTML:** `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
