@@ -3271,3 +3271,6 @@
 
 
 - MAN-M5-CLOSE-002: compactado el aviso rojo de M5 §5.3 para conservar solo criterios de suspensión, sin duplicar el detalle de probador/multímetro de M1 §1.4. Matriz actualizada: Parte III herramientas → M1 §1.4; VI.3 relé por voltaje → M7.
+
+
+- Se creó `documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, archivo referenciado por el integrador ST-907 y por el workflow de extracción, que faltaba en la rama y provocaba FileNotFoundError después de completar la extracción de fuentes. La nota registra el estado estático vigente sin declarar QA visual M11 aprobado.
