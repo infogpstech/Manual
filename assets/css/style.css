@@ -172,7 +172,7 @@
 .img-container.img-identificacion-vehiculo img{
  height:auto;
  width:auto;
- max-width:min(100%,680px);
+ max-width:min(100%,780px);
  max-height:min(82vh,900px);
  object-fit:contain
 }
@@ -189,7 +189,7 @@
 .img-container.img-formulario-orden img{
  height:auto;
  width:auto;
- max-width:min(100%,680px);
+ max-width:min(100%,780px);
  max-height:min(82vh,900px);
  object-fit:contain
 }
@@ -197,7 +197,7 @@
 .img-container.img-formato-orden-trabajo img{
  height:auto;
  width:auto;
- max-width:min(100%,680px);
+ max-width:min(100%,780px);
  max-height:min(82vh,900px);
  object-fit:contain
 }
@@ -223,7 +223,7 @@
 }
 
 /* MAN-UX-RECEPTION-IMG-009F — formato anotado de orden de trabajo */
-.img-container.img-formato-orden-trabajo img{max-width:min(100%,680px)}
+.img-container.img-formato-orden-trabajo img{max-width:min(100%,780px)}
 
 
 /* MAN-UX-PARTV-QR-010 — reproductores de video adaptables */
@@ -951,13 +951,6 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m3-tester-photo{width:100%;max-width:410px}
 .m3-tester-photo img{width:100%;height:auto}
 
-/* Páginas 24–26 y 29: límites de tamaño coherentes con el ancho de las láminas */
-.img-container.img-area-aseguramiento img,
-.img-container.img-procedimiento-recepcion img,
-.img-container.img-protocolo-inspeccion-visual img,
-.img-container.img-identificacion-vehiculo img,
-.img-container.img-formulario-orden img,
-.img-container.img-formato-orden-trabajo img{max-width:min(100%,780px)}
 .img-container.img-m3-functions{max-width:760px}
 .img-container.img-m3-functions img{width:100%;max-width:760px;height:auto}
 
