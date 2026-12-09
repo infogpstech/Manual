@@ -25,215 +25,8 @@
     <h1>3. Herramientas y equipamiento técnico</h1>
    </header>
    <main>
-    <button id="m3-tools-heading" class="accordion" type="button" aria-expanded="false" aria-controls="m3-herramientas-equipamiento">3.1. Herramientas y equipamiento técnico</button>
-<div class="panel" id="m3-herramientas-equipamiento" role="region" aria-labelledby="m3-tools-heading">
-<div class="text-block">
-     
-      <p>
-       Una vez identificados los distintos modelos de dispositivos GPS y sus funciones técnicas, procederemos a enumerar el equipo necesario para una instalación profesional.
-      </p>
-      </div>
-<div class="text-block"><h2 id="m3-multimetro-digital">Multímetro digital</h2>
-      <p>Instrumento de medición utilizado para comprobar magnitudes eléctricas como voltaje, resistencia y continuidad. En el trabajo de instalación GPS, permite verificar señales y revisar conexiones antes de intervenir el cableado del vehículo.</p>
-      <div class="img-container m3-tool-figure" data-image-layout="static">
-       <img src="../assets/images/m5_multimetro_digital.svg" alt="Ilustración vectorial original de un multímetro digital con pantalla, selector y puntas de prueba roja y negra."/>
-      </div>
-      <p><em>Ilustración referencial; el diseño y las funciones pueden variar según el modelo.</em></p>
-      <div class="warning-box">
-       <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
-       <div>
-        <strong>PRECAUCIÓN:</strong>
-        <p>Seleccionar la función y los bornes adecuados antes de medir. Las mediciones de resistencia y continuidad se realizan únicamente con el circuito desenergizado y aislado según el procedimiento del fabricante. La medición de corriente requiere un circuito energizado y el multímetro conectado en serie, nunca en paralelo con la batería o la fuente de alimentación.</p>
-       </div>
-      </div>
-      
-       <h3>Medición de consumo de corriente</h3>
-       <p>Para medir el consumo de un dispositivo, el multímetro debe incorporarse en serie con el circuito, de modo que la corriente pase a través del instrumento. Antes de conectar, confirme que el equipo admite corriente continua, revise el límite de medición y el estado del fusible interno, y coloque la punta roja en el borne de corriente indicado por el fabricante.</p>
-       <ul>
-        <li>Desenergice el circuito antes de cambiar las puntas o abrir la conexión donde se insertará el instrumento.</li>
-        <li>Seleccione inicialmente el rango más alto disponible y reduzca la escala solo si la lectura y el límite del equipo lo permiten.</li>
-        <li>No conecte el multímetro en modo amperímetro directamente entre los bornes positivo y negativo de la batería: provocaría un cortocircuito y puede causar daños o lesiones.</li>
-        <li>No utilice el multímetro convencional para medir corrientes elevadas de arranque ni exceda su capacidad. Para consumos altos, utilice una pinza amperimétrica adecuada o derive la medición a personal calificado.</li>
-        <li>Para evaluar consumo en reposo, respete el tiempo de espera y las condiciones de reposo indicadas por el fabricante del vehículo; módulos activos pueden alterar la lectura.</li>
-       </ul>
-       <p>Al terminar, desenergice el circuito, retire el instrumento y devuelva la punta roja al borne de voltaje/resistencia antes de realizar otras mediciones. Así se evita una lectura posterior de voltaje con el multímetro configurado accidentalmente para corriente.</p>
-      
-      </div>
-<div class="text-block"><h2>
-       Probador de línea
-      </h2>
-      <p>
-       Este tipo de herramienta es comúnmente utilizado en trabajos de electricidad automotriz, como en la instalación de dispositivos GPS, para verificar la presencia de voltaje en los cables y conexiones del vehículo.
-     Usos en la Instalación de GPS:
-     Verificación de Corriente: Se utiliza para verificar los cables que suministran corriente constante y aquellos que se activan solo al encender el vehículo y las funciones que se activan con un pulso negativo o positivo, como el bloqueo y la apertura. Esto es crucial para conectar el GPS a una fuente de energía adecuada.
-     Identificación de Tierra: Ayuda a encontrar los puntos de tierra correctos, asegurando que el dispositivo GPS esté adecuadamente conectado.
-     Detección de Fallas: Puede emplearse para revisar si una conexión está fallando, lo que es útil en tareas de diagnóstico o mantenimiento preventivo.
-      </p>
-      <h3>Tipos y limitaciones</h3>
-      <p>Existen probadores digitales y probadores con lámpara incandescente. Los digitales permiten identificar señales sin aplicar la misma carga que una lámpara tradicional, pero algunos modelos básicos pueden no reconocer correctamente pulsos negativos de apertura o mostrar presencia de tensión en una línea que no alcanza el nivel requerido por el dispositivo. Por ello, una lectura del probador no sustituye la comprobación con un multímetro.</p>
-      <p>La lámpara incandescente puede ofrecer una referencia visual aproximada de la tensión según la intensidad de iluminación, pero su consumo representa una carga sobre el circuito. No debe utilizarse indiscriminadamente en vehículos modernos: puede afectar salidas electrónicas, módulos de control o redes multiplexadas, e incluso activar sistemas sensibles si se aplica sobre un circuito inadecuado.</p>
-      <h3>Uso y precauciones</h3>
-      <ul>
-       <li>Utilice el probador únicamente en circuitos cuya función y características conozca, como líneas convencionales de alimentación o señales análogas compatibles.</li>
-       <li>Confirme las mediciones críticas con un multímetro digital antes de realizar cortes, empalmes o conexiones permanentes.</li>
-       <li>No utilice una lámpara incandescente sobre líneas de comunicación CAN/LIN, circuitos de airbags ni salidas electrónicas de módulos de control.</li>
-       <li>Ante una señal desconocida, multiplexada o controlada electrónicamente, detenga la prueba y consulte el diagrama y el procedimiento del fabricante.</li>
-      </ul>
-      <h3>Criterios para suspender la intervención</h3>
-      <p>Antes de conectar o modificar un circuito, confirme su función mediante el diagrama y el procedimiento aplicable al vehículo. Suspenda el trabajo si no puede identificar con certeza el conductor, si no existe documentación suficiente, si la medición requiere una herramienta o método no autorizado, o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN ni salidas de módulos de control.</p>
-      <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal autorizado para ese tipo de vehículo. No continúe por ensayo ni sustituya la documentación del fabricante por el color o la ubicación del conductor.</p>
-     
-     <div class="img-container m3-tool-figure" data-image-layout="static">
-      <img src="../assets/images/m1_herramientas_necesarias_1.png" alt="Probador de línea automotriz con punta metálica, mango transparente y cable de conexión."/>
-     </div>
-     
-     
-      </div>
-<div class="text-block"><h2>
-       Destornilladores
-      </h2>
-      <p>
-       Herramientas básicas para desmontar paneles o partes del vehículo donde se instalará el dispositivo GPS. En la mayoría de los casos, se utilizan desarmadores de punta de cruz (Phillips) para desmontar paneles y piezas del vehículo. También pueden requerirse puntas Torx, hexagonales, desarmadores planos y juegos de cubos de distintas medidas, según los sujetadores del vehículo. Seleccione cada herramienta después de identificar el tipo y tamaño de fijación; no asuma medidas específicas por marca o año sin consultar la documentación del modelo. En paneles sujetos con clips de presión, prefiera herramientas plásticas de desmontaje para evitar dañar molduras o sujetadores.
-      </p>
-      <h3>Uso correcto</h3>
-      <ul>
-       <li>Seleccione el tipo y tamaño de desarmador adecuado para cada tornillo o sujetador.</li>
-       <li>Identifique los puntos de fijación, los tornillos ocultos y los clips de presión antes de desmontar el panel.</li>
-       <li>Utilice el desarmador plano únicamente en tapas o puntos de fijación diseñados para esa herramienta. Para liberar clips de presión y molduras, prefiera herramientas plásticas de desmontaje.</li>
-       <li>Aplique fuerza de manera controlada y utilice herramientas plásticas de desmontaje cuando sea posible.</li>
-      </ul>
-      <h3>Precauciones</h3>
-      <ul>
-       <li>Evite utilizar desarmadores metálicos directamente sobre superficies visibles sin protección.</li>
-       <li>No utilice el desarmador como palanca excesiva ni emplee cinceles o herramientas de impacto para desmontar paneles o clips; puede deformar molduras y dañar componentes cercanos.</li>
-       <li>Mantenga un agarre firme y la trayectoria de la herramienta alejada de las manos; si se desliza, puede provocar lesiones en dedos o manos.</li>
-      </ul>
-      <div class="img-container m3-tool-figure" data-image-layout="static">
-       <img src="../assets/images/m1_herramientas_necesarias_2.png" alt="Tipos de puntas de desarmador: plana, cabinet, Phillips, combinada, cuadrada, Torx y hexagonal."/>
-      </div>
-      </div>
-<div class="text-block"><h2>
-       Navaja o cúter
-      </h2>
-      <p>
-       Es una herramienta de corte versátil y esencial en la instalación de dispositivos GPS y en otros trabajos de electricidad automotriz. Se utiliza para acceder a los cables dentro de las guardas plásticas (tubings), retirar el aislamiento externo, cortar cinta aislante, material termocontraíble y cinchos plásticos, abrir fundas protectoras de cableado, preparar áreas para empalmes y realizar ajustes en los materiales de instalación. Su diseño permite trabajar en espacios reducidos, siempre con cortes controlados.
-      </p>
-      <h3>Uso correcto</h3>
-      <ul>
-       <li>Realice cortes superficiales y progresivos al retirar la cubierta externa; oriente la hoja en dirección opuesta al cuerpo y al cableado interno.</li>
-       <li>Utilice solo la longitud necesaria de la hoja y, de ser posible, un cutter retráctil con bloqueo de seguridad.</li>
-      </ul>
-      <h3>Precauciones</h3>
-      <ul>
-       <li>No realice cortes profundos sobre arneses sin conocer la ubicación de los cables internos.</li>
-       <li>Evite dañar líneas de comunicación CAN, fibra óptica o cables coaxiales durante el corte de los recubrimientos.</li>
-       <li>No identifique líneas CAN, coaxiales o de fibra óptica únicamente por su color, grosor o apariencia. Confirme su función mediante las etiquetas, conectores y el diagrama de servicio del fabricante. No las corte, perfore, empalme ni pruebe con un probador de línea si no existe un procedimiento autorizado para ese circuito; si no puede identificarlas con certeza, detenga la intervención y solicite apoyo.</li>
-       <li>Evite apoyar la herramienta sobre módulos electrónicos, bolsas de aire o superficies delicadas.</li>
-       <li>Mantenga la mano que sujeta el cable fuera de la trayectoria de corte; un deslizamiento de la hoja puede provocar lesiones en manos o dedos.</li>
-      </ul>
-     <div class="img-container m3-tool-figure" data-image-layout="static">
-      <img src="../assets/images/m1_herramientas_necesarias_4.png" alt="Navaja o cutter retráctil para cortar materiales."/>
-     </div>
-      </div>
-<div class="text-block"><h2>
-       Pelacables
-      </h2>
-      <p>
-       Es una herramienta fundamental en trabajos eléctricos y, en particular, en la instalación de dispositivos GPS. Su función principal es retirar de manera segura y precisa el aislamiento de los cables sin dañar los conductores internos, permitiendo así realizar conexiones limpias y seguras. El uso adecuado del desguarnizador ayuda a conservar la integridad del conductor y reduce el riesgo de falsos contactos, calentamiento y fallas eléctricas posteriores.
-      </p>
-      <h3>Uso correcto</h3>
-      <ul>
-       <li>Seleccione la ranura adecuada según el grosor del cable que va a trabajar.</li>
-       <li>Coloque el cable firmemente, aplique presión moderada y retire únicamente la cantidad necesaria de aislamiento.</li>
-       <li>Compruebe que los filamentos internos no presenten cortes, marcas ni daños.</li>
-       <li>Conserve la mayor cantidad posible de filamentos del conductor, especialmente en las líneas de alimentación y tierra, para mantener una buena capacidad de conducción eléctrica.</li>
-      </ul>
-      <h3>Precauciones</h3>
-      <ul>
-       <li>No utilice cuchillas, dientes ni herramientas improvisadas para retirar el aislamiento.</li>
-       <li>Evite retirar demasiado aislamiento, ya que el conductor expuesto puede tocar partes metálicas y provocar cortocircuitos.</li>
-      </ul>
-     <div class="img-container m3-tool-figure" data-image-layout="static"><img src="../assets/images/m1_herramientas_necesarias_5.png" alt="Pelacables o desguarnizador de mangos negros y amarillos."/></div>
-      </div>
-<div class="text-block"><h2>
-       Remachadora
-      </h2>
-      <p>
-       Herramienta utilizada para realizar conexiones eléctricas seguras al crimpar o remachar terminales y conectores en los cables. Posee muescas ajustables para adaptarse a distintos tamaños de terminales y calibres de cables, aplicando presión para asegurar una unión mecánica y eléctrica confiable.
-      </p>
-      <h3>Uso correcto</h3>
-      <ul>
-       <li>Seleccione la cavidad adecuada según el calibre del cable, el tamaño del terminal y el tipo de conector utilizado.</li>
-       <li>Utilice la remachadora para instalar terminales de ojo, horquilla o pala, conectores rápidos y preparar conexiones de alimentación, tierra, relés y fusibles.</li>
-       <li>Compruebe que el terminal quede firme y que el crimpeado no haya cortado ni debilitado los filamentos.</li>
-      </ul>
-      <h3>Precauciones</h3>
-      <ul>
-       <li>No utilice terminales de tamaño incorrecto ni aplique presión excesiva.</li>
-       <li>Un crimpeado incorrecto puede provocar falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes o desconexión del terminal por las vibraciones del vehículo.</li>
-       <li>No reutilice terminales previamente crimpeados; pueden perder su capacidad de sujeción.</li>
-       <li>Proteja la conexión contra humedad, vibración y corrosión con aislamiento adecuado, cinta automotriz o tubo termocontraíble, según corresponda.</li>
-      </ul>
-     
-      
-<div class="img-container m3-tool-figure" data-image-layout="static"><img src="../assets/images/m1_herramientas_necesarias_6.png" alt="Pinza de corte diagonal con mangos aislados."/></div>
-</div>
-<div class="text-block"><h2>
-       Otras herramientas
-      </h2>
-      <p>Además de las herramientas descritas anteriormente, se identifican los siguientes elementos complementarios:</p>
-      <ul>
-       <li>Llave de ratchet.</li>
-       <li>Juego de llaves fijas milimétricas.</li>
-       <li>Palanca saca seguros.</li>
-      </ul>
-     
-     
-     <div class="img-container m3-tool-figure" data-image-layout="static">
-      <img src="../assets/images/m1_herramientas_necesarias_3.png" alt="Llave de ratchet, juego de llaves fijas milimétricas y palanca para retirar seguros plásticos."/>
-     </div>
-     
-      <div class="warning-box">
-       <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/>
-       <div>
-        <strong>
-         IMPORTANTE:
-        </strong>
-        <p>
-         Se deben mantener las herramientas en óptimas condiciones para realizar una instalación adecuada.
-        </p>
-       </div>
-      </div>
-      </div>
-<div class="text-block">
-<h2 id="m3-preparacion-materiales-herramientas" data-toc-label="Preparación logística y materiales">3.1.1. Preparación logística y materiales</h2>
-      <p>
-       Antes de iniciar la recepción del vehículo, comprobar que el kit de instalación y todos los insumos estén completos y disponibles en la mesa de trabajo. Si falta alguno de los elementos requeridos, no iniciar el servicio hasta completar el kit.
-      </p>
-      <ul>
-       <li>Dispositivo GPS correspondiente al vehículo (serie GV300, GV58LAU o GV75W, según corresponda).</li>
-       <li>Arnés eléctrico del dispositivo GPS.</li>
-       <li>Orden de trabajo impresa o digital con los datos de instalación.</li>
-       <li>Herramientas necesarias, limpias y operativas.</li>
-       <li>Materiales consumibles: cinta aislante de alta calidad, conectores, fusibles y bridas plásticas para sujeción.</li>
-       <li>Terminales de ojo u horquilla para las conexiones de tierra.</li>
-       <li>Relé de cinco pines con su arnés para el bloqueo del motor.</li>
-       <li>Pulsador de señal negativa para el botón de pánico (SOS).</li>
-      </ul>
-     </div>
-          <div class="img-container img-m3-materials" data-image-layout="static">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_1.png" alt="Materiales consumibles para instalación: cinta aislante, bridas plásticas y cinta doble cara."/>
-     </div>
-     <div class="img-container img-m3-materials" data-image-layout="static">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_2.png" alt="Tipos de terminales eléctricos: terminal hembra, terminal de unión y terminal de anillo."/>
-     </div>
-     <div class="img-container img-m3-materials" data-image-layout="static">
-       <img src="../assets/images/m1_inspeccion_de_vehiculo_3.png" alt="Tubo de adhesivo instantáneo para uso durante la instalación."/>
-     </div>
-
-</div>
 <button class="accordion" type="button">
-     3.2. Recepción y preparación para la instalación
+     3.1. Recepción y preparación para la instalación
     </button>
     <div class="panel" id="m1_inspeccion_de_vehiculo">
      <div class="text-block">
@@ -252,7 +45,7 @@
       </ol>
       <p>A continuación, se presentan las instrucciones para la aproximación profesional y la recepción del vehículo antes de instalar el dispositivo GPS.</p>
       </div>
-<button class="accordion" type="button" aria-expanded="false" aria-controls="m3-formularios-recepcion">3.2.1. Formularios de recepción</button>
+<button class="accordion" type="button" aria-expanded="false" aria-controls="m3-formularios-recepcion">3.1.1. Formularios de recepción</button>
      <div class="panel" id="m3-formularios-recepcion">
      <div class="text-block">
       <h2  id="m3-formulario-orden-trabajo" data-toc-label="2. Formulario de Orden de Trabajo">Formulario de Orden de Trabajo</h2>
@@ -292,7 +85,7 @@
 
      </div>
           <div class="text-block">
-<h2 id="m3-aproximacion-cliente" data-toc-label="3. Aproximación inicial con el cliente">3.2.2. Aproximación inicial con el cliente</h2>
+<h2 id="m3-aproximacion-cliente" data-toc-label="3. Aproximación inicial con el cliente">3.1.2. Aproximación inicial con el cliente</h2>
       <p>Es fundamental seguir un protocolo de acercamiento profesional para establecer confianza y cortesía desde el primer contacto. Este proceso es aplicable tanto para clientes que visitan el taller como para citas a domicilio.</p>
       <ol class="m3-source-steps">
        <li>
@@ -321,14 +114,14 @@
        <img src="../assets/images/m3_procedimiento_recepcion_vehiculo.webp" alt="Infografía del procedimiento de recepción del vehículo: acercamiento cordial al cliente, saludo y presentación, solicitud de llaves o control y acompañamiento durante la inspección visual."/>
       </div>
 <div class="text-block">
-      <h2 id="m3-identificacion-vehiculo" data-toc-label="4. Confirmación de identidad del vehículo">3.2.3. Confirmación de identidad del vehículo</h2>
+      <h2 id="m3-identificacion-vehiculo" data-toc-label="4. Confirmación de identidad del vehículo">3.1.3. Confirmación de identidad del vehículo</h2>
       <p>Antes de continuar con la recepción, compare la información de la Orden de Trabajo y los documentos del vehículo con la unidad física. Confirme los seis datos de identificación:</p>
       <ul><li>Marca o fabricante.</li><li>Modelo o línea específica.</li><li>Color del vehículo.</li><li>Año de fabricación.</li><li>Número de placa.</li><li>Número de identificación vehicular (VIN).</li></ul>
       <p>Si alguno de estos datos no coincide, detenga la recepción y no inicie la instalación. Registre la discrepancia en la Orden de Trabajo y repórtela al supervisor o responsable correspondiente. Continúe únicamente después de confirmar la identidad y recibir la indicación autorizada.</p>
       <div class="img-container img-identificacion-vehiculo" data-image-layout="static" role="group" aria-label="Infografía de los seis datos de identificación del vehículo"><img src="../assets/images/m3_identificacion_vehiculo.webp" alt="Infografía de los seis datos para confirmar la identidad del vehículo: marca, modelo, color, año, placa y VIN, con la indicación de comparar la Orden de Trabajo con el vehículo físico." loading="lazy" decoding="async"/></div>
      </div>
      <div class="text-block">
-<h2  id="m3-recepcion-vehiculo" data-toc-label="5. Asegurar el área de trabajo">3.2.4. Asegurar el área de trabajo</h2>
+<h2  id="m3-recepcion-vehiculo" data-toc-label="5. Asegurar el área de trabajo">3.1.4. Asegurar el área de trabajo</h2>
       <h3>Disponibilidad del Vehículo para la Instalación:</h3>
       <p>
        En algunos casos el vehículo puede no estar disponible, para ello es importante confirmar que el vehículo esté libre y no esté sometido a otros trabajos (reparación mecánica, lavado o instalación de accesorios).
@@ -351,12 +144,12 @@
       
 </div>
 <div class="text-block">
-      <h2 id="m3-protocolo-inspeccion-visual" data-toc-label="6. Protocolo de inspección visual interior">3.2.5. Protocolo de inspección visual interior</h2>
+      <h2 id="m3-protocolo-inspeccion-visual" data-toc-label="6. Protocolo de inspección visual interior">3.1.5. Protocolo de inspección visual interior</h2>
       <p>Antes de intervenir el vehículo, realice una inspección visual interna para registrar el estado inicial del habitáculo, sus componentes, las pertenencias visibles del cliente y cualquier daño, desgaste o faltante. Documente las anomalías en la Orden de Trabajo y tome evidencia fotográfica conforme al procedimiento autorizado.</p>
       <div class="img-container img-protocolo-inspeccion-visual" data-image-layout="static"><img src="../assets/images/m3_protocolo_inspeccion_visual_interior.webp" alt="Infografía de inspección visual interior con ocho componentes: tablero de instrumentos; paneles y cubiertas plásticas; empaques de puertas; asientos y alfombrado; consola central y revestimientos; tapicería del techo; palanca de cambios; parabrisas interior. También muestra el registro de pertenencias del cliente y la evidencia fotográfica de daños o faltantes." loading="lazy" decoding="async"/></div>
      </div>
      <div class="text-block m3-ignition-flow">
-      <h2 id="m3-encendido-verificacion-inicial" data-toc-label="7. Procedimiento de encendido y verificación inicial">3.2.6. Procedimiento de encendido y verificación inicial</h2>
+      <h2 id="m3-encendido-verificacion-inicial" data-toc-label="7. Procedimiento de encendido y verificación inicial">3.1.6. Procedimiento de encendido y verificación inicial</h2>
       <ol class="procedure-steps" aria-label="Flujo secuencial de encendido y verificación inicial">
        <li class="procedure-step">
         <div class="procedure-step__content">
@@ -432,7 +225,7 @@
       <p>Después de arrancar el motor, registre en la Orden de Trabajo los testigos que permanezcan encendidos y comunique cualquier anomalía al responsable.</p>
      </div>
      <div class="text-block">
-      <h2 id="m3-verificacion-testigos" data-toc-label="6. Verificación de testigos en el tablero">3.2.7. Verificación de testigos en el tablero</h2>
+      <h2 id="m3-verificacion-testigos" data-toc-label="6. Verificación de testigos en el tablero">3.1.7. Verificación de testigos en el tablero</h2>
       <p>
        IV. Verificación de Testigos en el Tablero.
      - Inspeccionar cuidadosamente el tablero y observar si hay algún testigo encendido.
@@ -448,7 +241,7 @@
        <li>Presión de aceite.</li>
       </ul>
       <p>Registrar en la orden de trabajo cualquier testigo que permanezca encendido después del arranque, indicando su nombre o símbolo. Esta revisión documenta el estado inicial del vehículo; no sustituye un diagnóstico mecánico o electrónico.</p>
-      <h2 id="m3-verificacion-funciones-electricas" data-toc-label="7. Verificación de funciones eléctricas">3.2.8. Verificación de funciones eléctricas</h2>
+      <h2 id="m3-verificacion-funciones-electricas" data-toc-label="7. Verificación de funciones eléctricas">3.1.8. Verificación de funciones eléctricas</h2>
       <p>V. Verificación de Funciones Eléctricas ⚠
      Importante: Revisar cada uno de los componentes eléctricos del vehículo, comunicar cualquier anomalía al cliente, a un superior o al encargado y registrarla en la orden de trabajo.
       </p>
@@ -464,7 +257,7 @@
       <img src="../assets/images/m1_inspeccion_de_vehiculo_12.png" alt="Diagrama del habitáculo que señala timón, tablero y odómetro, rejilla de ventilación, intermitentes, control de parabrisas, guantera, alfombra, climatización, pedal de freno, acelerador, freno de mano, palanca de cambios, radio, encendedor, control de luces y vías, embrague y claxon."/>
      </div>
      <div class="text-block">
-      <h2 id="m3-aspectos-funcionalidades" data-toc-label="8. Aspectos y funcionalidades">3.2.9. Aspectos y funcionalidades</h2>
+      <h2 id="m3-aspectos-funcionalidades" data-toc-label="8. Aspectos y funcionalidades">3.1.9. Aspectos y funcionalidades</h2>
       <p>
        VI. Aspectos y funcionalidades
      Los siguientes aspectos y funcionalidades requieren ser verificadas al momento de
@@ -479,7 +272,7 @@
        <img src="../assets/images/m1_inspeccion_de_vehiculo_15.png" alt="Ejemplos de controles del vehículo: control remoto, radio, ventanas eléctricas, seguros, luces e instrumentos de climatización."/>
      </div>
      <div class="text-block">
-      <h2  id="m3-inspeccion-interior-vehiculo" data-toc-label="9. Inspección física del interior del vehículo">3.2.10. Inspección física del interior del vehículo</h2>
+      <h2  id="m3-inspeccion-interior-vehiculo" data-toc-label="9. Inspección física del interior del vehículo">3.1.10. Inspección física del interior del vehículo</h2>
       <p>La inspección visual inicial del habitáculo, los componentes interiores, las pertenencias del cliente y el registro fotográfico se desarrollan en §3.1.6. Para evitar duplicar esa lista, esta sección complementa la revisión con los elementos específicos de preparación.</p>
       <h3>Condiciones generales del interior</h3>
       <ul>
@@ -511,8 +304,8 @@
       <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_19.png" alt="Diagrama de un asiento de vehículo y una lámina numerada de herramientas relacionadas con su ajuste o desmontaje." loading="lazy" decoding="async"/></figure>
      </div>
      <div class="text-block">
-      <h2  id="m3-inspeccion-exterior-vehiculo" data-toc-label="10. Inspección física del exterior del vehículo">3.2.11. Inspección física del exterior del vehículo</h2>
-      <h3>3.2.11.1. Revisión de la carrocería</h3>
+      <h2  id="m3-inspeccion-exterior-vehiculo" data-toc-label="10. Inspección física del exterior del vehículo">3.1.11. Inspección física del exterior del vehículo</h2>
+      <h3>3.1.11.1. Revisión de la carrocería</h3>
      </div>
      <div class="inspection-image-stack" role="group" aria-label="Dos vistas de la carrocería para la inspección exterior del vehículo">
       <figure class="img-container"><img src="../assets/images/m1_inspeccion_de_vehiculo_21.png" alt="Vista frontal y lateral de una camioneta con etiquetas para revisar parabrisas, VIN, faros, insignia, defensas, retrovisores, paneles de carrocería, guardafango, neumáticos y copas." loading="lazy" decoding="async"/></figure>
@@ -528,8 +321,8 @@
        <li>Revisar las copas y el estado de los neumáticos, incluida la llanta de repuesto.</li>
       </ul>
       <p>Registrar cualquier detalle observado en la orden de trabajo.</p>
-      <h2  id="m3-comunicacion-resultados-cliente" data-toc-label="11. Comunicación de resultados al cliente">3.2.12. Comunicación de resultados al cliente</h2>
-      <h3>3.2.12.1. Informe de observaciones:</h3>
+      <h2  id="m3-comunicacion-resultados-cliente" data-toc-label="11. Comunicación de resultados al cliente">3.1.12. Comunicación de resultados al cliente</h2>
+      <h3>3.1.12.1. Informe de observaciones:</h3>
       <p>Explicar al cliente o encargado los detalles encontrados en la revisión para que conozca cualquier anomalía o condición preexistente del vehículo.</p>
       <h3>Solicitud de información de contacto</h3>
       <p>Solicitar un número de teléfono para contactar al cliente si surge algún inconveniente o actualización durante la instalación y para notificarle cuando el trabajo haya finalizado.</p>
@@ -540,10 +333,10 @@
       <img src="../assets/images/m1_inspeccion_de_vehiculo_23.png" alt="Técnico que explica información al cliente utilizando una tableta dentro de un taller automotriz."/>
      </div>
      <div class="text-block">
-      <h2 id="m3-inicio-procedimiento-instalacion" data-toc-label="12. Inicio del procedimiento de instalación">3.2.13. Inicio del procedimiento de instalación</h2>
+      <h2 id="m3-inicio-procedimiento-instalacion" data-toc-label="12. Inicio del procedimiento de instalación">3.1.13. Inicio del procedimiento de instalación</h2>
       <p>Con el cliente informado y todos los pasos de inspección completados, proceder a la instalación del dispositivo GPS conforme a los estándares establecidos, cumpliendo las medidas de seguridad y cuidado correspondientes.</p>
      </div>
-<button class="accordion" type="button" aria-expanded="false" aria-controls="m3-registro-orden-trabajo">3.2.14. Registro de la Orden de Trabajo</button>
+<button class="accordion" type="button" aria-expanded="false" aria-controls="m3-registro-orden-trabajo">3.1.14. Registro de la Orden de Trabajo</button>
      <div class="panel" id="m3-registro-orden-trabajo">
      <div class="text-block">
       <p>
@@ -564,13 +357,13 @@
 
      </div>
      <div class="text-block">
-      <h2 id="m3-consideraciones-preinstalacion" data-toc-label="12. Consideraciones de preinstalación">3.3. Consideraciones de preinstalación</h2>
+      <h2 id="m3-consideraciones-preinstalacion" data-toc-label="12. Consideraciones de preinstalación">3.2. Consideraciones de preinstalación</h2>
      </div>
      <div class="text-block">
-      <h3>3.3.1. Identificación del voltaje de operación</h3>
+      <h3>3.2.1. Identificación del voltaje de operación</h3>
       <p>Identificar el voltaje del sistema eléctrico antes de seleccionar componentes de instalación, como el relé, permite comprobar que sean compatibles con el vehículo. Muchos vehículos livianos utilizan sistemas nominales de 12 V; algunos vehículos pesados utilizan sistemas de 24 V. No debe asumirse el voltaje únicamente por el tipo de vehículo: se debe confirmar mediante la documentación y la inspección correspondiente.</p>
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>Importante:</strong><p>El manual no recomienda desconectar la batería de forma general durante la instalación. En algunos modelos, desconectarla y volverla a conectar puede provocar pérdida de configuraciones o activar testigos del tablero. No la desconecte como alternativa para facilitar la identificación de líneas. Si el procedimiento específico del fabricante exige aislar un circuito, siga ese procedimiento antes de intervenir. En algunos vehículos Honda, ciertos testigos pueden requerir un procedimiento específico para apagarse; el técnico no debe conducir el vehículo para intentar eliminarlos. Registre la condición y escale el caso según el procedimiento autorizado. No realice pruebas energizadas en circuitos SRS/airbag ni en líneas de comunicación sensibles con herramientas no autorizadas.</p></div></div>
-      <h3>3.3.2. Verificación del sistema de baterías</h3>
+      <h3>3.2.1. Verificación del sistema de baterías</h3>
       <p>En vehículos que utilizan dos baterías, revise su cantidad, identificación y forma de conexión. Dos baterías nominales de 12 V conectadas en serie forman un sistema nominal de 24 V. La conexión en paralelo mantiene la tensión nominal y aumenta la capacidad total cuando las baterías son equivalentes. Confirme siempre la configuración real y las especificaciones del fabricante.</p>
      </div>
 <div class="m3-battery-diagram-pair" role="group" aria-label="Diagramas de conexión de baterías en serie y en paralelo">
@@ -587,9 +380,9 @@
  <img src="../assets/images/m1_inspeccion_de_vehiculo_8.png" alt="Composición de dos fotografías de baterías instaladas: una conexión en serie y otra en paralelo." loading="lazy" decoding="async"/>
  <figcaption>Ejemplos de instalación real de baterías en serie y en paralelo.</figcaption>
 </figure>     <div class="text-block">
-      <h4>3.2.2.1. Conexión en serie y en paralelo</h4>
+      <h4>3.1.2.1. Conexión en serie y en paralelo</h4>
       <p>Es importante observar la cantidad de baterías y cómo están conectadas, ya que esta configuración determina la tensión y la capacidad del conjunto. En serie, las tensiones se suman y, cuando las baterías son equivalentes, la capacidad nominal en Ah se mantiene como la de una batería individual. En paralelo, la tensión se mantiene y la capacidad total en Ah aumenta. Los diagramas siguientes ilustran ambas configuraciones.</p>
-      <h4>3.2.2.2. Verificación del voltaje en la cabina</h4>
+      <h4>3.1.2.2. Verificación del voltaje en la cabina</h4>
       <p>Si la inspección de las baterías no permite determinar claramente la tensión del sistema, se pueden utilizar referencias adicionales dentro de la cabina:</p>
       <ul>
        <li><strong>Indicador de voltaje del tablero:</strong> algunos vehículos incorporan un indicador en el tacómetro o en el panel de instrumentos. Si está disponible, utilice su lectura como referencia y confírmela con un multímetro cuando corresponda.</li>
@@ -621,7 +414,7 @@
        </figure>
        </div>
       </div>
-      <h3>3.3.3. Selección del relé adecuado</h3>
+      <h3>3.2.3. Selección del relé adecuado</h3>
       <p>Una vez identificado el voltaje operativo del vehículo, seleccione un relé cuya bobina y especificaciones sean compatibles con ese sistema y con la aplicación autorizada. Un relé incorrecto puede no funcionar adecuadamente o causar fallas. Compruebe la referencia y las características del componente antes de instalarlo; no seleccione el relé únicamente por su apariencia.</p>
      </div>
 

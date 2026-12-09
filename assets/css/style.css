@@ -1262,14 +1262,14 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 
-/* MAN-M3-TOOLS-MIGRATION-001 — figuras individuales del apartado de herramientas */
-.m3-tools-module .m3-tool-figure{
+/* MAN-M1-TOOLS-RELOCATION-002 — figuras individuales del apartado de herramientas */
+.m1-tools-module .m1-tool-figure{
  width:min(100%,560px);
  max-width:100%;
  margin:14px auto;
  text-align:center;
 }
-.m3-tools-module .m3-tool-figure img{
+.m1-tools-module .m1-tool-figure img{
  display:block;
  width:auto;
  max-width:100%;

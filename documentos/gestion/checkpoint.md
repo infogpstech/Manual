@@ -3167,3 +3167,15 @@
 - El parser ahora conserva el stack de contenedores y valida el atributo desde el wrapper y la pertenencia al panel desde su ID. HTML M3 sin cambios.
 - Backup del validador: `92befe8f09679e857fc3ce1139bd1df7b3f006dd`.
 - Reejecución de extracción pendiente.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — reubicación por estructura didáctica web — 2026-12-09
+
+- Confirmación del responsable: la numeración de la fuente no tiene que coincidir con la del manual web; la ubicación se determina por la estructura didáctica web.
+- M1 incorpora 1.4 «Herramientas y equipamiento técnico» después de los presaberes/contenidos introductorios.
+- M3 queda como 3.1 «Recepción y preparación para la instalación» y 3.2 «Consideraciones de preinstalación».
+- Se conserva el catálogo, advertencias, checklist y recursos gráficos; M5 mantiene seguridad.
+- Backups: M1 `2c7d407de1311f8c44a5849c3a411febe73e3d14`; M3 `71e8f84baa96a019f33c4049e13e0df6282a2549`; CSS `ce033d28222146d0d195edd847cb541ab4937190`.
+- Test de imágenes actualizado para revisar herramientas en M1 y recepción en M3; integrador heredado valida el nuevo destino.
+- Inspección visual M1/M3 a 390/1440 px y ejecución del verificador pendientes; no declarar QA visual aprobado sin capturas inspeccionadas.
+- Rama de trabajo exclusiva: `redesign/manual-ux-2026-11-30`; `main` sin cambios.

@@ -167,6 +167,35 @@ const results = [];
           };
         });
 
+        const toolsPage = await browser.newPage({ viewport: { width, height: 1000 }, deviceScaleFactor: 1 });
+        const toolsErrors = [];
+        toolsPage.on('pageerror', error => toolsErrors.push(error.message));
+        const toolsResponse = await toolsPage.goto('http://127.0.0.1:4173/modulos/modulo1.html', { waitUntil: 'networkidle', timeout: 60000 });
+        if (toolsResponse?.status() !== 200) failures.push(`M1 herramientas ${width}px: HTTP ${toolsResponse?.status()}`);
+        await toolsPage.locator('.accordion').evaluateAll(buttons => buttons.forEach(button => {
+          button.classList.add('active'); button.setAttribute('aria-expanded', 'true');
+          const panel = button.nextElementSibling; if (panel?.classList.contains('panel')) panel.style.display = 'block';
+        }));
+        const relocatedTools = await toolsPage.evaluate(async () => {
+          const panel = document.querySelector('#m1-herramientas-equipamiento');
+          const images = Array.from(panel?.querySelectorAll('.m1-tool-figure img') || []);
+          await Promise.all(images.map(image => image.decode().catch(() => null)));
+          const tools = images.map(image => {
+            const rect=image.getBoundingClientRect(), box=image.closest('.m1-tool-figure')?.getBoundingClientRect();
+            return {src:(image.getAttribute('src')||'').split('/').pop(),loaded:image.complete&&image.naturalWidth>0,alt:image.getAttribute('alt')||'',width:Math.round(rect.width),height:Math.round(rect.height),containerWidth:box?Math.round(box.width):0,top:Math.round(rect.top+scrollY),maxHeight:getComputedStyle(image).maxHeight,objectFit:getComputedStyle(image).objectFit,dataLayout:image.closest('.m1-tool-figure')?.getAttribute('data-image-layout')||''};
+          });
+          const materials=Array.from(panel?.querySelectorAll('.img-container.img-m1-materials')||[]).map(container=>{
+            const image=container.querySelector('img'),rect=image?.getBoundingClientRect(),box=container.getBoundingClientRect();
+            return {src:image?.getAttribute('src'),loaded:!!image&&image.complete&&image.naturalWidth>0,width:rect?Math.round(rect.width):0,height:rect?Math.round(rect.height):0,containerWidth:Math.round(box.width),top:Math.round(box.top+scrollY),left:Math.round(box.left)};
+          });
+          const width=Math.max(document.documentElement.scrollWidth,document.body.scrollWidth);
+          return {present:!!panel,tools,materials,contentWidth:Math.round(document.querySelector('main')?.getBoundingClientRect().width||document.documentElement.clientWidth),horizontalOverflow:width>innerWidth+1,brokenImages:Array.from(panel?.querySelectorAll('img')||[]).filter(i=>!i.complete||i.naturalWidth===0).map(i=>i.getAttribute('src')),missingAlt:Array.from(panel?.querySelectorAll('img')||[]).filter(i=>!i.hasAttribute('alt')).map(i=>i.getAttribute('src'))};
+        });
+        Object.assign(metrics,{toolPanelPresent:relocatedTools.present,tools:relocatedTools.tools,materials:relocatedTools.materials,toolsContentWidth:relocatedTools.contentWidth,toolsHorizontalOverflow:relocatedTools.horizontalOverflow,toolsBrokenImages:relocatedTools.brokenImages,toolsMissingAlt:relocatedTools.missingAlt});
+        if(toolsErrors.length)failures.push(`M1 herramientas ${width}px: errores JS ${JSON.stringify(toolsErrors)}`);
+        if(width===390||width===1440){const panel=toolsPage.locator('#m1-herramientas-equipamiento');if(await panel.count()===1)await panel.screenshot({path:path.join(OUTPUT,`m1-tools-${width}.png`)});else failures.push(`M1 herramientas ${width}px: panel ausente`);}
+        await toolsPage.close();
+
         const expectedTools = [
           'm5_multimetro_digital.svg',
           'm1_herramientas_necesarias_1.png',
@@ -182,7 +211,7 @@ const results = [];
         }
         if (metrics.tools.some((image, index, all) =>
           !image.loaded || !image.alt.trim() || image.width <= 0 || image.height <= 0 ||
-          image.width > Math.min(560, metrics.contentWidth) || image.containerWidth > Math.min(560, metrics.contentWidth) || image.height > 420 ||
+          image.width > Math.min(560, metrics.toolsContentWidth) || image.containerWidth > Math.min(560, metrics.toolsContentWidth) || image.height > 420 ||
           image.objectFit !== 'contain' || image.dataLayout !== 'static' || (index > 0 && image.top <= all[index - 1].top))) {
           failures.push(`${width}px: figuras de herramientas sin cargar, desproporcionadas o no apiladas ${JSON.stringify(metrics.tools)}`);
         }
@@ -221,6 +250,8 @@ const results = [];
           if (Math.abs(first.top - second.top) > 2) failures.push(`${width}px: las fotos del probador no comparten fila`);
           if (metrics.testerColumnCount !== 2) failures.push(`${width}px: las fotos del probador no conservan dos columnas (${metrics.testerColumnCount})`);
         }
+        if (metrics.toolsHorizontalOverflow) failures.push(`${width}px M1: scroll horizontal`);
+        if (metrics.toolsBrokenImages.length || metrics.toolsMissingAlt.length) failures.push(`${width}px M1: imágenes de herramientas rotas o sin alt`);
         if (metrics.horizontalOverflow) failures.push(`${width}px: scroll horizontal ${metrics.documentWidth}>${metrics.viewportWidth}`);
         if (metrics.brokenImages.length || metrics.missingAlt.length) {
           failures.push(`${width}px: imágenes rotas o sin atributo alt ${JSON.stringify({ broken: metrics.brokenImages, missingAlt: metrics.missingAlt })}`);
@@ -257,7 +288,7 @@ const results = [];
 
   const report = {
     generatedAt: new Date().toISOString(),
-    module: 'M3 image layout',
+    module: 'M3 reception layout + M1 tools layout',
     viewportWidths: WIDTHS,
     executions: results.length,
     failures: failures.length,

@@ -9,7 +9,7 @@
   <link href="../assets/css/style.css" rel="stylesheet"/>
  </head>
  <body>
-  <div class="manual-layout">
+  <div class="manual-layout m1-tools-module">
    <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
    <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
     <h2>Contenido del manual</h2>
@@ -166,15 +166,224 @@
       <ol>
        <li><strong>Fundamentos de Electricidad Vehicular:</strong> entender principios básicos como voltaje (V), corriente (A) y resistencia (Ω). Es vital comprender cómo fluye la energía en un circuito automotriz para realizar conexiones seguras y evitar sobrecargas.</li>
        <li><strong>Familiaridad con el Sistema Eléctrico y Mecánico:</strong> identificar componentes clave como la batería, la caja de fusibles y los sistemas de arranque (ignición). Asimismo, el técnico debe saber operar vehículos de transmisión manual y automática para realizar las pruebas de seguridad y movilidad necesarias. Estas pruebas deben realizarse con las precauciones correspondientes al vehículo.</li>
-       <li><strong>Manejo de Herramientas de Diagnóstico y Corte:</strong> utilizar herramientas manuales (alicates, desarmadores y pelacables) y, principalmente, dominar el uso del multímetro para validar señales eléctricas antes de realizar cualquier empalme. Como complemento, consulta el M5 para conocer las características y precauciones de cada herramienta, incluido el probador de línea.</li>
+       <li><strong>Manejo de Herramientas de Diagnóstico y Corte:</strong> utilizar herramientas manuales (alicates, desarmadores y pelacables) y, principalmente, dominar el uso del multímetro para validar señales eléctricas antes de realizar cualquier empalme. Como complemento, consulta el apartado 1.4 para conocer las características y precauciones de cada herramienta, incluido el probador de línea.</li>
        <li><strong>Interpretación de Diagramas y Esquemas:</strong> leer y comprender diagramas eléctricos y mapas de cableado. Esto es esencial para localizar los puntos exactos de conexión (B+, ACC e Ignición) recomendados por el fabricante del vehículo. La selección de conexiones debe basarse en el diagrama correspondiente, no en suposiciones ni en colores universales.</li>
        <li><strong>Seguridad y Prevención de Riesgos:</strong> aplicar protocolos de seguridad para evitar cortocircuitos, daños en módulos electrónicos (ECU) o accidentes personales. El técnico debe priorizar siempre el aislamiento correcto de cada conexión y seguir el procedimiento autorizado.</li>
        <li><strong>Comunicación y Documentación:</strong> interactuar profesionalmente con el cliente, reportar el estado inicial del vehículo y documentar detalladamente el procedimiento técnico realizado mediante órdenes de trabajo o fotografías, de acuerdo con las evidencias requeridas.</li>
        <li><strong>Diagnóstico y Resolución de Problemas:</strong> identificar y resolver fallas técnicas que puedan presentarse durante o después de la instalación, asegurando que todos los sistemas originales del vehículo sigan operando correctamente. Si una anomalía no puede resolverse con la información disponible, se debe detener el trabajo y solicitar apoyo técnico.</li>
       </ol>
-      <p>Estas competencias se desarrollan en los módulos de herramientas, recepción, instalación y diagnóstico.</p>
+      <p>Estas competencias se desarrollan en los apartados de herramientas, recepción y preparación, instalación y diagnóstico.</p>
      </div>
     </div>
+    
+        <button id="m1-tools-heading" class="accordion" type="button" aria-expanded="false" aria-controls="m1-herramientas-equipamiento">1.4. Herramientas y equipamiento técnico</button>
+<div class="panel" id="m1-herramientas-equipamiento" role="region" aria-labelledby="m1-tools-heading">
+<div class="text-block">
+     
+      <p>
+       Para realizar una instalación GPS, es necesario contar con las herramientas y el equipamiento adecuados. A continuación se describen los instrumentos y materiales utilizados durante el trabajo técnico.
+      </p>
+      </div>
+<div class="text-block"><h2 id="m1-multimetro-digital">Multímetro digital</h2>
+      <p>Instrumento de medición utilizado para comprobar magnitudes eléctricas como voltaje, resistencia y continuidad. En el trabajo de instalación GPS, permite verificar señales y revisar conexiones antes de intervenir el cableado del vehículo.</p>
+      <div class="img-container m1-tool-figure" data-image-layout="static">
+       <img src="../assets/images/m5_multimetro_digital.svg" alt="Ilustración vectorial original de un multímetro digital con pantalla, selector y puntas de prueba roja y negra."/>
+      </div>
+      <p><em>Ilustración referencial; el diseño y las funciones pueden variar según el modelo.</em></p>
+      <div class="warning-box">
+       <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+       <div>
+        <strong>PRECAUCIÓN:</strong>
+        <p>Seleccionar la función y los bornes adecuados antes de medir. Las mediciones de resistencia y continuidad se realizan únicamente con el circuito desenergizado y aislado según el procedimiento del fabricante. La medición de corriente requiere un circuito energizado y el multímetro conectado en serie, nunca en paralelo con la batería o la fuente de alimentación.</p>
+       </div>
+      </div>
+      
+       <h3>Medición de consumo de corriente</h3>
+       <p>Para medir el consumo de un dispositivo, el multímetro debe incorporarse en serie con el circuito, de modo que la corriente pase a través del instrumento. Antes de conectar, confirme que el equipo admite corriente continua, revise el límite de medición y el estado del fusible interno, y coloque la punta roja en el borne de corriente indicado por el fabricante.</p>
+       <ul>
+        <li>Desenergice el circuito antes de cambiar las puntas o abrir la conexión donde se insertará el instrumento.</li>
+        <li>Seleccione inicialmente el rango más alto disponible y reduzca la escala solo si la lectura y el límite del equipo lo permiten.</li>
+        <li>No conecte el multímetro en modo amperímetro directamente entre los bornes positivo y negativo de la batería: provocaría un cortocircuito y puede causar daños o lesiones.</li>
+        <li>No utilice el multímetro convencional para medir corrientes elevadas de arranque ni exceda su capacidad. Para consumos altos, utilice una pinza amperimétrica adecuada o derive la medición a personal calificado.</li>
+        <li>Para evaluar consumo en reposo, respete el tiempo de espera y las condiciones de reposo indicadas por el fabricante del vehículo; módulos activos pueden alterar la lectura.</li>
+       </ul>
+       <p>Al terminar, desenergice el circuito, retire el instrumento y devuelva la punta roja al borne de voltaje/resistencia antes de realizar otras mediciones. Así se evita una lectura posterior de voltaje con el multímetro configurado accidentalmente para corriente.</p>
+      
+      </div>
+<div class="text-block"><h2>
+       Probador de línea
+      </h2>
+      <p>
+       Este tipo de herramienta es comúnmente utilizado en trabajos de electricidad automotriz, como en la instalación de dispositivos GPS, para verificar la presencia de voltaje en los cables y conexiones del vehículo.
+     Usos en la Instalación de GPS:
+     Verificación de Corriente: Se utiliza para verificar los cables que suministran corriente constante y aquellos que se activan solo al encender el vehículo y las funciones que se activan con un pulso negativo o positivo, como el bloqueo y la apertura. Esto es crucial para conectar el GPS a una fuente de energía adecuada.
+     Identificación de Tierra: Ayuda a encontrar los puntos de tierra correctos, asegurando que el dispositivo GPS esté adecuadamente conectado.
+     Detección de Fallas: Puede emplearse para revisar si una conexión está fallando, lo que es útil en tareas de diagnóstico o mantenimiento preventivo.
+      </p>
+      <h3>Tipos y limitaciones</h3>
+      <p>Existen probadores digitales y probadores con lámpara incandescente. Los digitales permiten identificar señales sin aplicar la misma carga que una lámpara tradicional, pero algunos modelos básicos pueden no reconocer correctamente pulsos negativos de apertura o mostrar presencia de tensión en una línea que no alcanza el nivel requerido por el dispositivo. Por ello, una lectura del probador no sustituye la comprobación con un multímetro.</p>
+      <p>La lámpara incandescente puede ofrecer una referencia visual aproximada de la tensión según la intensidad de iluminación, pero su consumo representa una carga sobre el circuito. No debe utilizarse indiscriminadamente en vehículos modernos: puede afectar salidas electrónicas, módulos de control o redes multiplexadas, e incluso activar sistemas sensibles si se aplica sobre un circuito inadecuado.</p>
+      <h3>Uso y precauciones</h3>
+      <ul>
+       <li>Utilice el probador únicamente en circuitos cuya función y características conozca, como líneas convencionales de alimentación o señales análogas compatibles.</li>
+       <li>Confirme las mediciones críticas con un multímetro digital antes de realizar cortes, empalmes o conexiones permanentes.</li>
+       <li>No utilice una lámpara incandescente sobre líneas de comunicación CAN/LIN, circuitos de airbags ni salidas electrónicas de módulos de control.</li>
+       <li>Ante una señal desconocida, multiplexada o controlada electrónicamente, detenga la prueba y consulte el diagrama y el procedimiento del fabricante.</li>
+      </ul>
+      <h3>Criterios para suspender la intervención</h3>
+      <p>Antes de conectar o modificar un circuito, confirme su función mediante el diagrama y el procedimiento aplicable al vehículo. Suspenda el trabajo si no puede identificar con certeza el conductor, si no existe documentación suficiente, si la medición requiere una herramienta o método no autorizado, o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN ni salidas de módulos de control.</p>
+      <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal autorizado para ese tipo de vehículo. No continúe por ensayo ni sustituya la documentación del fabricante por el color o la ubicación del conductor.</p>
+     
+     <div class="img-container m1-tool-figure" data-image-layout="static">
+      <img src="../assets/images/m1_herramientas_necesarias_1.png" alt="Probador de línea automotriz con punta metálica, mango transparente y cable de conexión."/>
+     </div>
+     
+     
+      </div>
+<div class="text-block"><h2>
+       Destornilladores
+      </h2>
+      <p>
+       Herramientas básicas para desmontar paneles o partes del vehículo donde se instalará el dispositivo GPS. En la mayoría de los casos, se utilizan desarmadores de punta de cruz (Phillips) para desmontar paneles y piezas del vehículo. También pueden requerirse puntas Torx, hexagonales, desarmadores planos y juegos de cubos de distintas medidas, según los sujetadores del vehículo. Seleccione cada herramienta después de identificar el tipo y tamaño de fijación; no asuma medidas específicas por marca o año sin consultar la documentación del modelo. En paneles sujetos con clips de presión, prefiera herramientas plásticas de desmontaje para evitar dañar molduras o sujetadores.
+      </p>
+      <h3>Uso correcto</h3>
+      <ul>
+       <li>Seleccione el tipo y tamaño de desarmador adecuado para cada tornillo o sujetador.</li>
+       <li>Identifique los puntos de fijación, los tornillos ocultos y los clips de presión antes de desmontar el panel.</li>
+       <li>Utilice el desarmador plano únicamente en tapas o puntos de fijación diseñados para esa herramienta. Para liberar clips de presión y molduras, prefiera herramientas plásticas de desmontaje.</li>
+       <li>Aplique fuerza de manera controlada y utilice herramientas plásticas de desmontaje cuando sea posible.</li>
+      </ul>
+      <h3>Precauciones</h3>
+      <ul>
+       <li>Evite utilizar desarmadores metálicos directamente sobre superficies visibles sin protección.</li>
+       <li>No utilice el desarmador como palanca excesiva ni emplee cinceles o herramientas de impacto para desmontar paneles o clips; puede deformar molduras y dañar componentes cercanos.</li>
+       <li>Mantenga un agarre firme y la trayectoria de la herramienta alejada de las manos; si se desliza, puede provocar lesiones en dedos o manos.</li>
+      </ul>
+      <div class="img-container m1-tool-figure" data-image-layout="static">
+       <img src="../assets/images/m1_herramientas_necesarias_2.png" alt="Tipos de puntas de desarmador: plana, cabinet, Phillips, combinada, cuadrada, Torx y hexagonal."/>
+      </div>
+      </div>
+<div class="text-block"><h2>
+       Navaja o cúter
+      </h2>
+      <p>
+       Es una herramienta de corte versátil y esencial en la instalación de dispositivos GPS y en otros trabajos de electricidad automotriz. Se utiliza para acceder a los cables dentro de las guardas plásticas (tubings), retirar el aislamiento externo, cortar cinta aislante, material termocontraíble y cinchos plásticos, abrir fundas protectoras de cableado, preparar áreas para empalmes y realizar ajustes en los materiales de instalación. Su diseño permite trabajar en espacios reducidos, siempre con cortes controlados.
+      </p>
+      <h3>Uso correcto</h3>
+      <ul>
+       <li>Realice cortes superficiales y progresivos al retirar la cubierta externa; oriente la hoja en dirección opuesta al cuerpo y al cableado interno.</li>
+       <li>Utilice solo la longitud necesaria de la hoja y, de ser posible, un cutter retráctil con bloqueo de seguridad.</li>
+      </ul>
+      <h3>Precauciones</h3>
+      <ul>
+       <li>No realice cortes profundos sobre arneses sin conocer la ubicación de los cables internos.</li>
+       <li>Evite dañar líneas de comunicación CAN, fibra óptica o cables coaxiales durante el corte de los recubrimientos.</li>
+       <li>No identifique líneas CAN, coaxiales o de fibra óptica únicamente por su color, grosor o apariencia. Confirme su función mediante las etiquetas, conectores y el diagrama de servicio del fabricante. No las corte, perfore, empalme ni pruebe con un probador de línea si no existe un procedimiento autorizado para ese circuito; si no puede identificarlas con certeza, detenga la intervención y solicite apoyo.</li>
+       <li>Evite apoyar la herramienta sobre módulos electrónicos, bolsas de aire o superficies delicadas.</li>
+       <li>Mantenga la mano que sujeta el cable fuera de la trayectoria de corte; un deslizamiento de la hoja puede provocar lesiones en manos o dedos.</li>
+      </ul>
+     <div class="img-container m1-tool-figure" data-image-layout="static">
+      <img src="../assets/images/m1_herramientas_necesarias_4.png" alt="Navaja o cutter retráctil para cortar materiales."/>
+     </div>
+      </div>
+<div class="text-block"><h2>
+       Pelacables
+      </h2>
+      <p>
+       Es una herramienta fundamental en trabajos eléctricos y, en particular, en la instalación de dispositivos GPS. Su función principal es retirar de manera segura y precisa el aislamiento de los cables sin dañar los conductores internos, permitiendo así realizar conexiones limpias y seguras. El uso adecuado del desguarnizador ayuda a conservar la integridad del conductor y reduce el riesgo de falsos contactos, calentamiento y fallas eléctricas posteriores.
+      </p>
+      <h3>Uso correcto</h3>
+      <ul>
+       <li>Seleccione la ranura adecuada según el grosor del cable que va a trabajar.</li>
+       <li>Coloque el cable firmemente, aplique presión moderada y retire únicamente la cantidad necesaria de aislamiento.</li>
+       <li>Compruebe que los filamentos internos no presenten cortes, marcas ni daños.</li>
+       <li>Conserve la mayor cantidad posible de filamentos del conductor, especialmente en las líneas de alimentación y tierra, para mantener una buena capacidad de conducción eléctrica.</li>
+      </ul>
+      <h3>Precauciones</h3>
+      <ul>
+       <li>No utilice cuchillas, dientes ni herramientas improvisadas para retirar el aislamiento.</li>
+       <li>Evite retirar demasiado aislamiento, ya que el conductor expuesto puede tocar partes metálicas y provocar cortocircuitos.</li>
+      </ul>
+     <div class="img-container m1-tool-figure" data-image-layout="static"><img src="../assets/images/m1_herramientas_necesarias_5.png" alt="Pelacables o desguarnizador de mangos negros y amarillos."/></div>
+      </div>
+<div class="text-block"><h2>
+       Remachadora
+      </h2>
+      <p>
+       Herramienta utilizada para realizar conexiones eléctricas seguras al crimpar o remachar terminales y conectores en los cables. Posee muescas ajustables para adaptarse a distintos tamaños de terminales y calibres de cables, aplicando presión para asegurar una unión mecánica y eléctrica confiable.
+      </p>
+      <h3>Uso correcto</h3>
+      <ul>
+       <li>Seleccione la cavidad adecuada según el calibre del cable, el tamaño del terminal y el tipo de conector utilizado.</li>
+       <li>Utilice la remachadora para instalar terminales de ojo, horquilla o pala, conectores rápidos y preparar conexiones de alimentación, tierra, relés y fusibles.</li>
+       <li>Compruebe que el terminal quede firme y que el crimpeado no haya cortado ni debilitado los filamentos.</li>
+      </ul>
+      <h3>Precauciones</h3>
+      <ul>
+       <li>No utilice terminales de tamaño incorrecto ni aplique presión excesiva.</li>
+       <li>Un crimpeado incorrecto puede provocar falsos contactos, sobrecalentamiento, caídas de voltaje, fallas intermitentes o desconexión del terminal por las vibraciones del vehículo.</li>
+       <li>No reutilice terminales previamente crimpeados; pueden perder su capacidad de sujeción.</li>
+       <li>Proteja la conexión contra humedad, vibración y corrosión con aislamiento adecuado, cinta automotriz o tubo termocontraíble, según corresponda.</li>
+      </ul>
+     
+      
+<div class="img-container m1-tool-figure" data-image-layout="static"><img src="../assets/images/m1_herramientas_necesarias_6.png" alt="Pinza de corte diagonal con mangos aislados."/></div>
+</div>
+<div class="text-block"><h2>
+       Otras herramientas
+      </h2>
+      <p>Además de las herramientas descritas anteriormente, se identifican los siguientes elementos complementarios:</p>
+      <ul>
+       <li>Llave de ratchet.</li>
+       <li>Juego de llaves fijas milimétricas.</li>
+       <li>Palanca saca seguros.</li>
+      </ul>
+     
+     
+     <div class="img-container m1-tool-figure" data-image-layout="static">
+      <img src="../assets/images/m1_herramientas_necesarias_3.png" alt="Llave de ratchet, juego de llaves fijas milimétricas y palanca para retirar seguros plásticos."/>
+     </div>
+     
+      <div class="warning-box">
+       <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/>
+       <div>
+        <strong>
+         IMPORTANTE:
+        </strong>
+        <p>
+         Se deben mantener las herramientas en óptimas condiciones para realizar una instalación adecuada.
+        </p>
+       </div>
+      </div>
+      </div>
+<div class="text-block">
+<h2 id="m1-preparacion-materiales-herramientas" data-toc-label="Preparación logística y materiales">1.4.1. Preparación logística y materiales</h2>
+      <p>
+       Antes de iniciar la recepción del vehículo, comprobar que el kit de instalación y todos los insumos estén completos y disponibles en la mesa de trabajo. Si falta alguno de los elementos requeridos, no iniciar el servicio hasta completar el kit.
+      </p>
+      <ul>
+       <li>Dispositivo GPS correspondiente al vehículo (serie GV300, GV58LAU o GV75W, según corresponda).</li>
+       <li>Arnés eléctrico del dispositivo GPS.</li>
+       <li>Orden de trabajo impresa o digital con los datos de instalación.</li>
+       <li>Herramientas necesarias, limpias y operativas.</li>
+       <li>Materiales consumibles: cinta aislante de alta calidad, conectores, fusibles y bridas plásticas para sujeción.</li>
+       <li>Terminales de ojo u horquilla para las conexiones de tierra.</li>
+       <li>Relé de cinco pines con su arnés para el bloqueo del motor.</li>
+       <li>Pulsador de señal negativa para el botón de pánico (SOS).</li>
+      </ul>
+     </div>
+          <div class="img-container img-m1-materials" data-image-layout="static">
+       <img src="../assets/images/m1_inspeccion_de_vehiculo_1.png" alt="Materiales consumibles para instalación: cinta aislante, bridas plásticas y cinta doble cara."/>
+     </div>
+     <div class="img-container img-m1-materials" data-image-layout="static">
+       <img src="../assets/images/m1_inspeccion_de_vehiculo_2.png" alt="Tipos de terminales eléctricos: terminal hembra, terminal de unión y terminal de anillo."/>
+     </div>
+     <div class="img-container img-m1-materials" data-image-layout="static">
+       <img src="../assets/images/m1_inspeccion_de_vehiculo_3.png" alt="Tubo de adhesivo instantáneo para uso durante la instalación."/>
+     </div>
+
+</div>
+
     </main>
    <footer>
     <p>

@@ -42,6 +42,7 @@ on:
       - "scripts/integrar_parte_iv_cut_ends_m7.py scripts/integrar_perifericos_m2.py"
       - "documentos/fuentes/**"
       - "modulos/modulo2.html"
+      - "modulos/modulo1.html"
       - "modulos/modulo3.html"
       - "modulos/modulo5.html"
       - "documentos/gestion/Auditoria_MAN-M3-VISUAL-001.md"
