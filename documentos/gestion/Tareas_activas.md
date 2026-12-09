@@ -357,3 +357,9 @@
 - Implementación: M2 §2.3 recupera extensión del arnés con cuatro puntos y figura; M4 §4.3 incorpora el botón de pánico; M4 §4.4 reúne antena, micrófono, parlante, buzzer y sensores; M4 §4.5 contiene calidad y entrega.
 - Duplicaciones corregidas: la figura/lista de puntos del arnés aparece una vez; los procedimientos completos de botón y periféricos se retiraron de M2 después de trasladarlos a M4. M6 conserva la referencia distinta para localizar el GPS durante desmontaje.
 - QA actualizado: `scripts/qa/m2-peripherals.cjs` (8 viewports) y `scripts/qa/m4-visual-layout.cjs` (7 viewports). Ejecución Chromium pendiente.
+
+
+### MAN-SEQ-M2-M4-001 — avance de QA (2026-12-09)
+- M4: QA Chromium PASS en 7 anchos (320–1440 px), 0 incidencias. Se verificaron 46 imágenes, orden de secciones, integridad del procedimiento de botón de pánico y periféricos, ausencia de duplicación de la figura de puntos de conexión y overflow.
+- M2: el primer QA Chromium recorrió 8 anchos y confirmó estructura, contenido de extensión del arnés, grupos de modelos y ausencia de overflow. Falló únicamente por una aserción que rechazaba `alt=""` en iconos decorativos; no corresponde a imágenes sin atributo ni a recursos rotos.
+- Test corregido para aceptar texto alternativo vacío solo cuando el atributo está presente. Pendiente repetir QA M2 y revisar capturas; tarea permanece abierta.

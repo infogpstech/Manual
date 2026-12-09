@@ -12282,3 +12282,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M2 §2.3 recupera «Extensión del arnés» y sus cuatro puntos; la figura asociada se reubica aquí desde M4.
 - M4 incorpora el botón de pánico después de terminales remachables; los periféricos completos quedan antes de calidad/entrega. Calidad se renumera de 4.4 a 4.5.
 - Se conservan las ampliaciones técnicas y las figuras; QA responsive actualizado, ejecución pendiente.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 — ajuste QA M2
+
+- `scripts/qa/m2-peripherals.cjs`: la validación distingue el atributo `alt` ausente de `alt=""` válido para imágenes decorativas. Se conserva la validación de carga, dimensiones y proporción de todas las imágenes.
+- QA Chromium M4: PASS, 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 incidencias.
+- QA Chromium M2 inicial: FAIL por la aserción incorrecta de texto alternativo no vacío en tres apariciones del icono decorativo `warning_icon1.png`; no se detectaron imágenes rotas ni overflow. Reejecución pendiente tras corregir la aserción.

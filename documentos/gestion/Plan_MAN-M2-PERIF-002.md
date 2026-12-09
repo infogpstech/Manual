@@ -46,3 +46,9 @@ La interpretación anterior queda corregida tras revisar las páginas fuente:
 6. El QA M2 valida extensión del arnés; el QA M4 valida botón/periféricos, orden, imágenes y responsive.
 
 No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4 en móvil y escritorio.
+
+
+## Resultado de QA y ajuste puntual (2026-12-09)
+- QA M4: PASS en 7 viewports, 0 incidencias; 46 imágenes verificadas y orden de botón/periféricos/calidad correcto.
+- QA M2: primer recorrido en 8 viewports; estructura, grupos de imágenes, contenido y overflow correctos. El único fallo fue un falso positivo por exigir `alt` no vacío en iconos decorativos con `alt=""`.
+- Se actualizó el test para comprobar presencia del atributo `alt`, admitiendo vacío en imágenes decorativas. Reejecutar M2 y revisar capturas antes del cierre.

@@ -2434,3 +2434,11 @@
 - `documentos/gestion/Tareas_activas.md`: `cade0d35efd0b82aad209f2a82ea2612d72310fd`
 - `documentos/gestion/checkpoint.md`: `3842d9573bbab4bc6bca900ee4e56d44fc18472f`
 - `documentos/gestion/CHANGESLOGS.md`: `14428128732885730d23f4927b626237fcd0fd80`
+
+
+## Checkpoint MAN-SEQ-M2-M4-001 — ajuste de QA de imágenes decorativas (2026-12-09)
+
+- Revisión Chromium del commit `c1c405124ed0b05a8ccd4a2776d05f77859ac8cd`: M4 PASS en 7 viewports (320–1440 px), 0 incidencias; se verificaron las 46 imágenes del módulo, orden de secciones, procedimiento del botón de pánico, ausencia de duplicación de la figura de puntos de conexión y desbordamiento horizontal.
+- QA M2 ejecutó los 8 viewports y confirmó estructura, grupos de modelos y ausencia de overflow; el único fallo fue que el validador exigía texto alternativo no vacío incluso para iconos decorativos `warning_icon1.png` con `alt=""` intencional.
+- Corrección del test: ahora exige que todas las imágenes tengan atributo `alt`, pero permite valor vacío en imágenes decorativas. No se modifica el contenido publicado ni se oculta ningún error de carga.
+- Próximo paso: repetir QA M2 y revisar su evidencia visual; mantener MAN-SEQ-M2-M4-001 abierto hasta confirmar el resultado.

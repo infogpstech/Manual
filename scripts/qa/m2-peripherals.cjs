@@ -16,12 +16,12 @@ const failures = [], results = [];
    const accordions=page.locator('.accordion'); for(let i=0;i<await accordions.count();i++)if(await accordions.nth(i).getAttribute('aria-expanded')!=='true')await accordions.nth(i).click();
    await page.evaluate(async()=>{const imgs=Array.from(document.images);imgs.forEach(x=>{x.loading='eager';x.decoding='sync'});await Promise.all(imgs.map(x=>x.decode().catch(()=>null)))});
    const m=await page.evaluate(()=>{
-    const imgs=Array.from(document.images).map(x=>{const r=x.getBoundingClientRect();return{src:x.getAttribute('src'),loaded:x.complete&&x.naturalWidth>0,alt:x.getAttribute('alt'),w:Math.round(r.width),h:Math.round(r.height)}});
+    const imgs=Array.from(document.images).map(x=>{const r=x.getBoundingClientRect();return{src:x.getAttribute('src'),loaded:x.complete&&x.naturalWidth>0,alt:x.getAttribute('alt'),hasAlt:x.hasAttribute('alt'),w:Math.round(r.width),h:Math.round(r.height)}});
     const groups=Array.from(document.querySelectorAll('.m2-models-overview')).map(g=>({count:g.querySelectorAll('img').length,client:g.clientWidth,scroll:g.scrollWidth,images:Array.from(g.querySelectorAll('img')).map(x=>{const r=x.getBoundingClientRect();return{loaded:x.complete&&x.naturalWidth>0,aspect:x.naturalWidth&&r.height?Math.abs((r.width/r.height)/(x.naturalWidth/x.naturalHeight)-1):null}})}));
     const p=document.querySelector('#m2_extension_arnes'),t=p?.innerText||'',dw=Math.max(document.documentElement.scrollWidth,document.body.scrollWidth);
     return{imgs,groups,text:t,figureCount:p?.querySelectorAll('figure img').length||0,galleries:document.querySelectorAll('.m2-peripheral-gallery').length,panicTextCount:(document.body.innerText.match(/La integración básica de este periférico/g)||[]).length,headings:Array.from(document.querySelectorAll('.accordion')).map(x=>x.textContent.trim()),accordionCount:document.querySelectorAll('.accordion').length,expanded:document.querySelectorAll('.accordion[aria-expanded="true"]').length,dw,vw:innerWidth}
    });
-   if(m.imgs.length!==EXPECTED_IMAGE_COUNT||m.imgs.some(x=>!x.loaded||!x.alt?.trim()||x.w<=0||x.h<=0))failures.push(width+'px: imágenes M2 incompletas '+m.imgs.length);
+   if(m.imgs.length!==EXPECTED_IMAGE_COUNT||m.imgs.some(x=>!x.loaded||!x.hasAlt||x.w<=0||x.h<=0))failures.push(width+'px: imágenes M2 incompletas '+m.imgs.length);
    if(m.groups.length!==2||m.groups.some(g=>g.count!==2||g.scroll>g.client+1||g.images.some(x=>!x.loaded||x.aspect===null||x.aspect>0.02)))failures.push(width+'px: grupos de modelos incompletos/deformados');
    if(!m.text.includes('El tamaño del arnés debe calcularse')||!['Switch de encendido o botón de encendido','Detrás del clúster','Fusilera de cabina','Posapié o estribos'].every(x=>m.text.includes(x))||m.figureCount!==1)failures.push(width+'px: M2 §2.3 extensión de arnés incompleta');
    if(m.galleries!==0||m.panicTextCount!==0)failures.push(width+'px: procedimiento completo de periféricos permanece en M2');

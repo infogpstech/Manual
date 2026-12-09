@@ -210,3 +210,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - `documentos/gestion/Tareas_activas.md`: `cade0d35efd0b82aad209f2a82ea2612d72310fd`
 - `documentos/gestion/checkpoint.md`: `3842d9573bbab4bc6bca900ee4e56d44fc18472f`
 - `documentos/gestion/CHANGESLOGS.md`: `14428128732885730d23f4927b626237fcd0fd80`
+
+
+## QA posterior a la corrección estructural — 2026-12-09
+
+- M4 Chromium: PASS en 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 incidencias. La validación confirma 46 imágenes cargadas, recursos requeridos presentes una sola vez, periféricos en secuencia, botón de pánico completo y previo al apartado 6.10, controles de calidad después de los periféricos, figura de extensión del arnés ausente en M4 (se conserva en M2) y sin overflow.
+- M2 Chromium: el primer recorrido de 8 viewports detectó únicamente un falso positivo del test: tres iconos decorativos `warning_icon1.png` tienen `alt=""`, uso válido cuando la imagen no aporta información adicional al texto. Los recursos cargaron y sus dimensiones renderizadas fueron positivas; no hubo overflow ni fallos en el contenido de extensión del arnés.
+- Ajuste limitado al test: verificar presencia del atributo `alt` en vez de exigir texto no vacío. Pendiente repetir QA y revisar capturas de M2.
