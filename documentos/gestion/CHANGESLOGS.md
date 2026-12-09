@@ -12351,3 +12351,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - HTML5 conformance PASS (run `48204610189`).
 - Capturas 390/1440 px revisadas; diff limitado al encabezado y tres párrafos añadidos en M2 §2.2.
 - Tarea MAN-M2-GPS-PIN-003 completada.
+
+ 
+## 2026-12-09 — corrección de duplicaciones de botón de pánico y periféricos
+
+- M4: eliminado del resumen general del arnés el renglón redundante de Pin 13; la conexión se explica en el apartado específico del botón de pánico.
+- M7: las explicaciones de micrófono y parlante remiten al pinout GV300 de M2 para evitar repetir números de pin y colores del arnés GPS. Se conserva la información propia de los accesorios y sus procedimientos.
+- M2 conserva la mención funcional del SOS y la tabla de asignación de pines que corresponde a la sección fuente.
+- No se eliminaron imágenes ni procedimientos completos.
+- Commits: M7 `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`; M4 `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`.
+- QA focalizado posterior pendiente.
