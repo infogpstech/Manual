@@ -2884,3 +2884,13 @@
 
 ### MAN-M3-PAPER-FORMS-001 — checkpoint de cierre documental
 - Se registró cierre y evidencia en `documentos/gestion/CHANGESLOGS.md`, commit `c28180683d9da0893114d6c9e88e1715cc19c36c`.
+
+
+### Estado final MAN-M3-PAPER-FORMS-001 — 2026-12-09
+- Rama HEAD antes de este registro: e6d38e38845b4859e56818a49a4d310c24ea77a7; cambios exclusivamente en redesign/manual-ux-2026-11-30.
+- HTML final blob: aac6e22c683e518904590b4479176799750d4f4f; CSS final blob: 9e77a05b57cc3c4d1129d9836e2f7d0505ac18ca.
+- Implementación de las dos hojas completada y revisada visualmente en escritorio 1440 px y móvil 390 px mediante el artefacto qa-m3-image-layout-570.
+- QA focalizado de imágenes M3 PASS en 7 viewports; QA de orden de baterías PASS; axe-core WCAG PASS; CSS parser y HTML5 PASS.
+- Suite global chromium-responsive del run 48214406158 seguía en ejecución; no se declara PASS anticipado.
+- El alcance específico de órdenes tipo hoja está COMPLETADO. La consulta Smart Key de p.27 continúa como pendiente independiente para cerrar el conjunto de asuntos del Módulo 3.
+- La rama main no fue modificada; botones, acordeones y panel lateral permanecen intactos.
