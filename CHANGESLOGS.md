@@ -615,3 +615,10 @@
 - `assets/css/style.css`: se definieron proporciones de columnas exclusivas para la tabla 2.3 en escritorio y móvil; la tabla complementaria conserva sus reglas originales.
 - Se conservaron diez filas, cuatro encabezados, descripciones, orden e icono de masa del pin 6. La comparación de contenido normalizado y las 14 referencias de imagen antes/después resultaron idénticas.
 - Validación estática y Code Review: PASS. Render visual real en navegador pendiente.
+
+## 2026-12-09 — MAN-M2-GV58LAU-COLOR-TABLE-001
+- modulos/modulo2.html: la lista «Código de Colores GV58LAU» se convirtió en una tabla semántica de dos columnas (Color y Función), compartiendo el estilo .m2-other-pins-table con las tablas anteriores del módulo.
+- assets/css/style.css: se añadieron proporciones específicas de dos columnas (30/70 en escritorio y 34/66 en móvil), sin alterar los estilos de las otras tablas.
+- Se conservaron las seis asignaciones y la aclaración de alimentación 8–32 V con confirmación en la etiqueta y ficha técnica de la revisión exacta. Imagen, advertencia posterior y demás contenido permanecen intactos.
+- Validación estática y Code Review: PASS. Las 14 referencias de imágenes son idénticas al respaldo previo. Inspección visual real en navegador pendiente.
+
