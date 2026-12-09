@@ -2682,3 +2682,10 @@
 ### MAN-M3-VISUAL-003 — changelog registrado (2026-12-08)
 - Cambios de presentación registrados en `CHANGESLOGS.md`, commit `178e29b261c13fe99ccd2e69e1fcd027ae227d1b`.
 - La implementación y la documentación de la auditoría/plan/tarea están registradas. Falta QA renderizado y code review final antes de cerrar.
+
+
+### MAN-M3-VISUAL-003 — precisión de la secuencia diagonal (2026-12-08)
+- La revisión de colocación CSS detectó que especificar solo la columna permitía que Grid acomodara dos figuras en una misma fila. Se fijaron filas explícitas 1–4 para reproducir el escalonamiento de p.30 y se ajustaron los anchos individuales a 82 %, 74 %, 68 % y 100 %.
+- La primera fotografía de inspección exterior se ajustó al 94 % del máximo para aproximarse a la anchura fuente.
+- CSS actualizado: commit `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`; blob previo `292dba2295d7dcfcf67d60c57c4e82f7e70bd9a6`; blob nuevo `2ff236d47a8057de3d7e5011e1f9e6e9ea68d387`.
+- QA focalizado M3 y suite responsive activados por los commits de implementación; resultados pendientes de cierre.
