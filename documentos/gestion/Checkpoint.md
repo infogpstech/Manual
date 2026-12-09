@@ -120,3 +120,13 @@
 - **Origen:** corrección MAN-M2-CAPTION-001 del pie de m2_arnes_gv300_conexiones_fuente.png.
 - **Normativa protegida:** NORMAS_DESARROLLO.md no se modificó; la nueva regla se documenta en un archivo independiente, conforme a su prohibición expresa de edición.
 - **Rama:** redesign/manual-ux-2026-11-30; main permanece sin cambios.
+
+
+## Cierre técnico — MAN-M2-TABLE-CONSISTENCY-001
+- **Tarea:** unificar la presentación de la tabla 2.3 «Pines que se utilizan comúnmente» con «Otros pines del conector».
+- **Cambios:** reutilización del estilo `.m2-other-pins-table`, distintivos numéricos en los diez pines y anchos de columna específicos para escritorio/móvil. La tabla complementaria mantiene sus reglas.
+- **Integridad:** diez filas, cuatro encabezados, textos y orden preservados; icono de masa del pin 6 conservado; 14 referencias de imagen idénticas antes/después.
+- **Validación estática:** PASS; contenido HTML normalizado idéntico, diez distintivos y CSS balanceado. Code Review estático PASS, sin bloqueantes detectados.
+- **Commits:** auditoría `806524a34a0c659bb358f52c01dfcbd549cc615c`; HTML `ada1d8482bfbfd7227d6c5c7d07c0ee7cfe5249b`; CSS `525d8c88458c7b09d19dedc6b87971edb063ce59`.
+- **Pendiente:** inspección visual real en navegador en escritorio y móvil. No se declara aprobación visual.
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin cambios.
