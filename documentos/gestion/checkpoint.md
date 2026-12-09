@@ -2696,3 +2696,9 @@
 - Se corrigió el responsive para conservar dos columnas con proporciones diferenciadas también en móvil: galería interior mantiene el patrón escalonado y el par de baterías conserva la relación de ancho 1.74:1.
 - CSS commit: `62b82858a1a09668491fc0866ea9ca6aa5ec33d1`; blob previo `2ff236d47a8057de3d7e5011e1f9e6e9ea68d387`; blob nuevo `81c3191a14fab538cd0d3c85af06ffeb08b9fd8c`.
 - Se debe repetir QA focalizado tras el nuevo commit y revisar capturas; el FAIL anterior no se considera corregido hasta confirmar PASS.
+
+
+### MAN-M3-VISUAL-003 — ajuste responsive para tablet (2026-12-08)
+- La revisión de expectativas del QA identificó que la regla de apilado de pasos impares se aplicaba hasta 850 px, mientras que el test espera dos columnas en 768 px. El apilado de esos pasos se restringió a 700 px; tablet conserva la alternancia de imagen/texto.
+- CSS commit: `6fb8081b265f4e73b9d9d7885d0766197858999c`; blob previo `81c3191a14fab538cd0d3c85af06ffeb08b9fd8c`; blob nuevo `7ee9a267cb868351172adcbe0f8e2b3966100a1f`.
+- QA de batería/responsive debe validarse sobre este último estado.
