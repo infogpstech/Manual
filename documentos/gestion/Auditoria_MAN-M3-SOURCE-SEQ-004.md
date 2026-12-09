@@ -87,3 +87,24 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Se amplió al 48 % la columna de medios de los pasos dobles de encendido para aproximar el ancho de las parejas de imágenes de p.27. Las figuras individuales mantienen un límite de 270 px.
 - Commit CSS: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
 - Estos ajustes requieren la misma revisión renderizada que el resto de la implementación; no constituyen por sí solos un PASS visual.
+
+
+### QA renderizado y revisión de capturas — 2026-12-08
+
+**<span>PASS</span> — QA focalizado de imágenes M3**
+- Run `48211545664`, job `147988749063`: PASS en 7 viewports, 0 incidencias.
+- Incluye verificación de imágenes de recepción/infografías, icono EPC y figuras 14–15.
+
+**<span>PASS</span> — secuencia visual y responsive de M3**
+- Run `48211545664`, job `147988750499`: PASS en 3 viewports (390, 768 y 1366 px), 0 incidencias.
+- 40 imágenes presentes y cargadas; 0 rutas rotas; 0 textos alternativos ausentes; 0 overflow horizontal; 0 errores de JavaScript/consola.
+- Se verificó orden de baterías serie → paralelo → fotografías; 2 columnas en diagramas, galería interior, referencias de voltaje y probador; vistas exteriores en columna; secuencia de voltaje en orden; pasos de encendido en 1 columna móvil y 2 columnas en tablet/escritorio.
+- Capturas revisadas visualmente: escritorio 1366 px y móvil 390 px. La galería interior conserva la distribución escalonada, las imágenes exteriores mantienen su escala vertical, la fotografía de comunicación y el relé quedan alineados a la derecha en escritorio, y los diagramas de batería mantienen proporciones diferenciadas.
+
+**<span>PASS</span> — conformidad técnica**
+- CSS parser/grammar: run `48211244047`, PASS.
+- HTML5 conformance: run `48211545705`, PASS.
+- axe-core WCAG: run `48211545664`, job `147988749756`, PASS.
+
+**Pendiente global no bloqueante para el alcance M3**
+- La suite general `chromium-responsive` del run `48211545664` seguía en ejecución al registrar este checkpoint. El QA específico de M3 y las comprobaciones de accesibilidad ya finalizaron correctamente.
