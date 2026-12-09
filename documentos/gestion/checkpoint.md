@@ -2819,3 +2819,8 @@
 
 ### MAN-M3-VISUAL-003 — tareas con retest PASS
 - `Tareas_activas_7.md` actualizada con PASS de M3 sobre CSS consolidado y fallo ajeno de M11 documentado; commit `80998e703d138079f5787395cac2f2247564c674`.
+
+
+### MAN-M3-VISUAL-003 — fase M3 cerrada
+- `Plan_MAN-M3-SOURCE-SEQ-004.md` marca la implementación y QA focalizado de M3 completados y mantiene separada la incidencia global de M11; commit `16f09847fcaf90e9bd6f53a7d5d082e89a09abbf`.
+- No se avanzó a otro módulo, respetando el alcance solicitado.
