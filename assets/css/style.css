@@ -789,7 +789,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-M2-IMG-003 — reducir ligeramente el segundo grupo de modelos GPS */
 /* MAN-M2-IMG-RESTART-001 — ambos grupos de modelos en una fila sin scroll */
 .m2-models-overview--compact{
- grid-template-columns:minmax(0,2fr) minmax(0,.8fr);
+ grid-template-columns:minmax(0,1fr);
  align-items:center;
 }
 .m2-models-overview--compact .m2-models-overview__figure img{
@@ -811,8 +811,12 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  object-fit:contain;
 }
 @media (max-width:600px){
- .m2-models-overview,.m2-models-overview--compact{
+ .m2-models-overview{
   grid-template-columns:minmax(0,2fr) minmax(0,.8fr);
+  gap:6px;
+ }
+ .m2-models-overview--compact{
+  grid-template-columns:minmax(0,1fr);
   gap:6px;
  }
  .m2-models-overview--legacy{
