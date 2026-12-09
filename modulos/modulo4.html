@@ -195,20 +195,7 @@
        <li>Verificar que los conectores queden completamente insertados y asegurados.</li>
        <li>Evitar doblar o forzar excesivamente los cables conectados al dispositivo.</li>
       </ul>
-      <h2>Selección de la fuente de alimentación</h2>
-      <p>Antes de conectar el dispositivo y sus accesorios, identifique una fuente adecuada y estable de acuerdo con la documentación del vehículo y las especificaciones del equipo. No utilice conductores de sensores ni circuitos que formen parte de sistemas críticos como fuente de alimentación.</p>
-      <p>Compruebe que el circuito seleccionado pueda soportar el consumo del GPS y de los accesorios conectados, utilizando los datos técnicos del fabricante y la información aplicable al vehículo. Si no puede confirmar la capacidad o la función del circuito, detenga la conexión y consulte al responsable técnico. No deduzca la función de un conductor únicamente por su color o ubicación.</p>
-      <section class="text-block" id="m4-viabilidad-bloqueo-remoto">
-       <h2>Evaluación de viabilidad del bloqueo remoto</h2>
-       <p>No todos los vehículos admiten una función de apagado o bloqueo remoto. Antes de considerar esta intervención, evalúe la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible, el método previsto y la documentación técnica específica del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
-       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
-       <ul>
-        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
-        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
-        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Escale la evaluación al responsable técnico o al fabricante cuando sea necesario.</li>
-       </ul>
-       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
-      </section>
+      
       <h2 id="m4-relay-motocicletas">Configuración de relé para motocicletas con apagado por pulso negativo</h2>
       <p>En determinados modelos de motocicleta, el apagado del motor puede activarse mediante un pulso negativo aplicado al circuito del interruptor de apagado (kill switch) del mando derecho o a una entrada de control indicada por el fabricante. Esta configuración no es universal: confirme el tipo de señal y el diagrama eléctrico específico antes de intervenir.</p>
       <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho de motocicleta con interruptor rojo de apagado del motor o kill switch."/><figcaption>Referencia del interruptor de apagado en el mando derecho</figcaption></figure>
@@ -369,6 +356,22 @@
        <img src="../assets/images/m2_boton_de_panico_5.png" alt="Botón de pánico oculto en una abertura lateral del tablero del vehículo." loading="lazy" decoding="async"/>
        <figcaption>Ejemplo de ubicación discreta del botón de pánico.</figcaption>
       </figure>
+      <section class="text-block" id="m4-viabilidad-bloqueo-remoto">
+       <h2>Evaluación de viabilidad del bloqueo remoto</h2>
+       <p>No todos los vehículos admiten una función de apagado o bloqueo remoto. Antes de considerar esta intervención, evalúe la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible, el método previsto y la documentación técnica específica del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
+       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
+       <ul>
+        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
+        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
+        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Escale la evaluación al responsable técnico o al fabricante cuando sea necesario.</li>
+       </ul>
+       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
+      </section>
+      <section class="text-block" id="m4-power-source">
+      <h2>Selección de la fuente de alimentación</h2>
+      <p>Antes de conectar el dispositivo y sus accesorios, identifique una fuente adecuada y estable de acuerdo con la documentación del vehículo y las especificaciones del equipo. No utilice conductores de sensores ni circuitos que formen parte de sistemas críticos como fuente de alimentación.</p>
+      <p>Compruebe que el circuito seleccionado pueda soportar el consumo del GPS y de los accesorios conectados, utilizando los datos técnicos del fabricante y la información aplicable al vehículo. Si no puede confirmar la capacidad o la función del circuito, detenga la conexión y consulte al responsable técnico. No deduzca la función de un conductor únicamente por su color o ubicación.</p>
+      </section>
       <div class="back-to-top">
       <a href="#inicio-modulo">
        ↑ Volver al inicio del módulo
