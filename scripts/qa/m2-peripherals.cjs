@@ -124,6 +124,14 @@ const results = [];
           failures.push(`${width}px: orden de periféricos incorrecto: ${JSON.stringify(actualPeripheralOrder)}`);
         }
 
+        const panicPanelText = await page.locator('#m2_boton_de_panico').innerText();
+        for (const requiredText of ['La integración básica de este periférico', 'entrada negativa de la alerta de pánico', 'Debajo del volante', 'Detrás de una tapa o panel desmontable', 'En la base del asiento', 'Dentro de la consola central']) {
+          if (!panicPanelText.includes(requiredText)) failures.push(`${width}px: falta contenido del botón de pánico: ${requiredText}`);
+        }
+        if (panicPanelText.includes('Configuración de instalación estándar')) {
+          failures.push(`${width}px: permanece un bloque de configuración ajeno a la explicación del botón de pánico`);
+        }
+
         const metrics = await page.evaluate(() => {
           const documentWidth = Math.max(document.documentElement.scrollWidth, document.body.scrollWidth);
           const galleries = document.querySelectorAll('.m2-peripheral-gallery');
