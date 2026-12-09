@@ -85,3 +85,13 @@
 - Se confirmó en capturas que las distribuciones escalonadas y los tamaños por contexto coinciden con la composición fuente; no hay recursos rotos ni desbordamiento horizontal.
 - La extracción global falló en una fase posterior ajena a M3 (script M11 ST-907); queda registrada como incidencia separada.
 - Estado de M3: IMPLEMENTACIÓN Y QA FOCALIZADO COMPLETADOS. No se avanza a otro módulo en esta intervención.
+
+
+### MAN-M3-PAPER-FORMS-001 — ejecución de órdenes en formato hoja
+1. Separar los contenedores HTML de orden de instalación y orden de trabajo mediante clases específicas.
+2. Aplicar marco de papel blanco centrado, ancho máximo 780 px y ancho disponible completo en móvil.
+3. Escalar la imagen al marco con altura automática, sin recorte, deformación ni límite vertical.
+4. Habilitar ampliación individual para ambos recursos.
+5. Comparar el diff contra los blobs de respaldo y verificar que solo se modificaron los dos bloques y las reglas CSS asociadas.
+6. Revisar el resultado en escritorio y móvil antes de declarar completada la tarea.
+- Implementación: HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`; CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
