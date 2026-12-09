@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>
-   Manual Técnico GPS - Seguridad y herramientas
+   Manual Técnico GPS - Seguridad y prevención de riesgos
   </title>
   <link href="../assets/css/style.css" rel="stylesheet"/>
  </head>
@@ -65,7 +65,22 @@
      Asegurarse de los aspectos anteriores es parte fundamental de los cuidados necesarios al realizar una instalación de GPS. Además, es importante considerar otros aspectos, como el uso adecuado de las herramientas y las precauciones necesarias para evitar daños en el vehículo debido a un mal manejo. A continuación, se presentan algunas técnicas clave para prevenir
      daños al utilizar herramientas durante la instalación.
      Antes de comenzar, es fundamental verificar el estado de las herramientas, ya que unas herramientas en óptimas condiciones garantizan un trabajo de calidad.
-     <div class="warning-box"><img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/><div><strong>PRECAUCIÓN:</strong><p>No desconecte la batería de forma general durante la instalación del GPS. En algunos modelos, desconectarla y volverla a conectar puede provocar pérdida de configuraciones o activar testigos. No la desconecte como alternativa para facilitar la identificación de líneas. Si el procedimiento del fabricante exige aislar un circuito específico, siga las indicaciones de ese procedimiento antes de intervenir. No realice pruebas energizadas en circuitos SRS/airbag ni en líneas de comunicación sensibles con herramientas no autorizadas.</p></div></div>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN:</strong>
+       <p>Mantenga conectada la batería durante la instalación. No la desconecte como práctica general ni como alternativa para facilitar la identificación de líneas. La desconexión sin respaldo de energía (Memory Saver) puede provocar pérdida de configuraciones, activación de testigos o fallas en módulos electrónicos.</p>
+       <p>En vehículos modernos, también puede ocasionar:</p>
+       <ul>
+        <li><strong>Desprogramación de módulos:</strong> pérdida de ajustes básicos en cuerpos de aceleración, techos corredizos y vidrios eléctricos.</li>
+        <li><strong>Códigos DTC:</strong> fallas de comunicación o bajo voltaje que pueden requerir un escáner para borrarse.</li>
+        <li><strong>Bloqueo de radio:</strong> algunos sistemas de audio pueden solicitar un código de seguridad al volver a funcionar.</li>
+        <li><strong>Sistemas Start-Stop:</strong> el sensor de estado de carga de la batería (IBS) puede requerir una recalibración.</li>
+       </ul>
+       <p>En algunos modelos Honda, ciertos testigos pueden permanecer encendidos después de reconectar la batería y apagarse únicamente después de conducir el vehículo. El técnico no debe conducirlo para intentar apagarlos.</p>
+       <p>Si el procedimiento del fabricante exige aislar un circuito específico, siga ese procedimiento antes de intervenir. No realice pruebas energizadas cuando el procedimiento indique aislamiento; tampoco intervenga circuitos SRS/airbag ni líneas de comunicación sensibles con herramientas no autorizadas.</p>
+      </div>
+     </div>
      
      </div>
      <div class="img-container">
@@ -87,7 +102,7 @@
      Al utilizar herramientas para cortar o retirar el aislamiento de un cable, es fundamental asegurarse de que dichas herramientas cuenten con guardas aisladoras, es decir, recubrimientos de goma en la mayoría de las partes
      metálicas.
      Si la herramienta presenta áreas extensas de metal expuesto, es necesario aislar esas zonas utilizando cinta aislante o ductos de goma retráctiles.
-     Además, debemos garantizar que la herramienta no entre en contacto con ninguna parte del chasis y que haya suficiente espacio entre los cables. De esta manera, evitamos cortar accidentalmente un cable que no era nuestra
+     Además, debemos garantizar que la herramienta no entre en contacto con ninguna parte del chasis y que haya suficiente espacio entre los cables. De esta manera, evitamos cortar accidentalmente un cable que no teníamos la intención de cortar durante el remachado o el corte.
      </div>
      <div class="img-container">
       <img src="../assets/images/m2_prevencion_de_corto_circuito_1.png" alt="Comparación de dos probadores de línea: uno con cable expuesto señalado como incorrecto y otro con cable protegido señalado como correcto."/>
@@ -153,11 +168,13 @@ Conector: Suele usar conectores específicos, como BNC o F-type, y puede tener u
       <div class="warning-box"><img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/><div><strong>IMPORTANTE:</strong><p>Algunos arneses automotrices indican cables con funciones delicadas, como los de activación de las bolsas de aire. Estos cables suelen estar cubiertos con tubos protectores y conectores de color amarillo, que sirven como advertencia visual. También es común encontrar cables trenzados entre sí, los cuales suelen estar asociados con sensores del vehículo. Es fundamental identificar y respetar estos cables para evitar posibles daños y accidentes.</p></div></div>
      Estos cuidados ayudan a mantener el área de trabajo segura y minimizan el riesgo de daños durante el proceso de instalación.
      </div>
-     <div class="img-container">
-      <img src="../assets/images/m2_prevencion_de_corto_circuito_9.png" alt="Conector eléctrico amarillo con seguro morado y conductores conectados."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m2_prevencion_de_corto_circuito_10.png" alt="Conductores de distintos colores entrelazados, señalados con una flecha roja."/>
+     <div class="m5-cable-image-pair" role="group" aria-label="Conectores amarillos y cables entrelazados">
+      <div class="img-container">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_9.png" alt="Conector eléctrico amarillo con seguro morado y conductores conectados."/>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_10.png" alt="Conductores de distintos colores entrelazados, señalados con una flecha roja."/>
+      </div>
      </div>
 
      
@@ -167,49 +184,6 @@ Conector: Suele usar conectores específicos, como BNC o F-type, y puede tener u
       <a href="#inicio-modulo">
        ↑ Volver al inicio del módulo
       </a>
-     </div>
-    </div>
-    <div class="warning-box">
-     <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
-     <div>
-      <strong>
-       RIESGOS DE DESCONEXIÓN DE BATERÍA:
-      </strong>
-      <p>
-       En vehículos modernos, desconectar la batería sin un respaldo de energía (Memory Saver) puede provocar:
-      </p>
-      <ul>
-       <li>
-        <strong>
-         Desprogramación de Módulos:
-        </strong>
-        Pérdida de ajustes básicos en cuerpos de aceleración, techos corredizos y vidrios eléctricos.
-       </li>
-       <li>
-        <strong>
-         Generación de DTC (Códigos de Falla):
-        </strong>
-        Muchos módulos registran fallas de comunicación o bajo voltaje que requieren un scanner para ser borrados.
-       </li>
-       <li>
-        <strong>
-         Bloqueo de Radio:
-        </strong>
-        Sistemas de audio antiguos o de alta gama pueden requerir un código de seguridad para volver a funcionar.
-       </li>
-       <li>
-        <strong>
-         Fallas en Sistemas Start-Stop:
-        </strong>
-        El sensor de estado de carga de la batería (IBS) puede requerir una recalibración prolongada.
-       </li>
-      </ul>
-      <p>
-       <em>
-        Recomendación:
-       </em>
-       Durante la instalación, mantenga conectada la batería y no la desconecte como práctica general ni como alternativa para facilitar la identificación. Si el procedimiento del fabricante exige aislar un circuito específico, siga ese procedimiento antes de intervenir. No trabaje con circuitos energizados cuando el procedimiento indique aislamiento.
-      </p>
      </div>
     </div>
    </main>

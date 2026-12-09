@@ -1229,36 +1229,34 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 
-/* MAN-M5-VISUAL-004 — secuencias de herramientas y figuras sin desplazamiento horizontal */
-.m5-module .image-sequence{
- display:grid!important;
- grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
+/* MAN-M5-CLOSE-001 — par de figuras fuente p.36, ordenado y responsive */
+.m5-module .m5-cable-image-pair{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
  align-items:start;
- gap:14px;
- width:100%!important;
- max-width:100%!important;
- margin:18px auto!important;
- overflow:visible!important;
+ gap:16px;
+ width:100%;
+ max-width:100%;
+ margin:18px auto;
 }
-.m5-module .image-sequence>.img-container{
+.m5-module .m5-cable-image-pair>.img-container{
  box-sizing:border-box;
- width:100%!important;
- max-width:100%!important;
- min-width:0!important;
- flex:none!important;
- margin:0!important;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
 }
-.m5-module .image-sequence>.img-container img{
+.m5-module .m5-cable-image-pair img{
  display:block;
- width:100%!important;
- max-width:100%!important;
- height:auto!important;
- max-height:260px;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:320px;
  object-fit:contain;
- margin-inline:auto;
+ margin:0 auto;
 }
-@media(max-width:520px){
- .m5-module .image-sequence{grid-template-columns:minmax(0,1fr);gap:12px}
+@media(max-width:700px){
+ .m5-module .m5-cable-image-pair{grid-template-columns:minmax(0,1fr);gap:12px}
 }
 
 

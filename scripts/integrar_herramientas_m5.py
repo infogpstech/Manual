@@ -22,7 +22,8 @@ for name,a in (("M1",a1),("M3",a3),("M5",a5)):
  if len(a.ids)!=len(set(a.ids)):raise SystemExit("BLOCKING: IDs duplicados en "+name)
 if css.count("{")!=css.count("}"):raise SystemExit("BLOCKING: llaves CSS desbalanceadas")
 if h1.count('id="m1-herramientas-equipamiento"')!=1 or 'aria-controls="m1-herramientas-equipamiento"' not in h1:raise SystemExit("BLOCKING: acordeón/panel M1 ausente")
-if "m3-herramientas-equipamiento" in h3 or "Herramientas y equipamiento técnico" in h3:raise SystemExit("BLOCKING: catálogo aún en M3")
+if 'id="m1-herramientas-equipamiento"' in h3 or "m3-tools-module" in h3:raise SystemExit("BLOCKING: panel/clase del catálogo aún en M3")
+if "<h1>3. Recepción y preparación para la instalación</h1>" not in h3:raise SystemExit("BLOCKING: encabezado M3 no corresponde a recepción y preparación")
 refs=[x for x in a1.images if x["name"] in EXPECTED_TOOLS]
 if [x["name"] for x in refs]!=EXPECTED_TOOLS:raise SystemExit("BLOCKING: orden de herramientas M1 incorrecto")
 for x in refs:
@@ -41,5 +42,11 @@ for a in (a3,a5):
  if any(x["name"] in EXPECTED_TOOLS or x["name"]=="m5_pelacables.webp" for x in a.images):raise SystemExit("BLOCKING: catálogo en M3/M5")
 for title in EXPECTED_SAFETY:
  if title not in h5:raise SystemExit("BLOCKING: sección de seguridad ausente: "+title)
+if "<h1>5. Seguridad y prevención de riesgos</h1>" not in h5 or "Manual Técnico GPS - Seguridad y prevención de riesgos" not in h5:raise SystemExit("BLOCKING: título/encabezado M5 desactualizado")
+if h5.count('class="accordion"')!=3 or h5.count('class="panel"')!=3:raise SystemExit("BLOCKING: M5 debe conservar tres acordeones y tres paneles")
+if h5.count('class="warning-box"')!=2 or "RIESGOS DE DESCONEXIÓN DE BATERÍA" in h5:raise SystemExit("BLOCKING: advertencias M5 no consolidadas")
+if "cortar accidentalmente un cable que no teníamos la intención de cortar durante el remachado o el corte." not in h5:raise SystemExit("BLOCKING: frase de prevención de cortes incompleta")
+if "m5-cable-image-pair" not in h5 or h5.index("m2_prevencion_de_corto_circuito_9.png")>h5.index("m2_prevencion_de_corto_circuito_10.png"):raise SystemExit("BLOCKING: galería M5 p.36 ausente o fuera de orden")
+if "Selección del relé según el voltaje" not in (ROOT/"modulos/modulo7.html").read_text(encoding="utf-8"):raise SystemExit("BLOCKING: selección de relé por voltaje no cubierta en M7")
 if ".m1-tools-module .m1-tool-figure" not in css:raise SystemExit("BLOCKING: CSS responsive M1 ausente")
 print("MAN-M1-TOOLS-RELOCATION-002: M1 herramientas; M3 recepción/preinstalación; M5 seguridad.")

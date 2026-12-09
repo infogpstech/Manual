@@ -101,6 +101,31 @@ jobs:
           python scripts/extraer_imagenes_fuentes_local.py --carpeta documentos/fuentes --salida /tmp/manual-extraction-dedup-test
       - name: Extract DOCX and PDF text in source order
         run: python scripts/extraer_texto_fuentes.py
+      - name: Report focused source excerpts for M5 and relay selection
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          terms = {
+              "seguridad personal y vehicular": r"medidas de seguridad|espacio de trabajo|guantes|gabacha|gabardina|pines metálicos|pantalones de mezclilla",
+              "prevención de accidentes y cortocircuito": r"prevención de accidentes|corto ?circuito|herramientas en óptimas condiciones|guardas aisladoras|cinta aislante|ductos de goma|protección de superficies",
+              "selección del relé": r"selección del rel[eé]|voltaje operativo|12\s?V|24\s?V",
+          }
+          for part in ("II", "III"):
+              path = Path(f"extraccion/Manual Borrador_parte {part}.docx.txt")
+              if not path.exists():
+                  print(f"SOURCE_M5 {path.name}: NOT_FOUND")
+                  continue
+              content = path.read_text(encoding="utf-8")
+              print(f"SOURCE_M5 {path.name}: {len(content)} characters")
+              for label, pattern in terms.items():
+                  matches = list(re.finditer(pattern, content, flags=re.I))
+                  print(f"  {label}: {len(matches)} matches")
+                  for match in matches[:4]:
+                      start = content.rfind("[PARRAFO ", 0, match.start())
+                      end = min(len(content), match.start() + 700)
+                      print("  --- " + content[max(0, start):end].replace("\n", " ") + " ---")
+          PY
       - name: Map DOCX images to source paragraphs and tables
         run: python scripts/mapear_imagenes_docx.py
       - name: Extract selective original media from Parte VI
