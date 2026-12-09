@@ -449,6 +449,22 @@ jobs:
           path: extraccion/seleccionada/parte-iii-media/
           if-no-files-found: error
           retention-days: 5
+      - name: Validate original M3 tester photos
+        if: ${{ contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
+        run: python scripts/integrar_probador_original_m3.py --dry-run
+      - name: Integrate original M3 tester photos
+        if: ${{ contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
+        run: |
+          python scripts/integrar_probador_original_m3.py --apply
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modulos/modulo3.html assets/css/style.css assets/images/m3_probador_luz_tenue_fuente.png assets/images/m3_probador_luz_intensa_fuente.png documentos/gestion/checkpoint.md documentos/gestion/Auditoria_MAN-M3-VIS-010.md documentos/gestion/Tareas_activas_3.md documentos/gestion/CHANGESLOGS.md
+          if git diff --cached --quiet; then
+            echo "Original M3 tester photos already integrated."
+          else
+            git commit -m "M3: use original Part III line tester photos"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
       - name: Prepare full Parte II media for M3 source audit
         if: ${{ contains(github.event.head_commit.message, '[m3-part-ii-media-full]') }}
         run: |
@@ -804,10 +820,10 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Integrate contextual WDP media into M7
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: python scripts/integrar_medios_wdp_m7.py
       - name: Integrate Part III cable gauges and staggered splices into M4
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: python scripts/integrar_medios_parte_iii_m4.py
       - name: Integrate Part IV ignition location figures into M7
         if: ${{ contains(github.event.head_commit.message, '[part-iv-ignition-media-only]') }}
