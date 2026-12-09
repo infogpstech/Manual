@@ -2606,3 +2606,9 @@
 - Corregida la composición de página 10: GV300W/GV310LAU/GV58LAU arriba y GV75W debajo, en una columna tanto en escritorio como en móvil. Commit CSS `27754d132ba88437f26f49761aee68712a755d52`.
 - El test focalizado M2 ahora verifica que la segunda figura quede debajo de la primera y que ambas mantengan proporción. Commit test `70ce1dd0cd4e22f5b3636d9f1483651d80b3fc6c`.
 - QA renderizado y revisión de capturas posteriores pendientes.
+
+
+## QA intermedio M2/M4 (2026-12-09)
+- M2 PASS: run `48206987637`, 8 viewports, 0 incidencias; corresponde a la versión previa al último ajuste de distribución vertical de modelos.
+- M4 PASS: run `48206938767`, 7 viewports, 0 incidencias; valida extensión del arnés y figura única dentro de M4.
+- QA posterior al ajuste de distribución M2 y a la aserción correspondiente sigue pendiente (run 555).
