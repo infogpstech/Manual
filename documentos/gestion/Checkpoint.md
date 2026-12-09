@@ -47,3 +47,11 @@
 - **Respaldo del archivo a corregir:** `modulos/modulo2.html` blob `87b196a1b31f304567d2c3166d595527a33631f1`.
 - **Acción delimitada:** restaurar `assets/images/m1_modelos_de_gps_y_sus_funciones_7.png` con su texto alternativo original dentro de la celda del pin 6. No cambiar texto, filas, estilos ni otros recursos.
 - **Estado:** hallazgo registrado; corrección puntual pendiente.
+
+
+## Resolución de revisión — MAN-M2-PIN-TABLE-001-R1
+- **Commit de implementación inicial:** `d7a8e364bfab87343458590646ba3d5ddea9b522`.
+- **Commit de registro del hallazgo:** `ef1ba726d93851b4a9ec5a146e28ef373719c610`.
+- **Corrección:** icono de masa restaurado en la fila del pin 6 con ruta y texto alternativo originales.
+- **Integridad de recursos:** PASS; la comparación de todas las referencias de imagen contra el respaldo anterior a la conversión confirma que no se eliminó ni sustituyó ninguna imagen.
+- **Siguiente paso:** revisar el diff de la corrección, registrar su commit y verificar el estado final de la rama.

@@ -124,3 +124,12 @@
 - **Corrección requerida:** restaurar la misma imagen, ruta y texto alternativo dentro de la celda de función del pin 6, manteniendo el resto de la tabla y los seis pines adicionales sin cambios.
 - **Respaldo del estado a corregir:** `modulos/modulo2.html` blob `87b196a1b31f304567d2c3166d595527a33631f1`.
 - **Estado:** revisión detectó una regresión; se reinicia el ciclo de auditoría para esta corrección puntual antes de modificar el HTML.
+
+
+#### Resolución MAN-M2-PIN-TABLE-001-R1
+
+- **Corrección:** se restauró el icono original de masa dentro de la celda «Tierra (GND -)» del pin 6, con la misma ruta y el mismo texto alternativo.
+- **Integridad de imágenes:** comparación de todas las referencias `img src` del módulo antes de la conversión y después de la corrección: PASS; los nombres, rutas y cantidades vuelven a coincidir exactamente.
+- **Alcance:** únicamente se agregó el icono a la celda del pin 6; no se modificaron otras filas, pines adicionales, textos, estilos ni imágenes.
+- **Respaldo:** blob previo a la corrección `87b196a1b31f304567d2c3166d595527a33631f1`.
+- **Code Review:** regresión corregida; revisión estática de integridad de recursos aprobada. Render visual real sigue pendiente.
