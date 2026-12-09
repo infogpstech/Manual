@@ -608,3 +608,10 @@
 - Los captions deben identificar la imagen de forma breve, directa y neutral; no deben incluir metacomentarios, dudas editoriales, afirmaciones generales innecesarias ni explicaciones técnicas que correspondan al cuerpo del contenido.
 - Se establece preservar imagen, ruta, texto alternativo, ubicación y estructura al corregir únicamente un caption.
 - La norma complementa CONTEXT-001 y VIS-REF-001. `NORMAS_DESARROLLO.md` permanece sin modificaciones por su restricción expresa.
+
+
+## 2026-12-09 — MAN-M2-TABLE-CONSISTENCY-001
+- `modulos/modulo2.html`: la tabla «Pines que se utilizan comúnmente» (2.3) ahora comparte la clase visual `.m2-other-pins-table` y los distintivos numéricos de «Otros pines del conector».
+- `assets/css/style.css`: se definieron proporciones de columnas exclusivas para la tabla 2.3 en escritorio y móvil; la tabla complementaria conserva sus reglas originales.
+- Se conservaron diez filas, cuatro encabezados, descripciones, orden e icono de masa del pin 6. La comparación de contenido normalizado y las 14 referencias de imagen antes/después resultaron idénticas.
+- Validación estática y Code Review: PASS. Render visual real en navegador pendiente.
