@@ -231,3 +231,16 @@
 - **Verificaciones previstas:** seis filas y dos encabezados; conservación de las seis asignaciones y de la aclaración 8–32 V; referencia de imagen, texto alternativo y posición sin cambios; diff acotado; CSS balanceado.
 - **Normativa del repositorio:** `NORMAS_DESARROLLO.md` está protegido y no se modifica. El archivo `Normas_repositorio.md` y el documento `Tareas_Activas.md` no aparecen en el árbol de esta rama; no se inventa su contenido ni se reemplazan por archivos homónimos.
 - **Estado:** auditoría concluida; implementación pendiente.
+
+#### Resolución MAN-M2-GV58LAU-COLOR-TABLE-001
+
+- **Implementación:** se sustituyó la lista de dos columnas por una tabla semántica de dos columnas («Color» y «Función»), reutilizando .m2-other-pins-table y el diseño aplicado a las tablas anteriores del módulo. Se añadió .m2-gv58lau-table únicamente para controlar el ancho relativo de sus dos columnas.
+- **Contenido:** seis filas conservadas: Blanco/Ignición, Rojo/Positivo (+), Negro/Negativo (-), Naranja/Pánico, Amarillo/Apertura y Verde/Bloqueo. Se mantuvo la indicación de rango 8–32 V y la confirmación obligatoria en etiqueta y ficha técnica de la revisión exacta.
+- **Integridad:** la comparación contra los respaldos exactos confirma que el único cambio en HTML fue el bloque «Código de Colores GV58LAU». Las 14 referencias de imágenes del módulo permanecen idénticas; la imagen del GV58LAU, su texto alternativo y posición, y la advertencia posterior no cambiaron.
+- **CSS:** se añadieron únicamente las proporciones de columnas 30/70 en escritorio y 34/66 en móvil. No se modificaron reglas globales ni las tablas anteriores.
+- **Respaldos previos:** HTML 84e86abf29625102f1a8a5bfe705bbc5d6d89020; CSS 44e5bd5a15b02b75447a545a477135e22d2c7c12. Las copias temporales exactas se retiraron tras la comparación.
+- **Validación estática:** PASS — dos encabezados, seis filas, seis asignaciones y aclaración eléctrica presentes; comparación del HTML confirma sustitución única; 14 referencias de imagen idénticas; CSS con llaves balanceadas.
+- **Code Review estático:** PASS — no se detectaron problemas bloqueantes en el diff acotado. La tabla reutiliza las reglas compartidas sin alterar las tablas de cuatro columnas.
+- **Prueba visual real en navegador:** pendiente; no se declara validación visual en dispositivos.
+- **Commits:** auditoría 0e5c200f062ddca0e68a48dbe0749740f665ce73; HTML 92d779cf651105530eb7149a920d3df66b3ede8e; CSS fb81074e68534b24a40f28c07ae68012915b0dee.
+
