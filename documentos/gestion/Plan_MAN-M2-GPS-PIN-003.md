@@ -29,3 +29,11 @@ Se añadió el encabezado «Guía de conexión rápida» y tres párrafos en M2 
 
 ## Estado
 Implementación aplicada en commit `96baddfcbedc271cd5059104d00c4608f8cbfc87`; QA posterior pendiente.
+
+## Resultado final de QA
+- HTML5 conformance PASS, run `48204610189`.
+- Chromium focalizado M2 PASS, run `48204610295`, job `147965213456`, en 320, 360, 390, 430, 768, 850, 1024 y 1440 px.
+- 16/16 imágenes cargadas en cada viewport; cero overflow, errores de página o consola.
+- Capturas 390 y 1440 px revisadas visualmente. La nueva guía permanece dentro del flujo GV300, sin desplazar ni duplicar figuras.
+- Diff contra el respaldo: un encabezado y tres párrafos añadidos; las referencias de imagen no cambiaron.
+- Estado: COMPLETADA.
