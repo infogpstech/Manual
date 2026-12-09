@@ -287,3 +287,17 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 
 ## Ajuste tipográfico final M4 — 2026-12-09
 - Se corrigió la separación entre «Importante:» y el texto de la nota de distribución. La indicación mantiene su sentido y el icono amarillo; no modifica el procedimiento.
+
+## MAN-M2-GPS-PIN-003 — cobertura de la guía de conexión rápida GV300
+
+- Alcance de esta revisión: módulo 2 únicamente. M4 y M7 se consultaron solo para verificar el destino de los procedimientos ya migrados; no se modificaron.
+- Cotejo de fuente: `documentos/fuentes/manual/manual.html`, páginas 9–13 (§2 Modelos de GPS y sus funciones), páginas 41–42 (§2.3 Extensión de arnés), páginas 55–57 (§5.5 Botón de pánico) y desde página 83 (§6.10 Periféricos adicionales).
+- Confirmado como contenido propio de M2: clasificación general de funciones GPS; descripción del botón SOS como función; asignación de entrada de pánico del pin 13; conexiones de audio y funciones de los pines GV300; modelos y capacidades de las unidades; extensión del arnés y sus cuatro puntos de referencia.
+- Confirmado como contenido que no debe desarrollarse como procedimiento en M2: instalación/ubicaciones del pulsador (fuente §5.5, páginas 55–57), ubicada en M4 §4.3; desarrollo de antena, micrófono, parlante, buzzer y sensores (fuente §6.10, desde página 83), ubicado en M7 §7.6. La consulta de M4/M7 confirmó los encabezados y los contenidos en sus destinos; no se movió ni editó nada en esos módulos.
+- Hallazgo: faltaba en M2 la guía de conexión rápida de la página 11: uso condicionado de las funciones nativas, entradas/salidas programables, aislamiento de conductores no utilizados y configuración adicional desde plataforma o comandos del fabricante.
+- Implementación: se añadió el encabezado «Guía de conexión rápida» y los tres párrafos correspondientes dentro de M2 §2.2, junto a la explicación de la serie GV300 y antes de las figuras de pinout. No se modificó ni movió ninguna imagen.
+- Respaldo exacto previo de `modulos/modulo2.html`: blob SHA `51e02ef1007dff263b30f9ac271c0d7e467f406d`. Implementación: commit `96baddfcbedc271cd5059104d00c4608f8cbfc87`, nuevo blob `b1700753737acd6194be587d07ee287169ef9aaa`.
+- Evidencia visual previa al cambio: artefacto `qa-m2-peripherals-542`, 8 capturas (320, 360, 390, 430, 768, 850, 1024 y 1440 px); se inspeccionaron las capturas 390 y 1440 px. El informe registró PASS, 0 fallos, 16 imágenes cargadas por viewport, 0 errores de página/consola y 0 overflow. Esa evidencia es de la versión anterior al texto añadido.
+- QA posterior al cambio: workflow run `48204610295` en ejecución al registrar este hallazgo; no declarar cierre hasta revisar el job focalizado M2 y las capturas nuevas.
+- Imágenes ajenas a los temas de botón/periféricos: preservadas sin cambios. M2 no contiene referencias a las cinco imágenes del procedimiento del botón ni a las imágenes específicas de antena, micrófono, parlante o buzzer.
+- Estado: contenido omitido incorporado; QA del commit nuevo pendiente.
