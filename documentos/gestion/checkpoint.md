@@ -2760,3 +2760,8 @@
 
 ### MAN-M3-VISUAL-003 — estado de tarea tras QA
 - `Tareas_activas_7.md` actualizada: implementación y QA focalizado M3 completados; suite general responsive pendiente, commit `f9153b55a1e67a2e13046f10c29e5b330d8f86a1`.
+
+
+### MAN-M3-VISUAL-003 — plan de QA cerrado
+- `Plan_MAN-M3-SOURCE-SEQ-004.md` registra los PASS de QA visual y la finalización de la fase focalizada, commit `22cbba0bb17690cb2d183cb56e8747ac7a9f4618`.
+- Suite global responsive sigue pendiente de finalización en GitHub Actions; revisar su estado antes de cerrar el seguimiento completo.
