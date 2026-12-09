@@ -451,7 +451,10 @@ jobs:
           retention-days: 5
       - name: Validate original M3 tester photos
         if: ${{ contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
-        run: python scripts/integrar_probador_original_m3.py --dry-run
+        run: |
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
+          python scripts/integrar_probador_original_m3.py --dry-run
       - name: Integrate original M3 tester photos
         if: ${{ contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: |
