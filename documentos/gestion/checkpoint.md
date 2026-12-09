@@ -2460,3 +2460,11 @@
 - `modulos/modulo7.html`: `0a8cb9128ac00a102de4ec7a36b058626d47a79a`
 - `scripts/qa/m4-visual-layout.cjs`: `c4e28e3aaab53d8f6e4a4f39afeb69914f7ab78f`
 - `.github/workflows/qa-visual-manual.yml`: `83fac8b0049a13de9fbd3d8fc9602651cef4a753`
+
+
+## QA de la reubicación en M7 — primer ciclo (2026-12-09)
+
+- QA M2: PASS en 8 viewports; extensión del arnés, grupos de modelos, imágenes y ausencia de overflow confirmados.
+- QA M4: PASS en 7 viewports; botón de pánico conservado, 30 imágenes cargadas, ausencia del bloque de periféricos y sin overflow.
+- QA M7: el primer recorrido ejecutó los 8 viewports y capturó M7 sin errores de navegador ni overflow; el script terminó con un error propio (`expected is not defined`) en sus aserciones porque no se declaró el objeto esperado fuera del callback de `page.evaluate`. No es un fallo del contenido ni de las imágenes. Se corrige el test y se repetirá la validación.
+- Estado: implementación estructural aplicada; QA M7 pendiente de repetir y revisar capturas.

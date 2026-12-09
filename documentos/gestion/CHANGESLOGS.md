@@ -12297,3 +12297,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo7.html`: se incorpora como 7.6 el bloque completo de periféricos correspondiente a la fuente §6.10, después del contenido de señales y relés.
 - Se preservan las 16 imágenes y las explicaciones ampliadas del bloque trasladado.
 - QA M4 verifica ausencia de procedimientos completos de periféricos; nuevo `scripts/qa/m7-peripherals.cjs` valida orden, texto, imágenes y responsive en ocho anchos. Workflow `.github/workflows/qa-visual-manual.yml` incorpora el nuevo QA.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 — QA M2/M4 y corrección del test M7
+
+- QA M2: PASS en 8 viewports tras permitir `alt=""` en iconos decorativos con atributo presente.
+- QA M4: PASS en 7 viewports tras reubicar los periféricos; se valida el botón de pánico en M4, 30 imágenes, ausencia de procedimientos completos de periféricos y sin overflow.
+- QA M7: la captura/renderización recorrió 8 viewports sin errores de navegador ni overflow. La nueva aserción falló por una referencia no declarada a `expected` en el script; se corrige el harness y se reejecuta.

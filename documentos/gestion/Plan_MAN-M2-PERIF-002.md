@@ -60,3 +60,9 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 - La §6.10 de periféricos (p.83 en adelante) se mueve al final de M7, que reúne la secuencia web correspondiente a identificación de cables, señales y relés. El criterio no es solo afinidad temática con instalación: prevalece el orden del manual fuente.
 - Se mantienen las 16 imágenes y todo el contenido ampliado de antena, micrófono, parlante, buzzer y sensores. M4 calidad/entrega pasa a 4.4.
 - QA M4 y QA M7 focalizado deben confirmar ubicación única, orden, texto, imágenes y responsive antes del cierre.
+
+
+## QA de la reubicación en M7 — primer ciclo (2026-12-09)
+- M2: PASS en 8 viewports.
+- M4: PASS en 7 viewports después de mover periféricos a M7.
+- M7: capturas existentes completadas sin overflow ni errores de página; el test nuevo tuvo un error de variable en su harness. Se corrigió y debe repetirse antes de cerrar.

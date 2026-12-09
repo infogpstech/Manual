@@ -370,3 +370,9 @@
 - M4 conserva botón de pánico en 4.3 y calidad/entrega se renumera a 4.4.
 - M7 recibe íntegro el bloque de periféricos: 16 imágenes y explicaciones ampliadas preservadas.
 - QA M4 y nuevo QA M7 actualizados; pruebas Chromium y revisión de capturas pendientes. No cerrar hasta PASS y revisión visual.
+
+
+### MAN-SEQ-M2-M4-001 — resultados del primer QA tras mover periféricos a M7 (2026-12-09)
+- M2 Chromium PASS en 8 viewports.
+- M4 Chromium PASS en 7 viewports, con botón de pánico presente y periféricos completos ausentes.
+- M7 completó capturas en 8 anchos sin overflow ni errores JS de página; la validación del nuevo script falló por una variable esperada no declarada en el test. Se corrigió el harness; pendiente repetir QA M7.

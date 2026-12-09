@@ -226,3 +226,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Se traslada el bloque §6.10 completo de M4 a M7 7.6, después de 7.1–7.5. Se conservan sus 16 etiquetas de imagen, texto técnico ampliado y subtemas; no se duplica el procedimiento en M4.
 - M4 calidad/entrega se renumera de 4.5 a 4.4. M6 mantiene la referencia de localización durante desmontaje.
 - Evidencia QA previa: M4 PASS 7 viewports para la estructura anterior; no valida la nueva ubicación. El QA actualizado debe comprobar M4 sin periféricos completos y M7 con orden/figuras/texto correctos en ocho viewports.
+
+
+## QA de la ubicación final — primer ciclo (2026-12-09)
+
+- M2 PASS: 8 viewports, sin overflow ni imágenes incompletas.
+- M4 PASS: 7 viewports, 30 imágenes cargadas, botón de pánico preservado y sin procedimientos completos de periféricos.
+- M7: capturas en 8 viewports completadas; sin errores de página ni overflow en el job visual existente. El test focalizado nuevo no llegó a sus aserciones de contenido por un error del propio script (`expected is not defined`). Corregir y repetir; no clasificarlo como defecto del contenido.
