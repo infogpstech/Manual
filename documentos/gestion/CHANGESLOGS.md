@@ -12258,3 +12258,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se renombró el encabezado a «2.3. Periféricos adicionales» y se limpiaron referencias editoriales a partes/archivos fuente en el texto visible.
 - HTML: `42d89d67faea423e2bd958328dfce43a49803fa8` y `cb842835c6b05c1061c9064dd2bc05a224747824`.
 - QA visual responsive y cotejo completo de las figuras pendientes; no declarar M2 cerrado hasta finalizar.
+
+- QA focalizado inicial M2 run `48194875533`: falló por dos expectativas obsoletas del script (selector del micrófono aún apuntaba a 2.3.3). Se actualizó el test para comprobar el orden completo y el encabezado 2.3.2; también se alinearon los aria-labels. Nueva ejecución QA run `48195173669` en cola al registrar este cambio.
