@@ -168,3 +168,15 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Integridad del módulo: PASS. Se conservaron los tres acordeones existentes, el panel lateral y la figura Smart Key; no se modificaron CSS, imágenes ni estructura de controles.
 - No se ejecutó una nueva captura visual ni una suite de navegador: el cambio es exclusivamente textual y no altera la presentación. El QA visual M3 anterior sigue siendo válido para los elementos visuales sin cambios.
 - Estado: DISCREPANCIA SMART KEY CERRADA. MAN-M3-IGNITION-CLARIFICATION-001 COMPLETADA.
+
+
+## MAN-M3-IGNITION-FLOW-001 — auditoría del apartado 3.1.7 (2026-12-09)
+
+- Archivo HTML: `modulos/modulo3.html`, sección `#m3-encendido-verificacion-inicial`. La secuencia ya está en una lista ordenada de cuatro pasos y conserva sus recursos, pero la presentación actual alterna columnas de texto/medios y cambia de disposición por breakpoint; no se percibe como un flujo continuo.
+- Archivo CSS: `assets/css/style.css`, reglas `.procedure-steps`, `.procedure-steps > li`, `.procedure-step__media` y reglas posteriores MAN-M3-VISUAL-003. Las reglas heredadas alternan las columnas de pasos pares/impares y limitan la altura de imágenes a 180 px. La distribución no enfatiza la progresión vertical ni garantiza escala suficiente para una imagen compuesta.
+- Paso 2 contiene dos recursos independientes (selector automático y palanca manual); deben permanecer como alternativas comparables, con proporciones propias.
+- Paso 4 contiene la composición `m3_giro_llave_y_testigos.webp` (giro de llave y tablero) y la imagen independiente `m3_boton_start_stop.webp`. La composición doble no debe recibir el mismo ancho reducido que la imagen individual; debe ocupar una fila amplia y la referencia Smart Key otra fila centrada.
+- El diagrama `m1_inspeccion_de_vehiculo_7.png` y su tabla de posiciones deben permanecer después de los pasos como referencia complementaria.
+- No se detectó necesidad de crear ni sustituir recursos gráficos: se puede resolver mediante estructura semántica existente y reglas CSS específicas.
+- Dependencias: estilos globales de `.img-container`, media queries existentes y comportamiento de carga de imágenes. Riesgo principal: cascada CSS heredada que conserva la alternancia en tablet/escritorio.
+- Fuera de alcance: modificar controles, acordeones, panel lateral, pasos técnicos, Smart Key o las imágenes originales.

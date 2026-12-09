@@ -120,3 +120,13 @@
 - Integridad del módulo: PASS. Se conservaron los tres acordeones existentes, el panel lateral y la figura Smart Key; no se modificaron CSS, imágenes ni estructura de controles.
 - No se ejecutó una nueva captura visual ni una suite de navegador: el cambio es exclusivamente textual y no altera la presentación. El QA visual M3 anterior sigue siendo válido para los elementos visuales sin cambios.
 - Estado: DISCREPANCIA SMART KEY CERRADA. MAN-M3-IGNITION-CLARIFICATION-001 COMPLETADA.
+
+
+## MAN-M3-IGNITION-FLOW-001 — plan de implementación
+
+1. Convertir la lista existente en una secuencia vertical uniforme, con numeración visual y conectores entre etapas; mantener `ol/li` para conservar semántica y orden de lectura.
+2. Presentar el texto de cada etapa antes de sus medios para que el lector comprenda la acción y vea inmediatamente la evidencia visual asociada.
+3. Distribuir el par de transmisión automática/manual en dos columnas equilibradas, con imágenes a altura natural.
+4. Dar a `m3_giro_llave_y_testigos.webp` una fila de ancho amplio y altura natural; ubicar `m3_boton_start_stop.webp` en una figura independiente centrada. Mantener el diagrama y tabla de posiciones después del flujo.
+5. Añadir reglas CSS específicas al bloque de encendido, anulando la alternancia histórica solo dentro de esta sección; no alterar otros procedimientos M3.
+6. Verificar estructura, recursos, cascada, media queries y diff contra respaldos. Revisar captura real si existe mecanismo de navegador disponible; de lo contrario, documentar el límite sin declarar QA visual PASS.

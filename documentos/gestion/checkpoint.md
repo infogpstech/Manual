@@ -2921,3 +2921,11 @@
 - No se ejecutó un nuevo render visual ni una suite de navegador porque el cambio es solo textual; las pruebas visuales anteriores siguen aplicando a los elementos no modificados.
 - Estado: discrepancia Smart Key resuelta y tarea completada. HEAD antes del checkpoint final: `113b1365a755ebd4cff615dae95c073ce6601229`.
 - `main` no fue modificada.
+
+
+## Inicio MAN-M3-IGNITION-FLOW-001 — 2026-12-09
+- HEAD verificado: `e0285ca65c0d7baed0bd9cb7028c79cc192d6678`; rama exclusiva: `redesign/manual-ux-2026-11-30`.
+- Auditoría y plan registrados para la secuencia visual de 3.1.7.
+- Respaldos íntegros previos a edición: HTML blob `4d7ba1595f6e19c935944e68f2f09ec9c9c26ba2`; CSS blob `9e77a05b57cc3c4d1129d9836e2f7d0505ac18ca`.
+- Se mantiene `main` fuera del alcance. No se alteran controles ni panel lateral.
+- Próximo paso: implementar flujo vertical y escala diferenciada para composición doble.
