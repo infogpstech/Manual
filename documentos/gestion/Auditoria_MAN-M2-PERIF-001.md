@@ -233,3 +233,9 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - M2 PASS: 8 viewports, sin overflow ni imágenes incompletas.
 - M4 PASS: 7 viewports, 30 imágenes cargadas, botón de pánico preservado y sin procedimientos completos de periféricos.
 - M7: capturas en 8 viewports completadas; sin errores de página ni overflow en el job visual existente. El test focalizado nuevo no llegó a sus aserciones de contenido por un error del propio script (`expected is not defined`). Corregir y repetir; no clasificarlo como defecto del contenido.
+
+
+## QA M7 — diagnóstico de consola externa (2026-12-09)
+
+- Los ocho anchos completaron la inspección de estructura, encabezados, 16 imágenes en orden, carga, proporción y overflow sin defectos de contenido.
+- Se registró un único mensaje de consola `compute-pressure`, emitido por el reproductor YouTube. Se documenta como externo y el test lo clasificará así únicamente cuando la URL de origen sea un dominio YouTube; no se omiten otros errores de consola.

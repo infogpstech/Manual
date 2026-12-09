@@ -2468,3 +2468,10 @@
 - QA M4: PASS en 7 viewports; botón de pánico conservado, 30 imágenes cargadas, ausencia del bloque de periféricos y sin overflow.
 - QA M7: el primer recorrido ejecutó los 8 viewports y capturó M7 sin errores de navegador ni overflow; el script terminó con un error propio (`expected is not defined`) en sus aserciones porque no se declaró el objeto esperado fuera del callback de `page.evaluate`. No es un fallo del contenido ni de las imágenes. Se corrige el test y se repetirá la validación.
 - Estado: implementación estructural aplicada; QA M7 pendiente de repetir y revisar capturas.
+
+
+## QA M7 — clasificación de aviso externo (2026-12-09)
+
+- El test focalizado validó correctamente en los 8 viewports: orden de acordeones, siete encabezados de periféricos, 16 imágenes en secuencia, texto técnico ampliado, proporciones y ausencia de overflow.
+- La única incidencia fue `Permissions policy violation: compute-pressure is not allowed in this document.`; el mensaje procede del reproductor YouTube integrado y ya estaba registrado como externo en la auditoría global. Se ajusta el test para clasificarlo como aviso externo solo cuando el origen sea un dominio YouTube; los errores de consola locales y cualquier otro error siguen provocando FAIL.
+- Repetir QA M7 con la clasificación de origen y revisar las capturas de 390/1440 px.

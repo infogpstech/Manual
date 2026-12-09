@@ -66,3 +66,8 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 - M2: PASS en 8 viewports.
 - M4: PASS en 7 viewports después de mover periféricos a M7.
 - M7: capturas existentes completadas sin overflow ni errores de página; el test nuevo tuvo un error de variable en su harness. Se corrigió y debe repetirse antes de cerrar.
+
+
+## Ajuste final de QA M7 (2026-12-09)
+- La prueba verificó el contenido y la presentación en ocho viewports. El único mensaje de consola corresponde al reproductor externo YouTube (`compute-pressure`).
+- El script registra ese mensaje como externo solo si la URL de origen es YouTube; los demás errores de consola siguen siendo bloqueantes. Repetir la prueba y revisar capturas antes de cerrar.

@@ -376,3 +376,9 @@
 - M2 Chromium PASS en 8 viewports.
 - M4 Chromium PASS en 7 viewports, con botón de pánico presente y periféricos completos ausentes.
 - M7 completó capturas en 8 anchos sin overflow ni errores JS de página; la validación del nuevo script falló por una variable esperada no declarada en el test. Se corrigió el harness; pendiente repetir QA M7.
+
+
+### MAN-SEQ-M2-M4-001 — aviso externo en QA M7 (2026-12-09)
+- En los 8 viewports se validaron encabezados, secuencia de 16 imágenes, texto ampliado, carga, proporciones y ausencia de overflow.
+- El único FAIL fue un mensaje de política del iframe YouTube (`compute-pressure`). Se modificó el test para identificar y registrar ese aviso como externo solo cuando el origen sea YouTube; no se ignoran otros errores.
+- Pendiente nueva ejecución y revisión final de capturas.

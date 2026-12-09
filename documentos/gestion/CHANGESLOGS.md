@@ -12304,3 +12304,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA M2: PASS en 8 viewports tras permitir `alt=""` en iconos decorativos con atributo presente.
 - QA M4: PASS en 7 viewports tras reubicar los periféricos; se valida el botón de pánico en M4, 30 imágenes, ausencia de procedimientos completos de periféricos y sin overflow.
 - QA M7: la captura/renderización recorrió 8 viewports sin errores de navegador ni overflow. La nueva aserción falló por una referencia no declarada a `expected` en el script; se corrige el harness y se reejecuta.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 — clasificación de aviso YouTube en QA M7
+
+- La validación M7 comprobó contenido, orden, 16 imágenes, proporciones y overflow en ocho anchos. El único FAIL fue el mensaje externo del reproductor YouTube sobre `compute-pressure`.
+- `scripts/qa/m7-peripherals.cjs` ahora registra ese aviso como externo únicamente si la ubicación de consola pertenece a `youtube.com` o `youtube-nocookie.com`. Los errores locales, errores de página y cualquier otro mensaje de consola continúan siendo bloqueantes.
+- Reejecutar y revisar capturas antes del cierre.
