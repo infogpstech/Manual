@@ -244,3 +244,14 @@
 - **Prueba visual real en navegador:** pendiente; no se declara validación visual en dispositivos.
 - **Commits:** auditoría 0e5c200f062ddca0e68a48dbe0749740f665ce73; HTML 92d779cf651105530eb7149a920d3df66b3ede8e; CSS fb81074e68534b24a40f28c07ae68012915b0dee.
 
+
+
+### MAN-M2-POWER-RANGE-001 — simplificación del rango de alimentación en tablas
+
+- **Solicitud:** eliminar de las tablas las frases que indican consultar la etiqueta o ficha técnica para confirmar el rango de alimentación, así como sus variantes. El rango debe presentarse como un dato general de 12–36 V.
+- **Ámbito revisado:** las tres tablas del Módulo 2: «Pines que se utilizan comúnmente», «Otros pines del conector» y «Código de Colores GV58LAU».
+- **Cambio aplicado:** las filas correspondientes indican ahora 12–36 V DC. Se retiraron las referencias a 8–32 V y las instrucciones de confirmación documental dentro de las tablas.
+- **Conservación:** se mantuvieron las asignaciones, funciones y observaciones no relacionadas con la confirmación del rango; no se modificaron imágenes, estilos ni estructura de las tablas.
+- **Validación estática:** PASS — tres tablas inspeccionadas; cero coincidencias de 8–32 V o de las frases de consulta de etiqueta/ficha técnica dentro de los bloques de tabla.
+- **Commit HTML:** `a4c89d7c39c972204f8ba01852a4e1424a97e077`.
+- **Nota de alcance:** el ajuste se limita a las tablas solicitadas; las advertencias y explicaciones fuera de ellas no forman parte de esta modificación.
