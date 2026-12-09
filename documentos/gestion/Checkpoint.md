@@ -18,3 +18,13 @@
 - **HEAD de cierre consultado:** `c52b882b8a272d3d788f6045c99609b8ba6e2fff`.
 - **Revisión final:** referencias de imágenes comparadas antes/después; solo se retiró la referencia duplicada solicitada. La imagen 2 ya no existe en el árbol. CSS con llaves balanceadas; jerarquía y presencia de capacidades verificadas. No se ejecutaron pruebas locales ni revisión visual de navegador.
 
+
+
+## Continuidad — MAN-M2-PIN-TABLE-001 (auditoría)
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin modificaciones.
+- **HEAD observado antes de esta auditoría:** `187de8fd5cb294650ca0974441a629074fc197a6`.
+- **Tarea:** convertir «Pines que se utilizan comúnmente» de M2 en la tabla de cuatro columnas que aparece en la página 12 del manual fuente.
+- **Cotejo:** fuente `documentos/fuentes/manual/manual.html`, página 12. Diez filas: pines 1, 2, 3, 6, 8, 9, 10, 11, 13 y 14.
+- **Conservación:** los seis pines web adicionales (4, 5, 7, 12, 15 y 16) se mantienen fuera de la tabla principal bajo un subtítulo independiente.
+- **Respaldo previo a implementación:** `modulos/modulo2.html` blob `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; `assets/css/style.css` blob `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
+- **Estado:** auditoría registrada; implementación pendiente. Siguiente paso: crear la tabla semántica y estilos responsive exclusivos de M2, ejecutar verificación estática y Code Review, y actualizar registros.

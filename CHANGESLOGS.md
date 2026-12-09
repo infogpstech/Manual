@@ -535,3 +535,10 @@
 - Alcance: PASS; el patch de HTML limita los cambios a las cuatro figuras solicitadas. No se modificaron textos técnicos, CSS ni JavaScript.
 - Pruebas locales y visuales: omitidas por instrucción expresa del usuario.
 - Commit: `48492b3ed7a20cdcfe98aeeafce2623601483973`.
+
+
+## 2026-12-09 — MAN-M2-PIN-TABLE-001 / auditoría
+- Se cotejó M2 §2.3 con `documentos/fuentes/manual/manual.html`, página 12. La fuente presenta diez pines comunes en una tabla de cuatro columnas (Pin, Color, Función y Descripción Técnica); la web los mostraba en listas.
+- Se registró la preservación separada de los seis pines adicionales (4, 5, 7, 12, 15 y 16), que no forman parte de la tabla fuente.
+- Alcance de implementación: tabla semántica adaptable en `modulos/modulo2.html` y estilo CSS exclusivo de M2; sin alterar otros contenidos ni recursos.
+- Respaldo previo: HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.

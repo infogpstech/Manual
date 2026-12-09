@@ -89,3 +89,18 @@
 - **Respaldo previo:** `modulos/modulo2.html` blob `f116cd096ed3a88038644889e9a2a0575f162099`; `assets/css/style.css` blob `7bb0e5e433bfb3fc6867d4282649c020e577577d`.
 - **Verificación estática:** encabezados y capacidades presentes; jerarquía 1 → 1.1 → 1.2 → 2 → 2.1 coherente; imagen compuesta 1 referenciada una vez; imagen 2 sin referencias en el módulo y eliminada del árbol; CSS de imagen con ancho fluido y sin reglas de recorte. Revisión visual en navegador pendiente.
 - **Estado:** implementación aplicada; revisión estática y diff de alcance aprobados. No se declara aprobación visual.
+
+
+### MAN-M2-PIN-TABLE-001 — auditoría de presentación de pines comunes
+
+- **Módulo:** 2 — §2.3 «Pines que se utilizan comúnmente».
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 12 (misma versión autorizada del manual fuente).
+- **Archivo web:** `modulos/modulo2.html`.
+- **Respaldo previo:** blob de `modulos/modulo2.html` `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; blob de `assets/css/style.css` `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`. Ambos identifican exactamente el contenido previo a la implementación.
+- **Hallazgo:** la fuente presenta los pines comunes en una tabla de cuatro columnas: Pin, Color, Función y Descripción Técnica, con diez filas (pines 1, 2, 3, 6, 8, 9, 10, 11, 13 y 14). La web los representa como listas separadas, lo que no conserva la estructura visual ni facilita comparar terminal, color, función y descripción.
+- **Hallazgo complementario:** la web incluye seis asignaciones adicionales (pines 4, 5, 7, 12, 15 y 16) que no forman parte de las diez filas de la tabla de la página fuente 12. Se deben conservar como información complementaria, sin incorporarlas a la tabla fuente ni eliminarlas.
+- **Corrección definida:** reemplazar únicamente la lista de diez pines comunes por una tabla semántica con las cuatro columnas y los diez registros cotejados. Separar las seis asignaciones adicionales bajo un subtítulo propio «Otros pines del conector», preservando sus textos y datos.
+- **Presentación responsive:** tabla de ancho disponible, distribución fija de columnas, ajuste de texto y reducción proporcional de tipografía/espaciado en pantallas pequeñas. No forzar un ancho mínimo que genere scroll horizontal.
+- **Alcance:** `modulos/modulo2.html`, estilos específicos de tabla en `assets/css/style.css` y actualización de esta auditoría, `CHANGESLOGS.md` y `documentos/gestion/Checkpoint.md`. No modificar otros apartados, pines adicionales, imágenes, advertencias ni archivos de la rama base `main`.
+- **Dependencias:** estilos existentes `.control-table` y `.table-scroll` revisados; se añadirá una clase específica de M2 para evitar efectos sobre otras tablas.
+- **Estado:** auditoría completada; implementación delimitada y autorizada.
