@@ -12237,3 +12237,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-08 — MAN-M3-VIS-013
 - El extractor M3 ahora identifica infografías por ruta de recurso y evita duplicarlas cuando sus etiquetas incluyen atributos lazy/decoding. Se añade etiqueta accesible al contenedor de aseguramiento del área.
 - Script `5a9070e7933e57700e714b47d046ca07f442e8db`; HTML `47b539609cc717948aaad59426d01cc7141a5ffa`.
+
+- QA de imágenes M3 ahora valida probadores en una misma fila también en móvil; el grupo de probadores recibe etiqueta accesible. Commits `9403388e7e98dcd01c5554ebcc4c39080e25f73f` y `38317466bdf1db3191e305ea18b39ef86bc3b721`.
