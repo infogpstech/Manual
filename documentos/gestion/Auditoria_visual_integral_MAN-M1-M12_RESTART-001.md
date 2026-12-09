@@ -255,3 +255,14 @@
 - **Validación estática:** PASS — tres tablas inspeccionadas; cero coincidencias de 8–32 V o de las frases de consulta de etiqueta/ficha técnica dentro de los bloques de tabla.
 - **Commit HTML:** `a4c89d7c39c972204f8ba01852a4e1424a97e077`.
 - **Nota de alcance:** el ajuste se limita a las tablas solicitadas; las advertencias y explicaciones fuera de ellas no forman parte de esta modificación.
+
+
+### MAN-M2-GV75W-CABLE-TABLE-001 — conversión de configuración de cables a tabla
+
+- **Ubicación:** `modulos/modulo2.html`, apartado «Configuración de Cables GV75W», dentro del bloque del modelo GV75W.
+- **Hallazgo:** las cuatro asignaciones de color y función están presentadas como lista vertical, mientras que las demás configuraciones equivalentes del módulo utilizan tablas compactas.
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 13 (apartado 2.5 GV75W), donde se identifican los encabezados Color/Función y las cuatro asignaciones: Rojo/Positivo, Negro/Negativo, Blanco/Señal ignición y Azul/Bloqueo.
+- **Acción:** sustituir únicamente la lista por una tabla semántica de dos columnas, reutilizando el estilo compartido `.m2-other-pins-table` y agregando proporciones específicas para la tabla GV75W.
+- **Límites:** conservar el título del apartado, el texto introductorio, la imagen posterior, su texto alternativo y posición, y la advertencia siguiente. No modificar las funciones eléctricas ni otros contenidos del módulo.
+- **Respaldo previo:** blob exacto de `modulos/modulo2.html`: `8d8cb43a03778a11581367888038f707bc767f64`. CSS se respaldará antes de su modificación.
+- **Estado de auditoría:** hallazgo registrado; implementación pendiente.
