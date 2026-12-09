@@ -2639,3 +2639,16 @@
 - Verificación estática: 40 referencias de imagen, 39 recursos únicos, cero rutas inexistentes, cero IDs duplicados.
 - Pendiente: comparación visual directa con páginas fuente rasterizadas 24–26 y QA renderizado escritorio/móvil. La página 27 contiene contradicción Smart Key (una pulsación en texto y dos en secuencia ilustrada); pendiente confirmación, sin resolver por suposición.
 - Estado: cambios textuales/estructurales aplicados; auditoría visual y consulta Smart Key abiertas.
+
+
+## MAN-M3-VISUAL-003 — checkpoint de implementación visual (2026-12-08)
+
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` no modificada.
+- HEAD verificado al iniciar: `75673acd8b93a041d805e5c34cafb7d8ad4ff31c`.
+- Alcance exclusivo: Módulo 3; cotejo visual de las páginas fuente 23–37. Las páginas 35–37 contienen material ya destinado a M5/M6, por lo que no se duplican en M3.
+- Auditoría directa de páginas rasterizadas: p.23 recepción; p.24 identificación; p.25 aseguramiento; p.26 inspección interior; p.27 encendido; p.28 testigos y tablero; p.29 funciones; p.30 inspección interior; p.31 exterior; p.32 comunicación; p.33 baterías; p.34 verificación de voltaje; p.35–36 cables/relé y p.37 higiene, con verificación de destino de contenidos.
+- Hallazgos visuales confirmados: composición diagonal de las cuatro figuras de inspección interior convertida a cuadrícula uniforme; vistas exteriores demasiado anchas; diagramas serie/paralelo escalados a columnas iguales pese a sus proporciones fuente distintas; grupo de voltaje sin límites de ancho diferenciados; secuencia de encendido con medios alineados todos al mismo lado.
+- Implementación CSS inicial: commit `aee4880eec2871802446066c9c4a33c2472c0aba`, blob previo `81470f1b1602f8550ff8e1d8522c35bf33ebe3f8`, blob nuevo `292dba2295d7dcfcf67d60c57c4e82f7e70bd9a6`.
+- Pendiente inmediato: asociar clases específicas de M3 a la fotografía de comunicación y al relé; completar registros de auditoría, plan, tareas y changelog; ejecutar verificación estática y QA visual disponible.
+- No modificar botones, acordeones ni panel lateral. No resolver la discrepancia Smart Key sin confirmación.
+- Estado: implementación visual en curso; no declarar QA visual aprobado.
