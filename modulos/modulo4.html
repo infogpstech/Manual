@@ -75,7 +75,46 @@
         <img src="../assets/images/m2_arnes_gv300_conexiones_fuente.png" alt="Diagrama del arnés GV300 que identifica alimentación positiva, tierra, ignición, bloqueo, apertura de seguros y botón de pánico." loading="lazy" decoding="async"/>
         <figcaption>Referencia de conexiones y funciones del arnés GV300. Confirme siempre el diagrama correspondiente al modelo instalado.</figcaption>
        </figure>
-      <div class="text-block" id="m4-extension-arnes">
+            <div class="text-block" id="m4-gv300-connections">
+      <h2>
+       Unidades GV300
+      </h2>
+      <p>
+       Para los modelos GV300W y GV310LAU, el protocolo de ensamble estándar es:
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Pin 11 (Rojo) y Pin 6 (Negro):
+        </strong>
+        Línea principal de energía.
+       </li>
+       <li>
+        <strong>
+         Pin 14 (Azul):
+        </strong>
+        Conexión al Pin 86 del relé de bloqueo.
+       </li>
+       <li>
+        <strong>
+         Pin 3 (Blanco):
+        </strong>
+        Conexión a la señal de ignición del vehículo.
+       </li>
+             <li>
+        <strong>
+         Señal de apertura (amarillo, según el esquema de referencia):
+        </strong>
+        Conexión al circuito de apertura de los seguros de las puertas, cuando la variante y el sistema de cierre del vehículo admitan esta función.
+       </li>
+      </ul>
+      <p>El esquema de referencia del arnés GV300 identifica también una salida amarilla para apertura de seguros. La presencia de esta función, el pin asignado y el tipo de señal pueden variar según la variante del dispositivo y el vehículo. Confirme el diagrama específico y la polaridad antes de intervenir; no identifique una línea únicamente por su color. Para el procedimiento de identificación y comprobación del circuito de cierre, consulte el apartado 7.2.2 del módulo 7.</p>
+      </div>
+      <div class="warning-box" id="m4-distribution-warning">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div><strong>Importante:</strong> Al planificar la distribución del sistema, evite concentrar la unidad GPS, los puntos de alimentación, las conexiones, el relé y el botón de pánico en una sola zona o detrás de un mismo panel. Ubique cada componente de manera discreta y protegida, sin exponerlo a manipulación accidental, pero conserve el acceso previsto para diagnóstico y mantenimiento. Distribuya su ubicación según el diseño del vehículo.</div>
+      </div>
+<div class="text-block" id="m4-extension-arnes">
       <h3>Extensión del arnés</h3>
       <p>El tamaño del arnés debe calcularse en función de la ubicación de los puntos de conexión y del recorrido que seguirá el cableado hasta el lugar donde se instalará el dispositivo GPS. Se debe considerar todo el trayecto para garantizar una longitud suficiente que permita una instalación segura, ordenada y sin tensión en los conductores.</p>
       <p>Los puntos de conexión pueden encontrarse en distintas zonas del vehículo, según su diseño y arquitectura eléctrica:</p>
@@ -92,14 +131,6 @@
       <p>Al ensamblar el arnés, se deben considerar los puntos de conexión previamente definidos, la longitud adicional de los conductores y la ubicación del botón de pánico, las conexiones para la apertura de seguros, el punto de corte de motor y los puntos de alimentación. Esta planificación permite que el arnés tenga la longitud adecuada y facilite una instalación ordenada y segura.</p>
      </div>
 
-      <h3>Selección de cables y terminales</h3>
-      <p>Seleccione el calibre de cada conductor según la corriente que deberá transportar y las especificaciones del dispositivo y del vehículo. Utilice cables con aislamiento adecuado para evitar cortocircuitos y no sustituya un conductor por otro de menor capacidad cuando la función requiera mayor corriente.</p>
-<p>El cable calibre 16 de color café se utiliza para las conexiones del relé y el circuito de corte remoto, mientras que el calibre 22 se emplea para extender el arnés del dispositivo GPS. No sustituya el calibre 16 por calibre 22 en el circuito de corte. Estas referencias no reemplazan la selección según la corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</p>
-<figure class="img-container"><img src="../assets/images/m4_calibres_cableado_referencia.png" alt="Cable conductor café calibre 16 y conductores calibre 22 para la extensión del arnés del dispositivo GPS." loading="lazy" decoding="async"/><figcaption>Cable café calibre 16 para conexiones del relé y circuito de corte remoto; calibre 22 para extensiones del arnés. Confirme siempre la capacidad de corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</figcaption></figure>
-      <div class="warning-box" id="m4-distribution-warning">
-       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
-       <div><strong>Importante:</strong> Al planificar la distribución del sistema, evite concentrar la unidad GPS, los puntos de alimentación, las conexiones, el relé y el botón de pánico en una sola zona o detrás de un mismo panel. Ubique cada componente de manera discreta y protegida, sin exponerlo a manipulación accidental, pero conserve el acceso previsto para diagnóstico y mantenimiento. Distribuya su ubicación según el diseño del vehículo.</div>
-      </div>
       <h2>
        Distribución, tendido y protección del cableado
       </h2>
@@ -120,7 +151,17 @@
        <figcaption>Ejemplo de recorrido y aseguramiento del arnés en la zona de puerta y estribo.</figcaption>
       </figure>
       
-      <h2>
+            <h3>Selección de cables y terminales</h3>
+      <p>Seleccione el calibre de cada conductor según la corriente que deberá transportar y las especificaciones del dispositivo y del vehículo. Utilice cables con aislamiento adecuado para evitar cortocircuitos y no sustituya un conductor por otro de menor capacidad cuando la función requiera mayor corriente.</p>
+<p>El cable calibre 16 de color café se utiliza para las conexiones del relé y el circuito de corte remoto, mientras que el calibre 22 se emplea para extender el arnés del dispositivo GPS. Estas referencias no reemplazan la selección según la corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</p>
+<figure class="img-container"><img src="../assets/images/m4_calibres_cableado_referencia.png" alt="Cable conductor café calibre 16 y conductores calibre 22 para la extensión del arnés del dispositivo GPS." loading="lazy" decoding="async"/><figcaption>Cable café calibre 16 para conexiones del relé y circuito de corte remoto; calibre 22 para extensiones del arnés. Confirme siempre la capacidad de corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</figcaption></figure>
+<figure class="img-container"><img src="../assets/images/m4_empalmes_escalonados.png" alt="Ejemplo de empalmes escalonados en varios conductores antes de agrupar y aislar el arnés." loading="lazy" decoding="async"/><figcaption>Ejemplo de uniones escalonadas para evitar concentrar todos los empalmes en un mismo punto del arnés.</figcaption></figure>
+       <div class="warning-box" id="m4-gauge-warning">
+        <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+        <div><strong>Importante:</strong> El cable calibre 22 no debe utilizarse para reemplazar el calibre 16 en el circuito de corte de corriente, ya que no cumple con la capacidad requerida para esta función. Asimismo, debe respetarse el código de colores del arnés del dispositivo GPS para evitar errores de conexión.</div>
+       </div>
+      
+<h2>
        Ubicación y fijación de la unidad GPS
       </h2>
       <p>
@@ -173,39 +214,7 @@
        <li>Esta variante no requiere cortar el conductor original del interruptor cuando el circuito admite la activación por pulso negativo; no aplique esta condición a otros modelos sin validación.</li>
       </ul>
       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>Advertencia técnica</strong><p>La configuración depende del modelo y del sistema de encendido. No intervenga CDI, ECU, bobina ni circuitos de seguridad sin el diagrama específico y autorización técnica. Si no puede confirmar la señal de apagado y la compatibilidad del relé, detenga el procedimiento.</p></div></div>
-      <h2>
-       Unidades GV300
-      </h2>
-      <p>
-       Para los modelos GV300W y GV310LAU, el protocolo de ensamble estándar es:
-      </p>
-      <ul>
-       <li>
-        <strong>
-         Pin 11 (Rojo) y Pin 6 (Negro):
-        </strong>
-        Línea principal de energía.
-       </li>
-       <li>
-        <strong>
-         Pin 14 (Azul):
-        </strong>
-        Conexión al Pin 86 del relé de bloqueo.
-       </li>
-       <li>
-        <strong>
-         Pin 3 (Blanco):
-        </strong>
-        Conexión a la señal de ignición del vehículo.
-       </li>
-             <li>
-        <strong>
-         Señal de apertura (amarillo, según el esquema de referencia):
-        </strong>
-        Conexión al circuito de apertura de los seguros de las puertas, cuando la variante y el sistema de cierre del vehículo admitan esta función.
-       </li>
-      </ul>
-      <p>El esquema de referencia del arnés GV300 identifica también una salida amarilla para apertura de seguros. La presencia de esta función, el pin asignado y el tipo de señal pueden variar según la variante del dispositivo y el vehículo. Confirme el diagrama específico y la polaridad antes de intervenir; no identifique una línea únicamente por su color. Para el procedimiento de identificación y comprobación del circuito de cierre, consulte el apartado 7.2.2 del módulo 7.</p>
+
      </div>
      
      <div class="back-to-top">
@@ -255,12 +264,12 @@
        </ol>
       </div>
       <div class="img-container">
-       <img src="../assets/images/m2_empalmes_6.png" alt="Caja de fusibles bajo el tablero; una flecha verde señala un empalme expuesto en uno de los cables del arnés."/>
-      </div>
-      <div class="img-container">
        <img src="../assets/images/m2_empalmes_7.png" alt="Secuencia fotográfica de los pasos para entrelazar y torcer los conductores de un empalme."/>
       </div>
-<figure class="img-container"><img src="../assets/images/m4_empalmes_escalonados.png" alt="Ejemplo de empalmes escalonados en varios conductores antes de agrupar y aislar el arnés." loading="lazy" decoding="async"/><figcaption>Ejemplo de uniones escalonadas para evitar concentrar todos los empalmes en un mismo punto del arnés.</figcaption></figure>
+      <div class="img-container">
+       <img src="../assets/images/m2_empalmes_6.png" alt="Caja de fusibles bajo el tablero; una flecha verde señala un empalme expuesto en uno de los cables del arnés."/>
+      </div>
+
       <div class="text-block">
        <h4>Técnicas de encintado</h4>
        <p><strong>Fijación inicial de la cinta:</strong> Asegure el inicio de la cinta con el pulgar para evitar que se desplace. Mantenga una tensión uniforme y procure no tocar la superficie adhesiva para conservar su adherencia.</p>
@@ -270,13 +279,13 @@
        <p>Un encintado correcto ayuda a mantener el arnés protegido y ordenado.</p>
       </div>
       <div class="img-container">
+       <img src="../assets/images/m2_empalmes_10.png" alt="Dos conductores con sus empalmes cubiertos con cinta aislante."/>
+      </div>
+      <div class="img-container">
        <img src="../assets/images/m2_empalmes_8.png" alt="Arnés eléctrico del vehículo con conectores y varios conductores de colores agrupados."/>
       </div>
       <div class="img-container">
        <img src="../assets/images/m2_empalmes_9.png" alt="Manos aplicando cinta aislante para cubrir un empalme de conductores."/>
-      </div>
-      <div class="img-container">
-       <img src="../assets/images/m2_empalmes_10.png" alt="Dos conductores con sus empalmes cubiertos con cinta aislante."/>
       </div>
       <div class="back-to-top">
        <a href="#inicio-modulo">↑ Volver al inicio del módulo</a>
@@ -473,7 +482,7 @@
        <li>Todos los componentes que fueron desconectados funcionan correctamente.</li>
        <li>Los mecanismos de asientos, puertas, dirección, pedales y controles conservan su recorrido libre.</li>
       </ul>
-      <h3>4.4.5. Higiene, herramientas y limpieza</h3>
+      <h3>4.4.5. Higiene y limpieza</h3>
       <p>La higiene y la limpieza forman parte de la calidad de una instalación profesional. Mantener una conducta ordenada y limpia durante todo el proceso evita que herramientas, materiales, residuos o suciedad afecten el interior o exterior del vehículo.</p>
       <p><strong>Durante la instalación</strong></p>
       <ul>

@@ -24,4 +24,18 @@ Corregir en `modulos/modulo4.html` la secuencia de contenido e imágenes de acue
 - Code review de alcance, semántica y estructura.
 
 ## Estado
-Plan registrado antes de implementar. Pendiente de ejecución.
+Implementación aplicada en M4. Pendiente: localizar el recurso original de la secuencia de encintado de la página 51 y ejecutar QA renderizado de navegador. No cerrar la auditoría visual integral mientras ese recurso siga sin verificar.
+
+
+### Implementación MAN-M4-VISUAL-002 — 2026-12-09
+
+- HTML actualizado: `modulos/modulo4.html`; respaldo exacto previo: `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- El bloque de conexiones GV300 se adelantó para seguir a las figuras del arnés y preceder a la extensión.
+- La advertencia de distribución se colocó antes de la extensión del arnés y del mapa de puntos.
+- El apartado de distribución/tendido y la figura compuesta del recorrido se colocaron antes de la selección de calibres.
+- La figura de empalmes escalonados se trasladó junto a la selección de cables; el aviso de calibre 22 ahora lleva el triángulo amarillo y no duplica la advertencia en el párrafo.
+- Las figuras de empalme tipo T y encintado se reordenaron conforme a las páginas 49–50.
+- El título 4.4.5 se ajustó a «Higiene y limpieza». Se conservan las referencias a organizar y recoger herramientas, así como el bloque 5 del checklist, porque aparecen en la fuente. El uso detallado de herramientas sigue en M5.
+- No se modificaron CSS, JavaScript, botones, acordeones, panel lateral ni otros módulos.
+- Pendiente explícito: la secuencia de imágenes de la página 51 no tiene todavía un recurso original inequívoco en la biblioteca; no se inventó ni sustituyó.
+- QA visual de navegador aún no ejecutado en esta fase. Resultado estático/diff y referencias de imágenes se verifican antes del cierre.

@@ -12562,3 +12562,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se conserva la ruta, nombre, referencia HTML y presentación CSS; no se recreó ni sustituyó la imagen.
 - Respaldo previo: `662b9d5544cebf14fe07e9a6ccd186e1a5241c43`; fuente recuperada: commit `4ea9075e4526c013d906962ad38e29384a91d086`.
 - QA estático de cabecera y referencia: PASS. Captura renderizada de navegador pendiente.
+
+
+## 2026-12-09 — MAN-M4-VISUAL-002 — corrección de secuencia y ubicación
+
+- `modulos/modulo4.html`: el bloque de conexiones GV300 se coloca después de las figuras de arnés; la advertencia de distribución precede a la extensión; el bloque de distribución/tendido y su figura se colocan antes de la selección de calibres.
+- La figura de empalmes escalonados se ubica junto a la selección de cables y se añade el triángulo amarillo a la advertencia de calibre 22, conforme a la página fuente 43.
+- Se reordenan las figuras de empalme tipo T (p.49) y encintado (p.50).
+- El título 4.4.5 se normaliza a «Higiene y limpieza»; las referencias de orden/recogida de herramientas permanecen porque están en la fuente. El contenido de selección y uso de herramientas permanece en M5.
+- Respaldo HTML previo: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- Pendiente: localizar el recurso original de la secuencia de encintado de la página 51 y ejecutar QA de navegador.

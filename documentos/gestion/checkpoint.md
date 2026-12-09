@@ -2996,3 +2996,12 @@
 - Auditoría fuente: `documentos/fuentes/manual/manual.html`, páginas renderizadas 37 y 40–52.
 - Hallazgos/plan registrados en `Auditoria_imagenes_M4_MAN-IMG-M4-001.md` y `Plan_MAN-M4-VISUAL-002.md`; tarea `MAN-M4-VISUAL-002` añadida a `Tareas_activas_5.md`.
 - Siguiente paso: implementar únicamente las correcciones de orden, ubicación e iconografía identificadas; conservar controles y navegación.
+
+
+## Implementación MAN-M4-VISUAL-002 — 2026-12-09
+- HEAD de implementación: `72548aaab3c050a63ebc73b65969b7f77393fe47`; respaldo exacto del HTML anterior: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- `modulos/modulo4.html` actualizado: conexiones GV300 reubicadas; advertencia de distribución antes de extensión; tendido antes de calibres; empalmes escalonados y aviso de calibre 22 agrupados con la selección de cables; imágenes de empalmes/encintado reordenadas; título 4.4.5 corregido a «Higiene y limpieza».
+- Se conservan los controles, acordeones, panel lateral, CSS y JavaScript. No se modifica otro módulo ni `main`.
+- Herramientas: el uso detallado permanece en M5; M4 conserva únicamente organización/recogida y checklist de limpieza exigidos por la fuente.
+- Pendiente: recuperar el recurso original de la secuencia de encintado de la página 51; QA visual renderizado y revisión final del diff.
+- El siguiente commit de checkpoint registrará el SHA de este commit de implementación y los resultados de verificación.

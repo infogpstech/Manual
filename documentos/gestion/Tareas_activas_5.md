@@ -149,10 +149,14 @@
 
 ## MAN-M4-VISUAL-002 — fidelidad visual de imágenes y secuencia (2026-12-09)
 - Fase: auditoría comparativa e implementación correctiva.
-- Estado: ABIERTO — hallazgos registrados; implementación pendiente.
+- Estado: PARCIAL — correcciones de orden y título aplicadas; recurso de página 51 y QA renderizado pendientes.
 - Alcance exclusivo: `modulos/modulo4.html`; fuente visual `documentos/fuentes/manual/manual.html` y páginas `manual037.png`, `manual040.png`–`manual052.png`.
 - Requisitos: ordenar la advertencia de distribución antes de extensión; colocar la figura de tendido antes de calibres; ubicar empalmes escalonados junto a calibres; conservar la nota de calibre 22 con triángulo amarillo; reordenar figuras de empalmes tipo T y encintado según fuente; ajustar el título 4.4.5 a «Higiene y limpieza».
 - Herramientas: M4 conserva higiene, organización y recogida de herramientas porque la fuente lo exige. La selección y uso de herramientas corresponde a M5 (5.1 y 5.4); no duplicar instrucciones de uso en M4.
 - Hallazgo pendiente: secuencia de tres fotografías y foto final de encintado de la página 51 sin recurso inequívoco localizado. No sustituir ni recrear; buscar el medio original antes de cerrar.
 - Respaldo exacto del HTML previo: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`; HEAD de inicio `98ddacc551f09a8e92b75ee6ad734085481332ee`.
 - Auditoría: `Auditoria_imagenes_M4_MAN-IMG-M4-001.md`, sección MAN-M4-VISUAL-002. Plan: `Plan_MAN-M4-VISUAL-002.md`.
+
+- Implementación HTML aplicada: advertencia de distribución antes de extensión; figura de tendido antes de calibres; empalmes escalonados junto al bloque de calibres; advertencia de calibre 22 con triángulo amarillo; secuencias de páginas 49–50 reordenadas; conexiones GV300 adelantadas; título 4.4.5 corregido.
+- Respaldo exacto del HTML inmediatamente anterior a la implementación: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- No se tocaron CSS, JS, controles, panel lateral ni otros módulos.
