@@ -2973,3 +2973,8 @@
 - Respaldos previos: HTML `9cba064a20b49cea2378472623020858be64d528`; CSS `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
 - Paso 4 actualizado con dos imágenes independientes, alineadas con sus instrucciones y altura de 180 px. Paso 5 y Smart Key conservados.
 - QA estático PASS; QA visual responsive pendiente. `main` permanece intacta.
+
+
+### Cierre MAN-M3-IGNITION-IMAGES-004
+- Commit de implementación: `51c638c5ed70eee916d4a41c02f78c16b3e5fe59`; commit de normalización del marcado: pendiente de confirmar.
+- QA estático de rutas, orden de las dos imágenes, altura de 180 px y conservación del paso 5/Smart Key: PASS. No se obtuvo ejecución de workflow asociada en la consulta; no se declara QA visual.

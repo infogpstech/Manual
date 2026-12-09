@@ -241,3 +241,5 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Paso 5, apartado Smart Key, demás pasos y controles conservados.
 - Respaldo HTML: blob `9cba064a20b49cea2378472623020858be64d528`; respaldo CSS: blob `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
 - QA estático: PASS en rutas, orden texto/imagen, ausencia de la imagen compuesta en el paso 4, dimensiones CSS y conservación de paso 5/Smart Key. QA visual responsive pendiente de resultados del workflow.
+
+- Revisión posterior al commit: se verificó y normalizó la separación de línea entre los pasos 4 y 5 para mantener legible el marcado fuente.

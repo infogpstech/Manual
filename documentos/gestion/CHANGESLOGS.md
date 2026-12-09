@@ -12553,3 +12553,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - La composición antigua deja de usarse en el paso 4. Paso 5 y apartado Smart Key sin cambios.
 - Respaldos: HTML `9cba064a20b49cea2378472623020858be64d528`; CSS `dcde8b51a27e3e53e2c7894f6ad841cbfc246585`.
 - QA estático PASS; QA visual responsive pendiente.
+
+- Revisión de formato del HTML: separación entre los pasos 4 y 5 normalizada; contenido y estilos sin cambios adicionales.

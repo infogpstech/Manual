@@ -52,3 +52,5 @@
 - Ambas imágenes usan 180 px de alto, ancho proporcional y `object-fit:contain`; ancho máximo de figura 340 px.
 - La composición antigua ya no se usa en el paso 4. Paso 5 y Smart Key sin cambios.
 - QA estático PASS; QA visual responsive pendiente de la ejecución de GitHub Actions.
+
+- Ajuste final de formato HTML: se restableció el salto de línea entre el cierre del paso 4 y el paso 5; no cambia contenido ni estilos.
