@@ -3,11 +3,13 @@
 - **Repositorio:** `infogpstech/Manual`
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`
 - **Rama base protegida:** `main` — NO MODIFICAR.
-- **HEAD de partida:** `36ae9c854cc9fe30e6ba33615bd83c0b184ebfbb`.
-- **Norma nueva:** CONTEXT-001, en `documentos/gestion/Norma_contextual_contenido.md`. Regula la detección y corrección de contenido fuera de su contexto temático; no modifica `NORMAS_DESARROLLO.md`.
-- **Tarea:** MAN-M2-CONTEXT-001 — completar la introducción y clasificación del módulo 2, corregir jerarquía de unidades descontinuadas y ajustar imágenes iniciales.
-- **Auditoría:** cotejo de `documentos/fuentes/manual/manual.html` páginas 9–10 con `modulos/modulo2.html` y los recursos visuales.
-- **Hallazgos registrados antes de implementar:** faltan introducción y resumen de capacidades; jerarquía 1.1/1.2 incompleta; imagen 1 ya contiene los cuatro modelos; imagen 2 repite GMT100.
-- **Decisión de eliminación:** retirar imagen 2 solo después de registrar la duplicación comprobada; conservar íntegra imagen 1.
-- **Alcance de implementación pendiente:** módulo 2, CSS específico de la galería inicial, eliminación del recurso redundante y registros de gestión.
-- **Estado:** auditoría y norma registradas; implementación pendiente.
+- **HEAD de partida de implementación:** `34010c8e2f696082a31b2d2ce4aae5a006b92d73`.
+- **Norma permanente:** CONTEXT-001 en `documentos/gestion/Norma_contextual_contenido.md`. Cuando se detecte contenido fuera de su tema contextual, debe reubicarse e integrarse en la explicación correspondiente, corregir jerarquía/numeración y registrarse; no modificar `NORMAS_DESARROLLO.md`.
+- **Tarea:** MAN-M2-CONTEXT-001 — completar contenido de modelos GPS y corregir presentación de imágenes de generaciones anteriores.
+- **Fuentes cotejadas:** `documentos/fuentes/manual/manual.html`, páginas 9–10; contenido actual de `modulos/modulo2.html); imagen compuesta y recurso GMT100.
+- **Cambio textual:** se integró la introducción «II - Modelos de GPS y sus funciones», selección por arquitectura eléctrica y requerimientos del servicio, síntesis de capacidades y sus detalles con el contenido existente. Se conserva la explicación de localización, telemetría, sensores, control, seguridad y audio.
+- **Jerarquía:** 1. Clasificación y capacidades; 1.1. Unidades descontinuadas y reemplazo técnico; 1.2. Protocolo ante unidades obsoletas; 2. Unidades actualmente en uso.
+- **Cambio gráfico:** imagen 1 se presenta completa y adaptable al ancho disponible, sin recorte ni desbordamiento horizontal. Se retira imagen 2 porque duplica el GMT100 ya incluido en la imagen compuesta 1.
+- **Respaldo previo:** `modulos/modulo2.html` blob `f116cd096ed3a88038644889e9a2a0575f162099`; `assets/css/style.css` blob `7bb0e5e433bfb3fc6867d4282649c020e577577d`.
+- **Validación:** se verificaron encabezados, capacidades solicitadas, secuencia, unicidad de la imagen 1, ausencia de referencia a imagen 2 y reglas CSS responsive. Diff limitado a módulo 2, CSS de la galería inicial, recurso duplicado y registros. Revisión visual en navegador pendiente.
+- **Estado:** implementación aplicada; validación estática aprobada; sin aprobación visual.

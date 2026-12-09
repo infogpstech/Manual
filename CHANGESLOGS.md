@@ -1,3 +1,10 @@
+## 2026-12-09 — MAN-M2-CONTEXT-001 / implementación
+- `modulos/modulo2.html`: se integró la introducción y clasificación de capacidades con el desarrollo existente de localización, telemetría, sensores, control, seguridad y comunicación.
+- Se corrigió la jerarquía: 1. Clasificación y capacidades; 1.1. Unidades descontinuadas y reemplazo técnico; 1.2. Protocolo ante unidades obsoletas; 2. Unidades actualmente en uso.
+- `assets/css/style.css`: la imagen compuesta de modelos anteriores ocupa el ancho disponible del contenedor con proporción natural, sin recortes ni desbordamiento horizontal.
+- Se retiró de HTML y del repositorio `assets/images/m1_modelos_de_gps_y_sus_funciones_2.png`, duplicada porque el GMT100 ya aparece en la imagen compuesta 1.
+- Se preservaron las demás imágenes, conexiones, tablas, advertencias y procedimientos del módulo. Validación estática y revisión del diff; revisión visual en navegador pendiente.
+
 ## 2026-12-09 — MAN-M2-CONTEXT-001 / auditoría y norma CONTEXT-001
 - Se crea `documentos/gestion/Norma_contextual_contenido.md`, que establece la obligación de corregir la ubicación de contenido fuera de su tema, integrarlo con la explicación existente y ajustar su numeración.
 - Auditoría del módulo 2 contra `documentos/fuentes/manual/manual.html`, páginas 9–10: se registran omisiones de introducción y síntesis de capacidades, jerarquía incorrecta de unidades descontinuadas y duplicación del GMT100 entre las imágenes 1 y 2.

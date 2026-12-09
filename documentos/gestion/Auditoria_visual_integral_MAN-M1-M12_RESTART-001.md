@@ -77,3 +77,15 @@
 - **Corrección propuesta:** integrar el texto introductorio y la síntesis de capacidades con las explicaciones existentes; recuperar la jerarquía 1.1/1.2; presentar la imagen compuesta 1 en una sola figura de ancho completo adaptable, con proporción natural, sin recorte ni desbordamiento horizontal; retirar la figura y el archivo duplicados de imagen 2.
 - **Alcance previsto:** `modulos/modulo2.html`, reglas CSS específicas de la galería inicial en `assets/css/style.css`, eliminación justificada de `assets/images/m1_modelos_de_gps_y_sus_funciones_2.png`, esta auditoría, norma contextual, changelog y checkpoint. No modificar el resto de imágenes, pinouts, procedimientos ni apartados del módulo.
 - **Estado de auditoría:** hallazgos registrados; implementación autorizada y pendiente.
+
+
+#### Resolución MAN-M2-CONTEXT-001
+
+- **Implementación:** el texto introductorio y la clasificación resumida de capacidades se integraron con las explicaciones existentes de localización, telemetría, control, seguridad y comunicación. Se incorporaron las capacidades señaladas en la fuente sin duplicar secciones autónomas.
+- **Estructura:** se estableció «1.1. Unidades descontinuadas y reemplazo técnico» y «1.2. Protocolo ante unidades obsoletas», antes de «2. Unidades actualmente en uso». Se ajustó la jerarquía de encabezados de los apartados inmediatos.
+- **Imagen:** se eliminó la galería recortada y se conservó la imagen compuesta 1 como una sola figura de ancho adaptable. El CSS mantiene proporción natural, ancho máximo del contenedor, `min-width:0`, `max-width:100%` y `height:auto`; se evita el recorte y el desbordamiento horizontal.
+- **Recurso retirado:** `assets/images/m1_modelos_de_gps_y_sus_funciones_2.png`. Se elimina porque representa únicamente el GMT100, que ya aparece en la imagen compuesta 1. La eliminación se justifica por duplicación visual y no por una preferencia editorial aislada.
+- **Integridad:** se mantienen el resto de imágenes, diagramas, etiquetas, pinouts, instrucciones y advertencias del módulo. No se modificaron otros módulos ni la navegación global.
+- **Respaldo previo:** `modulos/modulo2.html` blob `f116cd096ed3a88038644889e9a2a0575f162099`; `assets/css/style.css` blob `7bb0e5e433bfb3fc6867d4282649c020e577577d`.
+- **Verificación estática:** encabezados y capacidades presentes; jerarquía 1 → 1.1 → 1.2 → 2 → 2.1 coherente; imagen compuesta 1 referenciada una vez; imagen 2 sin referencias en el módulo y eliminada del árbol; CSS de imagen con ancho fluido y sin reglas de recorte. Revisión visual en navegador pendiente.
+- **Estado:** implementación aplicada; revisión estática y diff de alcance aprobados. No se declara aprobación visual.

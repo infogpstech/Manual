@@ -461,7 +461,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .image-sequence--m7+.image-sequence-hint{display:none}
 }
 
-/* MAN-M2-IMG-RESTART-001 — modelos iniciales sin recortes ni scroll horizontal */
+/* MAN-M2-IMG-FULL-001 — imagen compuesta de modelos anteriores a ancho adaptable */
 .m2-models-overview{
  display:grid;
  grid-template-columns:minmax(0,2fr) minmax(0,1fr);
@@ -472,42 +472,30 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  min-width:0;
  margin:20px auto;
 }
-/* MAN-M2-IMG-ORDER-001 — recortes no destructivos del recurso compuesto existente para respetar GV55 → GV300 → GMT100 → CalAmp */
 .m2-models-overview--legacy{
- grid-template-columns:repeat(4,minmax(0,1fr));
- gap:8px;
-}
-.m2-models-overview--legacy .m2-models-overview__crop{
- position:relative;
- overflow:hidden;
+ display:block;
+ box-sizing:border-box;
+ width:100%;
+ max-width:900px;
  min-width:0;
+ margin:20px auto;
 }
-.m2-models-overview--legacy .m2-models-overview__crop--legacy{
- grid-column:span 2;
- aspect-ratio:1.85;
-}
-.m2-models-overview--legacy .m2-models-overview__crop--calamp{
- aspect-ratio:.92;
-}
-.m2-models-overview--legacy .m2-models-overview__crop img{
- position:absolute;
- top:50%;
- left:0;
- width:150%;
- max-width:none;
- max-height:none;
- height:auto;
+.m2-models-overview--legacy .m2-models-overview__figure{
+ display:block;
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
  margin:0;
- transform:translateY(-50%);
 }
-.m2-models-overview--legacy .m2-models-overview__crop--calamp::before{
- content:"";
- position:absolute;
- inset:0;
- background-image:url("../images/m1_modelos_de_gps_y_sus_funciones_1.png");
- background-repeat:no-repeat;
- background-size:300% auto;
- background-position:right center;
+.m2-models-overview--legacy .m2-models-overview__figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:none;
+ margin:0 auto;
+ object-fit:contain;
 }
 .m2-models-overview__figure{
  display:flex;
@@ -820,8 +808,9 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   gap:6px;
  }
  .m2-models-overview--legacy{
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:4px;
+  display:block;
+  width:100%;
+  max-width:100%;
  }
  .m2-models-overview__figure img,
  .m2-models-overview--compact .m2-models-overview__figure img,
@@ -831,6 +820,11 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   height:auto;
   max-height:150px;
  }
+  .m2-models-overview--legacy .m2-models-overview__figure img{
+   width:100%;
+   max-width:100%;
+   max-height:none;
+  }
 }
 
 /* MAN-M2-IMG-004 — pareja de conectores/pinout en dos columnas sin scroll */
