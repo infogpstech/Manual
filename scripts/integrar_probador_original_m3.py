@@ -115,15 +115,12 @@ def main() -> None:
             updated_container = updated_container[:match.start()] + replacement + updated_container[match.end():]
         html = html[:start] + updated_container + html[end:]
 
-    css_rule = ".m3-tester-photo img{display:block;width:100%;height:auto;object-fit:contain}"
-    if css_rule not in css:
-        if ".m3-tester-photo svg{display:block;width:100%;height:auto}" not in css:
-            raise SystemExit("BLOCKING: regla SVG del probador no encontrada para extender")
-        css = css.replace(
-            ".m3-tester-photo svg{display:block;width:100%;height:auto}",
-            ".m3-tester-photo img,.m3-tester-photo svg{display:block;width:100%;height:auto;object-fit:contain}",
-            1,
-        )
+    combined_rule = ".m3-tester-photo img,.m3-tester-photo svg{display:block;width:100%;height:auto;object-fit:contain}"
+    legacy_rule = ".m3-tester-photo svg{display:block;width:100%;height:auto}"
+    if combined_rule not in css and legacy_rule in css:
+        css = css.replace(legacy_rule, combined_rule, 1)
+    elif combined_rule not in css and ".m3-tester-photo img{" not in css:
+        raise SystemExit("BLOCKING: regla responsive de imágenes del probador no encontrada")
 
     if args.dry_run:
         print("PASS: medios originales image19 (tenue) e image18 (intensa), SHA-256, tamaño, orden HTML y CSS verificados")
