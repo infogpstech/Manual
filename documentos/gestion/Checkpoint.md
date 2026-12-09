@@ -28,3 +28,15 @@
 - **Conservación:** los seis pines web adicionales (4, 5, 7, 12, 15 y 16) se mantienen fuera de la tabla principal bajo un subtítulo independiente.
 - **Respaldo previo a implementación:** `modulos/modulo2.html` blob `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; `assets/css/style.css` blob `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
 - **Estado:** auditoría registrada; implementación pendiente. Siguiente paso: crear la tabla semántica y estilos responsive exclusivos de M2, ejecutar verificación estática y Code Review, y actualizar registros.
+
+
+## Cierre de implementación — MAN-M2-PIN-TABLE-001
+- **Rama:** `redesign/manual-ux-2026-11-30`; la rama protegida `main` no fue modificada.
+- **Commit de auditoría previo:** `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`.
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 12.
+- **Implementación:** «2.3. Pines que se utilizan comúnmente» ahora utiliza una tabla de cuatro columnas y diez filas, conforme a la fuente.
+- **Contenido conservado:** pines adicionales 4, 5, 7, 12, 15 y 16 reubicados bajo «Otros pines del conector», sin pérdida de sus asignaciones.
+- **CSS:** clase exclusiva `.m2-pin-table`, tabla de ancho disponible y cuatro columnas adaptables; en móvil reduce tipografía y espaciado, permite ajuste de palabras y no establece ancho mínimo.
+- **Respaldos:** módulo 2 blob `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS blob `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
+- **Pruebas estáticas:** PASS — diez registros, cuatro encabezados, un encabezado de sección, preservación de los seis pines extra y presencia de reglas móviles. Render real en navegador no ejecutado; aprobación visual pendiente.
+- **Siguiente paso:** revisar el diff del commit y ejecutar Code Review; después actualizar este checkpoint con el SHA del commit de implementación.

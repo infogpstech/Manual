@@ -104,3 +104,14 @@
 - **Alcance:** `modulos/modulo2.html`, estilos específicos de tabla en `assets/css/style.css` y actualización de esta auditoría, `CHANGESLOGS.md` y `documentos/gestion/Checkpoint.md`. No modificar otros apartados, pines adicionales, imágenes, advertencias ni archivos de la rama base `main`.
 - **Dependencias:** estilos existentes `.control-table` y `.table-scroll` revisados; se añadirá una clase específica de M2 para evitar efectos sobre otras tablas.
 - **Estado:** auditoría completada; implementación delimitada y autorizada.
+
+
+#### Resolución MAN-M2-PIN-TABLE-001
+
+- **Implementación:** se reemplazó la lista de diez pines comunes por una tabla semántica de cuatro columnas (Pin, Color, Función y Descripción técnica), respetando los diez terminales y el orden de la página fuente 12.
+- **Conservación complementaria:** los pines 4, 5, 7, 12, 15 y 16 permanecen íntegros bajo el subtítulo «Otros pines del conector»; no se eliminaron sus descripciones.
+- **Presentación:** se aplicó `.m2-pin-table` únicamente a esta tabla. Las columnas usan distribución fija 8/18/24/50 %, texto ajustable y tipografía/espaciado reducidos en móvil. No se impone ancho mínimo ni contenedor con desplazamiento horizontal.
+- **Archivos modificados:** `modulos/modulo2.html`, `assets/css/style.css`, esta auditoría, `CHANGESLOGS.md` y `documentos/gestion/Checkpoint.md`.
+- **Respaldo previo:** HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
+- **Validación estática:** PASS — un encabezado §2.3; diez filas de datos; cuatro encabezados esperados; seis pines adicionales conservados; estilo específico de M2 y regla móvil presentes; lista común antigua retirada. La comparación de cambios y Code Review se completan tras crear el commit.
+- **Limitación de prueba:** no se ejecutó navegador/renderizado local en esta sesión; por tanto, no se declara aprobación visual en viewport real.

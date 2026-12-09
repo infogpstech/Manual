@@ -542,3 +542,12 @@
 - Se registró la preservación separada de los seis pines adicionales (4, 5, 7, 12, 15 y 16), que no forman parte de la tabla fuente.
 - Alcance de implementación: tabla semántica adaptable en `modulos/modulo2.html` y estilo CSS exclusivo de M2; sin alterar otros contenidos ni recursos.
 - Respaldo previo: HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
+
+
+## 2026-12-09 — MAN-M2-PIN-TABLE-001 / implementación
+- `modulos/modulo2.html`: la lista de pines comunes se convirtió en tabla semántica de cuatro columnas, con diez filas en el mismo orden de la página 12 de la fuente.
+- Los seis pines adicionales (4, 5, 7, 12, 15 y 16) se conservaron en una sección complementaria independiente.
+- `assets/css/style.css`: se añadieron estilos exclusivos `.m2-pin-table`, con columnas de ancho definido, ajuste de texto y tipografía/espaciado adaptables en móvil; no se fuerza scroll horizontal.
+- Se preservaron las asignaciones y descripciones complementarias; no se modificaron imágenes, advertencias ni otros módulos.
+- Respaldo previo: HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
+- Validación estática focalizada: PASS. Revisión visual en navegador pendiente.

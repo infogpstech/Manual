@@ -119,30 +119,32 @@
 
      <div class="text-block">
       <h4>2.3. Pines que se utilizan comúnmente</h4>
-      <ul>
-       <li>
-        <strong>
-         Pin 1 (Gris):
-        </strong>
-        micrófono ( + ) Este pin se usa con el positivo del micrófono en caso que la instalación lo requiera.
-       </li>
-       <li>
-        <strong>
-         Pin 2 (Gris línea negra):
-        </strong>
-        micrófono ( - ) Es la conexión negativa del micrófono.
-       </li>
-       <li>
-        <strong>
-         Pin 3 (Blanco):
-        </strong>
-        Ignición Este pin se conecta a una señal constante de ignición del vehículo, es decir: la señal debe de activarse al momento que el vehículo se encienda y apagarse al momento que el vehículo se apague.
-       </li>
-       <li><strong>Pin 6 (Negro):</strong> Negativo (GND o masa). Este conductor corresponde al retorno negativo del dispositivo y se conecta al punto de masa previsto para la instalación. <img class="remote-control-icon" src="../assets/images/m1_modelos_de_gps_y_sus_funciones_7.png" alt="Símbolo de tierra o masa, polo negativo."/></li>
-      </ul>
+      <table class="control-table m2-pin-table" aria-label="Pines que se utilizan comúnmente en el conector GV300">
+       <thead>
+        <tr>
+         <th scope="col">Pin</th>
+         <th scope="col">Color</th>
+         <th scope="col">Función</th>
+         <th scope="col">Descripción técnica</th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr><td>1</td><td>Gris</td><td>Micrófono (+)</td><td>Entrada positiva para el accesorio de micrófono.</td></tr>
+        <tr><td>2</td><td>Gris línea negra</td><td>Micrófono (-)</td><td>Salida negativa para el accesorio de micrófono.</td></tr>
+        <tr><td>3</td><td>Blanco</td><td>Ignición (+)</td><td>Entrada de señal positiva (+) que detecta el estado del motor. Debe activarse solo con la llave en posición de encendido.</td></tr>
+        <tr><td>6</td><td>Negro</td><td>Tierra (GND -)</td><td>Conexión negativa principal. Se debe fijar directamente al chasis o al borne negativo de la batería.</td></tr>
+        <tr><td>8</td><td>Amarillo</td><td>Apertura (-)</td><td>Salida de pulso negativo (-) momentáneo para el control de seguros eléctricos.</td></tr>
+        <tr><td>9</td><td>Morado</td><td>Parlante (+)</td><td>Señal de audio positiva.</td></tr>
+        <tr><td>10</td><td>Morado línea blanca</td><td>Parlante (-)</td><td>Señal de audio negativa.</td></tr>
+        <tr><td>11</td><td>Rojo</td><td>Alimentación (+)</td><td>Entrada positiva (+) constante (8 V a 36 V DC). No debe perder voltaje al apagar el vehículo. Confirme el rango de alimentación en la etiqueta y ficha técnica de la variante exacta.</td></tr>
+        <tr><td>13</td><td>Naranja</td><td>Botón de pánico (-)</td><td>Entrada de señal negativa (-) momentánea activada por el pulsador de emergencia.</td></tr>
+        <tr><td>14</td><td>Azul</td><td>Bloqueo (-)</td><td>Salida de señal negativa (-) sostenida para la activación del relevador (paro de motor).</td></tr>
+       </tbody>
+      </table>
      </div>
 
      <div class="text-block">
+      <h4>Otros pines del conector</h4>
       <ul>
        <li><strong>Pin 4 (Rosa): RXD.</strong> Recepción de datos seriales.</li>
        <li><strong>Pin 5 (Negro con blanco): TXD.</strong> Transmisión de datos seriales.</li>

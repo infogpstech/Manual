@@ -1310,3 +1310,13 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m1-tool-copy h2{margin:0 0 8px}
 .m1-tool-copy p{margin:0 0 8px}
 .m1-tool-copy p:last-child{margin-bottom:0}
+
+
+/* MAN-M2-PIN-TABLE-001 — tabla de pines GV300 adaptable sin scroll horizontal */
+.m2-pin-table{table-layout:fixed;font-size:.86rem}
+.m2-pin-table th,.m2-pin-table td{padding:8px 7px;vertical-align:top;line-height:1.4;overflow-wrap:anywhere}
+.m2-pin-table th:nth-child(1),.m2-pin-table td:nth-child(1){width:8%}
+.m2-pin-table th:nth-child(2),.m2-pin-table td:nth-child(2){width:18%}
+.m2-pin-table th:nth-child(3),.m2-pin-table td:nth-child(3){width:24%}
+.m2-pin-table th:nth-child(4),.m2-pin-table td:nth-child(4){width:50%}
+@media(max-width:700px){.m2-pin-table{font-size:.72rem}.m2-pin-table th,.m2-pin-table td{padding:5px 4px;line-height:1.35}}
