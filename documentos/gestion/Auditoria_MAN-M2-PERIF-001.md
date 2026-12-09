@@ -360,3 +360,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - `scripts/qa/m4-visual-layout.cjs`: actualizado conteo esperado de imágenes y se valida que la figura `m4_puntos_conexion_arnes.jpg` aparezca una sola vez en M4 junto al bloque de extensión.
 - Las primeras ejecuciones posteriores al cambio fallaron porque los scripts todavía exigían el bloque en M2 y su ausencia en M4. Los tests fueron actualizados; nueva ejecución run `48206987637` (QA visual responsive, run 552) en cola al registrar esta nota.
 - No se relajaron los controles de carga, proporción, overflow, accesibilidad ni errores de consola.
+
+
+## MAN-M2-SOURCE-ORDER-003 — numeración de subsecciones (2026-12-09)
+- Se alineó la jerarquía visible con el índice fuente: «1.1. Protocolo ante unidades obsoletas», «2.2. Guía de conexión rápida» y «2.3. Pines que se utilizan comúnmente».
+- La subsección 2.3 se añadió antes de la lista de asignaciones de pines GV300; no se modificaron los datos de conexión ni las imágenes.
+- Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
+- Pendiente: revisar secuencia exacta y capturas tras el cambio; M2 sigue abierto.
