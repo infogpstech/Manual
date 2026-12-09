@@ -141,3 +141,12 @@
 - **Commits:** auditoría 0e5c200f062ddca0e68a48dbe0749740f665ce73; HTML 92d779cf651105530eb7149a920d3df66b3ede8e; CSS fb81074e68534b24a40f28c07ae68012915b0dee.
 - **Rama:** redesign/manual-ux-2026-11-30; main no se modifica.
 
+
+
+## Ajuste de rango de alimentación en tablas — MAN-M2-POWER-RANGE-001
+- **Solicitud:** retirar de las tablas las frases que exigen consultar etiqueta o ficha técnica y usar un rango general único de 12–36 V.
+- **Cambio:** en «Pines que se utilizan comúnmente», «Otros pines del conector» y «Código de Colores GV58LAU», el rango de alimentación se expresa como 12–36 V DC. Se eliminaron las variantes de 8–32 V y las instrucciones de confirmación documental dentro de esas tablas.
+- **Conservación:** se mantienen las funciones, asignaciones y demás observaciones de cada fila; no se alteran imágenes, estilos ni estructura.
+- **Validación estática:** PASS — se inspeccionaron las tres tablas del módulo; no quedan menciones a 8–32 V ni a consultar etiquetas/fichas técnicas para confirmar el rango dentro de ellas.
+- **Commit HTML:** `a4c89d7c39c972204f8ba01852a4e1424a97e077`.
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin cambios.
