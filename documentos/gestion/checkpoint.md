@@ -2348,3 +2348,5 @@
 - Workflow `.github/workflows/extraccion-fuentes.yml` añade ejecución y commit aislado con marcador `[part-iii-m3-tester-only]`; también evita tocar M4/M7 durante esta tarea. Commit `599e8a37b848d16cc339a256736d51243fe79cb0`.
 - Marcador activado en HTML commit `9e901124293d55f81774e1bb4db2155da167865f`. Run de extracción `48194325699` y QA responsive `48194325658` en cola.
 - M3 permanece abierto hasta integrar y validar las imágenes originales en ocho viewports.
+
+- Auditoría de medios originales del probador añadida en commit `c91beea27a391c6f3e2327897693054d97158d68`.
