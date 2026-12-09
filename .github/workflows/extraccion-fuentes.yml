@@ -751,15 +751,15 @@ jobs:
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_formato_orden_trabajo_m3.py
       - name: Integrate and organize tool images in M5
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: python scripts/integrar_herramientas_m5.py
       - name: Integrate Sleep Mode and engine-warning icons into M7
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: python scripts/integrar_iconos_sleep_mode_m7.py
       - name: Audit Word to HTML content parity candidates
         run: python scripts/auditar_paridad_word_html.py
       - name: Replace ST-907 PDF viewers with extracted static images
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: |
           python scripts/integrar_st907_sin_pdf.py
           git config user.name "github-actions[bot]"
@@ -780,7 +780,7 @@ jobs:
         if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
         run: python scripts/integrar_parte_iv_motocicletas.py
       - name: Integrate original fuel-pump and ignition figures into M7
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: |
           python scripts/integrar_medios_bomba_ignicion_m7.py
           git config user.name "github-actions[bot]"
@@ -794,7 +794,7 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - name: Integrate PDF-only harness and motorcycle media into M4/M7
-        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') }}
+        if: ${{ !contains(github.event.head_commit.message, '[parity-only]') && !contains(github.event.head_commit.message, 'paridad') && !contains(github.event.head_commit.message, '[part-iii-m3-tester-only]') }}
         run: |
           python scripts/integrar_medios_pdf_m4_m7.py
           python - <<'PY'
