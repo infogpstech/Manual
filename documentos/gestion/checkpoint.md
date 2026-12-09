@@ -2360,3 +2360,8 @@
 - Commits HTML: `42d89d67faea423e2bd958328dfce43a49803fa8` y `cb842835c6b05c1061c9064dd2bc05a224747824`.
 - Verificación estática: orden de encabezados 2.3.1–2.3.6 confirmado; 17 referencias de imágenes periféricas detectadas.
 - Estado: implementación inicial aplicada; pendiente previsualización/QA Chromium responsive y cotejo visual de todas las figuras contra las páginas fuente. No cerrar tarea todavía.
+
+
+## Nota de integridad de rama — helper M3 (2026-12-08)
+- La primera creación del helper `scripts/integrar_probador_original_m3.py` se ejecutó sin indicar la rama y cayó en `main`; se eliminó inmediatamente mediante commit de restauración `391840e5a02f20e17d76816d2086cdd09504bdcc`.
+- Verificación posterior: archivo NOT_FOUND en `main`; presente en `redesign/manual-ux-2026-11-30` (blob `8ce0a549ad58c447a7712206ecfc1d78f63909a4`). No quedan cambios productivos del helper en la rama protegida.
