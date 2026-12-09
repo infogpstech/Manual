@@ -628,3 +628,11 @@
 - Las filas de alimentación de GV300 y GV58LAU ahora indican el rango general de **12–36 V DC**, sin advertencias ni condiciones adicionales de verificación documental.
 - Se conservaron las demás descripciones funcionales de las filas. No se modificaron imágenes, estilos ni estructura de las tablas.
 - Validación estática: PASS — tres tablas inspeccionadas; cero referencias obsoletas a 8–32 V o a confirmaciones en etiqueta/ficha técnica dentro de ellas.
+
+## 2026-12-09 — MAN-M2-GV75W-CABLE-TABLE-001
+- `modulos/modulo2.html`: el listado «Configuración de Cables GV75W» se convirtió en una tabla semántica de dos columnas (Color y Función), reutilizando el estilo compartido de las tablas del módulo.
+- `assets/css/style.css`: se añadieron proporciones específicas 30/70 en escritorio y 34/66 en móvil, limitadas a la tabla GV75W.
+- Se conservaron las cuatro asignaciones: Rojo/Positivo (+), Negro/Negativo (-), Blanco/Ignición y Azul/Bloqueo de Motor. La imagen, su texto alternativo, ubicación y advertencia posterior permanecen intactos.
+- Validación estática: dos encabezados, cuatro filas, 14 referencias de imagen sin cambios, HTML fuera del bloque objetivo idéntico al respaldo y CSS balanceado.
+- Code Review estático: PASS. Inspección visual real en navegador pendiente.
+- Commits de implementación: HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
