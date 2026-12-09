@@ -2773,3 +2773,11 @@
 
 ### MAN-M3-VISUAL-003 — formato final de auditoría
 - Se normalizaron los estados PASS de la auditoría a Markdown simple, commit `06edaceb5a4371ea976aabeaa674c6049bd8f581`.
+
+
+### MAN-M3-VISUAL-003 — conformidad de extracción de fuentes
+- El workflow de extracción señaló que los selectores `.img-area-aseguramiento` y `.img-protocolo-inspeccion-visual` excedían las tres capas CSS previstas por la norma de integración.
+- Se consolidaron los límites de 780 px en las reglas existentes y se retiró la cuarta declaración duplicada, manteniendo el tamaño final y la respuesta móvil.
+- CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`; blob previo `d26f448bdac4400711d6180942de59f419b17d3c`; blob nuevo `7c6438543cb786f2797a7dec37686f7d2f675bdb`.
+- Conteo estático posterior: 3 ocurrencias por selector para ambos recursos; cumple el máximo de tres capas previstas.
+- Reejecutar workflow de extracción y CSS conformance sobre el último CSS.
