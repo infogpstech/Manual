@@ -2576,3 +2576,10 @@
 - Respaldo exacto previo registrado en la auditoría; se conserva como respaldo temporal mientras se completa la comparación.
 - Pendiente inmediato: ubicar extensión del arnés en el módulo correcto, revisar íntegramente textos/tablas/figuras de M2 contra fuente y Word Parte I, implementar las discrepancias restantes y revisar la salida visual en móvil/escritorio. M2 sigue ABIERTO.
 - Limitación: en esta sesión no se consiguió renderizar el PDF binario directamente; la comparación inicial se apoya en el HTML paginado derivado del PDF y registros visuales anteriores. No se declara el cotejo completo ni QA final.
+
+
+## Actualización — reubicación de extensión del arnés (2026-12-09)
+- M2: retirado el bloque «Extensión del arnés», ajeno a la sección fuente de modelos GPS (páginas 9–13).
+- M4 §4.1: integrado el contenido completo de extensión del arnés y la figura original `m4_puntos_conexion_arnes.jpg` antes de «Selección de cables y terminales».
+- Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
+- Pendiente: QA visual M4 y comprobación de duplicados; continuar el cotejo completo de M2. La tarea MAN-M2-SOURCE-ORDER-003 sigue abierta.
