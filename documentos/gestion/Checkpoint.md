@@ -130,3 +130,14 @@
 - **Commits:** auditoría `806524a34a0c659bb358f52c01dfcbd549cc615c`; HTML `ada1d8482bfbfd7227d6c5c7d07c0ee7cfe5249b`; CSS `525d8c88458c7b09d19dedc6b87971edb063ce59`.
 - **Pendiente:** inspección visual real en navegador en escritorio y móvil. No se declara aprobación visual.
 - **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin cambios.
+
+## Cierre técnico — MAN-M2-GV58LAU-COLOR-TABLE-001
+- **Tarea:** convertir «Código de Colores GV58LAU» en tabla con el mismo estilo de las tablas anteriores del módulo 2.
+- **Implementación:** tabla semántica de dos columnas (Color y Función) con la clase compartida .m2-other-pins-table y clase específica .m2-gv58lau-table para anchos responsive.
+- **Contenido conservado:** seis asignaciones; nota de alimentación 8–32 V y confirmación en etiqueta/ficha técnica de la revisión exacta. Imagen, texto alternativo, ubicación y advertencia posterior sin cambios.
+- **Respaldo previo:** HTML 84e86abf29625102f1a8a5bfe705bbc5d6d89020; CSS 44e5bd5a15b02b75447a545a477135e22d2c7c12. Copias temporales retiradas después de verificar la sustitución única.
+- **Validación estática:** PASS — dos encabezados, seis filas, seis asignaciones, aclaración eléctrica preservada, 14 referencias de imágenes idénticas y CSS balanceado.
+- **Code Review estático:** PASS, sin bloqueantes detectados. Render visual real en navegador pendiente.
+- **Commits:** auditoría 0e5c200f062ddca0e68a48dbe0749740f665ce73; HTML 92d779cf651105530eb7149a920d3df66b3ede8e; CSS fb81074e68534b24a40f28c07ae68012915b0dee.
+- **Rama:** redesign/manual-ux-2026-11-30; main no se modifica.
+
