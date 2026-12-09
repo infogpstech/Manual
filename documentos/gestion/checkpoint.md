@@ -2589,3 +2589,8 @@
 - M2 comienza ahora directamente con «2.1. Modelos de GPS y sus funciones», de acuerdo con la sección fuente. Se retiró el acordeón genérico de introducción técnica porque la arquitectura general ya se desarrolla en M1.
 - Commit HTML: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
 - M2 sigue ABIERTO: falta cotejar el resto de texto, tablas e imágenes y revisar QA renderizado tras los cambios.
+
+
+## Incidencia de rama y ajuste de QA (2026-12-09)
+- Los tests M2/M4 estaban desactualizados tras mover extensión del arnés. Se ajustaron las expectativas: M2 sin bloque de extensión (15 imágenes/1 acordeón) y M4 con una única figura de puntos de conexión (32 imágenes totales esperadas). Commit QA M4: `c3f82dec4d0496e75372b5b0fa99c5219ba44afd`; QA run 552 pendiente.
+- Incidencia: un respaldo temporal del test M4 se creó accidentalmente en el branch predeterminado por omitir `branch`; se eliminó inmediatamente (commit `ee0c0e020d1e3a4ab9f646ef52d5cfb24b076b6c`). El archivo temporal no permanece, pero el historial del branch predeterminado sí recibió commits de creación/eliminación. No se reescribirá la rama protegida. Todas las operaciones siguientes deben indicar explícitamente la rama de trabajo.
