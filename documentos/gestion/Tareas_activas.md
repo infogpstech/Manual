@@ -347,3 +347,15 @@
 - HTML restaurado byte a byte al blob previo `5d028464557f6e45ca16f10a2675da4a00f9760f`; QA posterior pendiente.
 
 Continuación de tareas activas: consultar `Tareas_activas_5.md`.
+
+
+## MAN-M5-VISUAL-004 — fidelidad de contenido e imágenes M5 (2026-12-09)
+- Estado: IMPLEMENTACIÓN APLICADA; QA renderizado pendiente.
+- Fuente: `manual.html` páginas 20, 35–36 y 38–39. Respaldo HTML `6d8a6f8d083d4171bc65685772ecbe54a2843cd6`; respaldo CSS `530a9d0d1c1d82ded59f5a35687fa7ec1cb764e4`.
+- Corregido el orden de p.36: conector amarillo antes de cables entrelazados. Se deja constancia de que esto corrige la anotación previa de MAN-M5-SRC-002: la página renderizada 36 es la evidencia visual prioritaria. Confirmado que p.35 conserva foto de arnés antes del diagrama coaxial/fibra.
+- Icono de la nota de cables delicados cambiado a triángulo amarillo y rótulo IMPORTANTE; advertencias de riesgo mantienen icono rojo.
+- Eliminadas referencias editoriales «Aunque este tema se detallará más adelante» y «puedes observar», sin perder el contenido de seguridad.
+- Retirada de M5 la repetición de herramientas plásticas de desmontaje (texto e imágenes) ya cubierta en M6 §6.1; M6 no fue modificado.
+- CSS responsive aislado a M5: cuadrícula adaptable en secuencias de imágenes, sin scroll horizontal ni deformación.
+- Cuatro acordeones, cuatro paneles y panel lateral conservados. QA estático PASS; capturas web Chromium pendientes.
+- Auditoría: `Auditoria_MAN-M5-VISUAL-004.md`. Plan: `Plan_MAN-M5-VISUAL-004.md`.
