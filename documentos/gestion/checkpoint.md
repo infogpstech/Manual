@@ -2543,3 +2543,16 @@
 - QA visual del nuevo commit: run `48204610295`; job focalizado M2 `147965213456` estaba en ejecución al registrar este checkpoint. No declarar cierre hasta confirmar PASS y revisar las capturas nuevas.
 - Estado: contenido fuente omitido incorporado; validación visual posterior pendiente.
 - Siguiente paso: completar la revisión del job/capturas del M2 para el commit `96baddfcbedc271cd5059104d00c4608f8cbfc87`; corregir únicamente defectos dentro de M2 si los hubiera. No avanzar a otro módulo en esta etapa.
+
+## Cierre MAN-M2-GPS-PIN-003 — QA PASS — 2026-12-09
+
+- Rama verificada antes del cierre: `redesign/manual-ux-2026-11-30`, HEAD `28973b89ca90e7adf0f425df9aea4b372846af96`. `main` permanece intacta.
+- M2: guía de conexión rápida GV300 agregada en §2.2 con la información fuente de página 11 sobre funciones no utilizadas, entradas/salidas programables, aislamiento de conductores no utilizados y configuración desde plataforma/comandos.
+- Respaldo exacto del HTML: `51e02ef1007dff263b30f9ac271c0d7e467f406d`; nuevo blob `b1700753737acd6194be587d07ee287169ef9aaa`; commit de implementación `96baddfcbedc271cd5059104d00c4608f8cbfc87`.
+- QA posterior: HTML5 PASS, run `48204610189`; Chromium focalizado M2 PASS, run `48204610295`, job `147965213456`.
+- Ocho viewports aprobados: 320, 360, 390, 430, 768, 850, 1024 y 1440 px. 16/16 imágenes cargadas en cada viewport; cero overflow, errores de página o errores de consola.
+- Inspección visual de capturas nuevas 390 px y 1440 px: texto integrado en el flujo GV300; figuras conservan posición y secuencia; no se alteró ninguna referencia de imagen.
+- Code Review/diff: el único cambio productivo del commit de implementación es un encabezado y tres párrafos insertados en M2 §2.2. Las 16 referencias de imagen son idénticas al respaldo.
+- Distribución de contenido confirmada: la mención funcional del SOS y el pinout permanecen en M2; el procedimiento completo del botón permanece en M4 §4.3; los periféricos ampliados permanecen en M7 §7.6. M4/M7 fueron consultados en modo lectura y no modificados.
+- Registros finales: auditoría commit `8fe161f9549e749ff3a033e46beb70e0ffa027be`; tareas commit `4b4ed96048bc392c8a2cf8800f1f83ac6da80eb0`; plan commit `26c916d39ed973662061a2724762a928b4c0646a`; changelog commit `28973b89ca90e7adf0f425df9aea4b372846af96`.
+- Estado: MAN-M2-GPS-PIN-003 COMPLETADA. El alcance de esta revisión de M2 queda cerrado con pruebas aprobadas. No avanzar a otro módulo en esta sesión.
