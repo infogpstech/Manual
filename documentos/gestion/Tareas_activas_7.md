@@ -83,3 +83,11 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola.
 - El workflow de extracción global terminó FAIL posteriormente en el paso M11 ST-907; el script informa que no encontró figura para reemplazo y conserva la figura ya validada. No afecta las validaciones M3 que finalizaron PASS.
 - Estado: IMPLEMENTACIÓN M3 Y QA FOCALIZADO COMPLETADOS. Suite global responsive/axe-core pendiente de finalización.
+
+
+### MAN-M3-PAPER-FORMS-001 — órdenes como hojas grandes (2026-12-08)
+- Alcance: orden de instalación y orden de trabajo del Módulo 3.
+- Requisito: cada infografía debe simular una hoja de papel blanca, grande y centrada; conservar proporción natural, sin recorte ni deformación; ocupar el ancho útil en móvil y permitir ampliación.
+- Implementación: clases semánticas diferenciadas y CSS de hoja hasta 780 px; enlace de ampliación en ambas. Commits HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`, CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
+- Respaldo y hallazgo en `Auditoria_MAN-M3-SOURCE-SEQ-004.md`.
+- Estado: implementación aplicada; comparación de diff y QA renderizado en escritorio/móvil pendientes antes de cierre.
