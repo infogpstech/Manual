@@ -2397,3 +2397,5 @@
 - QA Chromium final de M2 pendiente; ejecución anterior detectó expectativas obsoletas del script y se actualizó la suite para validar orden y contenido del botón.
 
 - Punto pendiente de trazabilidad: el apartado 2.3.6 incluye sensor de temperatura y sensor de nivel de combustible. El HTML/PDF fuente consultado contiene explicación del sensor de temperatura, pero no se encontró mención al sensor de nivel de combustible en la búsqueda textual. Se conserva el contenido existente y no se elimina ni reubica hasta cotejar los Word fuente correspondientes.
+
+- Validación HTML5: PASS en workflow run `48195867266` (commit `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`). QA visual responsive focalizado de M2 permanece en cola (`48195944196`, commit `cfb8abcf884951a0bed67ff7e8d46c954a18146f`); no cerrar hasta obtener resultado y revisar capturas.
