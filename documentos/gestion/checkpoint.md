@@ -2765,3 +2765,7 @@
 ### MAN-M3-VISUAL-003 — plan de QA cerrado
 - `Plan_MAN-M3-SOURCE-SEQ-004.md` registra los PASS de QA visual y la finalización de la fase focalizada, commit `22cbba0bb17690cb2d183cb56e8747ac7a9f4618`.
 - Suite global responsive sigue pendiente de finalización en GitHub Actions; revisar su estado antes de cerrar el seguimiento completo.
+
+
+### MAN-M3-VISUAL-003 — changelog de QA aprobado
+- Resultados PASS de M3 registrados en `CHANGESLOGS.md`, commit `9b03b4eb2b720f4b6d78c6de6c10130ba44fc6fc`.
