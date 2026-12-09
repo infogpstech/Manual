@@ -75,3 +75,13 @@
 - Se ajustó el nombre accesible de la pareja de fotografías exteriores y se generó un nuevo commit HTML para volver a activar extracción y QA M3.
 - Commits: CSS `d09cf2a90c052a99249710964aa27ce90183c962`; HTML `19ac0d41957163871f179d2d8389c111e8457f41`.
 - Pendiente: extracción PASS y QA visual M3 repetido sobre el estado consolidado.
+
+
+### Resultado definitivo de revalidación M3 — 2026-12-08
+- Integración de infografías y recursos M3: validaciones PASS en los scripts de extracción/integración de M3.
+- QA focalizado de imágenes M3: PASS en 7 viewports (`48212333108`, job `147991426294`).
+- QA de composición y orden de imágenes: PASS en 390/768/1366 px (`48212333108`, job `147991426147`).
+- CSS parser y HTML5 conformance: PASS.
+- Se confirmó en capturas que las distribuciones escalonadas y los tamaños por contexto coinciden con la composición fuente; no hay recursos rotos ni desbordamiento horizontal.
+- La extracción global falló en una fase posterior ajena a M3 (script M11 ST-907); queda registrada como incidencia separada.
+- Estado de M3: IMPLEMENTACIÓN Y QA FOCALIZADO COMPLETADOS. No se avanza a otro módulo en esta intervención.
