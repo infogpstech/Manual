@@ -66,3 +66,10 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - CSS parser PASS (`48211244047`), HTML5 PASS (`48211545705`), axe-core PASS (`48211545664`, job `147988749756`).
 - Capturas de escritorio y móvil revisadas.
 - Estado de la tarea: IMPLEMENTACIÓN Y QA FOCALIZADO M3 COMPLETADOS. La suite global `chromium-responsive` continúa pendiente; no afecta a los PASS específicos ya obtenidos.
+
+
+### Revalidación tras consolidación CSS — 2026-12-08
+- El QA focalizado M3 había pasado en 7 viewports y la secuencia en 3 viewports; posteriormente se consolidaron selectores CSS para cumplir el límite de tres capas previsto por el script de extracción.
+- Se corrigió también el nombre accesible del grupo de fotografías exteriores.
+- CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`; HTML commit: `19ac0d41957163871f179d2d8389c111e8457f41`.
+- Estado actual: revalidación de extracción, CSS/HTML y QA visual focalizado pendiente sobre el CSS consolidado. Los PASS anteriores corresponden al estado anterior de CSS.
