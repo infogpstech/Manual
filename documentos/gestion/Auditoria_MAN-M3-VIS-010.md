@@ -1,3 +1,14 @@
+
+## Resultado de implementación
+Parte II image14 e image15 se recuperan por hash y se integran como WebP independientes en M3 §4 y §6. Los recursos _14/_15 existentes se conservan porque son collages distintos. Comparación inversa HTML/CSS, IDs, referencias, alt text y límites de tamaño pasan. QA visual real pendiente.
+
+### MAN-UX-RECEPTION-IMG-009C — implementación de image14/image15
+- M3 líneas 170–187: sección §4 recepción; M3 líneas 206–220: identificación del vehículo. Se audita el contenido y la ubicación de inserción.
+- Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) muestra cuatro pasos de recepción. Parte II image15.png (1047×1203; SHA-256 3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3) muestra seis datos de identidad y regla de cotejo con OT.
+- Los recursos web existentes _14 y _15 son collages de controles interiores, no equivalentes a los originales; no se reemplazan.
+- Se añaden m3_procedimiento_recepcion_vehiculo.webp y m3_identificacion_vehiculo.webp con alt descriptivos y CSS responsive dedicado.
+- Respaldo M3: blob 2b82bb408120abbfb103b0d564bd90bf1bd02cdd. Respaldo CSS: blob 768775763d6f0d1e9dae2d1640388a7f6e4b12bc.
+- Comparación inversa exacta HTML/CSS; IDs únicos; una referencia por recurso; assets previos image14/image15/image16/image17 preservados. QA visual desplegado pendiente.
 # Auditoría visual M3 — MAN-M3-VIS-010
 
 Fecha: 2026-12-08  

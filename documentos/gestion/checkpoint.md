@@ -1,3 +1,13 @@
+### MAN-CP-UX-RECEPTION-IMG-009C — infografías de recepción e identidad integradas
+- Fecha: 2026-12-02. GitHub Actions run: 48196692662.
+- Parte II image14.png (842×1264; SHA-256 28a7d985507adacaa669a43eb303ea7d59d95796bbf2d428f3723e8c208950a0) es el procedimiento de recepción: acercamiento cordial, saludo/presentación, solicitud de llaves/control y acompañamiento.
+- Parte II image15.png (1047×1203; SHA-256 3be90545ca18e2fae785c240b3384671308d2721b20f3c1ee37f910ccba312e3) es la infografía de identificación: marca, modelo, color, año, placa y VIN, con regla de cotejo contra la OT.
+- Los assets existentes m1_inspeccion_de_vehiculo_14.png y _15.png son collages de controles interiores, no equivalentes; se conservan intactos.
+- Se publican m3_procedimiento_recepcion_vehiculo.webp (153478 bytes; SHA-256 6dbc5a4c11282086ef1475306dda14672882eb5c55471033e69ab1c4f8d89960) y m3_identificacion_vehiculo.webp (120130 bytes; SHA-256 e7041f09f26bb3ed2eef1b2166ffb4e2c8923ea02a5566b607e5038b1cdd8a63).
+- image14 se ubica después del texto de §4 «Aproximación Inicial con el Cliente»; image15 debajo de «I. Confirmación de Identidad del Vehículo» en §6.
+- Comparación inversa exacta HTML/CSS; IDs únicos; referencias únicas y alt text descriptivos; recursos _14/_15 e infografías image16/image17 preservados.
+- Pendiente: QA visual desplegado móvil/escritorio y teclado/navegador real.
+
 # Checkpoint único — ejecución del plan general de implementación
 
 ## MAN-CP-PLAN-MANUAL-WEB-IMAGENES-M7-002 — 2026-12-08
