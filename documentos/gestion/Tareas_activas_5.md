@@ -107,3 +107,10 @@
 - Implementado: retirado de M2 el acordeón «2.3. Extensión del arnés», ubicado en la fuente en la página 41 y fuera de la sección fuente de M2.
 - Commit: `9e398e8b487c8f3354448db1d595863a84acfedd`; respaldo temporal previo blob `b1700753737acd6194be587d07ee287169ef9aaa`.
 - Pendiente: ubicar el contenido de extensión del arnés en su módulo correcto; cotejar cada bloque de texto, tabla, figura y secuencia de imágenes de M2 con PDF/HTML y Word Parte I; corregir discrepancias y revisar render móvil/escritorio.
+
+
+### MAN-M2-SOURCE-ORDER-003 — reubicación del bloque de extensión
+- Implementado: el contenido de «Extensión del arnés» se trasladó desde M2 a M4 §4.1 «Ensamble del arnés», antes de «Selección de cables y terminales».
+- Se conservaron íntegros los cuatro puntos de conexión, la explicación de longitud/recorrido y la figura `m4_puntos_conexion_arnes.jpg`.
+- Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
+- QA visual M4 y búsqueda de duplicados entre módulos pendientes. M2 sigue abierto para cotejo integral de su sección fuente.
