@@ -91,17 +91,17 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 
 ### QA renderizado y revisión de capturas — 2026-12-08
 
-**<span>PASS</span> — QA focalizado de imágenes M3**
+**PASS — QA focalizado de imágenes M3**
 - Run `48211545664`, job `147988749063`: PASS en 7 viewports, 0 incidencias.
 - Incluye verificación de imágenes de recepción/infografías, icono EPC y figuras 14–15.
 
-**<span>PASS</span> — secuencia visual y responsive de M3**
+**PASS — secuencia visual y responsive de M3**
 - Run `48211545664`, job `147988750499`: PASS en 3 viewports (390, 768 y 1366 px), 0 incidencias.
 - 40 imágenes presentes y cargadas; 0 rutas rotas; 0 textos alternativos ausentes; 0 overflow horizontal; 0 errores de JavaScript/consola.
 - Se verificó orden de baterías serie → paralelo → fotografías; 2 columnas en diagramas, galería interior, referencias de voltaje y probador; vistas exteriores en columna; secuencia de voltaje en orden; pasos de encendido en 1 columna móvil y 2 columnas en tablet/escritorio.
 - Capturas revisadas visualmente: escritorio 1366 px y móvil 390 px. La galería interior conserva la distribución escalonada, las imágenes exteriores mantienen su escala vertical, la fotografía de comunicación y el relé quedan alineados a la derecha en escritorio, y los diagramas de batería mantienen proporciones diferenciadas.
 
-**<span>PASS</span> — conformidad técnica**
+**PASS — conformidad técnica**
 - CSS parser/grammar: run `48211244047`, PASS.
 - HTML5 conformance: run `48211545705`, PASS.
 - axe-core WCAG: run `48211545664`, job `147988749756`, PASS.
