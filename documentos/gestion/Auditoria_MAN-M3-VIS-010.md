@@ -70,3 +70,9 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - Pendiente nuevo run de extracción/QA.
 
 - QA de imágenes M3 actualizado para validar la pareja de probadores en dos columnas también en móvil; commit `9403388e7e98dcd01c5554ebcc4c39080e25f73f`. Contenedor del par etiquetado accesiblemente en HTML commit `38317466bdf1db3191e305ea18b39ef86bc3b721`. Pendiente nuevo render.
+
+
+## MAN-M3-VIS-014 — corrección de anclas de recepción e identidad
+- La integración de image16/17 ya pasa y omite commit duplicado. La siguiente etapa falló porque `integrar_imagenes_recepcion_m3.py` esperaba una estructura anterior del HTML para insertar image14.
+- Se actualizó el script para insertar image14 tras la lista de recepción, reconocer image15 existente por src y validar el alt vigente: commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`.
+- HTML agrega aria-label al contenedor de identidad: `f585cfe28a2848dd8da02814c66deba50a33994a`. Nuevo workflow pendiente.
