@@ -148,3 +148,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Pendiente nuevo run de extracción y QA.
 
 - QA de imágenes M3 actualizado para exigir dos columnas horizontales del probador también en móvil (`9403388e7e98dcd01c5554ebcc4c39080e25f73f`); HTML añade etiqueta accesible al par (`38317466bdf1db3191e305ea18b39ef86bc3b721`). Nuevo QA pendiente.
+
+
+### MAN-M3-VIS-014 — integración de recepción e identidad
+- Workflow `48192544881` integró image16/17 y falló al ubicar image14 por ancla HTML obsoleta. Se actualizó `integrar_imagenes_recepcion_m3.py` para usar el DOM vigente, insertar image14 después de recepción y reconocer image15 ya existente por src, evitando duplicación. Commit `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`.
+- HTML añade aria-label al contenedor de identidad, commit `f585cfe28a2848dd8da02814c66deba50a33994a`.
+- Repetir extracción y QA; pendientes resultados.
