@@ -61,3 +61,10 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - La fuente p.33 presenta los diagramas de baterías en paralelo; p.34 presenta adaptador/toma y probadores en pares. Se ajustó el CSS para mantener dos columnas también en móvil, con gaps compactos y sin scroll horizontal.
 - CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`; script QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`; HTML aria-label `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
 - Pendiente: QA Chromium posterior y revisión de legibilidad en 320/390 px.
+
+
+## MAN-M3-VIS-013 — extractor idempotente
+- El workflow `48191917665` falló en integración de image17 por duplicación inducida por la comparación literal de la etiqueta completa: el atributo `loading="lazy"` hacía que el script no reconociera el recurso ya presente.
+- Se corrigió `scripts/integrar_infografia_m3.py` para reconocer las imágenes por ruta `src` y validar que exista una sola referencia, sin depender de otros atributos: commit `5a9070e7933e57700e714b47d046ca07f442e8db`.
+- HTML commit `47b539609cc717948aaad59426d01cc7141a5ffa` agrega etiqueta accesible al contenedor de la infografía de aseguramiento y dispara nueva validación.
+- Pendiente nuevo run de extracción/QA.
