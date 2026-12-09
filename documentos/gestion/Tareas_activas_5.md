@@ -114,3 +114,9 @@
 - Se conservaron íntegros los cuatro puntos de conexión, la explicación de longitud/recorrido y la figura `m4_puntos_conexion_arnes.jpg`.
 - Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
 - QA visual M4 y búsqueda de duplicados entre módulos pendientes. M2 sigue abierto para cotejo integral de su sección fuente.
+
+
+### MAN-M2-SOURCE-ORDER-003 — inicio y jerarquía del contenido
+- Implementado: eliminado el acordeón introductorio genérico de M2 y renombrado el acordeón principal como «2.1. Modelos de GPS y sus funciones», en correspondencia con la sección fuente. La explicación general de arquitectura permanece en M1.
+- Commit: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
+- Pendiente: cotejo del resto de los bloques e imágenes de páginas 9–13 y QA renderizado.
