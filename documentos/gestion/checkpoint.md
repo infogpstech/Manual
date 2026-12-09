@@ -2828,3 +2828,16 @@
 
 ### MAN-M3-VISUAL-003 — changelog de cierre
 - Cierre de la fase visual M3 y resultados de revalidación registrados en `CHANGESLOGS.md`, commit `025f8978a5c83958d5378a7d0e5b4afd8f37ce30`.
+
+
+## Cierre MAN-M3-VISUAL-003 — 2026-12-08
+
+- Rama: `redesign/manual-ux-2026-11-30`. `main` no fue modificada.
+- Implementación final de código: CSS `d09cf2a90c052a99249710964aa27ce90183c962`; HTML `19ac0d41957163871f179d2d8389c111e8457f41`.
+- QA M3 final: imágenes PASS en 7 viewports; secuencia y composición PASS en 390/768/1366 px. 40 imágenes cargadas, cero rotas, cero alt ausentes, cero overflow horizontal y cero errores JS/consola.
+- Conformidad: CSS parser PASS; HTML5 PASS. Los scripts de integración de imágenes M3 reportaron recursos ya integrados y validaciones PASS.
+- Visual: capturas finales de escritorio 1366 px y móvil 390 px revisadas. Se conservó el orden de recursos y la composición específica de las páginas fuente 23–34.
+- Pendientes externos al cierre M3: workflow global `chromium-responsive` y `axe-core` aún en ejecución; workflow global de extracción falló después en el script de M11 ST-907, que mantiene la figura existente. No corresponde a M3.
+- Pendiente M3 no resuelto: confirmar la secuencia Smart Key de p.27 con una fuente autorizada.
+- Alcance respetado: no se trabajó en M4 ni en otros módulos; botones, acordeones y panel lateral permanecen intactos.
+- Estado: IMPLEMENTACIÓN Y QA FOCALIZADO DEL MÓDULO 3 COMPLETADOS.
