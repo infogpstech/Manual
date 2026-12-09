@@ -2824,3 +2824,7 @@
 ### MAN-M3-VISUAL-003 — fase M3 cerrada
 - `Plan_MAN-M3-SOURCE-SEQ-004.md` marca la implementación y QA focalizado de M3 completados y mantiene separada la incidencia global de M11; commit `16f09847fcaf90e9bd6f53a7d5d082e89a09abbf`.
 - No se avanzó a otro módulo, respetando el alcance solicitado.
+
+
+### MAN-M3-VISUAL-003 — changelog de cierre
+- Cierre de la fase visual M3 y resultados de revalidación registrados en `CHANGESLOGS.md`, commit `025f8978a5c83958d5378a7d0e5b4afd8f37ce30`.
