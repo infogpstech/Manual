@@ -12374,3 +12374,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo4.html`: incorporado el bloque completo en §4.1, conservando cuatro puntos de conexión y la figura `m4_puntos_conexion_arnes.jpg`.
 - Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
 - QA visual y verificación de ausencia de duplicados pendientes.
+
+
+## 2026-12-09 — alineación del inicio de M2 con la fuente
+- `modulos/modulo2.html`: retirado el acordeón genérico «Introducción Técnica» y renombrado el bloque principal a «2.1. Modelos de GPS y sus funciones» para iniciar el módulo en la secuencia de la sección fuente.
+- Commit: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
+- Cotejo integral y QA renderizado de M2 pendientes.
