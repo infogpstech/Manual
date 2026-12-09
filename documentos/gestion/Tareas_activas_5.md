@@ -133,3 +133,9 @@
 - Implementado: normalizadas las subsecciones 1.1, 2.2 y 2.3 conforme al índice fuente; «Pines que se utilizan comúnmente» antecede a la lista de pines GV300.
 - Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
 - QA y cotejo visual final pendientes.
+
+
+### MAN-M2-SOURCE-ORDER-003 — orden de imágenes página fuente 10
+- Corregido: grupo GV300W/GV310LAU/GV58LAU arriba y GV75W debajo, en una sola columna para escritorio y móvil, conforme a la distribución de la fuente.
+- CSS commit: `27754d132ba88437f26f49761aee68712a755d52`.
+- Pendiente inspección visual renderizada y QA posterior.
