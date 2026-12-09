@@ -2708,3 +2708,7 @@
 - Auditoría complementada con el FAIL inicial y sus causas verificadas en el script: commit `dfcbcb4dab3c78441bb07e0675c21619344d3769`.
 - Correcciones responsive ya incorporadas en CSS commits `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
 - Reejecución de QA focalizado y suite responsive sobre el último commit aún pendiente.
+
+
+### MAN-M3-VISUAL-003 — estado de QA en tareas
+- `Tareas_activas_7.md` registra el primer FAIL, las correcciones responsive y la condición de retest: commit `df944a59e362377e88f2ad02d16ea5a9d1636b69`.
