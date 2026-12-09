@@ -223,3 +223,12 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Se conserva el diagrama C1, la tabla de posiciones, los recursos originales y los controles del módulo.
 - Respaldo íntegro previo del HTML: blob `c4480db6d7e539ebe9a786a5a721dc5cdfc84730`. Blob HTML actualizado: `9cba064a20b49cea2378472623020858be64d528`.
 - QA estático PASS en frases objetivo, ausencia de frases retiradas, orden de cinco pasos, separación del bloque Smart Key y asociación de imágenes. QA visual de navegador no ejecutado; no se declara PASS visual.
+
+
+## MAN-M3-IGNITION-IMAGES-004 — separación de llave y odómetro (2026-12-09)
+- Hallazgo: la imagen compuesta `m3_giro_llave_y_testigos.webp` reúne dos vistas en un único archivo; aunque se le asigna altura de 180 px, cada vista ocupa solo una parte del área y se percibe pequeña.
+- Recursos nuevos confirmados en la rama: `m3_giro_llave_y_testigos1.jpg` (llave, 621 × 356 px) y `m3_giro_llave_y_testigos2.jpg` (odómetro, 604 × 356 px).
+- Requisito: eliminar la composición del paso 4 y colocar la imagen de la llave después de la instrucción de posición de ignición; colocar la imagen del odómetro después de la instrucción de comprobación de testigos.
+- Presentación: figuras independientes, centradas, con altura CSS de 180 px, ancho automático, máximo 100% y `object-fit:contain`; mantener la proporción original y el estilo visual de las demás figuras del flujo.
+- Alcance: únicamente el paso 4 de `modulos/modulo3.html` y reglas CSS acotadas a ese paso en `assets/css/style.css`; no alterar los otros pasos, el apartado Smart Key, los controles ni el panel lateral.
+- Riesgo: el layout compartido puede hacer que imágenes insertadas dentro del contenido afecten el ancho; se encapsulan con clase propia y estilos locales para conservar el comportamiento responsive.

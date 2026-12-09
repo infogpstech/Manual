@@ -36,3 +36,12 @@
 - Se retiró texto genérico y metatextual, se precisó la acción del pedal y se simplificó la nota posterior al arranque.
 - Verificación estática de texto, orden, estructura y recursos: PASS. Captura de navegador pendiente.
 - Estado: IMPLEMENTACIÓN Y QA ESTÁTICO COMPLETADOS; inspección renderizada pendiente.
+
+
+## MAN-M3-IGNITION-IMAGES-004 — separar imágenes del paso 4 (2026-12-09)
+- Sustituir `m3_giro_llave_y_testigos.webp` por `m3_giro_llave_y_testigos1.jpg` (llave) y `m3_giro_llave_y_testigos2.jpg` (odómetro).
+- Ubicar cada imagen inmediatamente después del párrafo correspondiente: llave tras «Coloque la llave en posición de ignición»; odómetro tras la comprobación de testigos.
+- Igualar altura visible a las demás imágenes del flujo: 180 px, ancho proporcional, sin recorte.
+- Mantener Smart Key y los demás pasos sin cambios.
+- Verificar orden, nombres, dimensiones originales, estilos responsive, diff y QA HTML/visual.
+- Estado inicial: auditoría completada; implementación pendiente.

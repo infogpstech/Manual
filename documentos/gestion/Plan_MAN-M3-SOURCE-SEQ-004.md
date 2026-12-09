@@ -160,3 +160,11 @@
 - Se conserva el diagrama C1 y la tabla. Se retira la introducción metatextual y se limpia la nota confusa posterior al arranque.
 - QA estático PASS: frases objetivo, orden de cinco pasos, figura compuesta dentro del paso 4 y figura Smart Key fuera del paso 5; HTML y figuras balanceados.
 - QA visual de navegador pendiente; no se declara PASS visual.
+
+
+## MAN-M3-IGNITION-IMAGES-004 — plan de implementación (2026-12-09)
+1. Respaldar `modulos/modulo3.html` y `assets/css/style.css` antes de editarlos.
+2. En el paso 4, crear dos bloques de texto/figura: instrucción de llave + imagen 1; comprobación de testigos + imagen 2.
+3. Aplicar reglas CSS locales para figuras centradas de 180 px de alto, ancho automático y `object-fit:contain`, con límites adaptables al ancho disponible.
+4. Retirar referencia a la composición antigua del paso 4 sin borrar el recurso original del repositorio.
+5. Verificar orden, rutas, frases, dimensiones CSS, proporción, responsive y que el paso 5 y Smart Key sigan intactos.
