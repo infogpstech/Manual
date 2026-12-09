@@ -12385,3 +12385,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 ## 2026-12-09 — numeración de subsecciones M2
 - `modulos/modulo2.html`: numeración alineada con el índice fuente para las subsecciones 1.1 (unidades obsoletas), 2.2 (guía de conexión rápida) y 2.3 (pines utilizados comúnmente). Sin cambios en las asignaciones ni en las imágenes.
 - Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
+
+
+## 2026-12-09 — distribución de modelos GPS según página fuente 10
+- `assets/css/style.css`: el grupo GV300W/GV310LAU/GV58LAU y GV75W vuelve a una distribución vertical; GV75W queda debajo de la composición superior en móvil y escritorio.
+- `scripts/qa/m2-peripherals.cjs`: nueva aserción de posición vertical y proporción de ambas figuras.
+- Commits: CSS `27754d132ba88437f26f49761aee68712a755d52`; QA `70ce1dd0cd4e22f5b3636d9f1483651d80b3fc6c`.
