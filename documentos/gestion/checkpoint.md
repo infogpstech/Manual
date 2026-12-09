@@ -2841,3 +2841,8 @@
 - Pendiente M3 no resuelto: confirmar la secuencia Smart Key de p.27 con una fuente autorizada.
 - Alcance respetado: no se trabajó en M4 ni en otros módulos; botones, acordeones y panel lateral permanecen intactos.
 - Estado: IMPLEMENTACIÓN Y QA FOCALIZADO DEL MÓDULO 3 COMPLETADOS.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint de commit HTML
+- HTML de las dos órdenes identificado con clases independientes y ampliación directa en ambas hojas; commit `ec214d4c375b3b1a38d003d200efbb0760fad41b`.
+- Respaldo HTML anterior: `4166b260b3e983cd2f26af112a90e4bf28cc5a76`. CSS aún sin modificar; no se altera contenido de controles.
