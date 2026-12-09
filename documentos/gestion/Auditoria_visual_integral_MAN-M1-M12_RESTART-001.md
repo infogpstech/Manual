@@ -191,3 +191,16 @@
 - **Corrección:** se sustituye por «Arnés de las unidades serie GV300 y sus variantes», una identificación breve y neutral del recurso visual.
 - **Alcance:** únicamente el texto del `figcaption` asociado a `assets/images/m2_arnes_gv300_conexiones_fuente.png`; se conservan imagen, ruta, texto alternativo, ubicación y estructura.
 - **Validación:** coincidencia exacta y única del texto anterior antes del cambio; comprobación posterior de la nueva frase y de la integridad del elemento `figure`. Sin cambios en `main`.
+
+
+### MAN-M2-TABLE-CONSISTENCY-001 — auditoría previa
+
+- **Módulo/secciones:** Módulo 2, apartado 2.3 «Pines que se utilizan comúnmente» y tabla complementaria «Otros pines del conector» (solicitada como 2.4).
+- **Hallazgo:** ambas tablas presentan cuatro columnas y datos del mismo conector, pero utilizan tratamientos visuales distintos. La tabla de 2.3 conserva el estilo genérico gris de `.control-table` y reglas parciales de `.m2-pin-table`; la tabla «Otros pines del conector» utiliza el diseño específico `.m2-other-pins-table`: encabezado oscuro, contorno redondeado, filas alternas, bordes discretos, espaciado compacto y distintivos numéricos.
+- **Respaldo previo:** `modulos/modulo2.html` blob `a03cb97bd2aaff3da328a32bf499e29160e1285b`; `assets/css/style.css` blob `4f8c30882521a36226cb09c88227d02822a530e8`. Estos identificadores conservan el estado íntegro anterior al cambio.
+- **Tarea ejecutable:** unificar el aspecto de la tabla 2.3 con el de «Otros pines del conector», reutilizando la clase visual existente y sus distintivos para los números de pin. Mantener las cuatro columnas, encabezados, diez filas, textos, icono de masa del pin 6 y orden actuales.
+- **Adaptación:** conservar proporciones de columnas adecuadas a los encabezados y descripciones de 2.3, con reglas específicas que no alteren la distribución de la tabla complementaria. Mantener ajuste de texto y comportamiento sin scroll horizontal forzado en móvil.
+- **Límites:** no modificar datos, asignaciones, imágenes, advertencias, captions ni otras secciones del módulo. No cambiar la numeración de encabezados.
+- **Dependencias/impacto:** bloque de tabla de `modulos/modulo2.html` y reglas específicas de tabla en `assets/css/style.css`; documentación de auditoría, changelog y checkpoint.
+- **Verificaciones previstas:** diez filas y cuatro encabezados; conservación íntegra de textos e icono; comparación de referencias de imagen antes/después; comprobación de selectores CSS y llaves balanceadas; diff limitado a la tabla y su estilo. La inspección visual real en navegador solo se declarará si se ejecuta.
+- **Estado:** auditoría concluida; implementación pendiente.
