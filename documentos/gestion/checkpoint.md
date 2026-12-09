@@ -2867,3 +2867,8 @@
 
 ### MAN-M3-PAPER-FORMS-001 — checkpoint documental
 - Registro actualizado en `documentos/gestion/CHANGESLOGS.md`, commit `b7179d432ec5b0ddbe225aef68a48cc907c5285e`.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint de QA visual
+- Auditoría registra capturas revisadas de 1440 y 390 px y PASS focalizado M3 (run `48214406158`, job `147998436274`); commit auditoría `06bd010cc22c6cd7f4fc8add8b05d2a83e5cc2b8`.
+- Artefacto `qa-m3-image-layout-570`: `m3-images-1440.png`, `m3-images-390.png` y `report.json`; 7 viewports, 0 fallos.
