@@ -3132,3 +3132,10 @@
 - El test `m3-image-layout.cjs` valida ahora `data-image-layout`, ancho de contenedor, ancho/alto de imagen, carga, alt, object-fit y orden vertical.
 - Backups exactos: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; script QA `219b0c47cebac8e315b508462dd536577a455270`.
 - Workflow de verificación posterior a esta corrección: pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — corrección del verificador de extracción — 2026-12-09
+- El workflow `Extraccion de fuentes del manual` falló porque `integrar_imagenes_vectoriales_m3.py` exigía `m3_giro_llave_y_testigos.webp`, imagen conjunta retirada por MAN-M3-IGNITION-IMAGES-004.
+- El script ahora valida el vector fuente `image18.wmf` y las dos salidas JPEG vigentes; también mantiene validación de `image21.emf` y su WebP.
+- Backup exacto del script: `e5e3fded26e0a5f9e5ae7f77abb954c852a87149`.
+- Workflow tras la corrección: pendiente.

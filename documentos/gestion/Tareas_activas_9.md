@@ -63,3 +63,5 @@ No modificar `main`. Al completar la revisión visual, cerrar esta tarea y conti
 
 - Corrección de auto-layout: las siete figuras de herramientas quedan marcadas como estáticas para impedir agrupación automática; el collage se limita a 560 px. Test ampliado para comprobar ancho del contenedor y atributo static.
 - Backups previos: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; script QA `219b0c47cebac8e315b508462dd536577a455270`.
+
+- Verificador de extracción corregido: ahora valida `m3_giro_llave_y_testigos1.jpg` y `m3_giro_llave_y_testigos2.jpg` en lugar del WebP conjunto ya retirado. Backup: `e5e3fded26e0a5f9e5ae7f77abb954c852a87149`.

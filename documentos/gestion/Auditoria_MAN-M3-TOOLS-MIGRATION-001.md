@@ -81,3 +81,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - La primera ejecución de la nueva aserción de herramientas detectó que el auto-layout aplicaba tamaños distintos a figuras individuales y permitía que el collage de otras herramientas llegara a 790 px. Se añadió `data-image-layout="static"` a las siete figuras para evitar agrupación automática y limitar cada contenedor a 560 px; la prueba ahora valida también contenedor y atributo static.
 - Backup previo a esta corrección: M3 `580ba90dec2f62f667ee71e0ad560d62434497a7`; QA `219b0c47cebac8e315b508462dd536577a455270`.
+
+- El workflow de extracción detectó un segundo test obsoleto: `integrar_imagenes_vectoriales_m3.py` aún exigía el WebP combinado del paso 4. Se actualizó para validar el hash del vector fuente `image18.wmf` y las dos salidas JPEG actuales, con formato, alt, figura semántica y referencia única. El recurso combinado ya no es un requisito de publicación.
+- Backup del script previo: `e5e3fded26e0a5f9e5ae7f77abb954c852a87149`.

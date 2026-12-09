@@ -219,7 +219,7 @@
 - M2: `modulos/modulo2.html`, §2.3.3. Se añadió advertencia de seguridad para no universalizar las ubicaciones de micrófono y exigir validación OEM de zona y recorrido frente a airbags. Se conservaron seis figuras de la galería y su orden. Commit `50e0cb5f33cc95a709a8c61f95ea39f1907babe8`.
 - M3: `modulos/modulo3.html`, §3.1.7. Se explicitó la comprobación de testigos en posición de ignición antes de arrancar; Smart Key continúa condicionado al manual OEM de variante exacta y se conserva el registro posterior de testigos. Commit `e5589b846747cef739171e12287e8e6087763524`.
 - Verificación manual: M2 nota antes de galería; dos imágenes de ubicación permanecen en orden; 18 figuras M2. M3 comprobación → arranque → registro posterior; diagramas de batería serie antes de paralelo. Sin suite larga; no se declara PASS automatizado nuevo.
-- Pendientes abiertos: aprobación OEM de la ubicación concreta del micrófono; decisión técnica sobre probador de línea M3/M5; contraste Word Parte III para composición de recepción.
+- Pendientes abiertos: aprobación OEM de la ubicación concreta del micrófono; decisión técnica sobre probador de línea M3/M5 — RESUELTA por MAN-M3-TOOLS-MIGRATION-001: la fuente lo ubica en sección III, página 15, dentro de herramientas y equipamiento técnico (M3 §3.1).; contraste Word Parte III para composición de recepción.
 - Siguiente: continuar con revisión e implementación M4, sin omitir M2/M3 pendientes bloqueados.
 
 ## Implementación productiva M4–M6 — MAN-IMPL-M4-M6-001 — 2026-12-08

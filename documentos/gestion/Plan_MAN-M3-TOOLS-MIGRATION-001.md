@@ -44,3 +44,5 @@ Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las d
 - Añadida asociación accesible entre el botón 3.1 y su región de contenido; el workflow se reejecutará al publicarse el cambio.
 
 - Ajuste responsive adicional: las siete figuras tienen `data-image-layout="static"`; el test verifica contenedor ≤560 px, imagen ≤560 px/420 px, object-fit contain y secuencia vertical.
+
+- Se actualizó el verificador de extracción vectorial para validar las dos imágenes JPEG separadas del paso 4, conservando la validación del vector fuente y del diagrama de cambios.

@@ -12622,3 +12622,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Añadida asociación accesible entre el control del nuevo acordeón 3.1 y su panel. Tests actualizados en commit `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
 
 - Ajustado auto-layout: las siete figuras de herramientas se presentan individualmente y el collage se limita a 560 px; QA ampliado para validar tamaño del contenedor y atributo static.
+
+- Actualizado el verificador de extracción M3 para comprobar las dos imágenes JPEG separadas del paso 4 y no exigir el WebP conjunto retirado.

@@ -10,10 +10,13 @@ CSS = ROOT / "assets/css/style.css"
 # Las fuentes vectoriales ya fueron convertidas e integradas en M3.
 # Este script valida el estado publicado y evita recrear una cuadrícula duplicada.
 ITEMS = [
-    ("image18.wmf", "eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52",
-     "m3_giro_llave_y_testigos.webp"),
-    ("image21.emf", "5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540",
-     "m3_cambio_manual_velocidades.webp"),
+    ("image18.wmf", "eb367414c3b65a8a695abbd4725ce5fe6cd461d87530aee4369fcece2e44ff52", [
+        ("m3_giro_llave_y_testigos1.jpg", "JPEG"),
+        ("m3_giro_llave_y_testigos2.jpg", "JPEG"),
+    ]),
+    ("image21.emf", "5ec2c1aecd8210204db816b8fddec8d3cfe8ff2ad7ee92dccfbedaf56aa92540", [
+        ("m3_cambio_manual_velocidades.webp", "WEBP"),
+    ]),
 ]
 
 class Audit(HTMLParser):
@@ -52,34 +55,36 @@ if len(audit.ids) != len(set(audit.ids)):
 if css.count("{") != css.count("}"):
     raise SystemExit("BLOCKING: llaves CSS desbalanceadas")
 
-for filename, expected_sha, output_name in ITEMS:
+for filename, expected_sha, outputs in ITEMS:
     source = ROOT / ("extraccion/Manual Borrador_parte II.docx_media/" + filename)
-    asset = ROOT / ("assets/images/" + output_name)
     if not source.is_file():
         raise SystemExit("BLOCKING: falta fuente vectorial " + filename)
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
     if digest != expected_sha:
         raise SystemExit("BLOCKING: hash vectorial incorrecto " + filename)
-    if not asset.is_file():
-        raise SystemExit("BLOCKING: falta WebP publicado " + output_name)
-    try:
-        with Image.open(asset) as image:
-            if image.format != "WEBP":
-                raise SystemExit("BLOCKING: formato WebP inválido " + output_name)
-            image.verify()
-    except SystemExit:
-        raise
-    except Exception as exc:
-        raise SystemExit("BLOCKING: WebP ilegible " + output_name + ": " + str(exc))
 
-    src = "../assets/images/" + output_name
-    refs = audit.images.get(src, [])
-    if len(refs) != 1:
-        raise SystemExit("BLOCKING: referencia ausente o duplicada " + src)
-    if not refs[0]["alt"].strip():
-        raise SystemExit("BLOCKING: alt ausente " + src)
-    if not refs[0]["inside_figure"]:
-        raise SystemExit("BLOCKING: imagen fuera de figura semántica " + src)
-    print("PASS", filename, "->", output_name, digest, "WebP válido; alt y figure; referencia única")
+    for output_name, expected_format in outputs:
+        asset = ROOT / ("assets/images/" + output_name)
+        if not asset.is_file():
+            raise SystemExit("BLOCKING: falta imagen publicada " + output_name)
+        try:
+            with Image.open(asset) as image:
+                if image.format != expected_format:
+                    raise SystemExit("BLOCKING: formato " + str(image.format) + " inválido para " + output_name)
+                image.verify()
+        except SystemExit:
+            raise
+        except Exception as exc:
+            raise SystemExit("BLOCKING: imagen ilegible " + output_name + ": " + str(exc))
 
-print("MAN-UX-RECEPTION-IMG-009E: image18/image21 ya están integradas en pasos contextuales; no duplicar grid.")
+        src = "../assets/images/" + output_name
+        refs = audit.images.get(src, [])
+        if len(refs) != 1:
+            raise SystemExit("BLOCKING: referencia ausente o duplicada " + src)
+        if not refs[0]["alt"].strip():
+            raise SystemExit("BLOCKING: alt ausente " + src)
+        if not refs[0]["inside_figure"]:
+            raise SystemExit("BLOCKING: imagen fuera de figura semántica " + src)
+        print("PASS", filename, "->", output_name, "formato", expected_format, "alt y figure; referencia única")
+
+print("MAN-UX-RECEPTION-IMG-009E: image18 validada contra las dos imágenes separadas del paso 4; image21 permanece integrada sin duplicar grid.")
