@@ -162,3 +162,11 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - QA `m3-image-layout.cjs` actualizado para comprobar archivos originales (`8710043396435d925cc5ae397d9eb100b43970bd`).
 - Workflow con marcador exclusivo M3, evitando tocar M4/M7 (`599e8a37b848d16cc339a256736d51243fe79cb0`); activado en commit `9e901124293d55f81774e1bb4db2155da167865f`.
 - Pendiente: resultado de integración y QA responsive.
+
+
+## MAN-M2-PERIF-002 — secuencia y explicación de periféricos
+- Requisito: mantener el contenido de periféricos en el punto correspondiente de la progresión del manual y respetar el orden de la sección 6.10 de la fuente.
+- Implementado en `modulos/modulo2.html`: 2.3 pasa a llamarse «Periféricos adicionales» y el orden queda antena GPS externa → servicio de micrófono → servicio de parlante → buzzer o zumbador → botón de pánico → sensores de temperatura y nivel de combustible. Los cuatro primeros siguen la secuencia documentada en 6.10; los dos últimos se conservan como contenido adicional ya existente, sin eliminar información.
+- Se corrigió la explicación del micrófono para no mencionar «Parte VI» dentro del manual publicado y se eliminaron etiquetas editoriales «Referencia de la fuente/material fuente» en el contenido visible.
+- HTML: commit `42d89d67faea423e2bd958328dfce43a49803fa8` (reordenamiento) y `cb842835c6b05c1061c9064dd2bc05a224747824` (redacción).
+- Pendiente: comparar visualmente la sección completa con las páginas originales 83–90 y ejecutar QA Chromium responsive; no cerrar hasta confirmar orden, imágenes, anclajes y ausencia de regresiones.
