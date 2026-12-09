@@ -2872,3 +2872,7 @@
 ### MAN-M3-PAPER-FORMS-001 — checkpoint de QA visual
 - Auditoría registra capturas revisadas de 1440 y 390 px y PASS focalizado M3 (run `48214406158`, job `147998436274`); commit auditoría `06bd010cc22c6cd7f4fc8add8b05d2a83e5cc2b8`.
 - Artefacto `qa-m3-image-layout-570`: `m3-images-1440.png`, `m3-images-390.png` y `report.json`; 7 viewports, 0 fallos.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint de cierre documental
+- Se registró cierre y evidencia en `documentos/gestion/Tareas_activas_7.md`, commit `609603c219cb19e3a52d0accf5a2e1a80d5b173b`.
