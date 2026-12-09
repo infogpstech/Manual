@@ -146,3 +146,5 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Run `48191917665` detectó que el script duplicaba image17 porque comparaba la etiqueta completa y no reconocía `loading=lazy`/decoding. Corregido para detectar la ruta `src` y rechazar solo duplicados reales.
 - Script commit `5a9070e7933e57700e714b47d046ca07f442e8db`; HTML aria-label commit `47b539609cc717948aaad59426d01cc7141a5ffa`.
 - Pendiente nuevo run de extracción y QA.
+
+- QA de imágenes M3 actualizado para exigir dos columnas horizontales del probador también en móvil (`9403388e7e98dcd01c5554ebcc4c39080e25f73f`); HTML añade etiqueta accesible al par (`38317466bdf1db3191e305ea18b39ef86bc3b721`). Nuevo QA pendiente.
