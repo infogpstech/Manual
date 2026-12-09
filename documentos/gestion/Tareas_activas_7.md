@@ -57,3 +57,12 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - Se limitó el apilado de pasos impares a 700 px para conservar el diseño de dos columnas en tablet.
 - Commits correctivos: `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
 - Estado: retest en cola/ejecución; no cerrar hasta confirmar PASS en el último commit y revisar capturas.
+
+
+### Resultado de QA focalizado M3 — 2026-12-08
+- QA de imágenes M3: run `48211545664`, job `147988749063`: PASS en 7 viewports, 0 incidencias.
+- QA de secuencia y composición: run `48211545664`, job `147988750499`: PASS en 390, 768 y 1366 px, 0 incidencias.
+- Confirmado: 40 imágenes cargadas, 0 rotas, 0 alt ausentes, 0 overflow horizontal, 0 errores JS/consola.
+- CSS parser PASS (`48211244047`), HTML5 PASS (`48211545705`), axe-core PASS (`48211545664`, job `147988749756`).
+- Capturas de escritorio y móvil revisadas.
+- Estado de la tarea: IMPLEMENTACIÓN Y QA FOCALIZADO M3 COMPLETADOS. La suite global `chromium-responsive` continúa pendiente; no afecta a los PASS específicos ya obtenidos.
