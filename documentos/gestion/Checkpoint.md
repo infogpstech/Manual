@@ -11,5 +11,6 @@
 - **Implementación:** cada imagen se integra en `.m1-tool-intro` a la izquierda del título/descripción inicial. Se conserva la ubicación de la imagen 6 dentro de la sección «Remachadora» sin modificar su contenido.
 - **Límite estricto:** no modificar ninguna otra imagen, ruta, texto alternativo, CSS, JavaScript, advertencia ni texto técnico. Mantener los nombres y las rutas de los cuatro recursos.
 - **Validación:** revisar etiquetas HTML del bloque y el diff para asegurar que solo se trasladaron las cuatro figuras y se actualizaron los registros. No ejecutar pruebas locales ni visuales.
-- **Resultado:** las cuatro referencias aparecen exactamente una vez en el HTML modificado; los bloques de introducción quedan agrupados en `.m1-tool-intro`. La comparación detallada de sintaxis/diff queda registrada al cerrar esta iteración.
-- **Siguiente paso:** cerrar revisión de alcance, registrar commit y continuar M1 aplicando la misma regla únicamente a los recursos que el usuario indique.
+- **Resultado:** APROBADO. Los cuatro bloques de sección tienen etiquetas `div` y `p` balanceadas; las cuatro etiquetas `img` están cerradas; cada recurso aparece exactamente una vez. La comparación de referencias `src` antes/después confirma que no se agregó, eliminó ni sustituyó ninguna otra imagen. La revisión del patch confirma que solo se movieron las cuatro figuras y se actualizaron los registros. No se ejecutaron pruebas locales ni visuales.
+- **Commit:** `48492b3ed7a20cdcfe98aeeafce2623601483973`.
+- **Siguiente paso:** continuar M1 aplicando VIS-REF-001 únicamente a las imágenes que el usuario indique.

@@ -504,3 +504,11 @@
 - Se conservaron las rutas, nombres, textos alternativos y contenido técnico de las secciones.
 - No se modificaron otras imágenes, CSS ni JavaScript.
 - Revisión de aprobación: sintaxis y diff/alcance; pruebas locales y visuales omitidas por instrucción expresa.
+
+
+### Cierre de revisión — MAN-M1-IMG-FLOW-003
+- Sintaxis: PASS; los cuatro bloques tienen etiquetas `div` y `p` balanceadas y las etiquetas `img` están cerradas.
+- Integridad: PASS; cada una de las cuatro imágenes solicitadas aparece exactamente una vez. La comparación de referencias `src` antes/después confirma que no se agregó, eliminó ni sustituyó ningún otro recurso de imagen.
+- Alcance: PASS; el patch de HTML limita los cambios a las cuatro figuras solicitadas. No se modificaron textos técnicos, CSS ni JavaScript.
+- Pruebas locales y visuales: omitidas por instrucción expresa del usuario.
+- Commit: `48492b3ed7a20cdcfe98aeeafce2623601483973`.
