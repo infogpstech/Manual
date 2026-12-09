@@ -2797,3 +2797,7 @@
 - Se hizo más descriptivo el nombre accesible del grupo de dos fotografías exteriores, sin alterar su orden ni presentación.
 - HTML commit: `19ac0d41957163871f179d2d8389c111e8457f41`; blob previo `1b609360167932bc8f6dbc83f62d20be268ea60b`; blob nuevo `4166b260b3e983cd2f26af112a90e4bf28cc5a76`.
 - Este commit vuelve a activar extracción, HTML5 y QA focalizado M3 sobre el CSS consolidado.
+
+
+### MAN-M3-VISUAL-003 — retest registrado en tareas
+- `Tareas_activas_7.md` actualizada para exigir revalidación sobre CSS consolidado; commit `40a0bec604e4cdbf4a91d03e1761371f7569d042`.
