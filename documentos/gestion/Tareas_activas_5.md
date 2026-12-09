@@ -127,3 +127,9 @@
 - `scripts/qa/m4-visual-layout.cjs`: actualizado conteo esperado de imágenes y se valida que la figura `m4_puntos_conexion_arnes.jpg` aparezca una sola vez en M4 junto al bloque de extensión.
 - Las primeras ejecuciones posteriores al cambio fallaron porque los scripts todavía exigían el bloque en M2 y su ausencia en M4. Los tests fueron actualizados; nueva ejecución run `48206987637` (QA visual responsive, run 552) en cola al registrar esta nota.
 - No se relajaron los controles de carga, proporción, overflow, accesibilidad ni errores de consola.
+
+
+### MAN-M2-SOURCE-ORDER-003 — numeración de la sección GPS
+- Implementado: normalizadas las subsecciones 1.1, 2.2 y 2.3 conforme al índice fuente; «Pines que se utilizan comúnmente» antecede a la lista de pines GV300.
+- Commit: `b54f9e82272a1bb519518fe640661c7ece7506e3`.
+- QA y cotejo visual final pendientes.
