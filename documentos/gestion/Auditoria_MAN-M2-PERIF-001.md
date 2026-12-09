@@ -183,3 +183,5 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Implementado: explicación completa del pulso momentáneo y polaridad; conexión de una terminal a la entrada negativa de pánico y la otra a negativo constante; referencia de colores; criterio de botón oculto pero accesible; cuatro ubicaciones en el orden fuente. Se retiró el bloque ajeno y se conservaron las cuatro imágenes existentes.
 - Se eliminaron referencias editoriales «referencia de la fuente», «documentación de origen» y «material fuente» en las explicaciones de micrófono/parlante.
 - HTML `bb30bd2042a770bf37151cf735f9ab09cdb52a05`, `74410e800a29e08aba8ad4f53fd425bc8f68f6fc`, `cfb8abcf884951a0bed67ff7e8d46c954a18146f`; QA ampliado `ce63592376dcd733190d79cdba02ca7c13862196`.
+
+- Punto pendiente de trazabilidad: el apartado 2.3.6 incluye sensor de temperatura y sensor de nivel de combustible. El HTML/PDF fuente consultado contiene explicación del sensor de temperatura, pero no se encontró mención al sensor de nivel de combustible en la búsqueda textual. Se conserva el contenido existente y no se elimina ni reubica hasta cotejar los Word fuente correspondientes.
