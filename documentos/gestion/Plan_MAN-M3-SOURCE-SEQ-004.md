@@ -58,3 +58,12 @@
 - Los pasos impares de encendido se apilan únicamente hasta 700 px; desde tablet mantienen dos columnas alternadas.
 - QA inicial de baterías falló en tres viewports; los ajustes correctivos están en commits `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`, `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
 - Retest sobre el último commit y revisión de capturas: pendiente.
+
+
+### Resultado de validación visual — 2026-12-08
+- QA focalizado de imágenes M3: PASS, 7 viewports, 0 incidencias (run `48211545664`, job `147988749063`).
+- QA de orden/composición de baterías, inspección, exterior y voltaje: PASS en 390/768/1366 px, 0 incidencias (run `48211545664`, job `147988750499`).
+- 40 imágenes cargadas, 0 rutas rotas, 0 alt ausentes, 0 overflow horizontal y 0 errores JS/consola.
+- CSS parser, HTML5 conformance y axe-core WCAG: PASS.
+- Capturas renderizadas de escritorio y móvil revisadas.
+- Implementación y QA focalizado M3: completados. La suite global responsive permanece en ejecución al registrar este estado.
