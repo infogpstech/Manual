@@ -134,3 +134,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Test actualizado en `08bae8a9f5649037e8b2d9a4a4b725374ac988a0` para verificar la composición real de la fuente: diagramas juntos, foto compuesta una vez, interior 2×2, exterior vertical y orden de voltaje.
 - Se etiquetó accesiblemente la foto compuesta (HTML `8f82e7d129a699e98399cb4e97ef592c2ff436b9`) y se corrigió el alt del relé para no asignar 24 V a ambos componentes (HTML `5a4c958809926e00476c360d0ad75d3c04771be7`).
 - Extractor M3: validación semántica de alt en vez de igualdad literal, commit `a116844a166a14973a5fad72e90e921b6a5f4e78`. Nuevos workflows pendientes.
+
+
+### MAN-M3-VIS-012 — disposición horizontal de pares en móvil
+- Se mantuvieron dos columnas también en móvil para diagramas de baterías, adaptador/toma y probadores, sin scroll; gap compacto en pantallas pequeñas.
+- CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`, QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`, HTML aria-label `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
+- Pendiente: nuevo QA Chromium en ocho anchos y revisión de legibilidad a 320/390 px.
