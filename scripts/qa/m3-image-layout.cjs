@@ -133,6 +133,7 @@ const results = [];
             sourceFigures,
             testerFigures,
             testerGridColumns: testerGridStyle?.gridTemplateColumns || null,
+            testerColumnCount: testerGridStyle ? testerGridStyle.gridTemplateColumns.split(' ').filter(Boolean).length : 0,
             epc: epc && epcRect ? {
               count: document.querySelectorAll('img.m3-epc-inline-icon').length,
               loaded: epc.complete && epc.naturalWidth > 0,
@@ -176,8 +177,8 @@ const results = [];
         }
         if (metrics.testerFigures.length === 2) {
           const [first, second] = metrics.testerFigures;
-          if (width <= 850 && second.top < first.top + first.height - 2) failures.push(`${width}px: las fotos del probador no se apilan en móvil`);
-          if (width > 850 && Math.abs(first.top - second.top) > 2) failures.push(`${width}px: las fotos del probador no comparten fila en escritorio`);
+          if (Math.abs(first.top - second.top) > 2) failures.push(`${width}px: las fotos del probador no comparten fila`);
+          if (metrics.testerColumnCount !== 2) failures.push(`${width}px: las fotos del probador no conservan dos columnas (${metrics.testerColumnCount})`);
         }
         if (metrics.horizontalOverflow) failures.push(`${width}px: scroll horizontal ${metrics.documentWidth}>${metrics.viewportWidth}`);
         if (metrics.brokenImages.length || metrics.missingAlt.length) {
