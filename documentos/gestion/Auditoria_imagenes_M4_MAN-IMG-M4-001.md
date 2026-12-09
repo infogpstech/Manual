@@ -146,3 +146,13 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - No se modificaron CSS, JavaScript, botones, acordeones, panel lateral ni otros módulos.
 - Pendiente explícito: la secuencia de imágenes de la página 51 no tiene todavía un recurso original inequívoco en la biblioteca; no se inventó ni sustituyó.
 - QA visual de navegador aún no ejecutado en esta fase. Resultado estático/diff y referencias de imágenes se verifican antes del cierre.
+
+
+### QA Chromium M4 — ejecución 48311976262 (2026-12-09)
+
+- HTTP 200 en los siete viewports; cero imágenes rotas, cero alt ausentes, sin errores JS/consola reportados.
+- El único fallo del informe fue la aserción obsoleta EXPECTED_IMAGE_COUNT=32: la implementación añadió el triángulo amarillo de la advertencia de calibre, elevando el total a 33. No se detectaron otras incidencias en el informe.
+- La captura de escritorio mostró que image-layout.js agrupaba en una fila las figuras de calibres/empalmes escalonados y las tres fotos de encintado. Se establece data-image-layout="static" en esas cinco figuras para conservar la distribución vertical/secuencial de la fuente.
+- Se actualiza el test focalizado para esperar 33 imágenes y validar explícitamente orden de páginas 42–50, ubicación del bloque GV300/advertencia y disposición estática.
+- Resultado de esta ejecución: FAIL por expectativa de conteo desactualizada. Re-test pendiente.
+- Respaldo del HTML: blob deae01b8aa70acb92b86186d3003e64b535300f4; respaldo del test: blob 27963484f2764f66695edf0e6e222bbd21f1695b.

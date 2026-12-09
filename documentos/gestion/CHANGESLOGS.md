@@ -12572,3 +12572,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - El título 4.4.5 se normaliza a «Higiene y limpieza»; las referencias de orden/recogida de herramientas permanecen porque están en la fuente. El contenido de selección y uso de herramientas permanece en M5.
 - Respaldo HTML previo: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
 - Pendiente: localizar el recurso original de la secuencia de encintado de la página 51 y ejecutar QA de navegador.
+
+
+## 2026-12-09 — MAN-M4-VISUAL-002 — ajuste de layout y QA
+
+- Se marca data-image-layout="static" en las figuras de calibre/empalme escalonado y en las tres imágenes de encintado para evitar que image-layout.js las convierta en una galería horizontal.
+- scripts/qa/m4-visual-layout.cjs: conteo esperado actualizado de 32 a 33 por el nuevo triángulo amarillo; se añaden aserciones de orden de imágenes, bloque GV300, advertencia de distribución, aviso de calibre y figuras estáticas.
+- Run inicial 48311976262: HTTP 200 en 7 viewports; 0 imágenes rotas, 0 alt ausentes y el único fallo fue el conteo esperado desactualizado (32 vs. 33). Re-test tras el ajuste.
+- Respaldos: HTML deae01b8aa70acb92b86186d3003e64b535300f4; test 27963484f2764f66695edf0e6e222bbd21f1695b.

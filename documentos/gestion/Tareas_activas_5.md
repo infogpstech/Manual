@@ -160,3 +160,13 @@
 - Implementación HTML aplicada: advertencia de distribución antes de extensión; figura de tendido antes de calibres; empalmes escalonados junto al bloque de calibres; advertencia de calibre 22 con triángulo amarillo; secuencias de páginas 49–50 reordenadas; conexiones GV300 adelantadas; título 4.4.5 corregido.
 - Respaldo exacto del HTML inmediatamente anterior a la implementación: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
 - No se tocaron CSS, JS, controles, panel lateral ni otros módulos.
+
+
+### QA Chromium M4 — ejecución 48311976262 (2026-12-09)
+
+- HTTP 200 en los siete viewports; cero imágenes rotas, cero alt ausentes, sin errores JS/consola reportados.
+- El único fallo del informe fue la aserción obsoleta EXPECTED_IMAGE_COUNT=32: la implementación añadió el triángulo amarillo de la advertencia de calibre, elevando el total a 33. No se detectaron otras incidencias en el informe.
+- La captura de escritorio mostró que image-layout.js agrupaba en una fila las figuras de calibres/empalmes escalonados y las tres fotos de encintado. Se establece data-image-layout="static" en esas cinco figuras para conservar la distribución vertical/secuencial de la fuente.
+- Se actualiza el test focalizado para esperar 33 imágenes y validar explícitamente orden de páginas 42–50, ubicación del bloque GV300/advertencia y disposición estática.
+- Resultado de esta ejecución: FAIL por expectativa de conteo desactualizada. Re-test pendiente.
+- Respaldo del HTML: blob deae01b8aa70acb92b86186d3003e64b535300f4; respaldo del test: blob 27963484f2764f66695edf0e6e222bbd21f1695b.

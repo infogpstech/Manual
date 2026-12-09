@@ -3005,3 +3005,11 @@
 - Herramientas: el uso detallado permanece en M5; M4 conserva únicamente organización/recogida y checklist de limpieza exigidos por la fuente.
 - Pendiente: recuperar el recurso original de la secuencia de encintado de la página 51; QA visual renderizado y revisión final del diff.
 - El siguiente commit de checkpoint registrará el SHA de este commit de implementación y los resultados de verificación.
+
+
+## QA y ajuste visual MAN-M4-VISUAL-002 — 2026-12-09
+- Run 48311976262, job Chromium M4: siete viewports, HTTP 200, cero imágenes rotas y cero alt ausentes. El fallo fue exclusivamente la aserción antigua de 32 imágenes frente a 33 tras añadir el icono amarillo de la advertencia de calibre.
+- La captura de escritorio reveló agrupación horizontal automática de figuras que en la fuente aparecen secuenciadas. Se fijó disposición estática en las figuras de calibre/empalme escalonado y en las tres imágenes de encintado.
+- Se actualizó el test M4 para el conteo de 33 y para comprobar el orden de las figuras y bloques.
+- Respaldos: HTML deae01b8aa70acb92b86186d3003e64b535300f4; script QA 27963484f2764f66695edf0e6e222bbd21f1695b.
+- Próximo paso: re-ejecutar workflow, revisar capturas y cerrar checkpoint con resultados.
