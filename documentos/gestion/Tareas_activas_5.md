@@ -120,3 +120,10 @@
 - Implementado: eliminado el acordeón introductorio genérico de M2 y renombrado el acordeón principal como «2.1. Modelos de GPS y sus funciones», en correspondencia con la sección fuente. La explicación general de arquitectura permanece en M1.
 - Commit: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
 - Pendiente: cotejo del resto de los bloques e imágenes de páginas 9–13 y QA renderizado.
+
+
+## Ajuste de pruebas M2/M4 tras reubicar extensión del arnés (2026-12-09)
+- `scripts/qa/m2-peripherals.cjs`: actualizados conteo esperado de imágenes/acordeones y aserciones para confirmar que M2 no contiene extensión del arnés; ahora comprueba inicio con «2.1. Modelos de GPS y sus funciones».
+- `scripts/qa/m4-visual-layout.cjs`: actualizado conteo esperado de imágenes y se valida que la figura `m4_puntos_conexion_arnes.jpg` aparezca una sola vez en M4 junto al bloque de extensión.
+- Las primeras ejecuciones posteriores al cambio fallaron porque los scripts todavía exigían el bloque en M2 y su ausencia en M4. Los tests fueron actualizados; nueva ejecución run `48206987637` (QA visual responsive, run 552) en cola al registrar esta nota.
+- No se relajaron los controles de carga, proporción, overflow, accesibilidad ni errores de consola.
