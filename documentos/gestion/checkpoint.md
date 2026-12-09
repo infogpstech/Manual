@@ -3287,3 +3287,6 @@
 
 ## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
 - Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.
+
+
+- La prueba de navegación/teclado aún apuntaba al antiguo panel de herramientas en M3. Se actualizó para abrir y verificar M1 §1.4 (`m1-herramientas-equipamiento`) y después navegar a M3 para probar recepción y ampliación de formularios. Backup de la prueba previa: `d35b567e31e207736d18285f11ee6bb34eaecca9`.

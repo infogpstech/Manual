@@ -118,3 +118,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-IMG-003: revisión visual inicial 390/1440 px satisfactoria; QA de layout pasa en métricas de grupos, columnas, imágenes y overflow. Ajustada la aserción de la oración de prevención de cortes a la redacción final «cortar accidentalmente un conductor durante el remachado o el corte».
+
+
+- MAN-M1-TOOLS-RELOCATION-002: actualizado `navigation-manual.cjs` para verificar el panel de herramientas en M1 §1.4 y luego continuar con las pruebas de recepción en M3. Corrige el selector obsoleto que causaba timeout tras la migración.
