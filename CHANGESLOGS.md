@@ -476,3 +476,15 @@
 - `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`: se registran hallazgo, alcance, respaldo y pruebas pendientes.
 - `documentos/gestion/Checkpoint.md`: actualizado con el estado y el siguiente paso.
 - Sin cambios en JavaScript, advertencias ni contenido posterior del módulo. Render visual y Code Review pendientes.
+
+
+## 2026-12-09 — VIS-REF-001 / regla visual para imágenes de referencia
+- Se creó `documentos/gestion/Regla_visual_imagenes_referencia.md` para establecer como criterio permanente que las imágenes de referencia explicativas se agrupen junto al título y descripción, preferentemente imagen a la izquierda y texto a la derecha.
+- Se documentan proporciones, adaptación móvil, conservación de recursos, límites para infografías/formularios y reutilización del patrón CSS existente.
+- La regla incluye el criterio de aprobación solicitado: sintaxis y revisión de alcance/diff, sin pruebas locales o visuales cuando el usuario así lo indique.
+
+## 2026-12-09 — MAN-M1-IMG-FLOW-002 / probador de línea
+- `modulos/modulo1.html`: se movió `m1_herramientas_necesarias_1.png` junto al título y la descripción introductoria del probador de línea, con imagen a la izquierda y texto a la derecha.
+- Se conservaron el texto técnico, el orden de usos, tipos, limitaciones, precauciones y criterios de suspensión, además de la ruta y el texto alternativo de la imagen.
+- Se reutiliza el CSS existente de `.m1-tool-intro`; no se modifican hojas de estilo ni JavaScript.
+- Revisión prevista: sintaxis y alcance del diff únicamente, sin pruebas locales/visuales.

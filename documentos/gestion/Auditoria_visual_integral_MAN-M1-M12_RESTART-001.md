@@ -20,3 +20,16 @@
 - Distinguir fotografías/figuras contextuales de infografías y formularios que deben conservar formato de página.
 - Revisar escritorio, tablet y móvil; detectar imágenes rotas, recortes, deformaciones y desbordamiento horizontal.
 - No eliminar ni sustituir recursos fuente por recreaciones.
+
+
+### MAN-M1-IMG-FLOW-002 — probador de línea junto a su descripción
+
+- **Módulo:** 1 — Introducción, §1.4 Herramientas y equipamiento técnico.
+- **Recurso:** `assets/images/m1_herramientas_necesarias_1.png`; se conserva el archivo, la ruta y el texto alternativo existentes.
+- **Respaldo previo:** `modulos/modulo1.html` blob `dd01b799040052b99269322671f716a30d76dc4d`.
+- **Hallazgo:** la imagen estaba al final de la sección, después de los tipos, limitaciones, usos y criterios de seguridad, separada del título y de la descripción inicial del probador.
+- **Corrección:** se trasladó la figura a una composición horizontal con la imagen a la izquierda y el título/introducción a la derecha. El texto de usos, tipos, limitaciones, precauciones y suspensión permanece después, en el mismo orden y sin alterar su contenido.
+- **Estilos:** se reutiliza `.m1-tool-intro` existente; no se modifica CSS ni JavaScript.
+- **Regla contextual:** se creó `documentos/gestion/Regla_visual_imagenes_referencia.md` con la norma permanente VIS-REF-001.
+- **Alcance:** HTML del bloque del probador y documentación contextual/de seguimiento. No se tocaron otras herramientas, avisos ni recursos.
+- **Validación acordada:** únicamente revisión de sintaxis y diff/alcance; se omiten pruebas locales y visuales por instrucción expresa del usuario.

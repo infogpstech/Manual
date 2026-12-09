@@ -2,15 +2,16 @@
 
 - **Repositorio:** `infogpstech/Manual`
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`
-- **Rama base protegida:** `main` — no modificar.
-- **HEAD de partida:** `b410eda8d9d3aa82ff3e01736bdb3f2e665aa11c`
-- **Estado de la sesión:** reinicio de auditoría visual desde M1. No se reutilizan conclusiones de estados anteriores como evidencia de la inspección actual.
-- **Normativa:** leído `documentos/gestion/NORMAS_DESARROLLO.md`; leído `README.txt` (el árbol actual no contiene `README.md`). La norma exige auditoría, registro, respaldo previo, alcance mínimo, verificación, comparación, Code Review y changelog.
-- **Tarea activa:** `MAN-M1-IMG-FLOW-001`. Colocar `m5_multimetro_digital.png` a la izquierda de su descripción, en composición horizontal y responsiva.
-- **Archivos productivos modificados:** `modulos/modulo1.html`, `assets/css/style.css`.
-- **Registros:** `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`, `CHANGESLOGS.md`.
-- **Hallazgo:** el HTML separaba la figura del párrafo y marcaba el contenedor como estático; `image-layout.js` omite esos contenedores. Se añade una cuadrícula CSS dedicada a la figura y descripción del multímetro, sin cambiar el motor JS.
-- **Respaldo:** blobs originales anotados en la auditoría antes de la modificación.
-- **Pruebas:** inspección estática y comparación de cambios prevista; render de navegador, viewports y QA automatizado pendientes.
-- **Code Review:** pendiente de ejecución independiente; no declarar cierre visual hasta contar con evidencia de navegador.
-- **Siguiente paso:** ejecutar QA/render de M1 en móvil y escritorio, revisar el resultado y continuar el cotejo visual del módulo 1 antes de pasar al módulo 2.
+- **Rama base protegida:** `main` — NO MODIFICAR.
+- **HEAD de partida de esta iteración:** `c28c01d1048ed71f9da0a004812d0a95bf2cd86b`.
+- **Normativa:** se mantienen como fuentes normativas `documentos/gestion/NORMAS_DESARROLLO.md` y `README.txt` (en la rama no existe `README.md`).
+- **Regla visual contextual:** `documentos/gestion/Regla_visual_imagenes_referencia.md`, identificador VIS-REF-001. Aplicar a futuras iteraciones de imágenes de referencia.
+- **Criterio de aprobación solicitado por el usuario:** omitir pruebas locales y visuales; revisar sintaxis y diff/alcance. Aprobar si la sintaxis es correcta y no se elimina ni modifica código ajeno a la tarea.
+- **Tarea anterior:** MAN-M1-IMG-FLOW-001, multímetro, implementada en el commit anterior y aceptada por el usuario como base para repetir el patrón.
+- **Tarea actual:** MAN-M1-IMG-FLOW-002, colocar `m1_herramientas_necesarias_1.png` junto al título y la descripción del probador de línea.
+- **Respaldo previo HTML:** blob `dd01b799040052b99269322671f716a30d76dc4d`.
+- **Archivos previstos:** `modulos/modulo1.html`, `documentos/gestion/Regla_visual_imagenes_referencia.md`, `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`, `CHANGESLOGS.md`, este checkpoint.
+- **Implementación:** reutilizar `.m1-tool-intro`/ `.m1-tool-copy` ya existentes; no se requieren cambios CSS/JS.
+- **Límite del cambio:** mover solo la figura del probador al lado de su introducción. Mantener intactos los textos y su orden desde «Usos en la Instalación de GPS» en adelante, las advertencias, las precauciones y las demás herramientas.
+- **Validación:** únicamente sintaxis y revisión del diff. No ejecutar pruebas locales ni visuales por instrucción expresa.
+- **Siguiente paso:** completar la revisión de sintaxis/diff de MAN-M1-IMG-FLOW-002 y, si pasa, registrar el commit y continuar la siguiente tarea de M1.
