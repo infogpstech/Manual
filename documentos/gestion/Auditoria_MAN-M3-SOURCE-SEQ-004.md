@@ -116,3 +116,17 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - CSS commit correctivo: `d09cf2a90c052a99249710964aa27ce90183c962`.
 - CSS parser/grammar del nuevo CSS: run `48212190295`, PASS.
 - La verificación de extracción debe repetirse con un commit HTML posterior para comprobar el estado consolidado; no se atribuye PASS al workflow anterior, que corresponde al CSS previo.
+
+
+### Revalidación final sobre CSS consolidado
+- El commit HTML `19ac0d41957163871f179d2d8389c111e8457f41` activó una nueva ejecución con CSS consolidado.
+- `integrar_infografia_m3.py`: PASS; reportó que image16 e image17 ya están integradas con assets y selectores únicos, sin crear commit duplicado.
+- `integrar_imagenes_recepcion_m3.py`: PASS; image14 e image15 integradas y validaciones estáticas PASS.
+- `integrar_imagenes_seguridad_m3.py`: PASS para las cuatro figuras de pasos de encendido; referencias únicas y alt presente.
+- `integrar_imagenes_vectoriales_m3.py`: PASS para las figuras vectoriales convertidas a WebP; referencias únicas y alt presente.
+- QA de imágenes M3: run `48212333108`, job `147991426294`, PASS en 7 viewports, 0 incidencias.
+- QA de secuencia/composición M3: run `48212333108`, job `147991426147`, PASS en 390/768/1366 px, 0 incidencias.
+- CSS parser: run `48212190295`, PASS. HTML5: run `48212333211`, PASS.
+- Informe de batería final: 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola.
+- La ejecución global de extracción terminó FAIL posteriormente en el script de M11 `integrar_st907_sin_pdf.py` («No se encontró figura ST-907 para reemplazo»); el propio script indica que conserva la figura ya validada de M11. No corresponde a M3 ni invalida los pasos M3 anteriores que finalizaron PASS.
+- La suite global responsive y axe-core de este último run aún estaban en ejecución al registrar la nota; QA focalizado M3 completado.
