@@ -31,3 +31,22 @@
 
 ## Estado
 Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y resolución de la discrepancia Smart Key.
+
+
+## MAN-M3-VISUAL-003 — fidelidad visual de imágenes (2026-12-08)
+
+- Fase: implementación visual y QA.
+- Alcance: exclusivamente M3, con cotejo de páginas fuente 23–37.
+- Requisitos derivados:
+  1. Respetar el orden y contexto de cada figura.
+  2. Ajustar tamaño y proporción de cada imagen a su composición fuente, no a una regla general única.
+  3. Conservar alineación y separación de las figuras individuales y agrupadas.
+  4. Evitar que `image-layout.js` sobrescriba las dimensiones editoriales de infografías/formularios/testigos.
+  5. Adaptar las composiciones para móvil sin recortes, deformación ni desbordamiento.
+  6. Mantener botones, acordeones y panel lateral intactos.
+  7. No duplicar en M3 los contenidos de p.35–37 que corresponden a M5/M6.
+- Implementación aplicada: CSS específico para p.27–35 y atributos estáticos/clases semánticas en M3. Detalle y respaldo en `Auditoria_MAN-M3-SOURCE-SEQ-004.md`.
+- Commits de implementación: `aee4880eec2871802446066c9c4a33c2472c0aba` (CSS), `eddac2c7f5f601e9024aadb61351a3bb626313b2` (HTML).
+- Pendiente obligatorio: QA visual real en navegador móvil/escritorio y revisión de capturas. No marcar completada hasta comprobar la salida renderizada.
+- Consulta técnica pendiente sin resolver: Smart Key en p.27.
+- Estado: IMPLEMENTACIÓN APLICADA; QA VISUAL PENDIENTE.
