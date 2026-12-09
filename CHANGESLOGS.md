@@ -636,3 +636,11 @@
 - Validación estática: dos encabezados, cuatro filas, 14 referencias de imagen sin cambios, HTML fuera del bloque objetivo idéntico al respaldo y CSS balanceado.
 - Code Review estático: PASS. Inspección visual real en navegador pendiente.
 - Commits de implementación: HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
+
+
+## 2026-12-09 — MAN-M2-GV75W-NEGATIVE-CONNECTOR-001
+- `modulos/modulo2.html`: se actualizó exclusivamente el párrafo de la advertencia final del modelo GV75W.
+- La nota identifica el defecto en el contacto del pin negativo e indica realizar derivaciones o puentes para sortearlo, sin retirar ni eliminar el conector.
+- Se conservaron el icono, la estructura, la ubicación, la imagen y el resto del contenido del módulo.
+- Comparación contra el respaldo exacto: PASS; la única diferencia corresponde al párrafo solicitado. Revisión visual real en navegador pendiente.
+- Commit HTML: `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
