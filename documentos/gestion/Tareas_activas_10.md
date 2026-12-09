@@ -74,3 +74,13 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 - QA visual: pendiente. No se capturó M5 renderizado en el HEAD actual; el workflow 48336413942 no incluyó un job focalizado M5 y sus fallos corresponden a M7/QA global/navegación.
 - Fuente HTML consultada: `documentos/fuentes/manual/manual.html`, páginas 35–36. El HTML compilado no contiene las frases distintivas de 5.1/5.2; esto no demuestra ausencia en los Word.
 - Próximo paso: cotejar las Partes II/III de Word para 5.1/5.2 y la cobertura de relé; luego obtener capturas M5 a 320/390/1440 px y registrar las dimensiones renderizadas. Mantener esta etapa sin modificar el manual.
+
+
+# MAN-M5-CLOSE-001 — terminar y ordenar M5
+
+- Fecha: 2026-12-09. Rama: `redesign/manual-ux-2026-11-30`. Estado: INICIADO; auditoría y respaldos previos completados.
+- Requisitos: terminar la oración de 5.3 antes de las imágenes; agrupar las dos figuras de p.36 como en la fuente; consolidar avisos de batería dentro de 5.2 sin perder consecuencias; actualizar título M5; cubrir selección de relé 12/24 V en M7; corregir H1 de M3 después del traslado de herramientas; QA Chromium focalizado M5 y code review.
+- Evidencia fuente visual: `manual.html` p.35–36 y PDF `Modulo 1.pdf` páginas 15–16 (páginas impresas 35–36). El par conector amarillo → cables entrelazados aparece junto en p.36.
+- Hallazgo adicional: el CSS anterior de `.m5-module .image-sequence` no aplicaba porque el HTML no tenía ese wrapper.
+- Backups inmutables: M5 `e9f79d106d664a7a7232f41ae04163b039d90ab4`; M7 `d389d52c87faba67c525a59fa073ee2c212e8dfc`; M3 `0271c8d1e0c935d90c1af0df9af4deb4e254dbc0`; CSS `8d42d4af2896706ef0758d0a25352dc750089d6d`; integrador `9c65b95d612583ae730e39466379431809401441`; workflows extracción `09fcb76be3941b76eee2f3cd6f21b37473abda1f` y QA `1fc7f451f2afc80ef33864b8ef69d0d63286b9dd`.
+- Próxima fase: implementar correcciones controladas, cotejar DOCX Partes II/III mediante el extractor del repositorio, ejecutar pruebas focalizadas y cerrar hallazgos con evidencia.

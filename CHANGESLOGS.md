@@ -386,3 +386,10 @@
 - Archivos: `documentos/gestion/Tareas_activas_10.md`, `documentos/gestion/checkpoint.md` y `documentos/gestion/Plan_MAN-M5-VISUAL-004.md`. Se actualizó el estado de auditoría y se corrigió el conteo histórico de cuatro a tres acordeones/paneles tras la migración de herramientas.
 - Hallazgos registrados: oración de 5.3 interrumpida por tres imágenes; metadato `<title>` desactualizado; cotejo Word pendiente para 5.1/5.2; confirmación pendiente de selección de relé p.35 en M7; posible solapamiento de avisos de batería.
 - Sin cambios en HTML, CSS, JavaScript, imágenes ni otros recursos. La inspección renderizada M5 continúa pendiente.
+
+
+## 2026-12-09 — MAN-M5-CLOSE-001 · inicio de cierre del módulo 5
+- Auditoría adicional confirmó la oración de 5.3 interrumpida por tres imágenes, galería p.36 sin wrapper efectivo, dos advertencias de batería separadas y metadato M5 desactualizado.
+- Se confirmó que M7 presenta imágenes de relés de 12 V/24 V pero carece del criterio textual de selección según voltaje de la fuente p.35.
+- Se detectó H1 M3 desactualizado tras la reubicación del catálogo de herramientas; esto provoca un falso fallo en el integrador heredado.
+- Se registraron respaldos exactos por SHA en la auditoría y checkpoint. No se modificó contenido productivo en esta fase.

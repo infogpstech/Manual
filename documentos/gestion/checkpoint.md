@@ -3225,3 +3225,13 @@
 - Evidencia renderizada M5 en 320/390/1440 px: pendiente. Run general `48336413942` no contiene job focalizado M5 y falla en M7/QA responsive global/navegación; no se usa como veredicto M5.
 - Estado: auditoría parcial, no cierre. Sin modificaciones de HTML/CSS/JS/recursos. Fuente HTML consultada: páginas 35–36.
 - Próximo paso: cotejar DOCX Partes II/III y capturas M5; después consolidar los hallazgos para la fase de corrección autorizada.
+
+
+## MAN-CP-M5-CLOSE-001 — inicio de cierre M5 (2026-12-09)
+
+- Rama de trabajo `redesign/manual-ux-2026-11-30`; HEAD inicial `f6bef423348db4f7de17ca2033cebb34b165d02f`. `main` permanece protegida.
+- Auditoría previa: oración 5.3 partida por tres imágenes; galería de dos imágenes p.36 sin wrapper aunque CSS la esperaba; doble advertencia de batería (una fuera de los acordeones); `<title>` M5 desactualizado; texto de selección de relé por voltaje ausente en M7; H1 M3 desactualizado tras traslado de herramientas.
+- Fuente visual inspeccionada: `manual.html` p.35–36 y PDF `Modulo 1.pdf` páginas 15–16; se confirma par p.36 conector amarillo → cables entrelazados.
+- Backups: M5 `e9f79d106d664a7a7232f41ae04163b039d90ab4`; M7 `d389d52c87faba67c525a59fa073ee2c212e8dfc`; M3 `0271c8d1e0c935d90c1af0df9af4deb4e254dbc0`; CSS `8d42d4af2896706ef0758d0a25352dc750089d6d`; integrador `9c65b95d612583ae730e39466379431809401441`; workflow extracción `09fcb76be3941b76eee2f3cd6f21b37473abda1f`; workflow QA `1fc7f451f2afc80ef33864b8ef69d0d63286b9dd`.
+- Fases: corrección M5; selección de relé en M7; encabezado M3; integrador; extracción dirigida de fuentes; QA Chromium M5; code review y cierre.
+- Estado: documentación de inicio registrada; implementación pendiente.

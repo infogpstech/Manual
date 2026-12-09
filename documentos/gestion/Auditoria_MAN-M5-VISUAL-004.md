@@ -84,3 +84,38 @@
 - La cuadrícula M5 introducida por MAN-M5-VISUAL-004 requiere una captura focalizada en móvil y escritorio. Viewports objetivo: 390 px y 1440 px; añadir 320 px para comprobar el ancho mínimo.
 
 **Estado:** auditoría M5 parcialmente verificada; no cerrar. Pendiente cotejo DOCX de 5.1/5.2, confirmar cobertura de selección de relé en M7 y revisar capturas renderizadas. La fase continúa como auditoría/registro; no se aplicaron correcciones productivas.
+
+
+## MAN-M5-CLOSE-001 — cierre de pendientes y corrección de flujo — inicio 2026-12-09
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD de inicio `f6bef423348db4f7de17ca2033cebb34b165d02f`. Base protegida `main`: no modificar.
+- Fuente visual revisada: `documentos/fuentes/manual/manual.html`, páginas 35–36; PDF de apoyo `Modulo 1.pdf`, páginas de archivo 15–16 (páginas impresas 35–36). La página 36 presenta los conectores amarillos y los cables entrelazados como un par visual contiguo, en ese orden.
+- La auditoría encontró que el CSS de cuadrícula M5 apuntaba a `.image-sequence`, pero el HTML actual no contenía ese wrapper. Por tanto, la afirmación anterior de que la galería de conectores ya usaba esa cuadrícula no estaba respaldada por el DOM vigente.
+- M5 5.3 tiene una oración partida por las imágenes `m2_prevencion_de_corto_circuito_1.png`, `_2.png` y `_3.png`; debe completarse antes del grupo visual.
+- M5 tiene una advertencia de batería dentro de 5.2 y otra al final de la página, fuera de los tres paneles. Ambas repiten la instrucción de mantener conectada la batería, aunque la segunda aporta consecuencias adicionales. Se consolidarán en una sola advertencia dentro de 5.2, preservando las consecuencias y la regla de no desconectar como práctica general.
+- El `<title>` de M5 aún dice «Seguridad y herramientas», en contradicción con su H1 vigente y la migración de herramientas.
+- La fuente p.35 contiene la selección del relé según voltaje (12 V/24 V). M7 contiene imágenes y configuración de relés, pero no presenta directamente ese criterio textual. Se completará en M7, donde corresponde por tema; M5 conservará identificación y prevención de cables.
+- El H1 de M3 aún dice «3. Herramientas y equipamiento técnico» aunque el contenido ya es recepción/preparación. El integrador heredado falla por ese título y además usa una comprobación textual demasiado amplia. Se corregirá el título y se endurecerá la validación por IDs/encabezado.
+
+### Respaldos previos a implementación
+
+Los blobs siguientes son copias inmutables exactas del contenido previo a la implementación (no se añaden como archivos visibles):
+- M5 HTML: `e9f79d106d664a7a7232f41ae04163b039d90ab4`.
+- M7 HTML: `d389d52c87faba67c525a59fa073ee2c212e8dfc`.
+- M3 HTML: `0271c8d1e0c935d90c1af0df9af4deb4e254dbc0`.
+- CSS: `8d42d4af2896706ef0758d0a25352dc750089d6d`.
+- Integrador: `9c65b95d612583ae730e39466379431809401441`.
+- Workflow extracción: `09fcb76be3941b76eee2f3cd6f21b37473abda1f`.
+- Workflow QA visual: `1fc7f451f2afc80ef33864b8ef69d0d63286b9dd`.
+
+### Alcance de implementación
+
+1. Completar el texto de 5.3 antes de las imágenes; agrupar las dos figuras de p.36 en una cuadrícula responsive con orden fuente.
+2. Consolidar las advertencias de batería en 5.2, sin eliminar consecuencias técnicas ni contradecir la norma de no desconectar la batería; incluir el caso Honda documentado en las normas del repositorio.
+3. Actualizar el metadato de M5.
+4. Incorporar en M7 el criterio de selección del relé por tensión nominal 12 V/24 V, fiel al texto fuente.
+5. Corregir H1 y título de M3 para recepción/preparación; ajustar el integrador para validar panel/recursos y no confundir una mención editorial con el catálogo.
+6. Añadir QA focalizado M5 en Chromium para 320–1440 px, carga de imágenes, alt, proporciones, secuencia p.36, galería, warnings, acordeones, overflow y capturas 390/1440 px.
+7. Hacer que el workflow de extracción registre fragmentos localizados de Partes II/III para cotejar 5.1/5.2, sin imprimir documentos completos ni exponer datos ajenos al alcance.
+
+**Estado de inicio:** auditoría registrada; respaldos creados; implementación aún no iniciada.

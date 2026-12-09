@@ -26,3 +26,25 @@ Implementación aplicada. No cerrar M5 hasta revisar evidencia renderizada y com
 - No se cierra el plan: falta cotejar 5.1/5.2 con Word Partes II/III, verificar la explicación de selección de relé de p.35 en M7 y revisar capturas M5 en 320/390/1440 px.
 - Hallazgos adicionales: oración de 5.3 interrumpida por tres figuras; título HTML desactualizado; posible solapamiento entre dos avisos de batería.
 - La suite general run 48336413942 no incluyó un job focalizado M5; sus fallos no constituyen un resultado de M5.
+
+
+## MAN-M5-CLOSE-001 — cierre de pendientes (inicio 2026-12-09)
+
+### Fase 1 — correcciones de contenido y presentación
+- Corregir la oración partida de 5.3 y mover el grupo de imágenes 1–3 después de la oración completa.
+- Agrupar los conectores amarillos y cables entrelazados en dos columnas en escritorio y una columna en móvil, respetando el orden de la página fuente 36.
+- Consolidar la advertencia de batería en 5.2; conservar la recomendación de mantener conectada la batería, las consecuencias de desconexión y el caso Honda indicado en las normas del repositorio. Eliminar el aviso duplicado que actualmente está fuera de los paneles.
+- Actualizar el `<title>` de M5.
+
+### Fase 2 — integridad entre módulos
+- Incorporar en M7 el criterio fuente de selección del relé por voltaje (12 V/24 V), junto a su contenido actual de relés.
+- Corregir H1/`<title>` de M3 para que describan recepción y preparación, no el catálogo de herramientas trasladado a M1.
+- Actualizar `integrar_herramientas_m5.py` para comprobar IDs, imágenes y encabezado esperado; evitar falso positivo por frases citadas en el cuerpo.
+
+### Fase 3 — QA y cierre
+- Añadir prueba Chromium focalizada de M5 a 320, 360, 390, 430, 768, 1024 y 1440 px; capturas a 390 y 1440 px.
+- Verificar 3 acordeones/3 paneles, 17 imágenes, rutas y carga, alt, proporciones, dos warnings, orden de figuras, galería de dos columnas/escalonada, continuidad de texto y cero overflow.
+- Ejecutar extracción de fuentes y conformance HTML/CSS; revisar Code Review y diferencias contra respaldos.
+- Cerrar solo cuando la evidencia focalizada esté aprobada y los hallazgos Word 5.1/5.2 estén clasificados con fuente exacta. No marcar como verificado lo que no esté disponible.
+
+**No modificar:** `main`; no alterar lógica global, otros módulos salvo M7/M3 por la relación de trazabilidad descrita, ni imágenes originales.
