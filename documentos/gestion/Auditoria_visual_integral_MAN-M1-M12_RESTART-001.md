@@ -204,3 +204,15 @@
 - **Dependencias/impacto:** bloque de tabla de `modulos/modulo2.html` y reglas específicas de tabla en `assets/css/style.css`; documentación de auditoría, changelog y checkpoint.
 - **Verificaciones previstas:** diez filas y cuatro encabezados; conservación íntegra de textos e icono; comparación de referencias de imagen antes/después; comprobación de selectores CSS y llaves balanceadas; diff limitado a la tabla y su estilo. La inspección visual real en navegador solo se declarará si se ejecuta.
 - **Estado:** auditoría concluida; implementación pendiente.
+
+
+#### Resolución MAN-M2-TABLE-CONSISTENCY-001
+
+- **Implementación:** la tabla 2.3 reutiliza `.m2-other-pins-table` junto con `.m2-pin-table`, por lo que comparte encabezado oscuro, contorno redondeado, filas alternas, bordes discretos, espaciado compacto y distintivos numéricos con «Otros pines del conector».
+- **Adaptación de columnas:** se añadieron proporciones específicas para las cuatro columnas de 2.3 y un ajuste móvil independiente; la tabla complementaria conserva sus proporciones originales.
+- **Conservación:** diez filas, cuatro encabezados, textos, orden, icono de masa del pin 6 y sus atributos se mantienen. La comparación normalizada del bloque HTML confirma igualdad de contenido antes/después.
+- **Integridad de imágenes:** 14 referencias antes y 14 después; las rutas coinciden exactamente.
+- **Validación estática:** PASS — diez filas, diez distintivos, clase compartida, tabla complementaria intacta y llaves CSS balanceadas.
+- **Code Review estático:** PASS; no se detectaron problemas bloqueantes en el alcance revisado. La modificación productiva se limita a la clase/distintivos de la tabla 2.3 y a sus anchos CSS.
+- **Prueba visual real en navegador:** pendiente; no se declara validación de render ni aprobación visual en dispositivos.
+- **Commits:** auditoría `806524a34a0c659bb358f52c01dfcbd549cc615c`; HTML `ada1d8482bfbfd7227d6c5c7d07c0ee7cfe5249b`; CSS `525d8c88458c7b09d19dedc6b87971edb063ce59`.
