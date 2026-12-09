@@ -99,3 +99,14 @@
 - **Prueba visual de navegador:** pendiente. No se declara validación visual en dispositivos reales.
 - **Rama:** `redesign/manual-ux-2026-11-30`. La rama protegida `main` no se modificó.
 - **Siguiente paso:** continuar con el siguiente apartado del módulo 2 después de cerrar la inspección visual de esta tabla cuando se disponga del render del navegador/CI.
+
+
+
+## Corrección puntual — MAN-M2-CAPTION-001
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin modificaciones.
+- **Archivo:** `modulos/modulo2.html`; figura `assets/images/m2_arnes_gv300_conexiones_fuente.png`.
+- **Hallazgo:** el caption anterior generalizaba que las unidades compartían las mismas funciones y colores de cables; esa afirmación no era necesaria para identificar la imagen.
+- **Corrección:** «Arnés de las unidades serie GV300 y sus variantes».
+- **Integridad:** se conserva el recurso, `src`, `alt`, posición y estructura del elemento `figure`; solo cambia el texto de `figcaption`.
+- **Validación estática:** el caption anterior se encontró una sola vez; sustitución exacta realizada. Revisión visual del render no ejecutada en esta tarea.
+- **Siguiente paso:** continuar con la siguiente observación del módulo 2.
