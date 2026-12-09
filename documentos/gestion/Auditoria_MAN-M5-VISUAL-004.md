@@ -165,3 +165,10 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - Ajuste: M5 §5.3 conservará solo el resumen de suspensión de intervención: falta de diagrama/documentación, conductor o señal no identificados/multiplexados, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos. El detalle de uso de instrumentos permanece en M1 §1.4.
 - El criterio de seguridad en M5 no se elimina; se compacta para evitar duplicación y mantenerlo en el módulo de prevención.
 - Backup previo: M5 `c479d8902761342fa5dde36e5368ee050cd9c48f`; M7 `9be54a80a979ef06a62a88cb80c96ff1a3359f21`; QA `d34cc22da5487b1bbdf5ed9013bae003e0d520e6`; integrador `c9b05a4189fa6490c616b11c1a1e1bb9fbaf4017`; matriz `7d200a501b4e1a58919ca5cd247f74c184b06fe0`.
+
+
+## MAN-M5-CLOSE-002 — compactación del aviso y trazabilidad (2026-12-09)
+
+- El detalle de uso del multímetro y probador de línea queda en M1 §1.4; M5 §5.3 conserva únicamente los criterios de suspensión y derivación, para no duplicar instrucciones trasladadas.
+- La matriz de trazabilidad se actualizó: Parte III herramientas → M1 §1.4; VI.3 selección del relé por 12/24 V → M7. La fuente Part III, párrafo 54, fundamenta la diferencia habitual entre vehículos ligeros (12 V) y pesados (24 V); el párrafo 56 respalda no desconectar batería como práctica general.
+- La advertencia M5 sigue en rojo y mantiene los criterios de falta de diagrama/documentación, señal desconocida/multiplexada, método no autorizado, sistemas críticos/redes y alta tensión.

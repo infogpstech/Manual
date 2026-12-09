@@ -437,3 +437,8 @@
 ## 2026-12-09 — MAN-M5-CLOSE-002 · evitar duplicación entre M1 y M5
 - La verificación de M1 §1.4 confirma que multímetro y probador de línea, sus limitaciones y precauciones ya están en el destino solicitado. M5 conservará solo el resumen de criterios de suspensión, no una copia del procedimiento de herramientas.
 - Se actualizará la matriz de trazabilidad: Parte III, herramientas a M1 §1.4; selección del relé por tensión a M7.
+
+
+## 2026-12-09 — MAN-M5-CLOSE-002 · consolidar trazabilidad entre módulos
+- Se compactó la advertencia roja de M5 §5.3 para mantener criterios de suspensión y evitar duplicar el detalle de instrumentos que ya está en M1 §1.4.
+- La matriz se actualizó: Parte III herramientas a M1 §1.4; VI.3 selección del relé según 12/24 V a M7. M7 distingue vehículos ligeros (12 V habituales) y pesados (24 V habituales), sujeto a confirmar la tensión nominal del relé específico.

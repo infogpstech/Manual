@@ -25,3 +25,9 @@ Revisión estática de los bloques M4 y M5. Sin navegador ni QA visual.
 - Los criterios de suspensión previamente aprobados se recuperaron en M5 §5.3 como advertencia roja: señal desconocida/multiplexada, falta de diagrama o documentación, método no autorizado, sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
 - Se mantiene la prohibición de pruebas exploratorias y la derivación a personal autorizado. No se añadieron valores, pinouts ni procedimientos OEM universales.
 - QA visual y verificación de presencia de términos se registran en `MAN-M5-CLOSE-001`.
+
+
+## MAN-M5-CLOSE-002 — alcance actualizado tras migración de herramientas (2026-12-09)
+
+- El uso y precauciones detalladas de multímetro y probador de línea están en M1 §1.4. M5 mantiene solo el resumen de suspensión de intervención como advertencia de seguridad, evitando duplicar el procedimiento de instrumentos.
+- La matriz de trazabilidad refleja ahora M1 §1.4 para herramientas y M7 para selección de relé por tensión 12/24 V.

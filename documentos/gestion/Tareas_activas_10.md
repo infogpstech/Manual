@@ -106,3 +106,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-CLOSE-002: mantener el detalle de multímetro y probador de línea en M1 §1.4; en M5 §5.3 dejar solo criterios de suspensión y escalamiento. Actualizar matriz de trazabilidad para reflejar la migración.
+
+
+- MAN-M5-CLOSE-002: IMPLEMENTADO. M5 §5.3 conserva resumen de suspensión; detalle del multímetro y probador permanece en M1 §1.4. La matriz asigna herramientas a M1 y selección del relé por 12/24 V a M7.

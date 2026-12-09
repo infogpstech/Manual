@@ -50,6 +50,7 @@ for term in ("criterios para suspender la intervención","documentación suficie
 if "cortar accidentalmente un cable que no teníamos la intención de cortar durante el remachado o el corte." not in h5:raise SystemExit("BLOCKING: frase de prevención de cortes incompleta")
 if "intención cortar al realizar un remache o un corte." in h5:raise SystemExit("BLOCKING: fragmento residual duplicado en M5")
 if "m5-cable-image-pair" not in h5 or h5.index("m2_prevencion_de_corto_circuito_9.png")>h5.index("m2_prevencion_de_corto_circuito_10.png"):raise SystemExit("BLOCKING: galería M5 p.36 ausente o fuera de orden")
-if "Selección del relé según el voltaje" not in (ROOT/"modulos/modulo7.html").read_text(encoding="utf-8"):raise SystemExit("BLOCKING: selección de relé por voltaje no cubierta en M7")
+m7=(ROOT/"modulos/modulo7.html").read_text(encoding="utf-8")
+if "Selección del relé según el voltaje" not in m7 or "12 V" not in m7 or "24 V" not in m7:raise SystemExit("BLOCKING: selección de relé por voltaje no cubierta en M7")
 if ".m1-tools-module .m1-tool-figure" not in css:raise SystemExit("BLOCKING: CSS responsive M1 ausente")
 print("MAN-M1-TOOLS-RELOCATION-002: M1 herramientas; M3 recepción/preinstalación; M5 seguridad.")
