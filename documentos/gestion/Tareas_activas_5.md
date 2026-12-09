@@ -81,3 +81,10 @@
 - QA previo: artefacto `qa-m2-peripherals-542`, PASS en ocho anchos; no sustituye el QA del texto recién incorporado.
 - QA posterior: workflow `48204610295` en ejecución; revisar resultado M2, capturas 390/1440 px, orden de lectura y overflow.
 - Criterio de cierre: texto de página 11 presente una sola vez, sin duplicar el procedimiento del botón ni el bloque de periféricos; imágenes M2 intactas; QA focalizado PASS.
+
+### Resultado final MAN-M2-GPS-PIN-003
+- HTML5 PASS (run `48204610189`).
+- QA Chromium focalizado M2 PASS (run `48204610295`, job `147965213456`) en ocho viewports; 16/16 imágenes cargadas por viewport; cero overflow, errores de página o errores de consola.
+- Capturas 390/1440 px revisadas; texto nuevo en secuencia y sin cambios en las imágenes.
+- Diff comparado contra el respaldo: solo un encabezado y tres párrafos agregados en M2 §2.2.
+- Estado: COMPLETADA.
