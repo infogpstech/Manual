@@ -857,3 +857,17 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  margin:0 auto;
  object-fit:contain;
 }
+
+
+/* MAN-SEQ-M2-M4-001 — pares visuales de periféricos: móvil en una columna, escritorio en dos */
+@media (min-width: 900px) {
+ .m2-peripheral-gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+ }
+ .m2-peripheral-gallery > .m2-peripheral-figure:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 440px;
+  justify-self: center;
+ }
+}
