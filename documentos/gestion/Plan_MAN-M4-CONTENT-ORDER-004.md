@@ -43,3 +43,5 @@ Reorganizar exclusivamente el contenido del Módulo 4 para que los procedimiento
 ## Ajuste de QA — 2026-12-09
 - Se corrigió la expectativa obsoleta del test focalizado: ahora valida el encabezado de higiene vigente y su posición después de cables sensibles y antes del ensamble, de acuerdo con la página 37.
 - Se conserva la comprobación del icono amarillo de calibre y las cinco figuras estáticas.
+
+- QA focalizado M4 reejecutado: PASS tras alinear el test con el título y orden fuente del bloque de higiene (p.37). Sigue pendiente la imagen original de p.51.

@@ -47,3 +47,5 @@ Revisar exclusivamente el orden del contenido del Módulo 4, el contexto de las 
 - La fuente y el orden vigente confirman: cables especiales → higiene/limpieza → ensamble del arnés. No se debe exigir el número 4.4.5 ni mover el bloque al final.
 - Se actualizó el test para comprobar el título actual y su posición entre `#m4-sensitive-cables` y el encabezado `Ensamble del arnés`. El icono amarillo y las cinco figuras estáticas ya pasaban.
 - Backup del test anterior: `f74d39057a2014432054e1b35dc750aa9075713d`. No se modificó el HTML de M4.
+
+- Reejecución en run `48333274186`: QA visual M4 PASS. La expectativa corregida valida el título de higiene actual y el orden cables sensibles → higiene → ensamble. El icono amarillo y las figuras estáticas también pasan.

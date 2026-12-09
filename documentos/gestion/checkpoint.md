@@ -3154,3 +3154,9 @@
 - El paso del workflow se renombró para reflejar que valida la migración, no reinserta herramientas en M5.
 - Backups: script `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.
 - Workflow tras esta corrección: pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — navegación y orden de acordeones — 2026-12-09
+- QA run `48333274186`: M3 imágenes PASS, M3 baterías PASS, M4 visual PASS, axe-core PASS. La prueba de navegación falló porque usaba `.first()` para abrir recepción, asumiendo que era el primer acordeón. Ahora abre 3.1 por `aria-controls=m3-herramientas-equipamiento` y luego recepción por `aria-controls=m1_inspeccion_de_vehiculo`.
+- Se añadió verificación de apertura del panel de herramientas y de su región accesible.
+- Backup del test: `293f19ba0c5414465ef303a78d85a8602004563e`. Reejecución pendiente.

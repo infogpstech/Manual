@@ -87,3 +87,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 
 - El extractor validó el vector original y las dos imágenes JPEG separadas. Después falló el integrador heredado porque aún exigía los recursos en M5. Se reemplazó su lógica por una validación de solo lectura: orden, panel, `static`, alt y archivos en M3; ausencia del catálogo en M5; permanencia de los tres apartados de seguridad.
 - El paso del workflow se renombró para reflejar su función. Backups: script `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.
+
+- El QA de navegación falló porque el test seleccionaba el primer acordeón de M3 suponiendo que era recepción. Con la nueva sección 3.1, el primer acordeón es herramientas. Se actualizó el test para abrir y verificar explícitamente 3.1 y después abrir recepción por su `aria-controls` estable. No se detectó fallo funcional de navegación; era una expectativa de orden obsoleta.
+- Backup del test de navegación: `293f19ba0c5414465ef303a78d85a8602004563e`.

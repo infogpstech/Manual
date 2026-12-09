@@ -12628,3 +12628,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Actualizada la prueba visual M4 para validar el título y la posición fuente del bloque de higiene/limpieza (p.37), en lugar del antiguo número 4.4.5.
 
 - Alineado el integrador heredado de herramientas: valida M3 y la ausencia del catálogo en M5; el workflow deja de describirlo como integración en M5.
+
+- Corregida la prueba de navegación M3: abre el nuevo acordeón de herramientas por ID y después recepción, sin asumir que recepción sigue siendo el primer acordeón.
+- QA focalizado M4 PASS tras corregir la expectativa obsoleta del título de higiene.

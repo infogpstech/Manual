@@ -22,3 +22,9 @@ El test `m4-visual-layout.cjs` esperaba el título antiguo `4.4.5. Higiene y lim
 - Test previo: `f74d39057a2014432054e1b35dc750aa9075713d`.
 - Auditoría: `Auditoria_MAN-M4-CONTENT-ORDER-004.md`.
 - Plan: `Plan_MAN-M4-CONTENT-ORDER-004.md`.
+
+## Resultado QA M4 — 2026-12-09
+- PASS en run `48333274186`: aviso amarillo, título vigente de higiene, orden DOM y figuras estáticas en 7 viewports.
+- Pendiente: localizar el recurso original de la secuencia fotográfica de página 51 y completar cotejo visual.
+- En la prueba de navegación general se corrigió otra expectativa obsoleta: el primer acordeón de M3 ahora es herramientas, no recepción. El test verifica 3.1 explícitamente y abre recepción por su ID.
+- Backup del test de navegación: `293f19ba0c5414465ef303a78d85a8602004563e`.

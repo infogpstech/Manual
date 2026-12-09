@@ -68,3 +68,5 @@ No modificar `main`. Al completar la revisión visual, cerrar esta tarea y conti
 
 - Corregido el integrador heredado que aún esperaba herramientas en M5. Ahora valida las siete figuras en M3 y confirma que M5 conserve solo seguridad.
 - Backups: integrador `719c9db8a59dff0376c11345a0708c7ded04a205`; workflow `865ba4a492dc0b0bfb6144f2284b5096c8c8aa61`.
+
+- QA M3: imágenes de herramientas PASS en 7 viewports; orden de baterías PASS. Test de navegación actualizado para abrir 3.1 explícitamente antes de recepción. Backup: `293f19ba0c5414465ef303a78d85a8602004563e`.
