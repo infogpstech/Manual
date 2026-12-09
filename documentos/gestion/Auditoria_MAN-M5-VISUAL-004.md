@@ -129,3 +129,11 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - Backup previo a restauración: M5 HTML `a734ad739172e21407234a12ffd0afaaeff0306d`; QA M5 `f88d0a806363e039ddab09fd9fcf71e6c904cb01`.
 - El QA focalizado deberá esperar tres avisos (batería, criterios de suspensión y nota importante), 17 imágenes totales y cero avisos fuera de los paneles.
 - Estado: hallazgo confirmado; restauración pendiente.
+
+
+## MAN-M5-SRC-003 — restauración de criterios de suspensión (2026-12-09)
+
+- Se recuperó en M5 §5.3 el bloque aprobado anteriormente en `cf4bf829fb7897cba62b4a18409714aead2bccac`: uso del probador solo en circuitos conocidos; confirmación con multímetro antes de cortes/empalmes; prohibición de lámpara incandescente en CAN/LIN, airbags y salidas electrónicas; detención ante señales desconocidas/multiplexadas; suspensión por falta de identificación/documentación o método autorizado; derivación a personal autorizado cuando exista acceso a alta tensión en híbridos/eléctricos.
+- El bloque se presenta como advertencia roja dentro de 5.3. No incorpora valores, pinouts, puntos de prueba ni instrucciones de intervención en alta tensión.
+- La advertencia de batería se mantiene única dentro de 5.2; la nota de cables delicados de p.36 conserva triángulo amarillo. M5 queda con tres avisos y 17 etiquetas img (14 figuras de contenido y tres iconos de advertencia).
+- El QA focalizado verifica presencia de los criterios y el conteo de avisos/imágenes en siete anchos.

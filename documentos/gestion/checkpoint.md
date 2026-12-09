@@ -3241,3 +3241,6 @@
 
 
 - MAN-M5-SRC-003: la revisión del HTML vigente detectó la ausencia de los criterios de suspensión previamente aprobados en MAN-SRC-097 (falta de diagrama/documentación, señal desconocida, método no autorizado, sistemas críticos/redes y alta tensión). Se registró restauración en 5.3 con respaldo M5 `a734ad739172e21407234a12ffd0afaaeff0306d` y QA `f88d0a806363e039ddab09fd9fcf71e6c904cb01`; sin implementar todavía.
+
+
+- MAN-M5-SRC-003: restaurados en M5 §5.3 los criterios de suspensión aprobados previamente en `cf4bf829fb7897cba62b4a18409714aead2bccac`. Incluyen señales desconocidas/multiplexadas, falta de diagrama/documentación, método no autorizado, CAN/LIN, airbags, salidas de módulos y alta tensión en híbridos/eléctricos; derivación a personal autorizado. QA M5 ahora espera 3 avisos y 17 imágenes.

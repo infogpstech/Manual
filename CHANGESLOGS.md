@@ -401,3 +401,8 @@
 
 ## 2026-12-09 — MAN-M5-SRC-003 · brecha de seguridad detectada
 - Se comprobó que M5 5.3 no conserva los criterios de suspensión previamente aprobados en MAN-SRC-097. Se registró la restauración de esos criterios en el módulo 5, con backup exacto de HTML y QA en auditoría/checkpoint. Sin cambio productivo en esta fase.
+
+
+## 2026-12-09 — MAN-M5-SRC-003 · recuperación de criterios de suspensión
+- Se restauró en M5 §5.3 la advertencia roja de seguridad previamente aprobada: suspender ante señal desconocida, falta de diagrama/documentación, método no autorizado o posible afectación de sistemas críticos; no probar CAN/LIN, airbags ni salidas de módulos; no intervenir alta tensión en híbridos/eléctricos y derivar a personal autorizado.
+- Se amplió el QA focalizado para comprobar el bloque, tres avisos y 17 imágenes.

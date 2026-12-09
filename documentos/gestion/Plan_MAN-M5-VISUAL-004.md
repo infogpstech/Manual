@@ -48,3 +48,9 @@ Implementación aplicada. No cerrar M5 hasta revisar evidencia renderizada y com
 - Cerrar solo cuando la evidencia focalizada esté aprobada y los hallazgos Word 5.1/5.2 estén clasificados con fuente exacta. No marcar como verificado lo que no esté disponible.
 
 **No modificar:** `main`; no alterar lógica global, otros módulos salvo M7/M3 por la relación de trazabilidad descrita, ni imágenes originales.
+
+
+## Fase de contenido — MAN-M5-SRC-003
+
+- Recuperar en M5 §5.3 los criterios de suspensión ya aprobados en MAN-SRC-097: circuito/señal no identificados, documentación insuficiente, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
+- Presentar como advertencia roja; detener y derivar a personal autorizado. No añadir procedimientos, valores ni pinouts universales.

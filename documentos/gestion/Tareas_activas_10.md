@@ -91,3 +91,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 - M5 5.3 no conserva los criterios de suspensión aprobados previamente en MAN-SRC-097. Debe recuperar la falta de diagrama/documentación, señal desconocida o multiplexada, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
 - No añadir procedimientos OEM, valores, pinouts ni puntos de prueba. Detener y derivar cuando corresponda.
 - Backup previo M5: `a734ad739172e21407234a12ffd0afaaeff0306d`; QA M5: `f88d0a806363e039ddab09fd9fcf71e6c904cb01`.
+
+
+- MAN-M5-SRC-003: restaurado en §5.3 el bloque de criterios de suspensión aprobado previamente: señal desconocida/multiplexada, falta de diagrama/documentación, método no autorizado, sistemas críticos/CAN-LIN/airbags/salidas de módulos y alta tensión híbrida/eléctrica. QA debe verificar la advertencia roja, 3 avisos y 17 imágenes.

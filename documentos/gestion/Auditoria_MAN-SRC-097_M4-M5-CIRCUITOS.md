@@ -18,3 +18,10 @@ No se añadieron puntos de tierra concretos, valores eléctricos, pinouts, secue
 
 ## Verificación
 Revisión estática de los bloques M4 y M5. Sin navegador ni QA visual.
+
+
+## MAN-M5-SRC-003 — verificación tras restauración (2026-12-09)
+
+- Los criterios de suspensión previamente aprobados se recuperaron en M5 §5.3 como advertencia roja: señal desconocida/multiplexada, falta de diagrama o documentación, método no autorizado, sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos.
+- Se mantiene la prohibición de pruebas exploratorias y la derivación a personal autorizado. No se añadieron valores, pinouts ni procedimientos OEM universales.
+- QA visual y verificación de presencia de términos se registran en `MAN-M5-CLOSE-001`.

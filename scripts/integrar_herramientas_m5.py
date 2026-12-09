@@ -44,7 +44,9 @@ for title in EXPECTED_SAFETY:
  if title not in h5:raise SystemExit("BLOCKING: sección de seguridad ausente: "+title)
 if "<h1>5. Seguridad y prevención de riesgos</h1>" not in h5 or "Manual Técnico GPS - Seguridad y prevención de riesgos" not in h5:raise SystemExit("BLOCKING: título/encabezado M5 desactualizado")
 if h5.count('class="accordion"')!=3 or h5.count('class="panel"')!=3:raise SystemExit("BLOCKING: M5 debe conservar tres acordeones y tres paneles")
-if h5.count('class="warning-box"')!=2 or "RIESGOS DE DESCONEXIÓN DE BATERÍA" in h5:raise SystemExit("BLOCKING: advertencias M5 no consolidadas")
+if h5.count('class="warning-box"')!=3 or "RIESGOS DE DESCONEXIÓN DE BATERÍA" in h5:raise SystemExit("BLOCKING: advertencias M5 no consolidadas")
+for term in ("Criterios para suspender la intervención","documentación suficiente","CAN/LIN","alta tensión","personal autorizado"):
+ if term not in h5:raise SystemExit("BLOCKING: criterio de suspensión M5 ausente: "+term)
 if "cortar accidentalmente un cable que no teníamos la intención de cortar durante el remachado o el corte." not in h5:raise SystemExit("BLOCKING: frase de prevención de cortes incompleta")
 if "m5-cable-image-pair" not in h5 or h5.index("m2_prevencion_de_corto_circuito_9.png")>h5.index("m2_prevencion_de_corto_circuito_10.png"):raise SystemExit("BLOCKING: galería M5 p.36 ausente o fuera de orden")
 if "Selección del relé según el voltaje" not in (ROOT/"modulos/modulo7.html").read_text(encoding="utf-8"):raise SystemExit("BLOCKING: selección de relé por voltaje no cubierta en M7")
