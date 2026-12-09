@@ -12245,3 +12245,9 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se corrigió el script de integración de las infografías de recepción e identidad para utilizar anclas actuales y evitar duplicar image15 ya presente.
 - Script `9f9f51cf60f0e6704546343d7c1f9d3cb789f9a6`; HTML aria-label `f585cfe28a2848dd8da02814c66deba50a33994a`.
 - Nuevo QA y extracción pendientes.
+
+
+## 2026-12-08 — MAN-M3-ORIGINAL-TESTER-001
+- Preparada integración de las fotos originales Word Parte III del probador de línea: image19 (luz tenue) e image18 (luz intensa), con validación de integridad SHA-256/dimensiones y sustitución de recortes SVG de PDF p.34.
+- Integrador `a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`; QA `8710043396435d925cc5ae397d9eb100b43970bd`; workflow `599e8a37b848d16cc339a256736d51243fe79cb0`; activación `9e901124293d55f81774e1bb4db2155da167865f`.
+- Resultado de integración/QA pendiente.
