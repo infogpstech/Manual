@@ -279,3 +279,13 @@
 - **Prueba visual real en navegador:** pendiente; no se declara validación visual en dispositivos.
 - **Respaldos exactos previos:** HTML `8d8cb43a03778a11581367888038f707bc767f64`; CSS `d4908392d4cafc3004427dd7513befd57bc696ec`.
 - **Commits:** auditoría inicial `8819d325cc581101dd9081a5224293018ffcb70b`; HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
+
+
+### MAN-M2-GV75W-NEGATIVE-CONNECTOR-001 — corrección de advertencia
+
+- **Ubicación:** `modulos/modulo2.html`, apartado «Modelo GV75W (Waterproof)», advertencia al final del bloque del modelo.
+- **Hallazgo:** la advertencia existente trata el conector como una falla genérica y desaconseja los empalmes, pero no documenta el defecto específico informado para el pin negativo del arnés GV75W ni la corrección indicada.
+- **Cambio solicitado:** aclarar que el defecto se encuentra en el contacto del pin negativo y que debe sortearse mediante derivaciones o puentes, manteniendo instalado el conector.
+- **Alcance:** sustituir únicamente el texto del párrafo de advertencia. Conservar el icono, la estructura, la ubicación y el resto del contenido del módulo.
+- **Respaldo previo:** blob exacto de `modulos/modulo2.html`: `4e5ec6d0b569caca423612064c028dadcb07447b`.
+- **Estado:** hallazgo auditado; implementación en curso.
