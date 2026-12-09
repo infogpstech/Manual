@@ -50,3 +50,17 @@
 - **Contenido preservado:** se mantienen sin reescritura los párrafos introductorios, procedimientos, listas de uso y precauciones. No se movieron ni modificaron otras imágenes, advertencias o secciones.
 - **Estilos y scripts:** no se modifican CSS ni JavaScript; se reutiliza el patrón ya existente.
 - **Validación acordada:** revisión de sintaxis HTML del bloque y comparación del diff para confirmar que solo se movieron las cuatro imágenes indicadas. Sin pruebas locales ni visuales por instrucción expresa del usuario.
+
+
+### MAN-M1-STRUCT-001 — reubicación y numeración del apartado CAN Bus
+
+- **Módulo:** 1 — §1.2 Fundamentos de Electrónica Vehicular.
+- **Hallazgo:** «Redes de comunicación vehicular: CAN Bus» estaba ubicado dentro del panel §1.1 Presaberes, después del contenido sobre GPS Tracker. No formaba parte de la secuencia numerada de fundamentos electrónicos.
+- **Ubicación solicitada:** después de §1.2.7 «Tipos de alimentación y señales habituales» y antes del apartado de ubicación de componentes.
+- **Corrección:** se trasladó el bloque CAN completo al panel de §1.2, se numeró como **1.2.8** y se renumeró «Ubicación orientativa de los componentes eléctricos» de **1.2.8** a **1.2.9**.
+- **Contenido preservado:** definición CAN, descripción del intercambio de mensajes, explicación contextual del BCM y advertencia de seguridad se mantienen sin reescritura. Se conserva la referencia original del icono y el texto alternativo.
+- **Alcance:** únicamente `modulos/modulo1.html` y los registros de gestión. No se modificaron otros temas de §1.1, estilos, scripts, imágenes ni navegación global.
+- **Respaldo previo:** `modulos/modulo1.html` blob `de2a3e22a0fef58f314f24506ff92617ae4f4121`.
+- **Dependencias revisadas:** el nuevo título permanece como encabezado `h3` dentro del panel §1.2, con ID único `m1-can-bus`. No se encontraron referencias cruzadas al antiguo título CAN.
+- **Límite de cotejo:** la rama contiene `NORMAS_DESARROLLO.md`, pero no contiene `Normas_repositorio.md` ni un registro de tareas/Beta con esos nombres. La modificación es estructural y conserva íntegro el bloque CAN existente; no se declara un cotejo de contenido con una fuente Word/PDF en esta tarea.
+- **Verificación estática:** bloque CAN único; ubicación dentro de `#m1_fundamentos_electronica`; secuencia 1.2.7 → 1.2.8 → 1.2.9; advertencia y contenido conservados; diff restringido al traslado y numeración indicados. Revisión visual en navegador pendiente.

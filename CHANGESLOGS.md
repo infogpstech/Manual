@@ -1,3 +1,9 @@
+## 2026-12-09 — MAN-M1-STRUCT-001
+- `modulos/modulo1.html`: se trasladó «Redes de comunicación vehicular: CAN Bus» desde §1.1 Presaberes a §1.2 Fundamentos de Electrónica Vehicular, entre los apartados 1.2.7 y 1.2.9.
+- El apartado CAN queda numerado como 1.2.8; «Ubicación orientativa de los componentes eléctricos» pasa de 1.2.8 a 1.2.9.
+- Se conserva sin reescritura el contenido CAN, la explicación del BCM y la advertencia de seguridad. Se agrega el identificador único `m1-can-bus`.
+- Verificación estática de ubicación, secuencia, unicidad del bloque y alcance del diff. Revisión visual en navegador pendiente.
+
 # CHANGESLOGS — Manual
 
 ## 2026-12-07 — MAN-QA-VISUAL-FUNCIONAL-002
