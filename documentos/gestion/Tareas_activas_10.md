@@ -109,3 +109,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-CLOSE-002: IMPLEMENTADO. M5 §5.3 conserva resumen de suspensión; detalle del multímetro y probador permanece en M1 §1.4. La matriz asigna herramientas a M1 y selección del relé por 12/24 V a M7.
+
+
+- MAN-M5-IMG-003: completar cuadrículas M5 para grupos `m2_i_medidas_de_seguridad_1–3`, `m2_prevencion_de_corto_circuito_1–3` y `_4–5`; 3/2/1 columnas según ancho, pares 2/1, alt y proporciones preservados. Añadir QA de distribución y alineación móvil.

@@ -446,3 +446,7 @@
 
 ## 2026-12-09 — restaurar registro de auditoría ST-907
 - Se creó `documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, requerido por el integrador/workflow de extracción. Registra que M11 conserva las tres figuras estáticas y no tiene visor PDF; no declara cerrada la revisión visual/Beta de M11.
+
+
+## 2026-12-09 — MAN-M5-IMG-003 · composición responsive de grupos restantes
+- Se registró la normalización de tres grupos de imágenes que aún estaban apilados o no tenían contenedor de cuadrícula: seguridad personal (3), prevención de cortocircuito (3) y técnica de destornillador (2). Se conservarán proporciones y orden, con cuadrícula adaptable a escritorio/tablet/móvil.

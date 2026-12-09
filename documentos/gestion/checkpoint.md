@@ -3274,3 +3274,6 @@
 
 
 - Se creó `documentos/gestion/Auditoria_MAN-SOURCE-MIGRATION-NO-PDF-003.md`, archivo referenciado por el integrador ST-907 y por el workflow de extracción, que faltaba en la rama y provocaba FileNotFoundError después de completar la extracción de fuentes. La nota registra el estado estático vigente sin declarar QA visual M11 aprobado.
+
+
+- MAN-M5-IMG-003: se registró la normalización de los grupos históricos de imágenes M5; quedan explícitos los grupos de tres imágenes de seguridad personal y cortocircuito, y el par de técnica de destornillador. Se preserva el par p.36 ya implementado. Backups M5/CSS/QA registrados en auditoría.

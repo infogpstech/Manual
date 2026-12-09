@@ -168,3 +168,11 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - Backup exacto previo `modulos/modulo5.html`: blob `9492b14a28d55b09330251de45e49d065516e04f`. Comparación de multiconjunto de tokens del texto normalizado antes/después: idéntica; no se eliminó ni añadió texto. El caption se reubicó junto con su figura.
 - La secuencia responsive sin scroll se implementó en `342366e37891ea5d4bcc71b5cd5d2e812dddfe2d`; corrección sintáctica de JS en `64460a9fb5e29d55558a3ce82f20c7a860f8e04e`. QA posterior a este commit pendiente.
 - La diferencia iconográfica amarillo fuente/rojo web permanece abierta por clasificación de riesgo; no se cambió.
+
+
+## MAN-M5-IMG-003 — estado tras cierre 2026-12-09
+
+- El catálogo de herramientas del antiguo grupo M1 ya está trasladado a M1 §1.4 y se audita por separado.
+- En M5 quedan por normalizar explícitamente los grupos de seguridad personal `m2_i_medidas_de_seguridad_1–3`, prevención de cortocircuito `m2_prevencion_de_corto_circuito_1–3`, técnica de destornillador `_4–5` y cables/conectores `_9–10`. La cuadrícula `_9–10` ya fue añadida; los otros tres grupos se incorporan ahora.
+- El objetivo es eliminar el desplazamiento horizontal de cada grupo, no apilar todas las imágenes innecesariamente en escritorio. Diseño previsto: 3/2/1 columnas para grupos de tres según ancho, 2/1 para pares.
+- No cambiar el orden de figuras ni sus archivos originales.

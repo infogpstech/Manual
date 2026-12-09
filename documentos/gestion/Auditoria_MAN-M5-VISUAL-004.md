@@ -172,3 +172,11 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - El detalle de uso del multímetro y probador de línea queda en M1 §1.4; M5 §5.3 conserva únicamente los criterios de suspensión y derivación, para no duplicar instrucciones trasladadas.
 - La matriz de trazabilidad se actualizó: Parte III herramientas → M1 §1.4; VI.3 selección del relé por 12/24 V → M7. La fuente Part III, párrafo 54, fundamenta la diferencia habitual entre vehículos ligeros (12 V) y pesados (24 V); el párrafo 56 respalda no desconectar batería como práctica general.
 - La advertencia M5 sigue en rojo y mantiene los criterios de falta de diagrama/documentación, señal desconocida/multiplexada, método no autorizado, sistemas críticos/redes y alta tensión.
+
+
+## MAN-M5-IMG-003 — completar composición de grupos de imágenes (2026-12-09)
+
+- La auditoría histórica identificó cuatro grupos de imágenes con desplazamiento horizontal. La cuadrícula p.36 (_9/_10) ya está implementada; quedan por normalizar los grupos `m2_i_medidas_de_seguridad_1–3`, `m2_prevencion_de_corto_circuito_1–3` y `_4–5`.
+- Se organizarán como cuadrículas explícitas: tres imágenes en 3 columnas en escritorio amplio, 2 en tablet y 1 en móvil; pares en 2 columnas en escritorio y 1 en móvil. Se conservarán el orden, proporción y alt.
+- El apartado 5.1 se reorganizará con subtítulos claros; se mantendrán las imágenes en su grupo y se mejorará la lectura en móvil con alineación izquierda. El texto de 5.3 se estructurará con subtítulos/listas sin alterar su sentido.
+- Backups exactos: M5 `f9f4926ab23e678288733350526e820d2d45ff9e`; CSS `412d66702b2e147d8f656f55945a5e0a98a24177`; QA `3d771f217eac3864acbca44f779f11fa3284f1b0`.
