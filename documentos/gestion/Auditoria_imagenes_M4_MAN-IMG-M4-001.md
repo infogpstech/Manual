@@ -95,3 +95,40 @@ Las advertencias rojas de voltaje, selección de relé y conexiones se conservan
 - Run `48162724041`, artifact `qa-m4-visual-477`, ID `16218935612`: PASS en 320/360/390/430/768/1024/1440 px.
 - 27 imágenes cargadas, cero rotas, alt ausentes, overflow o errores JS/consola. Las tres figuras recuperadas de la página fuente 40 (dos fotografías del arnés GV58LAU y diagrama de conexiones GV300) permanecen una vez cada una y en el orden esperado; los cuatro iconos de advertencia conservan su proporción natural.
 - Este resultado revalida la presentación responsive. MAN-M4-EDIT-001 ya fue implementada y no se reabre.
+
+
+## MAN-M4-VISUAL-002 — auditoría de fidelidad visual y distribución (2026-12-09)
+
+- Rama: `redesign/manual-ux-2026-11-30`.
+- HEAD de auditoría: `98ddacc551f09a8e92b75ee6ad734085481332ee`.
+- Archivo web: `modulos/modulo4.html`; blob previo: `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- Respaldo íntegro previo a implementación: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55` (contenido idéntico al HTML auditado).
+- Fuente visual: `documentos/fuentes/manual/manual.html` y páginas renderizadas `manual037.png`, `manual040.png`–`manual052.png`. Se utiliza esta versión porque corresponde a la misma edición del PDF/Word indicada por el responsable. No se modifican los archivos fuente.
+
+### Hallazgos
+
+1. **Pág. 37 — higiene y limpieza.** La fuente titula el apartado `4.4 Higiene y Limpieza Durante y Después de la Instalación`. El HTML lo presenta como `4.4.5. Higiene, herramientas y limpieza`. La palabra «herramientas» no forma parte del título fuente. El cuerpo sobre mantenerlas organizadas, evitar daños a superficies y retirarlas al finalizar sí corresponde al contexto de higiene/limpieza y se conserva. La explicación detallada de selección y uso de herramientas está en M5 (5.1 y 5.4); no debe duplicarse en M4. El checklist de «Herramientas y limpieza» se conserva porque forma parte de la lista de verificación post-instalación.
+
+2. **Pág. 41 — advertencia de distribución.** La nota «Importante» sobre no concentrar GPS, alimentación, conexiones, relé y botón de pánico precede al apartado de extensión del arnés y al mapa de puntos de conexión. En web aparece después del bloque de calibre de cables. Diferencia de secuencia y contexto.
+
+3. **Pág. 42 — recorrido del arnés.** La fuente presenta el ejemplo fotográfico de tendido antes de la selección de cables de la página 43. En web `m4_ruta_cableado_puerta_estribo.jpg` aparece después de la figura de calibres. Debe moverse junto al apartado de distribución/tendido y antes de selección de calibres.
+
+4. **Pág. 43 — calibres y empalmes escalonados.** La fuente presenta la referencia de calibre 16/22, la secuencia de empalmes escalonados y la advertencia de no sustituir calibre 16 por 22. En web `m4_empalmes_escalonados.png` aparece dentro del apartado de empalmes tipo T (4.2), separado de la explicación de calibres (4.1); la advertencia no tiene el icono amarillo que aparece en la fuente. Se debe ubicar la figura junto al bloque de selección de cables y presentar la advertencia con el triángulo amarillo, sin duplicar el texto.
+
+5. **Pág. 49 — empalmes tipo T.** La fuente muestra primero la secuencia de ejecución y después la fotografía del arnés/conexión en el vehículo. El HTML coloca `m2_empalmes_6.png` antes de `m2_empalmes_7.png`. Orden web invertido.
+
+6. **Pág. 50 — encintado.** La secuencia visual fuente corresponde a la unión encintada (`m2_empalmes_10.png`), el arnés instalado (`m2_empalmes_8.png`) y la aplicación manual de cinta (`m2_empalmes_9.png`). El HTML usa el orden `_8`, `_9`, `_10`. Debe alinearse con la secuencia de la página fuente.
+
+7. **Pág. 51 — secuencia de encintado.** La fuente contiene una secuencia horizontal de tres fotografías con flechas y una fotografía final del arnés encintado. No se encontró una correspondencia inequívoca entre esas cuatro figuras y los recursos actualmente referenciados por M4. No sustituirlas por imágenes parecidas ni recrearlas. Mantener el hallazgo abierto hasta recuperar el recurso original desde el DOCX/PDF o localizar su medio exacto en el repositorio.
+
+8. **Pág. 40 — ensamble del arnés.** Las dos fotografías GV58LAU y el diagrama GV300 aparecen en web en el orden y composición esperados: dos fotografías en secuencia y diagrama en figura independiente debajo. Mantener esta presentación.
+
+9. **Págs. 48 y 52 — empalme Wester Short y terminales.** Los recursos identificados en el HTML corresponden a las figuras de las secciones respectivas; conservar el orden actual salvo las correcciones explícitas anteriores.
+
+### Límites y dependencias
+
+- La auditoría visual se realizó con la versión HTML fuente y los PNG de páginas del PDF. No se declara una comparación de capturas web nuevas en esta fase.
+- Las menciones a herramientas de limpieza, organización y recogida permanecen en M4 porque aparecen en el contenido fuente de higiene/limpieza y en el checklist de aceptación. La selección, descripción y uso de herramientas se mantienen en M5.
+- No modificar botones, acordeones, panel lateral, scripts ni la estructura de navegación.
+- No modificar CSS si el reordenamiento de figuras puede resolverse con el marcado existente.
+- Estado inicial: ABIERTO para implementación y verificación.

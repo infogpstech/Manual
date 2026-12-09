@@ -2987,3 +2987,12 @@
 - HTML `modulos/modulo3.html` y CSS `assets/css/style.css` sin cambios.
 - QA estático de referencia y estructura WebP: PASS. No se declara QA visual de navegador sin captura renderizada.
 - `main` permanece intacta.
+
+
+## Inicio MAN-M4-VISUAL-002 — 2026-12-09
+- HEAD verificado: `98ddacc551f09a8e92b75ee6ad734085481332ee`; rama exclusiva: `redesign/manual-ux-2026-11-30`. `main` no se modifica.
+- Alcance: cotejo e implementación visual de Módulo 4 exclusivamente.
+- Respaldo íntegro previo de `modulos/modulo4.html`: blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55` (blob original `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`).
+- Auditoría fuente: `documentos/fuentes/manual/manual.html`, páginas renderizadas 37 y 40–52.
+- Hallazgos/plan registrados en `Auditoria_imagenes_M4_MAN-IMG-M4-001.md` y `Plan_MAN-M4-VISUAL-002.md`; tarea `MAN-M4-VISUAL-002` añadida a `Tareas_activas_5.md`.
+- Siguiente paso: implementar únicamente las correcciones de orden, ubicación e iconografía identificadas; conservar controles y navegación.
