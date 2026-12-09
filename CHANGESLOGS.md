@@ -426,3 +426,6 @@
 
 ## 2026-12-09 — robustez idempotente del integrador ST-907
 - `scripts/integrar_st907_sin_pdf.py` reconoce las figuras de dispositivo y formulario ya integradas en M11, aunque utilicen las clases actuales, y evita duplicarlas o fallar por una clase histórica. Backup exacto: `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
+
+
+- Corrección del detector idempotente ST-907: regex de extensión y etiqueta figure con escapes literales correctos; backup previo `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
