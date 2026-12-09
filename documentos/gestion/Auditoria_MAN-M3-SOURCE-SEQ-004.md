@@ -108,3 +108,11 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 
 **Pendiente global no bloqueante para el alcance M3**
 - La suite general `chromium-responsive` del run `48211545664` seguía en ejecución al registrar este checkpoint. El QA específico de M3 y las comprobaciones de accesibilidad ya finalizaron correctamente.
+
+
+### Conformidad de reglas CSS específicas
+- El workflow de extracción `48211545754` detectó una cuarta ocurrencia de los selectores de las infografías de aseguramiento y protocolo interior, por encima de las tres capas previstas por la norma del script.
+- Se movió el límite de 780 px a las reglas CSS existentes y se retiró el bloque final redundante. Conteo posterior: tres ocurrencias por selector.
+- CSS commit correctivo: `d09cf2a90c052a99249710964aa27ce90183c962`.
+- CSS parser/grammar del nuevo CSS: run `48212190295`, PASS.
+- La verificación de extracción debe repetirse con un commit HTML posterior para comprobar el estado consolidado; no se atribuye PASS al workflow anterior, que corresponde al CSS previo.
