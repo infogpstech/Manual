@@ -63,3 +63,7 @@
 - Conformidad: CSS PASS (run 48202370403); HTML5 PASS (run 48202370477).
 - La suite global responsive run 48202370441 seguía en ejecución al registrar este cierre; no se utiliza como sustituto de los QA focalizados ya aprobados.
 - Estado: COMPLETADA en el alcance MAN-SEQ-M2-M4-001.
+
+
+### Ajuste editorial final M4 (2026-12-09)
+- Se corrigió el espacio después del rótulo «Importante:» en la nota de distribución; sin cambios en el procedimiento.

@@ -1662,3 +1662,7 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 - Checkpoint: `checkpoint.md`.
 - Correspondencia final: §2.3 → M2 §2.3; §5.5 → M4 §4.3; §6.1–6.9 → M7 §7.1–7.5; §6.10 → M7 §7.6.
 - QA focalizado M2/M4/M7 y revisión visual 390/1440 px aprobados. CSS y HTML5 conformance aprobados.
+
+
+## Ajuste tipográfico final M4 — 2026-12-09
+- Se corrigió la separación entre «Importante:» y el texto de la nota de distribución. La indicación mantiene su sentido y el icono amarillo; no modifica el procedimiento.

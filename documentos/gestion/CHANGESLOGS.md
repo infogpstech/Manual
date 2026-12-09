@@ -12336,3 +12336,7 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - CSS conformance PASS (run 48202370403) y HTML5 conformance PASS (run 48202370477).
 - Se revisaron capturas móviles y de escritorio de M2/M4/M7; se corrigió la composición de galerías a una columna en móvil y dos en escritorio, se eliminaron referencias editoriales a la fuente y se verificó el orden visual.
 - Tarea completada. La suite global responsive run 48202370441 permanecía en ejecución al momento del registro.
+
+
+## 2026-12-09 — ajuste tipográfico de M4
+- `modulos/modulo4.html`: se separa el rótulo «Importante:» del texto de la nota de distribución. Corrección tipográfica sin cambio funcional.

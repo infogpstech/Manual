@@ -98,3 +98,7 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 - Conformidad: CSS PASS (run 48202370403); HTML5 PASS (run 48202370477).
 - La suite global responsive run 48202370441 seguía en ejecución al registrar este cierre; no se utiliza como sustituto de los QA focalizados ya aprobados.
 - Estado: COMPLETADA en el alcance MAN-SEQ-M2-M4-001.
+
+
+## Ajuste tipográfico final M4 — 2026-12-09
+- Se corrigió la separación entre «Importante:» y el texto de la nota de distribución. La indicación mantiene su sentido y el icono amarillo; no modifica el procedimiento.

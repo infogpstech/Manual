@@ -2521,3 +2521,7 @@
 - `documentos/gestion/checkpoint.md`: `83f741bd2631cf1d24f09dfae9585576b0b6e6a2`
 - `documentos/gestion/CHANGESLOGS.md`: `21260ca1cb94ade0fb24a32b63e67cfc94f4c86b`
 - `documentos/gestion/Registro_maestro_tareas_planes.md`: `338592eaf5d58577708c11bcd9f25d87ded62dbc`
+
+
+## Ajuste editorial menor M4 — 2026-12-09
+- Se añadió el espacio tipográfico después de «Importante:» en la nota de distribución del sistema para evitar que el rótulo y la explicación aparezcan unidos. No cambia el sentido ni el procedimiento.
