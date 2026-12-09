@@ -301,3 +301,11 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - QA posterior al cambio: workflow run `48204610295` en ejecución al registrar este hallazgo; no declarar cierre hasta revisar el job focalizado M2 y las capturas nuevas.
 - Imágenes ajenas a los temas de botón/periféricos: preservadas sin cambios. M2 no contiene referencias a las cinco imágenes del procedimiento del botón ni a las imágenes específicas de antena, micrófono, parlante o buzzer.
 - Estado: contenido omitido incorporado; QA del commit nuevo pendiente.
+
+### QA final MAN-M2-GPS-PIN-003 — 2026-12-09
+- HTML5 conformance: PASS, run `48204610189`.
+- QA Chromium focalizado M2: PASS, job `147965213456`, workflow `48204610295`; ocho anchos (320, 360, 390, 430, 768, 850, 1024 y 1440 px), cero fallos, 16/16 imágenes cargadas en cada viewport, cero errores de página/consola y cero overflow.
+- El informe confirma que el bloque de extensión del arnés no contiene procedimiento de botón de pánico (`panicTextCount=0`). La comprobación estática adicional confirma que la guía de conexión rápida aparece una sola vez en §2.2.
+- Se revisaron capturas nuevas de 390 px y 1440 px. La guía se lee en una columna en móvil y dentro del flujo de GV300 en escritorio; no desplaza ni duplica las figuras y no genera desbordamiento.
+- Comparación contra el respaldo: el diff del commit `96baddfcbedc271cd5059104d00c4608f8cbfc87` contiene únicamente un encabezado y tres párrafos insertados en M2 §2.2. Las 16 referencias de imagen son idénticas antes/después.
+- Estado: MAN-M2-GPS-PIN-003 COMPLETADA. El alcance de revisión del módulo 2 queda cerrado; no se realizaron cambios en otros módulos.
