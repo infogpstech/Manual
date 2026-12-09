@@ -309,3 +309,14 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Se revisaron capturas nuevas de 390 px y 1440 px. La guía se lee en una columna en móvil y dentro del flujo de GV300 en escritorio; no desplaza ni duplica las figuras y no genera desbordamiento.
 - Comparación contra el respaldo: el diff del commit `96baddfcbedc271cd5059104d00c4608f8cbfc87` contiene únicamente un encabezado y tres párrafos insertados en M2 §2.2. Las 16 referencias de imagen son idénticas antes/después.
 - Estado: MAN-M2-GPS-PIN-003 COMPLETADA. El alcance de revisión del módulo 2 queda cerrado; no se realizaron cambios en otros módulos.
+
+ 
+## Corrección de duplicaciones entre M2, M4 y M7 — 2026-12-09
+
+- Criterio aclarado por el usuario: el orden y la ubicación del contenido deben reflejar la secuencia del PDF/HTML fuente. Se permite una mención funcional breve en M2, pero la explicación y el procedimiento completos se desarrollan una sola vez en el módulo fuente correspondiente.
+- M2 conserva la clasificación general de funciones, la mención breve del botón SOS y el pinout del GPS que corresponde a §2 de la fuente. No desarrolla el procedimiento del botón ni las instrucciones de instalación de periféricos.
+- M4 conserva el procedimiento completo del botón de pánico. Se retiró del resumen general del arnés la línea repetida «Pin 13 (Naranja): Conexión al botón de pánico»; el procedimiento explica la conexión en su apartado propio. La identificación de pin permanece en el pinout técnico de M2.
+- M7 conserva las explicaciones y procedimientos de periféricos. En las secciones de micrófono y parlante se retiró la repetición de los números de pin y colores del arnés GPS; ahora se remite al pinout GV300 de M2. Se mantienen los datos propios del accesorio, sus conductores, preparación, ubicación, fijación y comprobaciones.
+- No se eliminaron los procedimientos completos ni imágenes de botón/periféricos. No se cambiaron imágenes. Los cambios productivos afectan únicamente el texto redundante.
+- Archivos modificados: `modulos/modulo4.html` (commit `34e34da1a9354cd9e57a770b2c3f2eedefbe95ad`) y `modulos/modulo7.html` (commit `ebc8c99b19ccf6b92ca460652594bea6a8b6401a`).
+- Estado: corrección editorial aplicada; pendiente QA focalizado de M4/M7 y comprobación final de referencias cruzadas.
