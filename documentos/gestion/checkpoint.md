@@ -2583,3 +2583,9 @@
 - M4 §4.1: integrado el contenido completo de extensión del arnés y la figura original `m4_puntos_conexion_arnes.jpg` antes de «Selección de cables y terminales».
 - Commit M4: `0d4725259978ce0273cbc91742a4274869ee01f6`.
 - Pendiente: QA visual M4 y comprobación de duplicados; continuar el cotejo completo de M2. La tarea MAN-M2-SOURCE-ORDER-003 sigue abierta.
+
+
+## Actualización — alineación del inicio de M2 (2026-12-09)
+- M2 comienza ahora directamente con «2.1. Modelos de GPS y sus funciones», de acuerdo con la sección fuente. Se retiró el acordeón genérico de introducción técnica porque la arquitectura general ya se desarrolla en M1.
+- Commit HTML: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`.
+- M2 sigue ABIERTO: falta cotejar el resto de texto, tablas e imágenes y revisar QA renderizado tras los cambios.
