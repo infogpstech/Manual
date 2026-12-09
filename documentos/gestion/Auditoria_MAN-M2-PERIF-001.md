@@ -340,3 +340,10 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Respaldo temporal exacto previo M4: `documentos/gestion/.tmp-backup-modulo4-extension.html`, blob `65405916faf80b1d12ad9fe7282eddf96c2c4a55`; commit de respaldo `a059ce50f132c8154e71eb3cd77a666b34f530a0`.
 - Commit de implementación M4: `0d4725259978ce0273cbc91742a4274869ee01f6`; nuevo blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
 - Pendiente: revisar visualmente la figura en el nuevo contexto, verificar que no exista otra copia del contenido/imagen en M1–M7 y ejecutar QA focalizado de M4. M2 permanece abierto por el cotejo restante de páginas 9–13.
+
+
+## MAN-M2-SOURCE-ORDER-003 — inicio del módulo alineado con la sección fuente (2026-12-09)
+- La sección fuente M2 comienza con «Modelos de GPS y sus funciones» y su subsección «1. Clasificación y capacidades»; no comienza con una introducción técnica general independiente.
+- IMPLEMENTADO en `modulos/modulo2.html`: se retiró el acordeón genérico «2.1. Introducción Técnica» (1.298 caracteres) y se renombró el acordeón principal restante como «2.1. Modelos de GPS y sus funciones». La explicación de arquitectura general ya está cubierta en M1; no se eliminó contenido propio de la sección de modelos GPS.
+- Commit: `809bbd092518cd2e43eb2f1ced74d2244dfa4343`; blob HTML `fa87a1177d7743bdee03cd63ebba2a59045488f8`.
+- Pendiente: QA Chromium de M2 y continuar cotejo completo de texto/figuras páginas 9–13. M2 permanece abierto.
