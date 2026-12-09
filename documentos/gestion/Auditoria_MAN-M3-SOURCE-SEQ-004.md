@@ -202,3 +202,14 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 ### MAN-M3-IGNITION-FLOW-002 — ajuste de altura uniforme
 - Se cambia la regla de medios del flujo para que todas las imágenes tengan 180 px de altura y ancho automático con `object-fit:contain`. La regla se aplica también a `m3_giro_llave_y_testigos.webp`, evitando que su alto natural difiera del resto.
 - El ancho del marco compuesto sigue siendo amplio; la imagen no se recorta ni se estira.
+
+
+## MAN-M3-IGNITION-EDITORIAL-003 — auditoría del texto y separación de etapas (2026-12-09)
+
+- Fuente visual cotejada: `documentos/fuentes/manual/manual027.png`, página 27 del manual fuente. La página presenta el paso 4 con la secuencia visual de giro de llave y tablero con testigos; el diagrama de posiciones de llave y la referencia Push to Start aparecen como recursos independientes en la zona inferior.
+- Hallazgo HTML: el paso 4 concentra en un solo párrafo la posición de ignición, comprobación de testigos, arranque del motor y explicación Smart Key. Esto mezcla acciones distintas y hace que la imagen de llave/testigos no quede asociada únicamente a la comprobación del paso 4.
+- Hallazgo editorial: «active el modo de ignición mediante el sistema autorizado para el vehículo» es una instrucción genérica y redundante en el contexto de la llave mecánica mostrada. «Después, arranque el motor siguiendo las indicaciones del fabricante» no describe la acción concreta solicitada para la secuencia con llave.
+- Hallazgo estructural: la imagen Smart Key y su explicación comparten actualmente el contenedor de medios del paso 4; no existe un apartado independiente para esa variante.
+- Criterio de corrección: paso 4 limitado a «Coloque la llave en posición de ignición» y a la comprobación de los testigos; paso 5 dedicado al arranque del motor con llave en posición Start o botón de encendido; Smart Key trasladado a un apartado independiente, con imagen y explicación propias.
+- Dependencias: estilos acotados a `.m3-ignition-flow`, numeración automática de `.procedure-step`, referencia de posiciones de llave y contenido de 3.1.8. Riesgo: duplicar instrucciones de registro de testigos ya desarrolladas en 3.1.8; se conserva la sección existente y no se amplía su alcance.
+- Fuera de alcance: imágenes originales, CSS global, otros pasos del módulo, acordeones, botones y panel lateral.

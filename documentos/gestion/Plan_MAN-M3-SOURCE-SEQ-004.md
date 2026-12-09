@@ -142,3 +142,12 @@
 - En anchos de 520 px o menos, las imágenes de transmisión pasan a una columna para conservar tamaño legible. La composición doble de llave/testigos mantiene ancho completo y altura natural; Smart Key permanece en figura separada.
 - Verificaciones estáticas PASS: cuatro pasos, referencias gráficas, estructura de figuras/lista, CSS balanceado, controles y panel lateral preservados.
 - La inspección renderizada queda pendiente por falta de un navegador verificable en esta sesión; no se declara PASS visual.
+
+
+## MAN-M3-IGNITION-EDITORIAL-003 — plan de corrección editorial
+1. Dividir el texto actual del paso 4 en dos párrafos breves: posición de ignición y comprobación de testigos; retirar la frase genérica sobre «sistema autorizado».
+2. Mantener `m3_giro_llave_y_testigos.webp` como único medio del paso 4.
+3. Crear un paso 5 «Arranque del motor» con la instrucción concreta de girar la llave hasta Start o presionar el botón de encendido.
+4. Extraer la explicación y la imagen Smart Key a un apartado hermano e independiente del listado de pasos.
+5. Mantener el diagrama C1 y la tabla de posiciones después de la secuencia; no alterar controles ni CSS global.
+6. Verificar orden, textos exactos, unicidad de imágenes, balance HTML, numeración y diff; no declarar QA visual sin captura real.

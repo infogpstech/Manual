@@ -20,3 +20,12 @@
 - Ajuste: todas las imágenes dentro de `.m3-ignition-flow .procedure-step__media` reciben altura fija de 180 px, ancho automático, límite de ancho del contenedor y `object-fit:contain`. Así la imagen compuesta conserva su proporción y comparte altura con las demás, sin recortarse ni deformarse.
 - El marco de la composición mantiene el ancho ampliado; Smart Key conserva su figura independiente.
 - Estado: ajuste CSS aplicado; QA estático pendiente.
+
+
+## MAN-M3-IGNITION-EDITORIAL-003 — corrección de secuencia y texto (2026-12-09)
+- Alcance: corregir el contenido de 3.1.7 en `modulos/modulo3.html` a partir del cotejo con la página fuente 27.
+- Paso 4: dejar separadas la instrucción de colocar la llave en ignición y la comprobación de los testigos; asociar aquí `m3_giro_llave_y_testigos.webp`.
+- Paso 5: dedicarlo al arranque del motor con la llave en posición Start o mediante el botón de encendido.
+- Smart Key/Push to Start: separar explicación e imagen en un apartado propio, fuera del contenedor del paso 5.
+- Conservar el diagrama de posiciones de llave, la tabla, las imágenes originales, los controles y la presentación responsive. Verificar texto, estructura, referencias y diff.
+- Estado inicial: auditoría y plan registrados; implementación en curso.
