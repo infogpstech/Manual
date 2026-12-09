@@ -12457,3 +12457,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - 40 imágenes cargadas, 0 rotas, 0 alt ausentes, 0 overflow horizontal y 0 errores JS/consola. Capturas de escritorio y móvil revisadas.
 - CSS parser, HTML5 conformance y axe-core WCAG: PASS.
 - La suite general responsive seguía en ejecución al registrar esta entrada.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — consolidación de reglas CSS
+
+- Se consolidaron los límites de tamaño de las infografías de M3 en las reglas CSS ya existentes, eliminando una cuarta declaración duplicada de los selectores de aseguramiento y protocolo interior.
+- Se conserva el límite de 780 px y la respuesta móvil. Conteo estático: 3 ocurrencias por selector.
+- CSS commit: `d09cf2a90c052a99249710964aa27ce90183c962`.
+- CSS parser/grammar PASS (`48212190295`). Extracción y QA visual focalizado pendientes de reejecución sobre el estado consolidado.
