@@ -68,3 +68,5 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - Se corrigió `scripts/integrar_infografia_m3.py` para reconocer las imágenes por ruta `src` y validar que exista una sola referencia, sin depender de otros atributos: commit `5a9070e7933e57700e714b47d046ca07f442e8db`.
 - HTML commit `47b539609cc717948aaad59426d01cc7141a5ffa` agrega etiqueta accesible al contenedor de la infografía de aseguramiento y dispara nueva validación.
 - Pendiente nuevo run de extracción/QA.
+
+- QA de imágenes M3 actualizado para validar la pareja de probadores en dos columnas también en móvil; commit `9403388e7e98dcd01c5554ebcc4c39080e25f73f`. Contenedor del par etiquetado accesiblemente en HTML commit `38317466bdf1db3191e305ea18b39ef86bc3b721`. Pendiente nuevo render.
