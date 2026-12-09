@@ -2942,3 +2942,9 @@
 - QA estático PASS: 4 etapas, imágenes conservadas, lista/figuras balanceadas, CSS balanceado, controles y panel lateral intactos.
 - Limitación: sin navegador verificable en esta sesión, no se declara QA visual renderizado. La inspección de escritorio/móvil en navegador queda como validación pendiente, no como bloqueo de la implementación.
 - Rama `redesign/manual-ux-2026-11-30`; `main` no modificada.
+
+
+### Integridad del árbol Git — MAN-M3-IGNITION-FLOW-001 — 2026-12-09
+- En la consolidación documental se detectó que el árbol se había construido desde el árbol base anterior y no desde el árbol HEAD; el HTML del flujo quedó fuera de ese árbol aunque el commit de implementación previo lo contenía.
+- Se restaura el HTML implementado desde el commit `4ca862def505f0742b26da6b3810597215474cd0` sobre el árbol actual. Se verifica nuevamente que el commit final contenga tanto el HTML como el CSS del flujo.
+- No se modifica `main`. Esta corrección conserva todos los cambios de la rama y evita la pérdida del bloque 3.1.7.

@@ -12524,3 +12524,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - En móvil, el par de transmisión se apila para mantener escala de lectura. La composición de llave/testigos se presenta en una fila amplia; Smart Key en figura independiente.
 - Tres acordeones, panel lateral y texto Smart Key conservados.
 - No se ejecutó navegador ni captura renderizada; la validación visual de navegador queda explícitamente pendiente.
+
+
+#### Integridad del árbol Git — 2026-12-09
+- Se detectó y corrigió una omisión del HTML al consolidar el commit documental: el árbol final se reconstruyó desde el árbol base previo y no incluía la edición HTML aunque sí mantenía el CSS.
+- Se restauró `modulos/modulo3.html` con el flujo secuencial y se registró la corrección en checkpoint. Verificación del commit final pendiente.
