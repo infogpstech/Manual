@@ -9,6 +9,7 @@ const EXPECTED_FIGURE_COUNT = 18;
 const EXPECTED_ACCORDION_COUNT = 3;
 const EXPECTED_MODEL_OVERVIEW_GROUP_COUNT = 2;
 const EXPECTED_MODEL_OVERVIEW_IMAGE_COUNT = 2;
+const EXPECTED_PERIPHERAL_ORDER = ['2.3.1. Antena GPS externa', '2.3.2. Servicio de micrófono', '2.3.3. Servicio de parlante', '2.3.4. Buzzer o zumbador', '2.3.5. Botón de pánico', '2.3.6. Sensores de temperatura y nivel de combustible'];
 const failures = [];
 const results = [];
 
@@ -73,7 +74,7 @@ const results = [];
 
         // Evidencia enfocada de la sección de micrófono para evitar falsos blancos en capturas fullPage.
         if (width === 390 || width === 1440) {
-          const microphoneHeading = page.locator('h3').filter({ hasText: '2.3.3. Servicio de micrófono' }).first();
+          const microphoneHeading = page.locator('h3').filter({ hasText: '2.3.2. Servicio de micrófono' }).first();
           if (await microphoneHeading.count() !== 1) {
             failures.push(`${width}px: falta el encabezado del servicio de micrófono`);
           } else {
@@ -115,6 +116,12 @@ const results = [];
               failures.push(`${width}px: el botón sticky «Contenido» se superpone al encabezado 2.3.6 (${JSON.stringify(stickyHeadingLayout)})`);
             }
           }
+        }
+
+        const peripheralHeadings = await page.locator('.panel h3').allTextContents();
+        const actualPeripheralOrder = peripheralHeadings.filter(text => /^2\\.3\\.[1-6]\\./.test(text.trim())).map(text => text.trim());
+        if (JSON.stringify(actualPeripheralOrder) !== JSON.stringify(EXPECTED_PERIPHERAL_ORDER)) {
+          failures.push(`${width}px: orden de periféricos incorrecto: ${JSON.stringify(actualPeripheralOrder)}`);
         }
 
         const metrics = await page.evaluate(() => {
