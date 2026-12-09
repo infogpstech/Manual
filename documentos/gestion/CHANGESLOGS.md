@@ -12475,3 +12475,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA de imágenes M3: PASS en 7 viewports (`48212333108`, job `147991426294`); QA de secuencia/composición: PASS en 390/768/1366 px (`48212333108`, job `147991426147`).
 - 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola. CSS parser y HTML5 conformance PASS.
 - La extracción global falló posteriormente en el paso de M11 ST-907; se documenta por separado y no invalida los pasos M3 PASS.
+
+
+## 2026-12-08 — MAN-M3-PAPER-FORMS-001 — órdenes en tamaño tipo hoja
+
+- HTML M3: clases independientes para orden de instalación y orden de trabajo; enlace de ampliación en ambas hojas.
+- CSS: marco de papel blanco con borde/sombra discretos, ancho máximo 780 px, adaptación al ancho de móvil, imagen a ancho completo con altura natural y sin límite vertical.
+- Recursos originales conservados sin modificación.
+- Commits: HTML `ec214d4c375b3b1a38d003d200efbb0760fad41b`; CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
+- QA renderizado y comparación de diff pendientes.
