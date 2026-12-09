@@ -50,3 +50,10 @@ Implementación textual y estructural aplicada. Pendiente QA visual fuente/web y
 - Pendiente obligatorio: QA visual real en navegador móvil/escritorio y revisión de capturas. No marcar completada hasta comprobar la salida renderizada.
 - Consulta técnica pendiente sin resolver: Smart Key en p.27.
 - Estado: IMPLEMENTACIÓN APLICADA; QA VISUAL PENDIENTE.
+
+
+### Seguimiento QA responsive — 2026-12-08
+- El primer job de baterías `147985415676` del run `48210569119` falló en los tres viewports por expectativas de dos columnas para galería interior y diagramas; se adaptó el CSS a dos columnas proporcionales en móvil.
+- Se limitó el apilado de pasos impares a 700 px para conservar el diseño de dos columnas en tablet.
+- Commits correctivos: `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` y `6fb8081b265f4e73b9d9d7885d0766197858999c`.
+- Estado: retest en cola/ejecución; no cerrar hasta confirmar PASS en el último commit y revisar capturas.
