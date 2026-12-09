@@ -137,3 +137,10 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - El bloque se presenta como advertencia roja dentro de 5.3. No incorpora valores, pinouts, puntos de prueba ni instrucciones de intervención en alta tensión.
 - La advertencia de batería se mantiene única dentro de 5.2; la nota de cables delicados de p.36 conserva triángulo amarillo. M5 queda con tres avisos y 17 etiquetas img (14 figuras de contenido y tres iconos de advertencia).
 - El QA focalizado verifica presencia de los criterios y el conteo de avisos/imágenes en siete anchos.
+
+
+## MAN-M5-ORDER-002 — fragmento residual tras la secuencia de imágenes (2026-12-09)
+
+- En la revisión posterior a la primera corrección se encontró un fragmento duplicado «intención cortar al realizar un remache o un corte.» que permanecía al inicio del bloque «Técnicas en la utilización de herramientas», después de las tres imágenes. La oración completa ya está correctamente antes de esas imágenes; el fragmento residual debe retirarse para evitar una repetición y una apertura gramatical incompleta.
+- Backup previo: M5 `177cd2f4d272d86d13654e53dacb0489f2d70f26`; QA `19e6bd8e91a300307baad4ca7099ad9fe52264b8`.
+- Acción: retirar únicamente el fragmento duplicado, conservar íntegro el bloque de técnicas y añadir una aserción QA para impedir su reaparición.

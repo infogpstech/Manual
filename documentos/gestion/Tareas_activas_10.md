@@ -94,3 +94,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-SRC-003: restaurado en §5.3 el bloque de criterios de suspensión aprobado previamente: señal desconocida/multiplexada, falta de diagrama/documentación, método no autorizado, sistemas críticos/CAN-LIN/airbags/salidas de módulos y alta tensión híbrida/eléctrica. QA debe verificar la advertencia roja, 3 avisos y 17 imágenes.
+
+
+- MAN-M5-ORDER-002: retirar el fragmento duplicado «intención cortar al realizar un remache o un corte.» al inicio del bloque de técnicas de 5.3; conservar el contenido que sigue y verificar ausencia del fragmento en QA.

@@ -3247,3 +3247,6 @@
 
 
 - Ajuste del integrador M1/M3/M5: las verificaciones de los criterios de suspensión M5 se hacen sin distinguir mayúsculas/minúsculas, ya que el título visible de la advertencia se presenta en versales. No cambia el contenido ni el criterio.
+
+
+- MAN-M5-ORDER-002: se detectó un fragmento residual duplicado («intención cortar al realizar un remache o un corte.») después de las imágenes 1–3 de 5.3. La oración completa ya está antes de las imágenes; se registró retirar solo el fragmento, preservando el apartado de técnicas. Backup M5 `177cd2f4d272d86d13654e53dacb0489f2d70f26` y QA `19e6bd8e91a300307baad4ca7099ad9fe52264b8`.

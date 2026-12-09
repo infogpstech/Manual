@@ -410,3 +410,7 @@
 
 ## 2026-12-09 — MAN-M5-CLOSE-001 · robustez de validación de advertencia
 - El integrador ahora valida en minúsculas el encabezado «CRITERIOS PARA SUSPENDER LA INTERVENCIÓN», evitando un falso negativo por versales. Se mantienen las comprobaciones de contenido técnico.
+
+
+## 2026-12-09 — MAN-M5-ORDER-002 · fragmento residual detectado
+- Se detectó un fragmento duplicado de la oración sobre cortes accidentales después de las imágenes 1–3 de 5.3. Se registró su eliminación puntual y la verificación automatizada para conservar el flujo de lectura.
