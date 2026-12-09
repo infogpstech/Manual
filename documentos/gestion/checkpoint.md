@@ -2801,3 +2801,7 @@
 
 ### MAN-M3-VISUAL-003 — retest registrado en tareas
 - `Tareas_activas_7.md` actualizada para exigir revalidación sobre CSS consolidado; commit `40a0bec604e4cdbf4a91d03e1761371f7569d042`.
+
+
+### MAN-M3-VISUAL-003 — plan de revalidación
+- `Plan_MAN-M3-SOURCE-SEQ-004.md` incorpora la revalidación del workflow de extracción y del QA M3 tras consolidar los selectores; commit `c64ec6fa8a6496b40f961731e5e36fc5a880530b`.
