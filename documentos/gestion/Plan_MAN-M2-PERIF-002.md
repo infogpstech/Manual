@@ -23,3 +23,6 @@ Alinear el apartado 2.3 de `modulos/modulo2.html` con la progresión del manual 
 
 ## Estado
 Implementación inicial aplicada. QA visual y cotejo completo de figuras pendientes.
+
+## Corrección de orden global
+La fuente ubica el botón de pánico antes del apartado 6.10. El orden web final es: botón de pánico → antena GPS externa → micrófono → parlante → buzzer → sensores. El bloque de ubicaciones se conserva dentro de la explicación del botón de pánico. Cambios: HTML `645805d744b8bd194e12c1c24c796bfdbffc2fc0`; test `e4378dc6251eb74d04fc097f29ef16c81ef1f245`. QA responsive pendiente.
