@@ -83,3 +83,10 @@ M3 permanece abierto hasta completar QA y la comprobación de medios originales.
 - Se creó el integrador `scripts/integrar_probador_original_m3.py` para sustituir los dos recortes SVG de p.34 por PNG originales en el orden tenue → intensa; verifica integridad, dimensiones y alt/caption. Commit `a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`.
 - Workflow aislado M3 para aplicar el cambio sin modificar M4/M7: `599e8a37b848d16cc339a256736d51243fe79cb0`; activación `9e901124293d55f81774e1bb4db2155da167865f`.
 - QA actualizado para comprobar los originales, commit `8710043396435d925cc5ae397d9eb100b43970bd`. Resultado pendiente.
+
+
+## MAN-M3-ORIGINAL-TESTER-002 — integración aplicada
+- Workflow `48195018781` integró las dos fotografías originales de Word Parte III en la pareja del probador, reemplazando los SVG de página 34. Orden HTML: image19 (luz tenue) → image18 (luz intensa).
+- Assets verificados en rama: `m3_probador_luz_tenue_fuente.png` y `m3_probador_luz_intensa_fuente.png`; blobs `718db5d2b7ee8c56851086a07c0836124656233d` / `31b736f81c47c7cf89495bba79455f5c1972cd07`.
+- El workflow falló después en la integración de recepción/identidad por rutas de registro obsoletas; se corrigieron a los documentos vigentes en commit `4ff4e51f777c9d0a7d07765cf629ad166668a042`. Reintento `888878fee71d7d47ba1e01e9c227937e765641aa` pendiente.
+- QA responsive de los PNG originales pendiente.
