@@ -1666,3 +1666,8 @@ Commit de limpieza documental: 0e0329e1620a0d4768128d3a5bff72ec7bc47e00.
 
 ## Ajuste tipográfico final M4 — 2026-12-09
 - Se corrigió la separación entre «Importante:» y el texto de la nota de distribución. La indicación mantiene su sentido y el icono amarillo; no modifica el procedimiento.
+
+
+### MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios PDF independientes
+- Estado: imagen interna del ST-907 incorporada desde un recurso incrustado independiente del PDF; QA visual pendiente.
+- M11 conserva el diagrama de arnés y el formulario de orden de trabajo; la imagen de unidad interna se verifica por SHA-256.

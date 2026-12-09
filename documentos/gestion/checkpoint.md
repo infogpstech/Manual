@@ -3283,3 +3283,7 @@
 
 
 - MAN-M5-IMG-003: la revisión renderizada inicial confirmó cuadrículas 3/2/1 y 2/1, sin overflow, con texto móvil alineado a la izquierda. Se corrigió una aserción del QA que seguía esperando la frase anterior, no un defecto de contenido/layout.
+
+
+## MAN-SOURCE-MIGRATION-NO-PDF-003 — M11 con medios independientes
+- Las figuras M11 se generan desde image2.jpeg (unidad/arnés) e image3.png (formulario) del DOCX ST-907; el texto operativo permanece como HTML. No se usan páginas PDF renderizadas. QA pendiente.

@@ -22,3 +22,10 @@
 
 - El workflow de extracción incorpora esta auditoría en el commit de integración cuando existan cambios.
 - Las pruebas Beta y la inspección visual del módulo 11 siguen registradas en sus documentos específicos; esta nota no las sustituye.
+
+
+## Medio PDF independiente ST-907 incorporado (2026-12-06)
+- Se incorpora únicamente la imagen incrustada individual del equipo, no una captura de página PDF.
+- Recurso fuente: `p001_img001_xref35.jpeg`, 8,924 bytes, SHA-256 `a8101bdd233c87bfbb40dcd78e097a94d3822a21c8c8bc729d40f56fd1af7b61`.
+- La imagen del arnés ya está representada en M11; el logotipo es decorativo; la imagen negra de página 2 no aporta contenido; el formulario lleno se considera representado por el formulario de trabajo sin datos manuscritos.
+- La inspección visual final se mantiene pendiente.
