@@ -30,3 +30,13 @@ Revisar exclusivamente el orden del contenido del Módulo 4, el contexto de las 
 - Revisión estática de HTML y estructura de controles.
 - QA visual de navegador solo se declarará si existe captura renderizada verificable.
 - Recurso de p. 51: pendiente de localizar; no recrear ni sustituir.
+
+
+## Resultado de implementación — 2026-12-09
+- Se reubicó el bloque completo de higiene y limpieza (fuente: página 37) antes del contenido de ensamble, inmediatamente después de identificar cables especiales y circuitos sensibles.
+- El encabezado se normalizó a «Higiene y limpieza durante y después de la instalación», sin numeración 4.4.5 fuera de su posición fuente.
+- El checklist final «5. Higiene y limpieza» se conserva como verificación resumida de entrega.
+- Orden DOM verificado: voltaje/relé → cables especiales → higiene → ensamble → extensión → distribución/tendido → selección de cables y terminales.
+- Sin cambios en los cuatro acordeones, botones, panel lateral, CSS, JavaScript, imágenes ni otros módulos.
+- Respaldo: blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c`. QA estático PASS; no se obtuvo nueva captura renderizada de navegador.
+- Pendiente independiente: recurso fotográfico de página 51 continúa abierto en MAN-M4-VISUAL-002.

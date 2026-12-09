@@ -3034,3 +3034,15 @@
 - Hallazgo principal: la identificación de voltaje/relé y tipos de cables (págs. 32–36) aparecen en el HTML después del ensamble; la secuencia fuente los sitúa antes de la página 40.
 - Herramientas: la referencia al probador de línea se incorporará dentro del procedimiento de identificación de voltaje; su prohibición de uso en coaxial/fibra permanecerá con los circuitos sensibles.
 - Siguiente paso: aplicar los movimientos y la separación de advertencias, sin alterar botones, acordeones, panel lateral, CSS, JS ni otros módulos.
+
+
+## Cierre MAN-M4-CONTENT-ORDER-004 — 2026-12-09
+- HEAD verificado antes de esta implementación: `4bb69513d0a95ade830f73e43e786e6d2b6bf8c7`; rama `redesign/manual-ux-2026-11-30`.
+- Respaldo exacto previo de `modulos/modulo4.html`: blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c` (contenido íntegro del archivo inmediatamente anterior al cambio).
+- La sección completa «Higiene y limpieza durante y después de la instalación», correspondiente a la página 37 de `documentos/fuentes/manual/manual.html`, se reubicó después de la identificación de cables especiales y antes del ensamble del arnés. Se conserva el texto íntegro y se retira su ubicación anterior al final del módulo.
+- Se mantiene el bloque 5 «Higiene y limpieza» del checklist post-instalación, porque funciona como verificación final resumida y no duplica el procedimiento explicativo.
+- Se confirma el orden: voltaje/relé → cables especiales/circuitos sensibles → higiene y limpieza → ensamble → extensión → distribución/tendido → selección de cables y terminales.
+- Se mantienen las cuatro secciones acordeón y sus IDs; no se modifican botones, panel lateral, CSS, JavaScript, imágenes ni otros módulos.
+- QA estático: orden DOM y presencia única del procedimiento PASS; checklist final conservado; controles y estructura base preservados. No se declara una nueva captura renderizada de navegador en esta sesión.
+- Pendiente independiente: la auditoría MAN-M4-VISUAL-002 conserva la localización/cotejo del recurso fotográfico de página 51 como pendiente; no se sustituyó ni recreó ningún recurso.
+- Estado MAN-M4-CONTENT-ORDER-004: COMPLETADO en su alcance de orden de contenido. `main` no modificada.

@@ -190,3 +190,13 @@
 - Auditoría: `Auditoria_MAN-M4-CONTENT-ORDER-004.md`. Plan: `Plan_MAN-M4-CONTENT-ORDER-004.md`.
 - Respaldo previo: blob `de65747b6334a4585d38b3d936344957140cc891`; HEAD de inicio `dd781c19df8c40d09aab257d8a27c42f1608d71a`.
 - Próximo paso: implementar los movimientos, comparar el diff y verificar estructura/orden de contenido.
+
+
+### Cierre MAN-M4-CONTENT-ORDER-004 — 2026-12-09
+- Estado: COMPLETADA en el alcance de reorganización del contenido.
+- Implementación: el procedimiento completo de higiene y limpieza se trasladó desde el bloque final de 4.4 a la secuencia inicial de 4.1, después de la identificación de cables especiales y antes del ensamble, conforme a la página 37 de la fuente.
+- Secuencia verificada: voltaje/relé → cables especiales/circuitos sensibles → higiene y limpieza → ensamble → extensión → distribución/tendido → selección de cables y terminales.
+- El checklist post-instalación conserva su bloque resumido de higiene y limpieza; no se duplicó el procedimiento.
+- Se preservaron cuatro acordeones, botones, panel lateral, IDs, imágenes y estilos.
+- Respaldo previo: blob `895e83199e2fcf39d85b81f97ff8a067dfa49e5c`; HEAD previo `4bb69513d0a95ade830f73e43e786e6d2b6bf8c7`.
+- QA estático PASS; captura renderizada nueva no ejecutada. El recurso de página 51 sigue como pendiente independiente de MAN-M4-VISUAL-002.
