@@ -119,7 +119,7 @@ const results = [];
         }
 
         const peripheralHeadings = await page.locator('.panel h3').allTextContents();
-        const actualPeripheralOrder = peripheralHeadings.filter(text => /^2\\.3\\.[1-6]\\./.test(text.trim())).map(text => text.trim());
+        const actualPeripheralOrder = peripheralHeadings.filter(text => /^2\.3\.[1-6]\./.test(text.trim())).map(text => text.trim());
         if (JSON.stringify(actualPeripheralOrder) !== JSON.stringify(EXPECTED_PERIPHERAL_ORDER)) {
           failures.push(`${width}px: orden de periféricos incorrecto: ${JSON.stringify(actualPeripheralOrder)}`);
         }
