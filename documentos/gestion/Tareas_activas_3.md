@@ -140,3 +140,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Se mantuvieron dos columnas también en móvil para diagramas de baterías, adaptador/toma y probadores, sin scroll; gap compacto en pantallas pequeñas.
 - CSS `5525587bd8dc6d1caf256a46012e44fd4a6f35cf`, QA `a6d5580077aaf2117c4f4da16a2c9e1d22f2c773`, HTML aria-label `afdc38c16526434859a9e29e3ade3b9b87ee66f7`.
 - Pendiente: nuevo QA Chromium en ocho anchos y revisión de legibilidad a 320/390 px.
+
+
+### MAN-M3-VIS-013 — extractor idempotente
+- Run `48191917665` detectó que el script duplicaba image17 porque comparaba la etiqueta completa y no reconocía `loading=lazy`/decoding. Corregido para detectar la ruta `src` y rechazar solo duplicados reales.
+- Script commit `5a9070e7933e57700e714b47d046ca07f442e8db`; HTML aria-label commit `47b539609cc717948aaad59426d01cc7141a5ffa`.
+- Pendiente nuevo run de extracción y QA.
