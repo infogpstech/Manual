@@ -12434,3 +12434,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Se fijaron filas explícitas para la galería interior escalonada, se mantuvieron dos columnas en móvil para la galería y los diagramas de baterías, y se corrigió el breakpoint de los pasos de encendido para tablet.
 - CSS commits: `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`, `62b82858a1a09668491fc0866ea9ca6aa5ec33d1`, `6fb8081b265f4e73b9d9d7885d0766197858999c`.
 - El primer QA de baterías (`48210569119`) falló en tres viewports; la causa fue una expectativa de dos columnas que no coincidía con la primera regla responsive. Retest posterior pendiente; no declarar aprobado.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — ajuste fino de escala por contexto
+
+- Se aproximaron a la escala fuente las fotografías de recepción (410 px), comunicación (320 px) y relé (240 px); se amplió al 48 % la columna de medios de los pasos dobles de encendido y se mantuvo el límite de 270 px para figuras individuales.
+- CSS commit: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
+- QA renderizado de la versión final pendiente.
