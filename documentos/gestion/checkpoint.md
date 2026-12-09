@@ -3199,3 +3199,12 @@
 - Corregido el título a «3. Recepción y preparación para la instalación» y retirado `m3-tools-module` del wrapper, ya que el estilo de herramientas corresponde ahora a M1.
 - Commit de implementación de contenido: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`; commit documental previo: `e0fda06c3066dbf3b8de5544bde4a9d79ea0ed95`.
 - No se modifica `main`. QA renderizado sigue pendiente de inspección.
+
+
+## MAN-M1-TOOLS-RELOCATION-002 — restauración de escala de materiales — 2026-12-09
+
+- Revisión de dependencias CSS detectó que las tres figuras logísticas habían cambiado de clase `img-m3-materials` a `img-m1-materials`, pero el selector de tamaño máximo (140 px) aún apuntaba a la clase anterior.
+- Actualizado el selector CSS al nuevo contexto M1 para conservar la escala compacta, la proporción y la presentación ya validada de las tres figuras.
+- La verificación automatizada de layout en Chromium ya contempla las tres figuras en M1. No se modifica el contenido ni las imágenes.
+- Commit de implementación de ubicación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`; encabezado M3: `7f53e474d1c49d1552ad50e32dbe45ee4fdcc9bb`.
+- Capturas visuales M1/M3 pendientes de inspección.

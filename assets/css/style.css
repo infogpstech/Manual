@@ -377,9 +377,9 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .img-container.img-testigos-compactos{max-width:560px;margin:12px auto}
 .img-container.img-testigos-compactos img{width:560px;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:8px auto}
 
-/* MAN-M2-M3-IMG-001 — figuras compactas y sin desbordamiento en M3 */
-.img-container.img-m3-materials{width:max-content;max-width:100%;height:auto;margin:8px auto;clear:both}
-.img-container.img-m3-materials img{
+/* MAN-M2-M3-IMG-001 — figuras compactas y sin desbordamiento en M1 */
+.img-container.img-m1-materials{width:max-content;max-width:100%;height:auto;margin:8px auto;clear:both}
+.img-container.img-m1-materials img{
  display:block;
  width:auto;
  height:auto;

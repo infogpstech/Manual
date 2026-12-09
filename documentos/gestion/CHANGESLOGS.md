@@ -12648,3 +12648,6 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 
 
 - Corrección de revisión post-commit: actualizado el H1 de M3 a «3. Recepción y preparación para la instalación» y retirado el wrapper heredado `m3-tools-module`, ya que el catálogo está en M1. No cambia el contenido técnico.
+
+
+- Ajuste responsive MAN-M1-TOOLS-RELOCATION-002: actualizado el selector de las tres imágenes de materiales de `.img-m3-materials` a `.img-m1-materials` para conservar su altura máxima de 140 px después del traslado a M1.
