@@ -2324,3 +2324,5 @@
 - Corrección: script `integrar_infografia_m3.py` ahora detecta por ruta `src` y exige una sola referencia, independientemente de atributos de carga; commit `5a9070e7933e57700e714b47d046ca07f442e8db`.
 - HTML: se añadió etiqueta accesible al grupo de aseguramiento del área, commit `47b539609cc717948aaad59426d01cc7141a5ffa`, para disparar nueva validación con el extractor corregido.
 - QA responsive de pares horizontales y extractor nuevos pendientes.
+
+- Auditoría M3 actualizada con corrección idempotente del extractor en commit `d23eb6db7f091dfb0b17d39e51d374a0c2fdc8d5`.
