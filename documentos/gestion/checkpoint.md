@@ -2677,3 +2677,8 @@
 ### MAN-M3-VISUAL-003 — tarea de seguimiento actualizada (2026-12-08)
 - Tarea añadida en `Tareas_activas_7.md`, commit `6c62b4d9fcc231522cc3c8cad4827dd71a180bc0`.
 - Estado: implementación CSS/HTML aplicada; QA renderizado real pendiente. No cerrar la tarea hasta revisar capturas en escritorio y móvil.
+
+
+### MAN-M3-VISUAL-003 — changelog registrado (2026-12-08)
+- Cambios de presentación registrados en `CHANGESLOGS.md`, commit `178e29b261c13fe99ccd2e69e1fcd027ae227d1b`.
+- La implementación y la documentación de la auditoría/plan/tarea están registradas. Falta QA renderizado y code review final antes de cerrar.
