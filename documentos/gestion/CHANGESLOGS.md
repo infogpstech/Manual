@@ -12289,3 +12289,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `scripts/qa/m2-peripherals.cjs`: la validación distingue el atributo `alt` ausente de `alt=""` válido para imágenes decorativas. Se conserva la validación de carga, dimensiones y proporción de todas las imágenes.
 - QA Chromium M4: PASS, 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 incidencias.
 - QA Chromium M2 inicial: FAIL por la aserción incorrecta de texto alternativo no vacío en tres apariciones del icono decorativo `warning_icon1.png`; no se detectaron imágenes rotas ni overflow. Reejecución pendiente tras corregir la aserción.
+
+
+## 2026-12-09 — MAN-SEQ-M2-M4-001 — ubicación final de periféricos en M7
+
+- `modulos/modulo4.html`: se conserva botón de pánico después de terminales remachables; el bloque de calidad/entrega pasa a 4.4 y sus subsecciones se renumeran.
+- `modulos/modulo7.html`: se incorpora como 7.6 el bloque completo de periféricos correspondiente a la fuente §6.10, después del contenido de señales y relés.
+- Se preservan las 16 imágenes y las explicaciones ampliadas del bloque trasladado.
+- QA M4 verifica ausencia de procedimientos completos de periféricos; nuevo `scripts/qa/m7-peripherals.cjs` valida orden, texto, imágenes y responsive en ocho anchos. Workflow `.github/workflows/qa-visual-manual.yml` incorpora el nuevo QA.

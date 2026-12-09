@@ -217,3 +217,12 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - M4 Chromium: PASS en 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 incidencias. La validación confirma 46 imágenes cargadas, recursos requeridos presentes una sola vez, periféricos en secuencia, botón de pánico completo y previo al apartado 6.10, controles de calidad después de los periféricos, figura de extensión del arnés ausente en M4 (se conserva en M2) y sin overflow.
 - M2 Chromium: el primer recorrido de 8 viewports detectó únicamente un falso positivo del test: tres iconos decorativos `warning_icon1.png` tienen `alt=""`, uso válido cuando la imagen no aporta información adicional al texto. Los recursos cargaron y sus dimensiones renderizadas fueron positivas; no hubo overflow ni fallos en el contenido de extensión del arnés.
 - Ajuste limitado al test: verificar presencia del atributo `alt` en vez de exigir texto no vacío. Pendiente repetir QA y revisar capturas de M2.
+
+
+## Corrección de ubicación tras cotejo del orden global — 2026-12-09
+
+- La ubicación previa en M4 4.4 era prematura: aunque el tema es instalación de periféricos, la fuente sitúa §6.10 en la página 83, después del capítulo de identificación de cables y señales. M7 («Señales y relés») representa esa secuencia en el Manual Web.
+- Se conserva §5.5 botón de pánico en M4 después de terminales remachables (fuente p.55–57). El procedimiento no se mueve junto con los periféricos.
+- Se traslada el bloque §6.10 completo de M4 a M7 7.6, después de 7.1–7.5. Se conservan sus 16 etiquetas de imagen, texto técnico ampliado y subtemas; no se duplica el procedimiento en M4.
+- M4 calidad/entrega se renumera de 4.5 a 4.4. M6 mantiene la referencia de localización durante desmontaje.
+- Evidencia QA previa: M4 PASS 7 viewports para la estructura anterior; no valida la nueva ubicación. El QA actualizado debe comprobar M4 sin periféricos completos y M7 con orden/figuras/texto correctos en ocho viewports.

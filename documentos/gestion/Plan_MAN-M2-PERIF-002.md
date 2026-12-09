@@ -52,3 +52,11 @@ No cerrar la tarea hasta ejecutar los QA focalizados y revisar capturas de M2/M4
 - QA M4: PASS en 7 viewports, 0 incidencias; 46 imágenes verificadas y orden de botón/periféricos/calidad correcto.
 - QA M2: primer recorrido en 8 viewports; estructura, grupos de imágenes, contenido y overflow correctos. El único fallo fue un falso positivo por exigir `alt` no vacío en iconos decorativos con `alt=""`.
 - Se actualizó el test para comprobar presencia del atributo `alt`, admitiendo vacío en imágenes decorativas. Reejecutar M2 y revisar capturas antes del cierre.
+
+
+## Ajuste de ubicación conforme al orden global (2026-12-09)
+
+- La §5.5 de botón de pánico (p.55–57) permanece en M4 después de terminales remachables.
+- La §6.10 de periféricos (p.83 en adelante) se mueve al final de M7, que reúne la secuencia web correspondiente a identificación de cables, señales y relés. El criterio no es solo afinidad temática con instalación: prevalece el orden del manual fuente.
+- Se mantienen las 16 imágenes y todo el contenido ampliado de antena, micrófono, parlante, buzzer y sensores. M4 calidad/entrega pasa a 4.4.
+- QA M4 y QA M7 focalizado deben confirmar ubicación única, orden, texto, imágenes y responsive antes del cierre.

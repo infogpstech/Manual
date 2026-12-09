@@ -483,6 +483,16 @@ jobs:
             if(results.some(r=>r.httpStatus!==200||r.brokenImages.length||r.missingAlt.length||r.horizontalOverflow||r.pageErrors.length||r.m7ImageSequences!==4||r.sequenceLayouts.some((s,i)=>s.count!==[4,3,2,4][i]||s.direction!==(r.viewportWidth<=850?'column':'row')||s.scrollWidth>s.clientWidth+1||s.rects.some((box,j)=>j>0&&(r.viewportWidth<=850?box.top<=s.rects[j-1].top:box.top<s.rects[j-1].top-8))||(i===1&&r.viewportWidth>850&&(s.rects[1].top<=s.rects[0].top||s.rects[2].top<=s.rects[0].top))||!s.hintPresent||s.hint!=='none')||r.fordCompositionCount!==1||r.fordLegacyCount!==0||r.volvoFigureCount!==2||r.relayFusePhotoCount!==0||r.fordFuseboxWrongCount!==0||r.hondaFuseboxCount!==1||r.z125FigureCount!==1||r.epcIconCount!==2||r.z125HeadingCount!==1||r.z125NestedInList||!(r.volvoHeadingTop<r.kiaHeadingTop)||r.volvoDistributionNaturalWidth!==432||r.volvoDistributionWidth>432||!r.epcIcon?.loaded||r.warningIcon?.ratioError>0.02)) process.exitCode=1;
           })().catch(error=>{console.error(error);process.exitCode=1;});
           NODE
+      - name: Verificar orden, contenido e imágenes de periféricos M7
+        run: node scripts/qa/m7-peripherals.cjs
+      - name: Publicar evidencia focalizada de periféricos M7
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-m7-peripherals-${{ github.run_number }}
+          path: resultados-qa-m7-peripherals/
+          if-no-files-found: error
+          retention-days: 14
       - name: Publicar capturas e informe M7
         if: always()
         uses: actions/upload-artifact@v4

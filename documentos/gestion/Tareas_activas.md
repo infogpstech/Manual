@@ -363,3 +363,10 @@
 - M4: QA Chromium PASS en 7 anchos (320–1440 px), 0 incidencias. Se verificaron 46 imágenes, orden de secciones, integridad del procedimiento de botón de pánico y periféricos, ausencia de duplicación de la figura de puntos de conexión y overflow.
 - M2: el primer QA Chromium recorrió 8 anchos y confirmó estructura, contenido de extensión del arnés, grupos de modelos y ausencia de overflow. Falló únicamente por una aserción que rechazaba `alt=""` en iconos decorativos; no corresponde a imágenes sin atributo ni a recursos rotos.
 - Test corregido para aceptar texto alternativo vacío solo cuando el atributo está presente. Pendiente repetir QA M2 y revisar capturas; tarea permanece abierta.
+
+
+### MAN-SEQ-M2-M4-001 — corrección de secuencia fuente y ubicación M7 (2026-12-09)
+- La comparación de páginas fuente 55–57 y 83 confirma que §5.5 botón de pánico va después de terminales remachables, mientras §6.10 periféricos aparece después del capítulo de identificación de cables. Por correspondencia temática y secuencial, los periféricos se trasladan al cierre de M7 (7.6), no se dejan en M4.
+- M4 conserva botón de pánico en 4.3 y calidad/entrega se renumera a 4.4.
+- M7 recibe íntegro el bloque de periféricos: 16 imágenes y explicaciones ampliadas preservadas.
+- QA M4 y nuevo QA M7 actualizados; pruebas Chromium y revisión de capturas pendientes. No cerrar hasta PASS y revisión visual.

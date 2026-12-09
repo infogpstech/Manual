@@ -2442,3 +2442,21 @@
 - QA M2 ejecutó los 8 viewports y confirmó estructura, grupos de modelos y ausencia de overflow; el único fallo fue que el validador exigía texto alternativo no vacío incluso para iconos decorativos `warning_icon1.png` con `alt=""` intencional.
 - Corrección del test: ahora exige que todas las imágenes tengan atributo `alt`, pero permite valor vacío en imágenes decorativas. No se modifica el contenido publicado ni se oculta ningún error de carga.
 - Próximo paso: repetir QA M2 y revisar su evidencia visual; mantener MAN-SEQ-M2-M4-001 abierto hasta confirmar el resultado.
+
+
+## Corrección de ubicación según secuencia completa de la fuente (2026-12-09)
+
+- La página 55 inicia §5.5 «Botón de Pánico» después del contenido de terminales remachables; se conserva ese procedimiento en M4, después de 4.3.
+- La página 83 inicia §6.10 «Periféricos Adicionales», después del desarrollo del capítulo 6 (identificación de cables, señales y circuitos). En la arquitectura web, ese bloque corresponde al cierre de M7 «Señales y relés», no a M4.
+- Se mueve íntegramente el bloque 4.4 desde M4 al nuevo acordeón 7.6 en M7. Se conservan las 16 referencias de imagen, las ampliaciones técnicas, compatibilidad, conexiones, ubicación y sensores. No se resume ni elimina contenido.
+- M4 queda con botón de pánico en 4.3 y estándares de calidad/entrega en 4.4; se actualizan las referencias 4.5.x a 4.4.x.
+- QA M4 se ajusta para verificar el botón en M4 y ausencia de procedimientos completos de periféricos. Nuevo QA focalizado M7 verifica secuencia fuente, 16 imágenes, integridad del texto y responsive en 8 viewports.
+- Se conserva en M6 la referencia funcional distinta para localizar el GPS durante desmontaje.
+- Estado: implementación aplicada; ejecución de QA M4/M7 y revisión de capturas pendiente.
+
+
+### Respaldos previos a la corrección de ubicación M7 (blob SHA)
+- `modulos/modulo4.html`: `e81d2bfe1dcbd35c4ee85ef202f98765440b01a2`
+- `modulos/modulo7.html`: `0a8cb9128ac00a102de4ec7a36b058626d47a79a`
+- `scripts/qa/m4-visual-layout.cjs`: `c4e28e3aaab53d8f6e4a4f39afeb69914f7ab78f`
+- `.github/workflows/qa-visual-manual.yml`: `83fac8b0049a13de9fbd3d8fc9602651cef4a753`
