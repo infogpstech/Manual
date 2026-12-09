@@ -2743,3 +2743,7 @@
 - Se retiró también un comentario de cotejo interno del HTML; la trazabilidad permanece en los registros de gestión.
 - HTML commit: `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`; blob previo `110d4ad921016864912e96f0e9116752432af842`; blob nuevo `1b609360167932bc8f6dbc83f62d20be268ea60b`.
 - No se alteraron imágenes, botones, acordeones ni panel lateral.
+
+
+### MAN-M3-VISUAL-003 — referencias editoriales registradas
+- Limpieza de pies de imagen y texto visible registrada en `CHANGESLOGS.md`, commit `8398e0173856c488c73b716f17200828349239b0`.
