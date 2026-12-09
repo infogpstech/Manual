@@ -980,12 +980,12 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m3-battery-diagram-pair{grid-template-columns:minmax(0,1.74fr) minmax(0,1fr)!important;gap:8px;justify-items:stretch}
  .manual-layout .m3-battery-diagram-pair .img-container:first-child{width:100%;max-width:265px}
  .manual-layout .m3-battery-diagram-pair .img-container:last-child{width:100%;max-width:152px}
- .procedure-steps>li:nth-child(odd){grid-template-columns:minmax(0,1fr)}
- .procedure-steps>li:nth-child(odd) .procedure-step__media,
- .procedure-steps>li:nth-child(odd) .procedure-step__text{grid-column:1;grid-row:auto}
  .procedure-step__media--stacked{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%}
 }
 @media(max-width:700px){
+ .procedure-steps>li:nth-child(odd){grid-template-columns:minmax(0,1fr)}
+ .procedure-steps>li:nth-child(odd) .procedure-step__media,
+ .procedure-steps>li:nth-child(odd) .procedure-step__text{grid-column:1;grid-row:auto}
  .m3-tester-photo-pair{gap:8px}
  .m3-tester-photo{max-width:none}
  .img-container.m3-client-communication{width:min(100%,360px);margin:14px auto 20px}
