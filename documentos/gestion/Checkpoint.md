@@ -66,3 +66,13 @@
 - **CI de GitHub:** al momento del cierre, los flujos de QA visual responsive, conformidad HTML5, QA visual M1 y extracción de fuentes se encontraban queued/pending; resultados aún no disponibles.
 - **Pendiente:** inspección visual real del módulo 2 en navegador y seguimiento de los flujos CI; no se declara aprobación visual.
 - **Siguiente paso de continuidad:** completar auditoría visual del resto del módulo 2, comenzando por el apartado siguiente a §2.3, y verificar los resultados CI pendientes antes de cerrar visualmente el módulo.
+
+
+## Continuidad — MAN-M2-OTHER-PINS-TABLE-001 (auditoría)
+- **HEAD de partida:** `4b140334395d80d5ef7709a5227569c434849528`.
+- **Tarea:** convertir «Otros pines del conector» en una tabla técnica más compacta y visual.
+- **Respaldo previo a implementación:** `modulos/modulo2.html` blob `213a1c5847610e3b2fdf53bc99e80d2bb874a9de`; `assets/css/style.css` blob `0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`.
+- **Cotejo:** página 12 de `documentos/fuentes/manual/manual.html`; el subtítulo «Otros pines» y sus descripciones ampliadas son contenido web complementario, no se confunden con la tabla fuente.
+- **Alcance:** convertir las once viñetas actuales en tabla de cuatro columnas, preservando textos, orden y agrupación de pines 9–10; no retirar las menciones de pines repetidos porque contienen notas adicionales.
+- **Estilo:** tabla exclusiva, compacta, encabezado contrastante, filas alternas, números destacados, tipografía y padding reducidos; responsive sin scroll horizontal.
+- **Estado:** auditoría registrada; implementación pendiente. La rama protegida `main` no se modifica.

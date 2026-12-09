@@ -144,3 +144,18 @@
 - **CI de GitHub al cierre del registro:** QA visual responsive, conformidad HTML5, QA visual M1 y extracción de fuentes estaban en cola/pendiente; no se consideran aprobados hasta que finalicen.
 - **Prueba visual manual:** pendiente; no se declara verificación de render en navegador ni aprobación visual multi-viewport.
 - **Commits:** auditoría `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`; implementación inicial `d7a8e364bfab87343458590646ba3d5ddea9b522`; hallazgo de revisión `ef1ba726d93851b4a9ec5a146e28ef373719c610`; corrección `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.
+
+
+### MAN-M2-OTHER-PINS-TABLE-001 — auditoría previa
+
+- **Módulo/sección:** Módulo 2, serie GV300, apartado «Otros pines del conector».
+- **Archivo y ubicación:** `modulos/modulo2.html`, bloque iniciado por el encabezado `<h4>Otros pines del conector</h4>` (bloque de lista inmediatamente anterior a la figura del arnés GV300).
+- **Respaldo previo obligatorio:** `modulos/modulo2.html` blob `213a1c5847610e3b2fdf53bc99e80d2bb874a9de`; `assets/css/style.css` blob `0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`. Estos blobs representan el estado íntegro anterior a la implementación.
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 12. La página fuente muestra la tabla «Pines que se utilizan comúnmente»; no contiene un subtítulo independiente «Otros pines». Por ello, el contenido complementario existente en la web se conserva íntegro y no se atribuye como texto fuente.
+- **Hallazgo de estructura:** el apartado web presenta once viñetas con identificaciones de pin, color, señal y explicación. Seis entradas describen terminales adicionales (4, 5, 7, 12, 15 y 16); otras entradas vuelven a mencionar funciones ya recogidas en la tabla anterior (8, 9–10, 11, 13 y 14). No se elimina esa información repetida porque aporta descripciones y observaciones adicionales que deben mantenerse.
+- **Hallazgo visual:** la lista no permite comparar rápidamente número, color, señal y función entre conductores; su formato vertical ocupa más espacio y no sigue el tratamiento tabular de la sección precedente.
+- **Tarea ejecutable:** convertir las once entradas existentes en una tabla semántica compacta de cuatro columnas (Pin, Color, Señal/función y Descripción/observación), sin omitir ni resumir las explicaciones. Agrupar los pines 9 y 10 en una misma fila como en la viñeta original. Mantener el orden actual.
+- **Estilo propuesto:** clase exclusiva `.m2-other-pins-table`; encabezado contrastante, numeración de pin visualmente destacada, filas alternas, bordes discretos, espaciado reducido y ajuste de texto. Distribución fija adaptable a móviles sin ancho mínimo ni scroll horizontal.
+- **Dependencias/impacto:** solo el bloque HTML de esta lista y reglas CSS específicas de M2. La figura GV300 posterior, el apartado GV58LAU, imágenes y demás contenido no deben cambiar.
+- **Pruebas previstas:** conteo de las once entradas, verificación de textos y orden, integridad de referencias de imagen, llaves CSS balanceadas y diff contra los blobs de respaldo. No se declarará prueba visual de navegador si no se ejecuta.
+- **Estado:** auditoría concluida; implementación pendiente.

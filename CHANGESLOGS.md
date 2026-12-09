@@ -572,3 +572,10 @@
 - Commits: auditoría `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`; implementación `d7a8e364bfab87343458590646ba3d5ddea9b522`; hallazgo `ef1ba726d93851b4a9ec5a146e28ef373719c610`; corrección `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.
 - Flujos CI de QA responsive, conformidad HTML5, QA visual M1 y extracción de fuentes quedaron queued/pending al consultar; no se reportan como aprobados.
 - Revisión visual manual del navegador pendiente.
+
+
+## 2026-12-09 — MAN-M2-OTHER-PINS-TABLE-001 / auditoría
+- Se auditó «Otros pines del conector» en `modulos/modulo2.html` contra la página 12 de `documentos/fuentes/manual/manual.html`.
+- Se identificaron once viñetas; se preservarán sus textos, orden y agrupación de los pines 9–10. Las referencias repetidas a pines ya descritos se mantienen porque incluyen observaciones adicionales.
+- Se respaldaron antes de la implementación los blobs de `modulos/modulo2.html` (`213a1c5847610e3b2fdf53bc99e80d2bb874a9de`) y `assets/css/style.css` (`0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`).
+- Implementación pendiente: tabla compacta y responsive con estilos exclusivos del apartado.
