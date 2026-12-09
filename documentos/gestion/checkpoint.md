@@ -2805,3 +2805,13 @@
 
 ### MAN-M3-VISUAL-003 — plan de revalidación
 - `Plan_MAN-M3-SOURCE-SEQ-004.md` incorpora la revalidación del workflow de extracción y del QA M3 tras consolidar los selectores; commit `c64ec6fa8a6496b40f961731e5e36fc5a880530b`.
+
+
+### MAN-M3-VISUAL-003 — revalidación final M3
+- Auditoría registra la reejecución sobre CSS consolidado: `Auditoria_MAN-M3-SOURCE-SEQ-004.md`, commit `2ca6fcff95b09b2bfa779e711c10a378ad243a88`.
+- Integración M3 en workflow de extracción: `integrar_infografia_m3.py`, `integrar_imagenes_recepcion_m3.py`, `integrar_imagenes_seguridad_m3.py` e `integrar_imagenes_vectoriales_m3.py` finalizaron PASS/validaciones PASS.
+- QA de imágenes M3: run `48212333108`, job `147991426294`, PASS en 7 viewports.
+- QA secuencia/composición: run `48212333108`, job `147991426147`, PASS en 390/768/1366 px.
+- CSS parser run `48212190295` PASS; HTML5 run `48212333211` PASS.
+- El workflow global de extracción falló después en el script de M11 ST-907, que indica que conserva la figura ya validada; no es un fallo de M3. Suite global responsive y axe-core seguían en ejecución.
+- CSS consolidado: blob `7c6438543cb786f2797a7dec37686f7d2f675bdb`; HTML: blob `4166b260b3e983cd2f26af112a90e4bf28cc5a76`.
