@@ -170,3 +170,5 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Se corrigió la explicación del micrófono para no mencionar «Parte VI» dentro del manual publicado y se eliminaron etiquetas editoriales «Referencia de la fuente/material fuente» en el contenido visible.
 - HTML: commit `42d89d67faea423e2bd958328dfce43a49803fa8` (reordenamiento) y `cb842835c6b05c1061c9064dd2bc05a224747824` (redacción).
 - Pendiente: comparar visualmente la sección completa con las páginas originales 83–90 y ejecutar QA Chromium responsive; no cerrar hasta confirmar orden, imágenes, anclajes y ausencia de regresiones.
+
+- QA complementario: `scripts/qa/m2-peripherals.cjs` ahora valida la secuencia 2.3.1–2.3.6 y captura el micrófono bajo el nuevo encabezado 2.3.2; commits `c576c1762ca4d702a4ed66744996c99cf8801ee0`, `079981be8a17d71c44da0cac158d789da1cd1213`, `73a43827911eebf787447fea9b8cf7296cbe7c0f`. Se limpian también los aria-labels editoriales del HTML, commit `6cf3cc752e729278d76917a0b7a531f081cae28e`. Primera ejecución anterior detectó dos fallos por selector de micrófono desactualizado; corregidos en QA. Nueva ejecución run `48195173669` pendiente.
