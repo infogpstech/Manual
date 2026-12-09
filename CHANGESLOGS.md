@@ -1,3 +1,9 @@
+## 2026-12-09 — MAN-M2-CONTEXT-001 / auditoría y norma CONTEXT-001
+- Se crea `documentos/gestion/Norma_contextual_contenido.md`, que establece la obligación de corregir la ubicación de contenido fuera de su tema, integrarlo con la explicación existente y ajustar su numeración.
+- Auditoría del módulo 2 contra `documentos/fuentes/manual/manual.html`, páginas 9–10: se registran omisiones de introducción y síntesis de capacidades, jerarquía incorrecta de unidades descontinuadas y duplicación del GMT100 entre las imágenes 1 y 2.
+- Se documenta antes de la implementación la justificación para retirar `m1_modelos_de_gps_y_sus_funciones_2.png`, pues la imagen compuesta 1 ya contiene el GMT100.
+- Implementación pendiente; no se modifica todavía el contenido productivo ni los recursos.
+
 ## 2026-12-09 — MAN-M1-STRUCT-001
 - `modulos/modulo1.html`: se trasladó «Redes de comunicación vehicular: CAN Bus» desde §1.1 Presaberes a §1.2 Fundamentos de Electrónica Vehicular, entre los apartados 1.2.7 y 1.2.9.
 - El apartado CAN queda numerado como 1.2.8; «Ubicación orientativa de los componentes eléctricos» pasa de 1.2.8 a 1.2.9.
