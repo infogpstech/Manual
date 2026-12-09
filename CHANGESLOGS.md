@@ -587,3 +587,11 @@
 - `assets/css/style.css`: se añadió `.m2-other-pins-table`, con encabezado oscuro, badges numéricos, filas alternas, padding compacto y reglas móviles. No se fuerza ancho mínimo ni desplazamiento horizontal.
 - Se verificó la integridad de las referencias de imágenes del módulo contra el respaldo previo.
 - Validación estática: PASS. Revisión visual en navegador pendiente.
+
+
+## 2026-12-09 — MAN-M2-OTHER-PINS-TABLE-001 / Code Review y cierre
+- Code Review estático: PASS; sin blocking issues. El diff productivo se limita al apartado «Otros pines del conector» y sus estilos específicos.
+- Pruebas estáticas: 11 filas, 4 encabezados, 11 descripciones completas, agrupación 9–10 y 14 referencias de imagen sin cambios; CSS balanceado.
+- GitHub Actions: QA responsive, conformidad HTML5 y QA visual M11 queued; extracción de fuentes pending al momento de la consulta.
+- Render real en navegador pendiente; no se declara aprobación visual.
+- Commit de implementación: `b7adc7799f232ded1de1e46d826bb89c245b029d`.

@@ -170,3 +170,16 @@
 - **Validación estática:** PASS — encabezado único, once filas, cuatro columnas, once descripciones conservadas, agrupación 9–10, lista retirada, estilo específico y regla móvil presentes, CSS balanceado.
 - **Prueba visual:** no se ejecutó navegador real; la validación visual en móvil/escritorio queda pendiente.
 - **Archivos productivos:** `modulos/modulo2.html` y `assets/css/style.css`. También se actualizan auditoría, checkpoint y changelog.
+
+
+#### Cierre Code Review — MAN-M2-OTHER-PINS-TABLE-001
+
+- **Commit de implementación:** `b7adc7799f232ded1de1e46d826bb89c245b029d`.
+- **Resultado de revisión del diff:** PASS; el cambio productivo se limita al bloque «Otros pines del conector» y a su clase CSS específica. El resto de cambios son los registros de auditoría, checkpoint y changelog solicitados.
+- **Contenido:** once filas y cuatro encabezados; se conservan las once descripciones, su orden y la agrupación 9–10. No se alteró el contenido del pie de figura del arnés ni el resto de la sección.
+- **Integridad visual:** 14 referencias de imagen antes y después, sin cambios.
+- **Responsive:** tabla de ancho disponible, distribución fija, ajuste de texto y reducción de padding/tipografía en móvil; no se establece ancho mínimo para la tabla ni scroll horizontal.
+- **Clasificación:** Blocking issues: ninguno detectado en revisión estática. Non-blocking: falta validación visual real en navegador, especialmente en móvil estrecho. Nitpicks: ninguno que requiera cambio adicional.
+- **Pruebas estáticas:** PASS — estructura, filas, encabezados, contenido, CSS balanceado e integridad de imágenes.
+- **GitHub Actions:** QA visual responsive, conformidad HTML5 y QA visual M11 en cola; extracción de fuentes pendiente. No se marcan como aprobados.
+- **Estado:** implementación y Code Review estático aprobados; verificación visual en navegador pendiente.

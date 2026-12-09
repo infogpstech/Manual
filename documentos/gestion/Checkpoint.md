@@ -86,3 +86,16 @@
 - **Estilo:** encabezado oscuro, badges numéricos, filas alternas y espaciado compacto; responsive con ajuste de texto, sin ancho mínimo ni scroll horizontal forzado.
 - **Pruebas estáticas:** PASS — once filas, cuatro encabezados, once descripciones originales, referencias de imágenes idénticas (14), CSS balanceado.
 - **Pendiente:** prueba visual de navegador en escritorio y móvil. La rama base main permanece intacta.
+
+
+## Cierre técnico — MAN-M2-OTHER-PINS-TABLE-001
+- **Commit de auditoría:** `ec0b47f9cc4c427b39cd611393c132fcb1b6df00`.
+- **Commit intermedio preservado:** `22edd3477a63c909613d569cf9ba9fa6644a583b`, que actualizó el pie de figura del arnés; no fue sobrescrito.
+- **Commit de implementación:** `b7adc7799f232ded1de1e46d826bb89c245b029d`.
+- **Respaldos anteriores:** HTML `213a1c5847610e3b2fdf53bc99e80d2bb874a9de`; CSS `0a2963c6bf0b7d118f267a07f2608e2d695b0d3a`.
+- **Code Review:** PASS estático; sin blocking issues. Se revisó el diff completo y se confirmó que la modificación productiva se limita a la lista y estilos de esta tabla.
+- **Validación estática:** PASS — 11 filas, 4 encabezados, 11 descripciones conservadas, agrupación de pines 9–10, 14 referencias de imágenes idénticas y CSS balanceado.
+- **CI:** QA responsive, conformidad HTML5 y QA visual M11 queued; extracción de fuentes pending al consultar. Sin resultados de aprobación todavía.
+- **Prueba visual de navegador:** pendiente. No se declara validación visual en dispositivos reales.
+- **Rama:** `redesign/manual-ux-2026-11-30`. La rama protegida `main` no se modificó.
+- **Siguiente paso:** continuar con el siguiente apartado del módulo 2 después de cerrar la inspección visual de esta tabla cuando se disponga del render del navegador/CI.
