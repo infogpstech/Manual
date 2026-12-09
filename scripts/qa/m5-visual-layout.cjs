@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path');const {chromium}=require('playwright');
 const WIDTHS=[320,360,390,430,768,1024,1440],OUT=path.join(process.cwd(),'resultados-qa-m5-visual');
 const EXPECTED_HEADINGS=['5.1. Medidas de Seguridad Personal y Vehicular','5.2. Prevención de Accidentes','5.3. Prevención de Cortocircuito y Manejo de Herramientas'];
-const EXPECTED_IMAGES=17,failures=[],results=[];
+const EXPECTED_IMAGES=16,failures=[],results=[];
 const normalize=s=>(s||'').replace(/\s+/g,' ').trim();
 (async()=>{fs.mkdirSync(OUT,{recursive:true});const browser=await chromium.launch({headless:true});try{for(const width of WIDTHS){const page=await browser.newPage({viewport:{width,height:1000},deviceScaleFactor:1}),pageErrors=[],consoleErrors=[];page.on('pageerror',e=>pageErrors.push(e.message));page.on('console',m=>{if(m.type()==='error')consoleErrors.push(m.text())});try{
 const response=await page.goto('http://127.0.0.1:4173/modulos/modulo5.html',{waitUntil:'networkidle',timeout:60000});if(response?.status()!==200)failures.push(width+'px: HTTP '+response?.status());

@@ -3235,3 +3235,6 @@
 - Backups: M5 `e9f79d106d664a7a7232f41ae04163b039d90ab4`; M7 `d389d52c87faba67c525a59fa073ee2c212e8dfc`; M3 `0271c8d1e0c935d90c1af0df9af4deb4e254dbc0`; CSS `8d42d4af2896706ef0758d0a25352dc750089d6d`; integrador `9c65b95d612583ae730e39466379431809401441`; workflow extracción `09fcb76be3941b76eee2f3cd6f21b37473abda1f`; workflow QA `1fc7f451f2afc80ef33864b8ef69d0d63286b9dd`.
 - Fases: corrección M5; selección de relé en M7; encabezado M3; integrador; extracción dirigida de fuentes; QA Chromium M5; code review y cierre.
 - Estado: documentación de inicio registrada; implementación pendiente.
+
+
+- MAN-M5-CLOSE-001: corrección del umbral del inventario en el test focalizado tras consolidar el aviso global de batería: M5 queda con 16 etiquetas img (14 imágenes de contenido + 2 iconos de advertencia), tres acordeones/tres paneles y dos avisos. No se eliminó ninguna figura fuente; se retiró únicamente el icono duplicado del aviso global consolidado en 5.2.

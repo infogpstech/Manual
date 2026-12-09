@@ -393,3 +393,7 @@
 - Se confirmó que M7 presenta imágenes de relés de 12 V/24 V pero carece del criterio textual de selección según voltaje de la fuente p.35.
 - Se detectó H1 M3 desactualizado tras la reubicación del catálogo de herramientas; esto provoca un falso fallo en el integrador heredado.
 - Se registraron respaldos exactos por SHA en la auditoría y checkpoint. No se modificó contenido productivo en esta fase.
+
+
+## 2026-12-09 — MAN-M5-CLOSE-001 · precisión del inventario QA
+- El test focalizado se ajusta a 16 etiquetas img vigentes: al consolidar la advertencia global de batería en 5.2 se elimina su segundo icono duplicado, no una figura de contenido. Se conservan 14 imágenes de contenido y dos iconos de aviso.
