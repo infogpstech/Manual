@@ -12501,3 +12501,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Cambio limitado al texto del procedimiento. No se modificaron imágenes, CSS, botones, acordeones ni panel lateral.
 - Respaldo HTML previo: blob `aac6e22c683e518904590b4479176799750d4f4f`.
 - Estado: implementación aplicada; revisión focalizada de diff y estructura registrada en el checkpoint.
+
+
+#### Verificación posterior — 2026-12-09
+- Commit de implementación: `113b1365a755ebd4cff615dae95c073ce6601229`.
+- Revisión estática del párrafo publicado: PASS. Se verificó presencia única de los tres escenarios (dos pulsaciones, una pulsación y activación solo con motor en marcha), referencia al procedimiento del fabricante para la variante exacta y comprobación de testigos.
+- Integridad del módulo: PASS. Se conservaron los tres acordeones existentes, el panel lateral y la figura Smart Key; no se modificaron CSS, imágenes ni estructura de controles.
+- No se ejecutó una nueva captura visual ni una suite de navegador: el cambio es exclusivamente textual y no altera la presentación. El QA visual M3 anterior sigue siendo válido para los elementos visuales sin cambios.
+- Estado: DISCREPANCIA SMART KEY CERRADA. MAN-M3-IGNITION-CLARIFICATION-001 COMPLETADA.

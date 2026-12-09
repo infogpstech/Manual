@@ -160,3 +160,11 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Respaldo íntegro previo: blob `aac6e22c683e518904590b4479176799750d4f4f`. Diff previsto y aplicado: sustitución de una oración por una explicación de alcance equivalente; sin modificación de medios, secuencia visual, CSS ni controles.
 - Resultado: discrepancia editorial Smart Key resuelta según la aclaración expresa del responsable. No se afirma que todos los modelos sigan el mismo patrón.
 - QA posterior al cambio: revisión estática de HTML, unicidad de la frase nueva, preservación de las figuras y controles; inspección visual de navegador no ejecutada en esta operación.
+
+
+#### Verificación posterior — 2026-12-09
+- Commit de implementación: `113b1365a755ebd4cff615dae95c073ce6601229`.
+- Revisión estática del párrafo publicado: PASS. Se verificó presencia única de los tres escenarios (dos pulsaciones, una pulsación y activación solo con motor en marcha), referencia al procedimiento del fabricante para la variante exacta y comprobación de testigos.
+- Integridad del módulo: PASS. Se conservaron los tres acordeones existentes, el panel lateral y la figura Smart Key; no se modificaron CSS, imágenes ni estructura de controles.
+- No se ejecutó una nueva captura visual ni una suite de navegador: el cambio es exclusivamente textual y no altera la presentación. El QA visual M3 anterior sigue siendo válido para los elementos visuales sin cambios.
+- Estado: DISCREPANCIA SMART KEY CERRADA. MAN-M3-IGNITION-CLARIFICATION-001 COMPLETADA.

@@ -2912,3 +2912,12 @@
 - Archivos de gestión actualizados: tarea, plan, auditoría, changelog y este checkpoint. No se alteran los registros previos.
 - No se modificaron botones, acordeones, panel lateral, CSS ni imágenes. `main` permanece fuera del alcance.
 - Estado: aclaración incorporada; comprobaciones focalizadas de HTML y diff se ejecutan antes de confirmar el commit final.
+
+
+### Resultado final MAN-M3-IGNITION-CLARIFICATION-001 — 2026-12-09
+- Commit de implementación: `113b1365a755ebd4cff615dae95c073ce6601229`.
+- Verificación estática PASS: los tres comportamientos están presentes una sola vez; se conserva la indicación OEM y la comprobación del tablero.
+- Integridad PASS: tres acordeones, panel lateral e imagen Smart Key preservados. Sin cambios de CSS, imágenes ni controles.
+- No se ejecutó un nuevo render visual ni una suite de navegador porque el cambio es solo textual; las pruebas visuales anteriores siguen aplicando a los elementos no modificados.
+- Estado: discrepancia Smart Key resuelta y tarea completada. HEAD antes del checkpoint final: `113b1365a755ebd4cff615dae95c073ce6601229`.
+- `main` no fue modificada.
