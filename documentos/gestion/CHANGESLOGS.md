@@ -12417,3 +12417,13 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Respaldos: `2c4eb83d75e6a5868de55e1e4e1fdaf427280851`, `9d91617695afc9544d39e71fc1656d4506a86d1b`.
 - Commits: `77dbbcad59d9a5ae8417fab9936347b1aec0b6c2`, `8df0fdc2d7b0e3b35a3473c167f52527eead740f`, `58dceeedb2667a280dd58dfcf397b84f8ea73a59`.
 - QA visual pendiente. Se registra la contradicción de la fuente sobre Smart Key (una pulsación en texto y dos en la secuencia ilustrada) para confirmación.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — fidelidad visual de imágenes
+
+- `assets/css/style.css`: se ajustó la distribución alternada de imágenes del procedimiento de encendido; se reprodujo la secuencia diagonal de inspección interior; se limitaron las vistas exteriores; se alineó a la derecha la fotografía de comunicación y la referencia del relé; se diferenciaron dimensiones de diagramas de baterías, tablero, adaptadores y fotografías del probador. Se ampliaron los límites de las láminas de identificación, aseguramiento, inspección y funciones.
+- `modulos/modulo3.html`: los formularios, infografías y testigos se marcaron para evitar el redimensionamiento dinámico global; se añadieron clases específicas a la fotografía de comunicación y a la figura del relé.
+- Se conservaron recursos, orden y contenido textual. No se modificaron botones, acordeones ni panel lateral.
+- Respaldos: HTML blob `f1492f184fdc7ab57fc635c148e3cff74fd6c8b2`; CSS blob `81470f1b1602f8550ff8e1d8522c35bf33ebe3f8`.
+- Commits: CSS `aee4880eec2871802446066c9c4a33c2472c0aba`; HTML `eddac2c7f5f601e9024aadb61351a3bb626313b2`.
+- QA visual de navegador móvil/escritorio pendiente; no declarar PASS hasta inspeccionar capturas renderizadas.
