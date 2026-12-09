@@ -2326,3 +2326,5 @@
 - QA responsive de pares horizontales y extractor nuevos pendientes.
 
 - Auditoría M3 actualizada con corrección idempotente del extractor en commit `d23eb6db7f091dfb0b17d39e51d374a0c2fdc8d5`.
+
+- QA M3 complementario actualizado: `scripts/qa/m3-image-layout.cjs` ahora exige que los dos probadores estén en la misma fila y dos columnas también en móvil, commit `9403388e7e98dcd01c5554ebcc4c39080e25f73f`. HTML agrega etiqueta accesible al par de probadores, commit `38317466bdf1db3191e305ea18b39ef86bc3b721`.
