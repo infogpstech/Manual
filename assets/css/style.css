@@ -987,3 +987,58 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .img-container.m3-client-communication{width:min(100%,320px);margin:14px auto 20px}
  .img-container.m3-relay-selection{margin:14px auto 18px}
 }
+
+
+/* MAN-M3-PAPER-FORMS-001 — órdenes en formato de hoja completa y legible */
+.img-container.img-formulario-orden.img-orden-instalacion,
+.img-container.img-formulario-orden.img-orden-trabajo{
+ box-sizing:border-box;
+ display:block;
+ width:100%;
+ max-width:780px;
+ margin:24px auto;
+ padding:clamp(6px,1.2vw,12px);
+ border:1px solid #d1d5db;
+ border-radius:3px;
+ background:#fff;
+ box-shadow:0 2px 8px rgba(0,0,0,.10);
+ text-align:center
+}
+.img-container.img-formulario-orden.img-orden-instalacion img,
+.img-container.img-formulario-orden.img-orden-trabajo img{
+ display:block;
+ width:100%;
+ max-width:none;
+ height:auto;
+ max-height:none;
+ margin:0 auto;
+ object-fit:contain
+}
+.img-container.img-formulario-orden.img-orden-instalacion .image-zoom-link,
+.img-container.img-formulario-orden.img-orden-trabajo .image-zoom-link{
+ display:inline-block;
+ margin:10px auto 2px;
+ padding:6px 10px;
+ border:1px solid #d1d5db;
+ border-radius:4px;
+ color:#344054;
+ background:#fff;
+ font-size:.875rem;
+ text-decoration:underline;
+ text-underline-offset:2px
+}
+@media(max-width:700px){
+ .img-container.img-formulario-orden.img-orden-instalacion,
+ .img-container.img-formulario-orden.img-orden-trabajo{
+  width:100%;
+  max-width:100%;
+  margin:18px auto;
+  padding:6px
+ }
+ .img-container.img-formulario-orden.img-orden-instalacion img,
+ .img-container.img-formulario-orden.img-orden-trabajo img{
+  width:100%;
+  max-width:100%;
+  max-height:none
+ }
+}
