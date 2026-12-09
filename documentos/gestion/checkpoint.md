@@ -2374,3 +2374,11 @@
 - Script actualizado para comprobar el orden 2.3.1–2.3.6 y el nuevo encabezado del micrófono; expresión regular corregida y selector del aria-label del sensor alineado. Commits QA `c576c1762ca4d702a4ed66744996c99cf8801ee0`, `079981be8a17d71c44da0cac158d789da1cd1213`, `73a43827911eebf787447fea9b8cf7296cbe7c0f`.
 - HTML actualiza aria-labels sin referencias editoriales, commit `6cf3cc752e729278d76917a0b7a531f081cae28e`.
 - Nueva ejecución `48195173669` en cola; pendiente resultado y revisión de capturas antes de cerrar MAN-M2-PERIF-002.
+
+
+## Checkpoint MAN-M3-ORIGINAL-TESTER-002 — fotos originales integradas (2026-12-08)
+- Workflow run `48195018781` validó los medios originales image19/image18, los copió al repositorio y reemplazó los dos SVG de p.34. El commit automático del paso 32 ya está en la rama.
+- Assets verificados en GitHub: `m3_probador_luz_tenue_fuente.png` (blob `718db5d2b7ee8c56851086a07c0836124656233d`) y `m3_probador_luz_intensa_fuente.png` (blob `31b736f81c47c7cf89495bba79455f5c1972cd07`). HTML referencia ambas en orden tenue → intensa.
+- El workflow falló después en el script de recepción/identidad por rutas de gestión inexistentes (`Auditoría.md`, `Tareas_activas_6.md`, `Plan_implementacion_UX058.md`). Se corrigieron a los registros vigentes M3 en script commit `4ff4e51f777c9d0a7d07765cf629ad166668a042`.
+- Workflow de reintento activado con marcador en commit `888878fee71d7d47ba1e01e9c227937e765641aa`; run nuevo pendiente.
+- QA Chromium de imágenes originales pendiente; M3 permanece abierto.
