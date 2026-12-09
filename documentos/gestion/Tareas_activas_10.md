@@ -115,3 +115,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-IMG-003: IMPLEMENTACIÓN APLICADA. Grupos de seguridad personal `_1–_3`, prevención de cortocircuito `_1–_3`, técnica de destornillador `_4–_5` y cables/conectores `_9–_10` usan cuadrículas responsive sin desplazamiento horizontal. M5 §5.1/5.3 se organizó con subtítulos, párrafos y listas; texto alineado a la izquierda en móvil.
+
+
+- MAN-M5-IMG-003: revisión visual inicial 390/1440 px satisfactoria; QA de layout pasa en métricas de grupos, columnas, imágenes y overflow. Ajustada la aserción de la oración de prevención de cortes a la redacción final «cortar accidentalmente un conductor durante el remachado o el corte».

@@ -456,3 +456,7 @@
 - Se implementaron cuadrículas responsive para los grupos de seguridad personal (3 imágenes), prevención de cortocircuito (3), técnica de destornillador (2) y cables/conectores p.36 (2). Reglas: 3/2/1 columnas para grupos de tres según escritorio/tablet/móvil y 2/1 para pares.
 - M5 §5.1 ahora tiene subtítulos claros y figuras agrupadas; §5.3 utiliza encabezados, párrafos y listas semánticas. En móvil el texto se alinea a la izquierda.
 - QA focalizado ampliado para medir columnas, grupos, overflow y alineación en siete viewports.
+
+
+## 2026-12-09 — MAN-M5-IMG-003 · actualizar aserción de texto
+- La primera revisión renderizada confirmó las cuadrículas en móvil/escritorio y la ausencia de desbordamiento. Se actualizó el test y el integrador para verificar la redacción final de la oración de prevención de cortes; el fallo anterior provenía de una expectativa textual desactualizada.

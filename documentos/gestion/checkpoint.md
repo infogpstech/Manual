@@ -3280,3 +3280,6 @@
 
 
 - MAN-M5-IMG-003: cuadrículas implementadas para los grupos M5 de tres imágenes (seguridad personal y cortocircuito) y el par de técnica de destornillador; se conserva el par p.36. Diseño 3/2/1 para grupos de tres y 2/1 para pares según ancho. Se añade alineación izquierda de texto en móvil y aserciones Chromium para cada grupo.
+
+
+- MAN-M5-IMG-003: la revisión renderizada inicial confirmó cuadrículas 3/2/1 y 2/1, sin overflow, con texto móvil alineado a la izquierda. Se corrigió una aserción del QA que seguía esperando la frase anterior, no un defecto de contenido/layout.

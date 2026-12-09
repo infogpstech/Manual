@@ -188,3 +188,10 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - M5 §5.3 agrupa las figuras `_1–_3` en 3/2/1 columnas y `_4–_5` en 2/1; la galería `_9–_10` de p.36 permanece en 2/1. Se mantiene orden y alt.
 - El texto de 5.3 se organiza con subtítulos, párrafos y listas semánticas para coaxial, fibra óptica y cables comunes. En móvil, los bloques de texto se alinean a la izquierda para evitar espacios excesivos de la justificación.
 - El test focalizado y el integrador validan los tres grupos, la galería p.36, el flujo de texto y la alineación móvil.
+
+
+## MAN-M5-IMG-003 — revisión renderizada inicial (2026-12-09)
+
+- Las capturas del primer pase de cuadrículas (390 y 1440 px) muestran los grupos de seguridad personal y prevención de cortocircuitos en filas ordenadas en escritorio y en una columna en móvil; los pares de destornillador y cables también se adaptan sin scroll horizontal. La alineación izquierda en móvil mejora la lectura.
+- Las métricas de columnas, carga de 17 imágenes, 3 avisos y overflow pasaron en los siete anchos. El único fallo del primer test fue una aserción de frase que aún esperaba la redacción anterior; el texto actual está completo con «cortar accidentalmente un conductor durante el remachado o el corte». Se actualizó la aserción para reflejar el texto final.
+- Backups previos QA `ec79a281d169a77d7bfd458fe2fd5ba697b97f5b`; integrador `1e79d2e716a15ee32ccc531c1bd0d295d8c3268d`.
