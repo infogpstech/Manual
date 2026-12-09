@@ -2747,3 +2747,12 @@
 
 ### MAN-M3-VISUAL-003 — referencias editoriales registradas
 - Limpieza de pies de imagen y texto visible registrada en `CHANGESLOGS.md`, commit `8398e0173856c488c73b716f17200828349239b0`.
+
+
+### MAN-M3-VISUAL-003 — QA focalizado aprobado (2026-12-08)
+- Auditoría visual actualizada con revisión de capturas y resultados PASS: `Auditoria_MAN-M3-SOURCE-SEQ-004.md`, commit `6fff477d3462b0bfc79e1b9a2f0d245d01a3515d`.
+- QA de imágenes M3: run `48211545664`, job `147988749063`, PASS en 7 viewports.
+- Secuencia y distribución de figuras M3: run `48211545664`, job `147988750499`, PASS en 390/768/1366 px, 0 incidencias. 40 imágenes cargadas; 0 rotas; 0 alt ausentes; 0 overflow horizontal; 0 errores JS/consola.
+- CSS parser: run `48211244047` PASS; HTML5: run `48211545705` PASS; axe-core WCAG: run `48211545664`, job `147988749756` PASS.
+- Capturas de escritorio 1366 px y móvil 390 px revisadas. La suite global `chromium-responsive` todavía estaba en ejecución; su resultado se registrará si finaliza.
+- Último commit de código: HTML `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`; CSS `ba85b4e7ad8088af2954512cd3bab93ef5e47626`. HEAD actual del branch antes de este checkpoint: `dda3c47df149e377224edb3ab4d1e9eaf28d568b`.
