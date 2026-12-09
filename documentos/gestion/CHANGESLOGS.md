@@ -12251,3 +12251,10 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Preparada integración de las fotos originales Word Parte III del probador de línea: image19 (luz tenue) e image18 (luz intensa), con validación de integridad SHA-256/dimensiones y sustitución de recortes SVG de PDF p.34.
 - Integrador `a1b2b0c9525645bfb99d8bbf4a988de983eacb7c`; QA `8710043396435d925cc5ae397d9eb100b43970bd`; workflow `599e8a37b848d16cc339a256736d51243fe79cb0`; activación `9e901124293d55f81774e1bb4db2155da167865f`.
 - Resultado de integración/QA pendiente.
+
+
+## 2026-12-08 — MAN-M2-PERIF-002
+- Se reordenó el apartado 2.3 para respetar la secuencia de periféricos de la sección 6.10 del manual: antena GPS externa, micrófono, parlante y buzzer. El botón de pánico y los sensores existentes permanecen después como contenido adicional, sin eliminarse.
+- Se renombró el encabezado a «2.3. Periféricos adicionales» y se limpiaron referencias editoriales a partes/archivos fuente en el texto visible.
+- HTML: `42d89d67faea423e2bd958328dfce43a49803fa8` y `cb842835c6b05c1061c9064dd2bc05a224747824`.
+- QA visual responsive y cotejo completo de las figuras pendientes; no declarar M2 cerrado hasta finalizar.
