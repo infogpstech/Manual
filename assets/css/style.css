@@ -1285,3 +1285,34 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  object-fit:contain;
  margin:0 auto;
 }
+
+
+/* MAN-M1-IMG-FLOW-001 — multímetro junto a su descripción, también en móvil */
+.m1-tool-intro{
+ display:grid;
+ grid-template-columns:minmax(104px,30%) minmax(0,1fr);
+ align-items:center;
+ gap:clamp(10px,2vw,20px);
+ width:100%;
+ min-width:0;
+ margin:12px 0 18px;
+}
+.m1-tool-intro>.img-container{
+ width:100%;
+ max-width:none;
+ min-width:0;
+ margin:0;
+}
+.m1-tool-intro>.img-container img{
+ display:block;
+ width:100%;
+ height:auto;
+ max-width:100%;
+ max-height:190px;
+ object-fit:contain;
+ margin:0 auto;
+}
+.m1-tool-copy{min-width:0}
+.m1-tool-copy h2{margin:0 0 8px}
+.m1-tool-copy p{margin:0 0 8px}
+.m1-tool-copy p:last-child{margin-bottom:0}

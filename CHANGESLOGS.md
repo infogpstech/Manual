@@ -468,3 +468,11 @@
 
 ## 2026-12-09 — corrección del selector de ampliación M3 en QA
 - El test de navegación seleccionaba el primer `a.image-zoom-link` y encontraba «Ver orden ampliada», no el enlace del formulario. Ahora filtra por el href específico `m3_formato_orden_trabajo_recepcion.webp`. Backup: `2ba6515fe4f32b7f33ca858006c73d7cfa471340`.
+
+
+## 2026-12-09 — MAN-M1-IMG-FLOW-001
+- `modulos/modulo1.html`: se agruparon la imagen original del multímetro y su título/descripción en una composición horizontal; imagen a la izquierda y texto a la derecha. Se conserva la ruta y el texto alternativo del recurso.
+- `assets/css/style.css`: se añadieron reglas acotadas a `.m1-tool-intro`, con columna de imagen proporcional, altura máxima de 190 px y adaptación sin apilar en móvil.
+- `documentos/gestion/Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md`: se registran hallazgo, alcance, respaldo y pruebas pendientes.
+- `documentos/gestion/Checkpoint.md`: actualizado con el estado y el siguiente paso.
+- Sin cambios en JavaScript, advertencias ni contenido posterior del módulo. Render visual y Code Review pendientes.
