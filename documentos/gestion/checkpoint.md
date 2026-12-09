@@ -2787,3 +2787,7 @@
 - Auditoría registra la falla de extracción por cuarta ocurrencia y la corrección de consolidación; commit `78859db05925266097c36cdf42148ca8951a4043`.
 - CSS parser del nuevo estado PASS en run `48212190295`.
 - Pendiente: repetir extracción con HTML commit posterior y volver a ejecutar QA visual focalizado sobre CSS consolidado.
+
+
+### MAN-M3-VISUAL-003 — changelog de consolidación CSS
+- La corrección de capas CSS y el PASS del parser se registraron en `CHANGESLOGS.md`, commit `269760857e4d83573ccd6a40df2474a117800beb`.
