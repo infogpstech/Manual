@@ -2769,3 +2769,7 @@
 
 ### MAN-M3-VISUAL-003 — changelog de QA aprobado
 - Resultados PASS de M3 registrados en `CHANGESLOGS.md`, commit `9b03b4eb2b720f4b6d78c6de6c10130ba44fc6fc`.
+
+
+### MAN-M3-VISUAL-003 — formato final de auditoría
+- Se normalizaron los estados PASS de la auditoría a Markdown simple, commit `06edaceb5a4371ea976aabeaa674c6049bd8f581`.
