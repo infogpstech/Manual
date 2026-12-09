@@ -13,3 +13,10 @@
 - Integridad PASS: tres acordeones y panel lateral preservados; el texto Smart Key y el diagrama de posiciones permanecen.
 - QA de navegador/captura no ejecutado: no se dispone en esta sesión de una herramienta de renderizado verificable. No se declara PASS visual.
 - Estado: IMPLEMENTACIÓN Y QA ESTÁTICO COMPLETADOS; pendiente únicamente inspección renderizada si se habilita un entorno de navegador.
+
+
+## MAN-M3-IGNITION-FLOW-002 — altura uniforme de imágenes (2026-12-09)
+- Solicitud: la imagen compuesta `m3_giro_llave_y_testigos.webp` debe tener la misma altura visible que las demás imágenes del diagrama de flujo.
+- Ajuste: todas las imágenes dentro de `.m3-ignition-flow .procedure-step__media` reciben altura fija de 180 px, ancho automático, límite de ancho del contenedor y `object-fit:contain`. Así la imagen compuesta conserva su proporción y comparte altura con las demás, sin recortarse ni deformarse.
+- El marco de la composición mantiene el ancho ampliado; Smart Key conserva su figura independiente.
+- Estado: ajuste CSS aplicado; QA estático pendiente.

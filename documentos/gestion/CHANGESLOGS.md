@@ -12529,3 +12529,8 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 #### Integridad del árbol Git — 2026-12-09
 - Se detectó y corrigió una omisión del HTML al consolidar el commit documental: el árbol final se reconstruyó desde el árbol base previo y no incluía la edición HTML aunque sí mantenía el CSS.
 - Se restauró `modulos/modulo3.html` con el flujo secuencial y se registró la corrección en checkpoint. Verificación del commit final pendiente.
+
+
+#### 2026-12-09 — MAN-M3-IGNITION-FLOW-002
+- Ajuste de `assets/css/style.css`: altura uniforme de 180 px para todas las imágenes del flujo 3.1.7; ancho automático, contención proporcional y sin recorte.
+- Se conserva el ancho diferenciado de la figura compuesta y la figura Smart Key independiente.

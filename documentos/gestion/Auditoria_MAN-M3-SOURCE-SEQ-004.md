@@ -197,3 +197,8 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Integridad funcional: 3 acordeones y panel lateral conservados; texto de Smart Key y tabla de posiciones intactos.
 - Diff revisado: solo el bloque 3.1.7 en HTML y las reglas nuevas del flujo en CSS, además de esta documentación. No se modifican botones ni recursos.
 - Límite de QA: no se dispone de navegador/captura renderizada en esta sesión; no se afirma una inspección visual real ni un PASS de navegador.
+
+
+### MAN-M3-IGNITION-FLOW-002 — ajuste de altura uniforme
+- Se cambia la regla de medios del flujo para que todas las imágenes tengan 180 px de altura y ancho automático con `object-fit:contain`. La regla se aplica también a `m3_giro_llave_y_testigos.webp`, evitando que su alto natural difiera del resto.
+- El ancho del marco compuesto sigue siendo amplio; la imagen no se recorta ni se estira.

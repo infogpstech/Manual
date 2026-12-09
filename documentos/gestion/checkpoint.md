@@ -2948,3 +2948,11 @@
 - En la consolidación documental se detectó que el árbol se había construido desde el árbol base anterior y no desde el árbol HEAD; el HTML del flujo quedó fuera de ese árbol aunque el commit de implementación previo lo contenía.
 - Se restaura el HTML implementado desde el commit `4ca862def505f0742b26da6b3810597215474cd0` sobre el árbol actual. Se verifica nuevamente que el commit final contenga tanto el HTML como el CSS del flujo.
 - No se modifica `main`. Esta corrección conserva todos los cambios de la rama y evita la pérdida del bloque 3.1.7.
+
+
+## MAN-M3-IGNITION-FLOW-002 — altura uniforme de imágenes — 2026-12-09
+- Solicitud atendida: `m3_giro_llave_y_testigos.webp` ahora comparte altura visible de 180 px con las demás imágenes del flujo 3.1.7.
+- Regla común: `height:180px; max-height:180px; width:auto; max-width:100%; object-fit:contain`.
+- El marco de la composición sigue siendo ancho, la imagen conserva su proporción y no se recorta.
+- Respaldo previo del CSS: blob `7465752335703b4179a3e6edbe70354693c80a9f`.
+- Rama `redesign/manual-ux-2026-11-30`; `main` sin cambios.

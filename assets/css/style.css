@@ -1134,10 +1134,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 .m3-ignition-flow .procedure-step__media img{
  display:block;
- width:100%;
+ width:auto;
  max-width:100%;
- height:auto;
- max-height:none;
+ height:180px;
+ max-height:180px;
  margin:0 auto;
  object-fit:contain;
 }
