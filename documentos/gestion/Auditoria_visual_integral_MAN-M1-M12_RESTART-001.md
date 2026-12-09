@@ -266,3 +266,16 @@
 - **Límites:** conservar el título del apartado, el texto introductorio, la imagen posterior, su texto alternativo y posición, y la advertencia siguiente. No modificar las funciones eléctricas ni otros contenidos del módulo.
 - **Respaldo previo:** blob exacto de `modulos/modulo2.html`: `8d8cb43a03778a11581367888038f707bc767f64`. CSS se respaldará antes de su modificación.
 - **Estado de auditoría:** hallazgo registrado; implementación pendiente.
+
+#### Resolución MAN-M2-GV75W-CABLE-TABLE-001
+
+- **Implementación:** la lista «Configuración de Cables GV75W» se sustituyó por una tabla semántica de dos columnas («Color» y «Función»), con clase compartida `.m2-other-pins-table` y clase específica `.m2-gv75w-table`.
+- **Asignaciones conservadas:** Rojo/Positivo (+), Negro/Negativo (-), Blanco/Ignición y Azul/Bloqueo de Motor.
+- **CSS:** se añadieron proporciones de columnas 30/70 en escritorio y 34/66 en móvil, limitadas a esta tabla.
+- **Fuente cotejada:** `documentos/fuentes/manual/manual.html`, página 13, apartado 2.5 GV75W. La fuente muestra la misma relación de cuatro colores y funciones; la redacción existente del manual web se conservó.
+- **Integridad:** comparación con el respaldo previo confirma que fuera del bloque objetivo no hay cambios en `modulos/modulo2.html`. Las 14 referencias de imagen permanecen idénticas; la imagen GV75W, su texto alternativo y ubicación no se modificaron.
+- **Validación estática:** PASS — dos encabezados, cuatro filas, cuatro asignaciones completas; CSS añadido al final del archivo y llaves balanceadas.
+- **Code Review estático:** PASS — no se detectan cambios fuera del alcance ni alteraciones de contenido no solicitadas.
+- **Prueba visual real en navegador:** pendiente; no se declara validación visual en dispositivos.
+- **Respaldos exactos previos:** HTML `8d8cb43a03778a11581367888038f707bc767f64`; CSS `d4908392d4cafc3004427dd7513befd57bc696ec`.
+- **Commits:** auditoría inicial `8819d325cc581101dd9081a5224293018ffcb70b`; HTML `c5541c57810b7d134684c487ef1d065710f08c5e`; CSS `9e03c4a5ae8bc0356a90c837e0c8e58349716bbe`.
