@@ -1348,3 +1348,9 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m2-gv58lau-table th:nth-child(1),.m2-gv58lau-table td:nth-child(1){width:30%}
 .m2-gv58lau-table th:nth-child(2),.m2-gv58lau-table td:nth-child(2){width:70%}
 @media(max-width:700px){.m2-gv58lau-table th:nth-child(1),.m2-gv58lau-table td:nth-child(1){width:34%}.m2-gv58lau-table th:nth-child(2),.m2-gv58lau-table td:nth-child(2){width:66%}}
+
+
+/* MAN-M2-GV75W-CABLE-TABLE-001 — proporciones de la tabla de cables GV75W */
+.m2-gv75w-table th:nth-child(1),.m2-gv75w-table td:nth-child(1){width:30%}
+.m2-gv75w-table th:nth-child(2),.m2-gv75w-table td:nth-child(2){width:70%}
+@media(max-width:700px){.m2-gv75w-table th:nth-child(1),.m2-gv75w-table td:nth-child(1){width:34%}.m2-gv75w-table th:nth-child(2),.m2-gv75w-table td:nth-child(2){width:66%}}
