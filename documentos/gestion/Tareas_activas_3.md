@@ -172,3 +172,9 @@ Esta continuación contiene los registros posteriores a MAN-M1-SOURCE-001 y MAN-
 - Pendiente: comparar visualmente la sección completa con las páginas originales 83–90 y ejecutar QA Chromium responsive; no cerrar hasta confirmar orden, imágenes, anclajes y ausencia de regresiones.
 
 - QA complementario: `scripts/qa/m2-peripherals.cjs` ahora valida la secuencia 2.3.1–2.3.6 y captura el micrófono bajo el nuevo encabezado 2.3.2; commits `c576c1762ca4d702a4ed66744996c99cf8801ee0`, `079981be8a17d71c44da0cac158d789da1cd1213`, `73a43827911eebf787447fea9b8cf7296cbe7c0f`. Se limpian también los aria-labels editoriales del HTML, commit `6cf3cc752e729278d76917a0b7a531f081cae28e`. Primera ejecución anterior detectó dos fallos por selector de micrófono desactualizado; corregidos en QA. Nueva ejecución run `48195173669` pendiente.
+
+
+### MAN-M3-ORIGINAL-TESTER-002 — integración aplicada, QA pendiente
+- Workflow `48195018781` completó la validación y la integración original: image19 (tenue) e image18 (intensa) ahora se muestran como PNG de Word Parte III en HTML, sin recortes SVG.
+- Assets en rama: `m3_probador_luz_tenue_fuente.png` y `m3_probador_luz_intensa_fuente.png`; blobs `718db5d2b7ee8c56851086a07c0836124656233d` / `31b736f81c47c7cf89495bba79455f5c1972cd07`.
+- QA visual responsive aún pendiente. Workflow falló después en el script de recepción por paths de gestión antiguos; corregidos en `4ff4e51f777c9d0a7d07765cf629ad166668a042`; reintento `888878fee71d7d47ba1e01e9c227937e765641aa`.
