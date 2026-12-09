@@ -13,3 +13,8 @@
 - **Respaldo previo:** `modulos/modulo2.html` blob `f116cd096ed3a88038644889e9a2a0575f162099`; `assets/css/style.css` blob `7bb0e5e433bfb3fc6867d4282649c020e577577d`.
 - **Validación:** se verificaron encabezados, capacidades solicitadas, secuencia, unicidad de la imagen 1, ausencia de referencia a imagen 2 y reglas CSS responsive. Diff limitado a módulo 2, CSS de la galería inicial, recurso duplicado y registros. Revisión visual en navegador pendiente.
 - **Estado:** implementación aplicada; validación estática aprobada; sin aprobación visual.
+
+- **Commits de la tarea:** auditoría y CONTEXT-001 `34010c8e2f696082a31b2d2ce4aae5a006b92d73`; implementación `567205a320cd2d324a3b9f9960eb4a0daa869a3f`; corrección de checkpoint `b149b97d47b69cf2ed38a37687cdac3e3f59bce3`; ajuste de jerarquía/ancho `27a30451f2a2c87be153c241dcfbb22cfd8d62fe`.
+- **HEAD de cierre consultado:** `c52b882b8a272d3d788f6045c99609b8ba6e2fff`.
+- **Revisión final:** referencias de imágenes comparadas antes/después; solo se retiró la referencia duplicada solicitada. La imagen 2 ya no existe en el árbol. CSS con llaves balanceadas; jerarquía y presencia de capacidades verificadas. No se ejecutaron pruebas locales ni revisión visual de navegador.
+
