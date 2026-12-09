@@ -80,3 +80,10 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - La misma lectura del script detectó que el apilado de los pasos impares del procedimiento se había extendido hasta 850 px; se restringió a 700 px para mantener las dos columnas en tablet.
 - Commits de refinamiento: `46acbda12d3d5bd27e9b84a8daa46df21db88ecd` (filas explícitas y anchos escalonados), `62b82858a1a09668491fc0866ea9ca6aa5ec33d1` (dos columnas en móvil) y `6fb8081b265f4e73b9d9d7885d0766197858999c` (tablet).
 - Estado: la reejecución focalizada está pendiente; el FAIL inicial queda registrado y no se declara corregido hasta obtener PASS.
+
+
+### Ajuste fino de dimensiones por contexto
+- Se afinó la escala de las dos fotografías recortadas de p.23 a un máximo de 410 px; la imagen de comunicación de p.32 a 320 px; la imagen del relé de p.35 a 240 px.
+- Se amplió al 48 % la columna de medios de los pasos dobles de encendido para aproximar el ancho de las parejas de imágenes de p.27. Las figuras individuales mantienen un límite de 270 px.
+- Commit CSS: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
+- Estos ajustes requieren la misma revisión renderizada que el resto de la implementación; no constituyen por sí solos un PASS visual.
