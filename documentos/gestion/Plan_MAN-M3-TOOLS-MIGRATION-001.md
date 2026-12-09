@@ -30,3 +30,5 @@ Las figuras de herramientas son independientes, centradas, con proporción prese
 ## Criterio de cierre
 
 Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las dos discrepancias gráficas se hayan resuelto o formalmente aceptado y la navegación entre M3/M5 se haya probado.
+
+- Commit de implementación aplicado: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.

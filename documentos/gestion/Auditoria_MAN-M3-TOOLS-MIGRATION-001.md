@@ -63,3 +63,5 @@
 ## Estado
 
 Migración estructural y de contenido aplicada; QA estático PASS. La tarea permanece abierta únicamente para las verificaciones visuales y discrepancias de imagen indicadas.
+
+- Commit de implementación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.

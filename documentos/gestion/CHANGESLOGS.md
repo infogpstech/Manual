@@ -12609,4 +12609,4 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Imágenes reordenadas según fuente; recurso de pelacables corregido; CSS responsive limitado a figuras de M3.
 - QA estático PASS; captura renderizada móvil/escritorio pendiente. Se registran dos discrepancias gráficas de fuente: figura de remachadora p.19 y recurso independiente de relé p.20.
 - Detalle: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`; plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`.
-- Commit: pendiente de registrar SHA.
+- Commit de implementación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.

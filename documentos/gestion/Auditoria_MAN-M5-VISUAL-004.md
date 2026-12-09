@@ -51,3 +51,5 @@
 - El registro previo de cuatro acordeones/paneles corresponde al estado anterior a esta migración; el conteo vigente esperado es tres acordeones y tres paneles.
 - La inspección visual responsive de M5 sigue pendiente según MAN-M5-VISUAL-004. Esta migración no declara ese QA como aprobado.
 - Detalle y correspondencia de imágenes: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`.
+
+- Commit que retira el catálogo de herramientas y deja M5 con seguridad únicamente: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.

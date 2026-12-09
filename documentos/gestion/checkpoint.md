@@ -3100,3 +3100,10 @@
 - Auditoría: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`. Plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`. Tarea: `Tareas_activas_9.md`.
 - Estado: IMPLEMENTACIÓN APLICADA; QA estático PASS; QA visual pendiente.
 - Commit de implementación: se registra en el checkpoint documental posterior.
+
+
+### Registro del commit — MAN-M3-TOOLS-MIGRATION-001 — 2026-12-09
+- Commit de implementación confirmado en la rama: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.
+- HEAD verificado tras la publicación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`; árbol `d8b4fd137890dbe2dbd01e3db103a3b5ac8ab612`.
+- El commit documental actual registra la trazabilidad exacta de la implementación; ambos commits incluyen checkpoint.
+- No se modificó `main`.
