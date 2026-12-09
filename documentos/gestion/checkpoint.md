@@ -2894,3 +2894,11 @@
 - Suite global chromium-responsive del run 48214406158 seguía en ejecución; no se declara PASS anticipado.
 - El alcance específico de órdenes tipo hoja está COMPLETADO. La consulta Smart Key de p.27 continúa como pendiente independiente para cerrar el conjunto de asuntos del Módulo 3.
 - La rama main no fue modificada; botones, acordeones y panel lateral permanecen intactos.
+
+
+## Inicio de corrección Smart Key — MAN-M3-IGNITION-CLARIFICATION-001 (2026-12-09)
+- HEAD verificado: e41b2df1e636a41c42a7b3c68de27e90af51086d; rama exclusiva de trabajo: `redesign/manual-ux-2026-11-30`.
+- Alcance: resolver la aclaración técnica del paso «Encendido del vehículo» en `modulos/modulo3.html`, Módulo 3, p.27. El responsable confirma tres comportamientos válidos: dos pulsaciones en muchos modelos, una pulsación en otros y activación del modo de ignición únicamente al arrancar el motor en ciertos modelos.
+- Se conservarán botones, acordeones, panel lateral, imágenes y estilos. No se impondrá una secuencia universal.
+- Respaldo íntegro del HTML previo: blob SHA `aac6e22c683e518904590b4479176799750d4f4f` (contenido original preservado como objeto Git antes de la edición).
+- `main` protegida: no modificar.
