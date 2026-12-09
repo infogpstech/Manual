@@ -63,7 +63,9 @@ original_html = git_show("modulos/modulo3.html")
 original_css = git_show("assets/css/style.css")
 selector16 = ".img-container.img-area-aseguramiento img"
 selector17 = ".img-container.img-protocolo-inspeccion-visual img"
-if INSERT16 in original_html and INSERT17 in original_html:
+src16 = "../assets/images/m3_aseguramiento_area_trabajo.webp"
+src17 = "../assets/images/m3_protocolo_inspeccion_visual_interior.webp"
+if src16 in original_html and src17 in original_html:
     count16 = original_css.count(selector16)
     count17 = original_css.count(selector17)
     if count16 > 3 or count17 > 3:
@@ -79,23 +81,23 @@ if INSERT16 in original_html and INSERT17 in original_html:
             raise SystemExit(0)
 html = original_html
 before_image16 = html
-if INSERT16 not in html:
+if src16 not in html:
     if html.count(ANCHOR16) != 1:
         raise SystemExit("BLOCKING: ancla de image16 ausente o duplicada")
     html = html.replace(ANCHOR16, '      </ul>' + chr(10) + INSERT16 + '      <h2  id="m3-aproximacion-cliente"', 1)
     if html.replace(INSERT16, "") != before_image16:
         raise SystemExit("BLOCKING: comparación inversa image16 no coincide")
-elif html.count(INSERT16) != 1:
+elif html.count(src16) != 1:
     raise SystemExit("BLOCKING: image16 está duplicada en M3")
 
 before_image17 = html
-if INSERT17 not in html:
+if src17 not in html:
     if html.count(ANCHOR17) != 1:
         raise SystemExit("BLOCKING: ancla de image17 ausente o duplicada")
     html = html.replace(ANCHOR17, INSERT17 + ANCHOR17, 1)
     if html.replace(INSERT17, "") != before_image17:
         raise SystemExit("BLOCKING: comparación inversa image17 no coincide")
-elif html.count(INSERT17) != 1:
+elif html.count(src17) != 1:
     raise SystemExit("BLOCKING: image17 está duplicada en M3")
 
 original_css = git_show("assets/css/style.css")
