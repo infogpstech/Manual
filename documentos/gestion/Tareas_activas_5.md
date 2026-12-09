@@ -98,3 +98,12 @@
 - [x] Preservar imágenes y explicaciones específicas de los accesorios.
 - [ ] Ejecutar QA focalizado de M4 y M7, revisar orden y comprobar que las referencias cruzadas funcionan.
 - Estado: corrección de contenido aplicada; QA pendiente.
+
+
+## MAN-M2-SOURCE-ORDER-003 — fidelidad de M2 a la sección fuente
+- Fase: implementación correctiva y cotejo completo.
+- Estado: EN CURSO; no cerrar M2.
+- Requisito: mantener el contenido y el orden de la sección fuente de M2 (páginas 9–13), con las imágenes en su posición correspondiente. Conservar ampliaciones solo si pertenecen al mismo tema; retirar contenido de secciones posteriores.
+- Implementado: retirado de M2 el acordeón «2.3. Extensión del arnés», ubicado en la fuente en la página 41 y fuera de la sección fuente de M2.
+- Commit: `9e398e8b487c8f3354448db1d595863a84acfedd`; respaldo temporal previo blob `b1700753737acd6194be587d07ee287169ef9aaa`.
+- Pendiente: ubicar el contenido de extensión del arnés en su módulo correcto; cotejar cada bloque de texto, tabla, figura y secuencia de imágenes de M2 con PDF/HTML y Word Parte I; corregir discrepancias y revisar render móvil/escritorio.
