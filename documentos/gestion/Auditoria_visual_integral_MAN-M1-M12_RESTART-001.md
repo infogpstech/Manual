@@ -33,3 +33,20 @@
 - **Regla contextual:** se creó `documentos/gestion/Regla_visual_imagenes_referencia.md` con la norma permanente VIS-REF-001.
 - **Alcance:** HTML del bloque del probador y documentación contextual/de seguimiento. No se tocaron otras herramientas, avisos ni recursos.
 - **Validación acordada:** únicamente revisión de sintaxis y diff/alcance; se omiten pruebas locales y visuales por instrucción expresa del usuario.
+
+
+### MAN-M1-IMG-FLOW-003 — cuatro imágenes de herramientas junto a sus descripciones
+
+- **Módulo:** 1 — Introducción, §1.4 Herramientas y equipamiento técnico.
+- **Respaldo previo:** `modulos/modulo1.html` blob `eefd3d7601175f80422c78bc3451ed6bbf87bd4a`.
+- **Regla aplicada:** VIS-REF-001, definida en `documentos/gestion/Regla_visual_imagenes_referencia.md`.
+- **Alcance exclusivo:** se modificó la ubicación de estas cuatro imágenes y ninguna otra:
+  1. `assets/images/m1_herramientas_necesarias_2.png` — sección «Destornilladores».
+  2. `assets/images/m1_herramientas_necesarias_4.png` — sección «Navaja o cúter».
+  3. `assets/images/m1_herramientas_necesarias_5.png` — sección «Pelacables».
+  4. `assets/images/m1_herramientas_necesarias_6.png` — se conserva dentro del apartado «Remachadora», donde estaba ubicada.
+- **Corrección:** cada imagen se integró a la composición horizontal `.m1-tool-intro`, con la imagen a la izquierda y el título/descripción inicial a la derecha. Se retiró únicamente su figura antigua del final de cada sección.
+- **Integridad de recursos:** se conserva cada nombre, ruta y texto alternativo. Cada una de las cuatro referencias aparece exactamente una vez después del cambio.
+- **Contenido preservado:** se mantienen sin reescritura los párrafos introductorios, procedimientos, listas de uso y precauciones. No se movieron ni modificaron otras imágenes, advertencias o secciones.
+- **Estilos y scripts:** no se modifican CSS ni JavaScript; se reutiliza el patrón ya existente.
+- **Validación acordada:** revisión de sintaxis HTML del bloque y comparación del diff para confirmar que solo se movieron las cuatro imágenes indicadas. Sin pruebas locales ni visuales por instrucción expresa del usuario.

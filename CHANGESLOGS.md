@@ -496,3 +496,11 @@
 - Alcance del diff: PASS (traslado de la figura y actualización de documentación contextual/seguimiento).
 - Pruebas locales y visuales: omitidas por instrucción expresa del usuario.
 - Commit: `f5a5b7b237d87606c8379a4795d24c2bc22fdd76`.
+
+
+## 2026-12-09 — MAN-M1-IMG-FLOW-003 / cuatro imágenes de herramientas
+- Se aplicó VIS-REF-001 exclusivamente a `m1_herramientas_necesarias_2.png`, `m1_herramientas_necesarias_4.png`, `m1_herramientas_necesarias_5.png` y `m1_herramientas_necesarias_6.png`.
+- Las imágenes se colocaron junto al título y la descripción introductoria de sus apartados, a la izquierda del texto.
+- Se conservaron las rutas, nombres, textos alternativos y contenido técnico de las secciones.
+- No se modificaron otras imágenes, CSS ni JavaScript.
+- Revisión de aprobación: sintaxis y diff/alcance; pruebas locales y visuales omitidas por instrucción expresa.
