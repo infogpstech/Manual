@@ -112,3 +112,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-IMG-003: completar cuadrículas M5 para grupos `m2_i_medidas_de_seguridad_1–3`, `m2_prevencion_de_corto_circuito_1–3` y `_4–5`; 3/2/1 columnas según ancho, pares 2/1, alt y proporciones preservados. Añadir QA de distribución y alineación móvil.
+
+
+- MAN-M5-IMG-003: IMPLEMENTACIÓN APLICADA. Grupos de seguridad personal `_1–_3`, prevención de cortocircuito `_1–_3`, técnica de destornillador `_4–_5` y cables/conectores `_9–_10` usan cuadrículas responsive sin desplazamiento horizontal. M5 §5.1/5.3 se organizó con subtítulos, párrafos y listas; texto alineado a la izquierda en móvil.

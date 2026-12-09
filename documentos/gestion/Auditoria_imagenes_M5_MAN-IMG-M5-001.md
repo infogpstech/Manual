@@ -176,3 +176,11 @@ Cinco iconos de aviso de M5 (líneas 65, 192, 264, 346 y 398 de `modulos/modulo5
 - En M5 quedan por normalizar explícitamente los grupos de seguridad personal `m2_i_medidas_de_seguridad_1–3`, prevención de cortocircuito `m2_prevencion_de_corto_circuito_1–3`, técnica de destornillador `_4–5` y cables/conectores `_9–10`. La cuadrícula `_9–10` ya fue añadida; los otros tres grupos se incorporan ahora.
 - El objetivo es eliminar el desplazamiento horizontal de cada grupo, no apilar todas las imágenes innecesariamente en escritorio. Diseño previsto: 3/2/1 columnas para grupos de tres según ancho, 2/1 para pares.
 - No cambiar el orden de figuras ni sus archivos originales.
+
+
+## MAN-M5-IMG-003 — cierre de grupos horizontales históricos (2026-12-09)
+
+- Los grupos de tres imágenes `m2_i_medidas_de_seguridad_1–3` y `m2_prevencion_de_corto_circuito_1–3` se muestran en cuadrícula 3 columnas en escritorio amplio, 2 en tablet y 1 en móvil.
+- El par `m2_prevencion_de_corto_circuito_4–5` usa dos columnas en escritorio y una en móvil. El par `_9–10` de página 36 mantiene la misma regla.
+- La cuadrícula evita el scroll horizontal de grupos; no cambia archivos fuente ni recorta las figuras. El antiguo grupo de herramientas `m1_herramientas_necesarias_3/_6` pertenece ahora a M1 §1.4 y se audita por separado.
+- La estructura editorial de M5 §5.1/5.3 se limpió con subtítulos y listas; en móvil se alinea el texto a la izquierda.

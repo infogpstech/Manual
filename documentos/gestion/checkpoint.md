@@ -3277,3 +3277,6 @@
 
 
 - MAN-M5-IMG-003: se registró la normalización de los grupos históricos de imágenes M5; quedan explícitos los grupos de tres imágenes de seguridad personal y cortocircuito, y el par de técnica de destornillador. Se preserva el par p.36 ya implementado. Backups M5/CSS/QA registrados en auditoría.
+
+
+- MAN-M5-IMG-003: cuadrículas implementadas para los grupos M5 de tres imágenes (seguridad personal y cortocircuito) y el par de técnica de destornillador; se conserva el par p.36. Diseño 3/2/1 para grupos de tres y 2/1 para pares según ancho. Se añade alineación izquierda de texto en móvil y aserciones Chromium para cada grupo.

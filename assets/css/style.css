@@ -1229,6 +1229,13 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 
+/* MAN-M5-IMG-003 — grupos fuente M5 sin desplazamiento horizontal */
+.m5-module .m5-figure-grid{display:grid;align-items:start;gap:16px;width:100%;max-width:100%;margin:18px auto}
+.m5-module .m5-figure-grid--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.m5-module .m5-figure-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.m5-module .m5-figure-grid>.img-container{box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:0}
+.m5-module .m5-figure-grid img{display:block;width:100%;max-width:100%;height:auto;max-height:260px;object-fit:contain;margin:0 auto}
+@media(min-width:701px) and (max-width:900px){.m5-module .m5-figure-grid--three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* MAN-M5-CLOSE-001 — par de figuras fuente p.36, ordenado y responsive */
 .m5-module .m5-cable-image-pair{
  display:grid;
@@ -1257,6 +1264,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 @media(max-width:700px){
  .m5-module .m5-cable-image-pair{grid-template-columns:minmax(0,1fr);gap:12px}
+ .m5-module .m5-figure-grid--three,.m5-module .m5-figure-grid--two{grid-template-columns:minmax(0,1fr);gap:12px}
+ .m5-module .text-block{text-align:left;text-justify:auto}
 }
 
 

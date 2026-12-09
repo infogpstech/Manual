@@ -180,3 +180,11 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - Se organizarán como cuadrículas explícitas: tres imágenes en 3 columnas en escritorio amplio, 2 en tablet y 1 en móvil; pares en 2 columnas en escritorio y 1 en móvil. Se conservarán el orden, proporción y alt.
 - El apartado 5.1 se reorganizará con subtítulos claros; se mantendrán las imágenes en su grupo y se mejorará la lectura en móvil con alineación izquierda. El texto de 5.3 se estructurará con subtítulos/listas sin alterar su sentido.
 - Backups exactos: M5 `f9f4926ab23e678288733350526e820d2d45ff9e`; CSS `412d66702b2e147d8f656f55945a5e0a98a24177`; QA `3d771f217eac3864acbca44f779f11fa3284f1b0`.
+
+
+## MAN-M5-IMG-003 — implementación de cuadrículas y estructura editorial (2026-12-09)
+
+- M5 §5.1 ahora presenta subtítulos claros (espacio de trabajo, información del modelo, guantes/gabacha y vestimenta) y conserva las tres figuras de seguridad en una cuadrícula 3/2/1 columnas según ancho.
+- M5 §5.3 agrupa las figuras `_1–_3` en 3/2/1 columnas y `_4–_5` en 2/1; la galería `_9–_10` de p.36 permanece en 2/1. Se mantiene orden y alt.
+- El texto de 5.3 se organiza con subtítulos, párrafos y listas semánticas para coaxial, fibra óptica y cables comunes. En móvil, los bloques de texto se alinean a la izquierda para evitar espacios excesivos de la justificación.
+- El test focalizado y el integrador validan los tres grupos, la galería p.36, el flujo de texto y la alineación móvil.

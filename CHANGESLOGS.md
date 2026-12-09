@@ -450,3 +450,9 @@
 
 ## 2026-12-09 — MAN-M5-IMG-003 · composición responsive de grupos restantes
 - Se registró la normalización de tres grupos de imágenes que aún estaban apilados o no tenían contenedor de cuadrícula: seguridad personal (3), prevención de cortocircuito (3) y técnica de destornillador (2). Se conservarán proporciones y orden, con cuadrícula adaptable a escritorio/tablet/móvil.
+
+
+## 2026-12-09 — MAN-M5-IMG-003 · cuadrículas y orden editorial
+- Se implementaron cuadrículas responsive para los grupos de seguridad personal (3 imágenes), prevención de cortocircuito (3), técnica de destornillador (2) y cables/conectores p.36 (2). Reglas: 3/2/1 columnas para grupos de tres según escritorio/tablet/móvil y 2/1 para pares.
+- M5 §5.1 ahora tiene subtítulos claros y figuras agrupadas; §5.3 utiliza encabezados, párrafos y listas semánticas. En móvil el texto se alinea a la izquierda.
+- QA focalizado ampliado para medir columnas, grupos, overflow y alineación en siete viewports.
