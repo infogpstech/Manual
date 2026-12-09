@@ -140,3 +140,14 @@ Las reglas comunes de `.img-container img` fijan una altura editorial general y 
 - Corrección CSS: hojas blancas centradas, borde y sombra discretos, ancho máximo 780 px y 100 % del ancho útil en móvil; imágenes a 100 % del marco, altura automática y sin límite vertical; enlaces de ampliación visibles. Commit CSS `40c6efc915ba8d93597e21b440fca943dbf2f07e`.
 - Recursos originales sin modificación ni recreación. No se alteraron botones, acordeones ni panel lateral.
 - Estado de auditoría: revisión estática completada; inspección renderizada de escritorio/móvil y comparación visual final pendientes.
+
+
+### QA visual final — MAN-M3-PAPER-FORMS-001 (2026-12-09)
+- Captura Chromium de escritorio: artefacto `qa-m3-image-layout-570`, viewport 1440 px; revisión directa del recorte de ambas órdenes. Las dos hojas quedan centradas, con fondo blanco, proporción vertical natural, escala grande y enlace de ampliación debajo.
+- Captura Chromium móvil: mismo artefacto, viewport 390 px; revisión directa del recorte de formularios. Ambas hojas ocupan el ancho útil del contenido, conservan proporción y no producen scroll horizontal; el enlace de ampliación queda visible.
+- La primera hoja (orden de instalación) se amplía desde su ancho intrínseco de 429 px hasta el ancho del marco; la segunda (orden de trabajo) conserva la proporción de su recurso WebP. No se recortan ni deforman.
+- QA focalizado M3: workflow run `48214406158`, job `147998436274`, SUCCESS. Informe `report.json`: 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px), 0 fallos; 0 imágenes rotas, 0 alt ausentes, 0 overflow horizontal y 0 errores JS/consola.
+- QA orden de figuras de baterías M3 del mismo run: job `147998436430`, SUCCESS.
+- CSS conformance: workflow `48214406136`, SUCCESS. HTML5 conformance: workflow `48214406155`, SUCCESS.
+- Evidencia visual: `m3-images-1440.png` y `m3-images-390.png`, dentro del artefacto `qa-m3-image-layout-570`; recortes revisados manualmente en la zona de formularios.
+- Estado: implementación y QA visual focalizado de las dos hojas completados. Suite general `chromium-responsive` y axe-core seguían en ejecución al momento del registro; no se atribuye PASS a esas suites.
