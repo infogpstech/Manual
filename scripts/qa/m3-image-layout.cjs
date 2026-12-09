@@ -104,12 +104,13 @@ const results = [];
             };
           });
           const testerFigures = Array.from(document.querySelectorAll('.m3-tester-photo-pair .m3-tester-photo')).map(figure => {
-            const svg = figure.querySelector('svg');
-            const image = svg?.querySelector('image');
+            const img = figure.querySelector('img');
             const rect = figure.getBoundingClientRect();
             return {
-              viewBox: svg?.getAttribute('viewBox') || null,
-              href: image?.getAttribute('href') || image?.getAttribute('xlink:href') || null,
+              src: img?.getAttribute('src') || null,
+              loaded: !!img && img.complete && img.naturalWidth > 0,
+              naturalWidth: img?.naturalWidth || 0,
+              naturalHeight: img?.naturalHeight || 0,
               width: Math.round(rect.width),
               height: Math.round(rect.height),
               top: Math.round(rect.top + scrollY)
@@ -172,8 +173,10 @@ const results = [];
           failures.push(`${width}px: recortes de recepción no coinciden con las dos fotografías de p.23 ${JSON.stringify(metrics.sourceFigures)}`);
         }
         if (metrics.testerFigures.length !== 2 ||
-            metrics.testerFigures.some(figure => !figure.href?.includes('manual034.png') || figure.width <= 0 || figure.height <= 0)) {
-          failures.push(`${width}px: pareja del probador no coincide con las dos fotografías de p.34 ${JSON.stringify(metrics.testerFigures)}`);
+            !metrics.testerFigures[0].src?.includes('m3_probador_luz_tenue_fuente.png') ||
+            !metrics.testerFigures[1].src?.includes('m3_probador_luz_intensa_fuente.png') ||
+            metrics.testerFigures.some(figure => !figure.loaded || figure.width <= 0 || figure.height <= 0)) {
+          failures.push(`${width}px: fotos originales del probador no coinciden con la secuencia tenue → intensa ${JSON.stringify(metrics.testerFigures)}`);
         }
         if (metrics.testerFigures.length === 2) {
           const [first, second] = metrics.testerFigures;
