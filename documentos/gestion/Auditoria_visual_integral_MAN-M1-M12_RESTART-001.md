@@ -115,3 +115,12 @@
 - **Respaldo previo:** HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
 - **Validación estática:** PASS — un encabezado §2.3; diez filas de datos; cuatro encabezados esperados; seis pines adicionales conservados; estilo específico de M2 y regla móvil presentes; lista común antigua retirada. La comparación de cambios y Code Review se completan tras crear el commit.
 - **Limitación de prueba:** no se ejecutó navegador/renderizado local en esta sesión; por tanto, no se declara aprobación visual en viewport real.
+
+
+### MAN-M2-PIN-TABLE-001-R1 — Code Review: conservar icono de masa
+
+- **Hallazgo de revisión:** al trasladar la asignación del pin 6 a la tabla, el diff retiró accidentalmente el icono de masa `assets/images/m1_modelos_de_gps_y_sus_funciones_7.png`, que estaba asociado a esa misma asignación en la lista original.
+- **Impacto:** pérdida de un apoyo visual contextual; no corresponde al alcance solicitado ni existe justificación para retirarlo.
+- **Corrección requerida:** restaurar la misma imagen, ruta y texto alternativo dentro de la celda de función del pin 6, manteniendo el resto de la tabla y los seis pines adicionales sin cambios.
+- **Respaldo del estado a corregir:** `modulos/modulo2.html` blob `87b196a1b31f304567d2c3166d595527a33631f1`.
+- **Estado:** revisión detectó una regresión; se reinicia el ciclo de auditoría para esta corrección puntual antes de modificar el HTML.

@@ -40,3 +40,10 @@
 - **Respaldos:** módulo 2 blob `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS blob `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
 - **Pruebas estáticas:** PASS — diez registros, cuatro encabezados, un encabezado de sección, preservación de los seis pines extra y presencia de reglas móviles. Render real en navegador no ejecutado; aprobación visual pendiente.
 - **Siguiente paso:** revisar el diff del commit y ejecutar Code Review; después actualizar este checkpoint con el SHA del commit de implementación.
+
+
+## Revisión adicional — MAN-M2-PIN-TABLE-001-R1
+- **Hallazgo:** Code Review detectó la omisión accidental del icono de masa asociado al pin 6 durante la conversión de la lista en tabla.
+- **Respaldo del archivo a corregir:** `modulos/modulo2.html` blob `87b196a1b31f304567d2c3166d595527a33631f1`.
+- **Acción delimitada:** restaurar `assets/images/m1_modelos_de_gps_y_sus_funciones_7.png` con su texto alternativo original dentro de la celda del pin 6. No cambiar texto, filas, estilos ni otros recursos.
+- **Estado:** hallazgo registrado; corrección puntual pendiente.

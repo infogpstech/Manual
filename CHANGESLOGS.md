@@ -551,3 +551,9 @@
 - Se preservaron las asignaciones y descripciones complementarias; no se modificaron imágenes, advertencias ni otros módulos.
 - Respaldo previo: HTML `a3ee3196bf8d41dd8f0c4c15afcc954b2286f3a4`; CSS `0421d7d339e9bcdf0c36d8cd64902380c2efd8b6`.
 - Validación estática focalizada: PASS. Revisión visual en navegador pendiente.
+
+
+## 2026-12-09 — MAN-M2-PIN-TABLE-001-R1 / hallazgo de Code Review
+- La revisión del diff detectó que la conversión de la lista a tabla omitió accidentalmente el icono de masa `m1_modelos_de_gps_y_sus_funciones_7.png` del pin 6.
+- Se registró la restauración del mismo recurso, ruta y texto alternativo dentro de la fila del pin 6. No se autoriza eliminar ni sustituir este recurso.
+- Respaldo previo a la corrección: `modulos/modulo2.html` blob `87b196a1b31f304567d2c3166d595527a33631f1`.
