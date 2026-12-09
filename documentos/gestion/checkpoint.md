@@ -2727,3 +2727,8 @@
 - Los grupos dobles del procedimiento de encendido ahora disponen de una columna de medios del 48 % en escritorio/tablet; las imágenes individuales conservan el límite propio de 270 px.
 - CSS commit: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`; blob previo `7ee9a267cb868351172adcbe0f8e2b3966100a1f`; blob nuevo `d26f448bdac4400711d6180942de59f419b17d3c`.
 - QA de este último ajuste pendiente.
+
+
+### MAN-M3-VISUAL-003 — dimensiones finas documentadas
+- La auditoría incorpora los anchos máximos refinados para fotografías p.23, p.32 y p.35 y el ancho de medios de los pasos dobles p.27; commit `8d17c1e045ae9d15dd0307cc71ee581eec9aec6b`.
+- CSS base de estos ajustes: `ba85b4e7ad8088af2954512cd3bab93ef5e47626`.
