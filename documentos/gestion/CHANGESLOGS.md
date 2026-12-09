@@ -12448,3 +12448,12 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - `modulos/modulo3.html`: se retiraron de los pies de imagen las menciones a Word Parte III y del texto/aria-label las referencias editoriales a «la fuente». Se eliminó el comentario de cotejo interno; la trazabilidad se conserva en auditoría y checkpoint.
 - Se conservaron los pies técnicos de intensidad de luz, el significado del párrafo y todas las imágenes.
 - Commit HTML: `8a6bc6e0b2a92d4fc3e743324868094978c24bb3`.
+
+
+## 2026-12-08 — MAN-M3-VISUAL-003 — QA focalizado aprobado
+
+- QA de imágenes M3: PASS en 7 viewports, 0 incidencias (`48211545664`, job `147988749063`).
+- QA de orden y composición: PASS en 390/768/1366 px, 0 incidencias (`48211545664`, job `147988750499`).
+- 40 imágenes cargadas, 0 rotas, 0 alt ausentes, 0 overflow horizontal y 0 errores JS/consola. Capturas de escritorio y móvil revisadas.
+- CSS parser, HTML5 conformance y axe-core WCAG: PASS.
+- La suite general responsive seguía en ejecución al registrar esta entrada.
