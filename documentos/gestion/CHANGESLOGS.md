@@ -12404,3 +12404,16 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - M3: movido el contenedor de `m1_inspeccion_de_vehiculo_23.png` desde después de 3.1.11 al final de 3.1.10, después de la confirmación y firma del cliente. Recurso, alt y demás contenido sin cambios.
 - Respaldo previo de `modulos/modulo3.html`: blob `26c94f02a4b305f84cb2bbf4fe77ce1cfbb28693`.
 - Inspección estática completada; QA renderizado responsive pendiente.
+
+
+## 2026-12-09 — MAN-M3-SOURCE-SEQ-004 — cotejo y correcciones M3
+
+- `modulos/modulo3.html`: añadida la solicitud de documentos del vehículo en la aproximación inicial.
+- Reubicado el bloque «Registro de la Orden de Trabajo» después del inicio del procedimiento de instalación; conservado su contenido.
+- Añadidos encabezados para verificación de testigos, funciones eléctricas y aspectos/funcionalidades; restaurados los detalles fuente de inspección física interior.
+- Alineada la numeración de inspección interior/exterior, comunicación de resultados, inicio de instalación y subsecciones de preinstalación.
+- Confirmado que los tipos de cables de páginas 35–36 están desarrollados en M5 y la higiene/limpieza de página 37 en M6; no se duplicaron.
+- Referencias de imagen: 40 usos, 39 recursos únicos, cero rutas inexistentes; cero IDs duplicados. La imagen del técnico con el cliente permanece dentro de comunicación de resultados.
+- Respaldos: `2c4eb83d75e6a5868de55e1e4e1fdaf427280851`, `9d91617695afc9544d39e71fc1656d4506a86d1b`.
+- Commits: `77dbbcad59d9a5ae8417fab9936347b1aec0b6c2`, `8df0fdc2d7b0e3b35a3473c167f52527eead740f`, `58dceeedb2667a280dd58dfcf397b84f8ea73a59`.
+- QA visual pendiente. Se registra la contradicción de la fuente sobre Smart Key (una pulsación en texto y dos en la secuencia ilustrada) para confirmación.
