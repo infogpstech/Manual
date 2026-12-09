@@ -379,3 +379,10 @@
 - Se identifica que la versión Word Parte II usa un infográfico de cuatro pasos en p.23, distinto de las dos fotos PDF/HTML; se prioriza PDF/HTML y se extraen medios embebidos PDF.
 - Hallazgos confirmados: secuencia horizontal incompleta p.30; imagen compuesta de baterías repetida p.33; orden incorrecto p.34; recortes SVG de p.23/p.34; par exterior p.31 vertical conforme a fuente.
 - Se añade publicación selectiva de medios PDF M3 p.23–35.
+
+
+## 2026-12-09 — Continuidad de auditoría MAN-M5-VISUAL-004
+- Archivo: `documentos/gestion/Auditoria_MAN-M5-VISUAL-004.md`. Se registró el inventario vigente de M5 (17 imágenes, 16 rutas), la estructura de tres acordeones/paneles y la correspondencia de orden de figuras de páginas fuente 35–36.
+- Archivos: `documentos/gestion/Tareas_activas_10.md`, `documentos/gestion/checkpoint.md` y `documentos/gestion/Plan_MAN-M5-VISUAL-004.md`. Se actualizó el estado de auditoría y se corrigió el conteo histórico de cuatro a tres acordeones/paneles tras la migración de herramientas.
+- Hallazgos registrados: oración de 5.3 interrumpida por tres imágenes; metadato `<title>` desactualizado; cotejo Word pendiente para 5.1/5.2; confirmación pendiente de selección de relé p.35 en M7; posible solapamiento de avisos de batería.
+- Sin cambios en HTML, CSS, JavaScript, imágenes ni otros recursos. La inspección renderizada M5 continúa pendiente.

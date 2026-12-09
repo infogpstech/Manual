@@ -63,3 +63,14 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 ## Commit
 - Implementación: `8fa6edd46c79cdad5aaa9576559e8c1fe41f8e05`.
+
+
+## Continuación MAN-M5-VISUAL-004 — verificación de seguridad y prevención
+
+- Fecha: 2026-12-09. Rama: `redesign/manual-ux-2026-11-30`; HEAD auditado `d6ccddf55d7672f2676a49d5f3aba5fc41a1551b`.
+- Estado: AUDITORÍA PARCIAL; sin cambios productivos.
+- Verificado: tres acordeones/tres paneles; 17 elementos img y 16 rutas existentes; alt presentes en figuras; secuencia p.35 arnés → diagrama; secuencia p.36 conector → cables trenzados; triángulo amarillo para IMPORTANTE y rojo para PRECAUCIÓN; CSS M5 con grid responsive y una columna hasta 520 px; iconos de advertencia con altura automática y proporción preservada.
+- Hallazgos: M5-ORDER-001 (una oración de 5.3 queda partida por tres imágenes); M5-META-001 (título HTML aún dice «Seguridad y herramientas»); M5-SOURCE-001 (pendiente cotejar 5.1/5.2 con DOCX Partes II/III); M5-SOURCE-002 (confirmar en M7 la cobertura de selección de relé de p.35); M5-CONT-002 (posible solapamiento entre dos advertencias de batería).
+- QA visual: pendiente. No se capturó M5 renderizado en el HEAD actual; el workflow 48336413942 no incluyó un job focalizado M5 y sus fallos corresponden a M7/QA global/navegación.
+- Fuente HTML consultada: `documentos/fuentes/manual/manual.html`, páginas 35–36. El HTML compilado no contiene las frases distintivas de 5.1/5.2; esto no demuestra ausencia en los Word.
+- Próximo paso: cotejar las Partes II/III de Word para 5.1/5.2 y la cobertura de relé; luego obtener capturas M5 a 320/390/1440 px y registrar las dimensiones renderizadas. Mantener esta etapa sin modificar el manual.

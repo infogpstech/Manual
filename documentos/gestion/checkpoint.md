@@ -3215,3 +3215,13 @@
 - Se ajustó el test Chromium para forzar carga eager de imágenes M1 antes de medir y capturar el panel 1.4. Así la comprobación no depende de que las figuras con carga diferida entren previamente al viewport.
 - Se mantiene la verificación de orden, dimensiones, alt, atributo static, overflow y las tres imágenes de materiales.
 - Commit CSS responsive: `2aa2c49b491c0b7dd3f9fb4514171b27d2cc68a9`.
+
+
+## MAN-CP-M5-VISUAL-004 — continuidad de verificación M5 (2026-12-09)
+
+- Rama: `redesign/manual-ux-2026-11-30`; HEAD auditado `d6ccddf55d7672f2676a49d5f3aba5fc41a1551b`. `main` verificada sin cambios en `ee0c0e020d1e3a4ab9f646ef52d5cfb24b076b6c`.
+- Revisión estática de M5: tres acordeones/tres paneles; 17 elementos img/16 rutas únicas, todas existentes; alt de figuras presentes; secuencia p.35 arnés antes de diagrama y p.36 conector antes de cables trenzados; iconografía de IMPORTANTE/PRECAUCIÓN diferenciada; CSS grid M5 responsive inspeccionado; iconos con `height:auto` conservan proporción 1798×1963.
+- Hallazgos abiertos: oración de 5.3 interrumpida por tres imágenes; `<title>` desactualizado («Seguridad y herramientas»); cotejo DOCX pendiente para 5.1/5.2; verificar cobertura de selección de relé p.35 en M7; posible solapamiento de advertencias de batería.
+- Evidencia renderizada M5 en 320/390/1440 px: pendiente. Run general `48336413942` no contiene job focalizado M5 y falla en M7/QA responsive global/navegación; no se usa como veredicto M5.
+- Estado: auditoría parcial, no cierre. Sin modificaciones de HTML/CSS/JS/recursos. Fuente HTML consultada: páginas 35–36.
+- Próximo paso: cotejar DOCX Partes II/III y capturas M5; después consolidar los hallazgos para la fase de corrección autorizada.

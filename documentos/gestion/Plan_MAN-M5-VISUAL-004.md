@@ -17,3 +17,12 @@ Solo M5. Fuente de verdad: `documentos/fuentes/manual/manual.html` páginas 20, 
 
 ## Estado
 Implementación aplicada. No cerrar M5 hasta revisar evidencia renderizada y completar code review.
+
+
+## Continuidad de auditoría — 2026-12-09
+
+- El estado esperado vigente es **tres acordeones y tres paneles** (5.1–5.3), no cuatro; el conteo previo corresponde a la estructura anterior a la retirada del catálogo de herramientas.
+- La auditoría estática confirma 17 elementos img/16 rutas existentes, orden de figuras p.35–36 conservado, iconografía diferenciada y CSS grid responsive específico de M5.
+- No se cierra el plan: falta cotejar 5.1/5.2 con Word Partes II/III, verificar la explicación de selección de relé de p.35 en M7 y revisar capturas M5 en 320/390/1440 px.
+- Hallazgos adicionales: oración de 5.3 interrumpida por tres figuras; título HTML desactualizado; posible solapamiento entre dos avisos de batería.
+- La suite general run 48336413942 no incluyó un job focalizado M5; sus fallos no constituyen un resultado de M5.
