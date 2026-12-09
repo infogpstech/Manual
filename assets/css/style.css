@@ -634,7 +634,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m3-source-photo{
  float:left;
  display:block;
- width:min(100%,430px);
+ width:min(100%,410px);
  max-width:48%;
  margin:0 18px 12px 0;
  overflow:hidden
@@ -643,7 +643,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:850px){
  .m3-source-photo{
   float:none;
-  width:min(100%,430px);
+  width:min(100%,410px);
   max-width:100%;
   margin:16px auto
  }
@@ -878,8 +878,11 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 
 /* MAN-M3-VISUAL-003 — composición de imágenes cotejada con las páginas fuente 23–34 */
+.procedure-steps>li{
+ grid-template-columns:minmax(0,1fr) minmax(150px,48%)
+}
 .procedure-steps>li:nth-child(odd){
- grid-template-columns:minmax(150px,34%) minmax(0,1fr)
+ grid-template-columns:minmax(150px,48%) minmax(0,1fr)
 }
 .procedure-steps>li:nth-child(odd) .procedure-step__media{
  grid-column:1;
@@ -920,8 +923,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 /* Página 32: fotografía de comunicación alineada al margen derecho */
 .img-container.m3-client-communication{
- width:min(100%,360px);
- max-width:360px;
+ width:min(100%,320px);
+ max-width:320px;
  margin:14px 0 20px auto
 }
 .img-container.m3-client-communication img{width:100%;height:auto}
@@ -960,8 +963,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 
 /* Página 35: referencia del relé al cierre de preinstalación */
 .img-container.m3-relay-selection{
- width:min(100%,260px);
- max-width:260px;
+ width:min(100%,240px);
+ max-width:240px;
  margin:14px 0 18px auto
 }
 .img-container.m3-relay-selection img{width:100%;height:auto}
@@ -988,6 +991,6 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .procedure-steps>li:nth-child(odd) .procedure-step__text{grid-column:1;grid-row:auto}
  .m3-tester-photo-pair{gap:8px}
  .m3-tester-photo{max-width:none}
- .img-container.m3-client-communication{width:min(100%,360px);margin:14px auto 20px}
+ .img-container.m3-client-communication{width:min(100%,320px);margin:14px auto 20px}
  .img-container.m3-relay-selection{margin:14px auto 18px}
 }
