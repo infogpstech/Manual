@@ -331,3 +331,12 @@ No se requieren cambios de contenido ni de posición de las imágenes en M2. La 
 - Implementación: commit `9e398e8b487c8f3354448db1d595863a84acfedd`; nuevo blob HTML `3f0dc114bcca70edb03c0d0abe7a51d66312cb5e`.
 - Pendiente: identificar el módulo de destino correcto de la extensión del arnés; cotejar el resto de M2, incluidos párrafos, tablas, imágenes y su posición, contra páginas 9–13 y Word Parte I; validar render móvil/escritorio. M2 permanece ABIERTO.
 - Limitación de esta pasada: el PDF binario está disponible en el repositorio y su SHA fue verificado, pero no se logró abrir/renderizar el binario directamente en esta sesión; se utilizó el HTML paginado derivado del PDF y los registros de inspección visual previos. No se declara una nueva comparación visual del PDF.
+
+
+## Implementación complementaria — reubicación de extensión del arnés en M4 (2026-12-09)
+- Se identificó que el destino temático del apartado fuente «Extensión de arnés» (p.41) es M4 «Arnés y conexiones», no M2 «Modelos de GPS y sus funciones».
+- IMPLEMENTADO en `modulos/modulo4.html`: se integró el contenido completo de extensión del arnés dentro de 4.1 Ensamble del arnés, antes de «Selección de cables y terminales». Se conservaron los cuatro puntos de conexión, los dos párrafos de planificación y la figura original `m4_puntos_conexion_arnes.jpg` con su texto alternativo y pie.
+- El bloque se presenta como subsección «Extensión del arnés», sin conservar la numeración 2.3 de la fuente, que no corresponde a la jerarquía del módulo web.
+- Respaldo temporal exacto previo M4: `documentos/gestion/.tmp-backup-modulo4-extension.html`, blob `65405916faf80b1d12ad9fe7282eddf96c2c4a55`; commit de respaldo `a059ce50f132c8154e71eb3cd77a666b34f530a0`.
+- Commit de implementación M4: `0d4725259978ce0273cbc91742a4274869ee01f6`; nuevo blob `646cc2b86bdc7e4d092c6e0e72bceca7c4c06e55`.
+- Pendiente: revisar visualmente la figura en el nuevo contexto, verificar que no exista otra copia del contenido/imagen en M1–M7 y ejecutar QA focalizado de M4. M2 permanece abierto por el cotejo restante de páginas 9–13.
