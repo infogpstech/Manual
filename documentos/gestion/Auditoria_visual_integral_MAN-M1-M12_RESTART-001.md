@@ -133,3 +133,14 @@
 - **Alcance:** únicamente se agregó el icono a la celda del pin 6; no se modificaron otras filas, pines adicionales, textos, estilos ni imágenes.
 - **Respaldo:** blob previo a la corrección `87b196a1b31f304567d2c3166d595527a33631f1`.
 - **Code Review:** regresión corregida; revisión estática de integridad de recursos aprobada. Render visual real sigue pendiente.
+
+
+#### Cierre Code Review — MAN-M2-PIN-TABLE-001
+
+- **Resultado:** PASS tras resolver MAN-M2-PIN-TABLE-001-R1.
+- **Revisión de diff:** cambios de implementación limitados a la tabla de §2.3, la clase CSS específica de esa tabla y la restauración del icono original del pin 6; los otros cambios del diff corresponden a los registros de gestión solicitados.
+- **Integridad de contenido:** diez pines comunes en el orden fuente; seis pines adicionales conservados; icono de masa restaurado; sin eliminación ni sustitución de imágenes.
+- **Pruebas estáticas finales:** PASS — diez filas de datos, cuatro encabezados, un encabezado §2.3, seis pines extra presentes, 14 referencias de imagen antes y después, CSS con llaves balanceadas.
+- **CI de GitHub al cierre del registro:** QA visual responsive, conformidad HTML5, QA visual M1 y extracción de fuentes estaban en cola/pendiente; no se consideran aprobados hasta que finalicen.
+- **Prueba visual manual:** pendiente; no se declara verificación de render en navegador ni aprobación visual multi-viewport.
+- **Commits:** auditoría `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`; implementación inicial `d7a8e364bfab87343458590646ba3d5ddea9b522`; hallazgo de revisión `ef1ba726d93851b4a9ec5a146e28ef373719c610`; corrección `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.

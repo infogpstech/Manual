@@ -564,3 +564,11 @@
 - La comparación de referencias de imagen del módulo frente al respaldo previo a la conversión confirma igualdad de rutas y cantidades.
 - Alcance limitado a la celda del pin 6. No se modificaron otras imágenes, filas ni estilos.
 - Code Review estático: PASS. Render visual en navegador pendiente.
+
+
+## 2026-12-09 — MAN-M2-PIN-TABLE-001 / cierre técnico
+- Code Review aprobado tras restaurar el icono de masa original asociado al pin 6.
+- Verificación estática final: diez filas, cuatro encabezados, seis asignaciones complementarias preservadas, 14 referencias de imagen idénticas al respaldo y CSS con llaves balanceadas.
+- Commits: auditoría `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`; implementación `d7a8e364bfab87343458590646ba3d5ddea9b522`; hallazgo `ef1ba726d93851b4a9ec5a146e28ef373719c610`; corrección `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.
+- Flujos CI de QA responsive, conformidad HTML5, QA visual M1 y extracción de fuentes quedaron queued/pending al consultar; no se reportan como aprobados.
+- Revisión visual manual del navegador pendiente.

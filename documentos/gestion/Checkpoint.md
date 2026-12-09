@@ -55,3 +55,14 @@
 - **Corrección:** icono de masa restaurado en la fila del pin 6 con ruta y texto alternativo originales.
 - **Integridad de recursos:** PASS; la comparación de todas las referencias de imagen contra el respaldo anterior a la conversión confirma que no se eliminó ni sustituyó ninguna imagen.
 - **Siguiente paso:** revisar el diff de la corrección, registrar su commit y verificar el estado final de la rama.
+
+
+## Cierre verificado — MAN-M2-PIN-TABLE-001
+- **HEAD de implementación/corrección:** `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.
+- **Commits de esta tarea:** auditoría `0d982f8f7298ed9a8815ba62f1542aa51c7337ed`; tabla `d7a8e364bfab87343458590646ba3d5ddea9b522`; registro del hallazgo `ef1ba726d93851b4a9ec5a146e28ef373719c610`; restauración del icono `f4e99ac378c2ba71bb3711cc9e2278c72aeb12e1`.
+- **Code Review:** PASS después de restaurar el icono de masa original del pin 6.
+- **Verificación estática final:** PASS — 10 filas, 4 encabezados, 6 pines adicionales, icono de masa y texto alternativo originales; 14 referencias de imagen idénticas al respaldo; llaves CSS balanceadas.
+- **Rama base:** `main` no fue modificada.
+- **CI de GitHub:** al momento del cierre, los flujos de QA visual responsive, conformidad HTML5, QA visual M1 y extracción de fuentes se encontraban queued/pending; resultados aún no disponibles.
+- **Pendiente:** inspección visual real del módulo 2 en navegador y seguimiento de los flujos CI; no se declara aprobación visual.
+- **Siguiente paso de continuidad:** completar auditoría visual del resto del módulo 2, comenzando por el apartado siguiente a §2.3, y verificar los resultados CI pendientes antes de cerrar visualmente el módulo.
