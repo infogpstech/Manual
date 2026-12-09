@@ -1,0 +1,48 @@
+# MAN-M3-TOOLS-MIGRATION-001 — herramientas en el orden fuente
+
+- Fecha: 2026-12-09.
+- Rama: `redesign/manual-ux-2026-11-30`; base protegida `main` (NO MODIFICAR).
+- Estado: IMPLEMENTACIÓN APLICADA; QA estático PASS; QA visual renderizado PENDIENTE.
+
+## Requisitos
+1. Verificar la ubicación exacta en `documentos/fuentes/manual/manual.html` antes de elegir el módulo.
+2. Migrar el contenido de herramientas desde M5 al lugar de la sección III, páginas 14–20, respetando la secuencia anterior al protocolo de trabajo de la sección IV.
+3. Mantener en M5 las medidas de seguridad, retirando únicamente el catálogo general y la lista duplicada de materiales.
+4. Alinear imágenes, textos y orden con las páginas fuente; conservar proporción y presentación responsive.
+5. Mantener controles, navegación, contenido no relacionado y rama protegida intactos.
+
+## Auditoría y plan
+- Auditoría: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`.
+- Plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`.
+- Fuente visual: `manual014.png`–`manual020.png`; sección III, páginas 14–20.
+
+## Implementación
+- M3: nueva sección 3.1 Herramientas y equipamiento técnico; 3.1.1 Preparación logística y materiales; recepción pasa a 3.2; consideraciones de preinstalación pasan a 3.3.
+- M5: se retira el antiguo catálogo 5.1; seguridad queda organizada en 5.1–5.3.
+- Imágenes en secuencia fuente: multímetro → probador → destornilladores → cúter → pelacables → remachadora → otras herramientas → materiales.
+- Se elimina de M5 la lista duplicada de materiales; se conserva la lista logística de M3 y sus tres figuras.
+- CSS responsive acotado a las figuras de herramientas de M3.
+
+## Respaldos
+- M3: `9b0daea9c45b039db04fe589eea2158aa468ec8b`.
+- M5: `3daeecf6974e5588be5de8d0cef1559cd0336098`.
+- CSS: `be234fe181fc47c2e59a546f7c08ec252dc4a069`.
+
+## QA ejecutado
+- Orden de figuras fuente/web: PASS.
+- Rutas de imágenes: PASS, cero ausentes.
+- IDs duplicados M3: cero.
+- Contenedores DIV balanceados M3/M5: PASS.
+- Acordeones/paneles M3 4/4 y M5 3/3: PASS.
+- Catálogo e imágenes de herramientas fuera de M5: PASS.
+- CSS: llaves balanceadas; selector limitado a M3.
+- No se ejecutó navegador/captura web: no declarar QA visual PASS.
+
+## Pendientes
+- Capturas renderizadas en escritorio y móvil, comparación directa con páginas 14–20.
+- Localizar la figura independiente exacta del relé de p.20; no sustituirla por una imagen de otro apartado.
+- Confirmar la discrepancia de la imagen de p.19 (rótulo «Remachadora» frente a apariencia de pinza de corte).
+- Prueba de navegación y acordeones M3/M5 en navegador real.
+
+## Continuidad
+No modificar `main`. Al completar la revisión visual, cerrar esta tarea y continuar con la siguiente prioridad del registro general.

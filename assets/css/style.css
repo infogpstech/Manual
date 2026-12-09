@@ -1260,3 +1260,21 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:520px){
  .m5-module .image-sequence{grid-template-columns:minmax(0,1fr);gap:12px}
 }
+
+
+/* MAN-M3-TOOLS-MIGRATION-001 — figuras individuales del apartado de herramientas */
+.m3-tools-module .m3-tool-figure{
+ width:min(100%,560px);
+ max-width:100%;
+ margin:14px auto;
+ text-align:center;
+}
+.m3-tools-module .m3-tool-figure img{
+ display:block;
+ width:auto;
+ max-width:100%;
+ max-height:420px;
+ height:auto;
+ object-fit:contain;
+ margin:0 auto;
+}

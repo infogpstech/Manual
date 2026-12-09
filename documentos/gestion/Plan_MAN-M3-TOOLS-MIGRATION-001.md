@@ -1,0 +1,32 @@
+# Plan MAN-M3-TOOLS-MIGRATION-001
+
+## Objetivo
+Reubicar el catálogo general de herramientas en la posición correspondiente a la sección III del manual fuente y conservar M5 como módulo de seguridad.
+
+## Fases ejecutadas
+
+1. **Verificar la fuente:** revisar `manual.html` y las páginas renderizadas 14–20; confirmar que la sección III precede a la sección IV.
+2. **Auditar el contenido web:** localizar el catálogo en M5 §5.1 y el checklist logístico ya existente en M3.
+3. **Respaldar:** conservar los blobs originales de M3, M5 y CSS antes de editar.
+4. **Migrar:** incorporar las herramientas en M3 §3.1, conservar el checklist como §3.1.1 y desplazar la recepción a §3.2 y la preinstalación a §3.3.
+5. **Ordenar imágenes:** alinear multímetro, probador, destornilladores, cúter, pelacables, remachadora y otras herramientas con las páginas 14–20; mantener figuras independientes y proporcionadas.
+6. **Limpiar M5:** retirar el catálogo y la lista duplicada de materiales; conservar únicamente los procedimientos de seguridad y renumerarlos 5.1–5.3.
+7. **Code review y QA:** comparar con respaldos, comprobar IDs, contenedores, paneles, rutas de imágenes y orden DOM.
+
+## Resultado
+
+Fases 1–7 implementadas. Los resultados estáticos están registrados en `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`. No se modificaron `main`, JavaScript, los archivos fuente ni los recursos originales.
+
+## Presentación
+
+Las figuras de herramientas son independientes, centradas, con proporción preservada y límite responsive de 560 px de ancho/420 px de alto. No se usa una galería horizontal. La disposición final renderizada en navegador debe revisarse en móvil y escritorio antes de declarar paridad visual.
+
+## Pendientes
+
+- Capturas reales del módulo web en móvil y escritorio.
+- Localizar la imagen independiente exacta del relé de página 20.
+- Confirmar la discrepancia de la ilustración de página 19, titulada «Remachadora» en la fuente.
+
+## Criterio de cierre
+
+Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las dos discrepancias gráficas se hayan resuelto o formalmente aceptado y la navegación entre M3/M5 se haya probado.

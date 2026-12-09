@@ -346,7 +346,7 @@
 - El dispositivo y diagrama de conexiones ya están representados con recursos que corresponden al Manual Borrador. Se conserva el archivo de imagen en assets sin referencia productiva.
 - HTML restaurado byte a byte al blob previo `5d028464557f6e45ca16f10a2675da4a00f9760f`; QA posterior pendiente.
 
-Continuación de tareas activas: consultar `Tareas_activas_5.md`.
+Continuación de tareas activas: consultar `Tareas_activas_9.md`.
 
 
 ## MAN-M5-VISUAL-004 — fidelidad de contenido e imágenes M5 (2026-12-09)

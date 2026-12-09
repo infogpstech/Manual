@@ -12599,3 +12599,14 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 | 2026-12-09 | modulos/modulo4.html, documentos/gestion/checkpoint.md | MAN-M4-CONTENT-ORDER-004-QA | Se restaura el contenedor de texto alrededor del ensamble después de mover la sección de higiene; conteos estructurales de div y controles coinciden con la base. |
 | 2026-12-09 | modulos/modulo4.html, documentos/gestion/checkpoint.md | MAN-M4-VISUAL-WARNING-001 | Se mueve «POR QUÉ EVITAR LA SOLDADURA EN AUTOMOTRIZ» desde fuera de main al interior del panel central 4.2, después de las técnicas de encintado y antes del retorno al inicio. QA estático PASS. |
 | 2026-12-09 | modulos/modulo5.html, assets/css/style.css, documentos/gestion/Auditoria_MAN-M5-VISUAL-004.md, documentos/gestion/Plan_MAN-M5-VISUAL-004.md, documentos/gestion/Tareas_activas.md, documentos/gestion/checkpoint.md | MAN-M5-VISUAL-004 | Se corrige el orden de figuras p.36, icono amarillo de nota, redacción sin metatexto, se retira duplicación de herramientas de desmontaje ya cubierta en M6 y se adapta el grid de imágenes M5 a móvil/escritorio sin scroll horizontal. QA estático PASS; Chromium pendiente. |
+
+
+## 2026-12-09 — MAN-M3-TOOLS-MIGRATION-001
+
+- Migrado el catálogo de herramientas desde el antiguo M5 §5.1 a M3 §3.1, siguiendo la sección III de la fuente (páginas 14–20).
+- M3: nuevo orden 3.1 herramientas, 3.1.1 preparación logística, 3.2 recepción/preparación y 3.3 consideraciones de preinstalación.
+- M5: retirado catálogo general y lista duplicada; medidas de seguridad conservadas y renumeradas 5.1–5.3.
+- Imágenes reordenadas según fuente; recurso de pelacables corregido; CSS responsive limitado a figuras de M3.
+- QA estático PASS; captura renderizada móvil/escritorio pendiente. Se registran dos discrepancias gráficas de fuente: figura de remachadora p.19 y recurso independiente de relé p.20.
+- Detalle: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`; plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`.
+- Commit: pendiente de registrar SHA.

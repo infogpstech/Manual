@@ -42,3 +42,12 @@
 ## Respaldos
 - HTML previo: blob `6d8a6f8d083d4171bc65685772ecbe54a2843cd6`.
 - CSS previo: blob `530a9d0d1c1d82ded59f5a35687fa7ec1cb764e4`.
+
+
+## Seguimiento MAN-M3-TOOLS-MIGRATION-001 — 2026-12-09
+
+- El antiguo §5.1 «Herramientas y Equipo de Medición» se trasladó a M3 §3.1 conforme a la sección III de la fuente (páginas 14–20).
+- M5 conserva los procedimientos de seguridad y prevención; sus tres acordeones quedan numerados 5.1–5.3. El catálogo general y la lista duplicada de materiales ya no aparecen en M5.
+- El registro previo de cuatro acordeones/paneles corresponde al estado anterior a esta migración; el conteo vigente esperado es tres acordeones y tres paneles.
+- La inspección visual responsive de M5 sigue pendiente según MAN-M5-VISUAL-004. Esta migración no declara ese QA como aprobado.
+- Detalle y correspondencia de imágenes: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`.

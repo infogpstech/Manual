@@ -3084,3 +3084,19 @@
 - QA Chromium/capturas posteriores al cambio: no se encontró ejecución de workflow asociada al HEAD actual (`fetch_commit_workflow_runs` para evento push devolvió lista vacía; combined status sin checks). Por tanto, QA visual renderizado queda PENDIENTE; no declarar M5 cerrado ni equivalencia visual aprobada.
 - Auditoría y plan: `Auditoria_MAN-M5-VISUAL-004.md` y `Plan_MAN-M5-VISUAL-004.md`; tarea actualizada en `Tareas_activas.md`; changelog actualizado.
 - Estado: implementación focalizada aplicada; M5 permanece abierto hasta ejecutar/revisar capturas responsive y code review. `main` no fue modificada.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — migración al orden fuente — 2026-12-09
+
+- HEAD antes de implementar: `0cecb230d21d6226247938f628f220ba5847aa29`; rama exclusiva `redesign/manual-ux-2026-11-30`; `main` protegida sin modificaciones.
+- Fuente verificada: `documentos/fuentes/manual/manual.html`, sección III páginas 14–20; sección IV comienza en página 21. Se inspeccionaron los renders `manual014.png`–`manual020.png`.
+- M3 ahora comienza con 3.1 Herramientas y equipamiento técnico y 3.1.1 Preparación logística y materiales; recepción pasa a 3.2 y preinstalación a 3.3.
+- M5 conserva seguridad en tres secciones (5.1–5.3); se retiran el catálogo general y la lista duplicada de materiales.
+- Orden de figuras M3: multímetro → probador de línea → destornilladores → cúter → pelacables → remachadora → otras herramientas → materiales.
+- Backups exactos: M3 `9b0daea9c45b039db04fe589eea2158aa468ec8b`; M5 `3daeecf6974e5588be5de8d0cef1559cd0336098`; CSS `be234fe181fc47c2e59a546f7c08ec252dc4a069`.
+- QA estático PASS: imágenes existentes, orden correcto, cero IDs duplicados, DIV balanceados, M3 4/4 acordeones/paneles y M5 3/3, sin catálogo ni imágenes de herramientas en M5.
+- CSS nuevo limitado a M3. No se modificaron JS, archivos fuente ni `main`.
+- Pendiente: capturas renderizadas móvil/escritorio; imagen independiente exacta del relé de p.20; confirmar discrepancia visual de la figura p.19 (título fuente «Remachadora»).
+- Auditoría: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`. Plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`. Tarea: `Tareas_activas_9.md`.
+- Estado: IMPLEMENTACIÓN APLICADA; QA estático PASS; QA visual pendiente.
+- Commit de implementación: se registra en el checkpoint documental posterior.
