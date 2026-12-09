@@ -103,3 +103,6 @@ La numeración del manual fuente y la numeración/agrupación del manual web son
 
 
 - MAN-M5-SOURCE-004: verificar procedencia de 5.1/5.2 incluyendo Word Parte I; cotejar contexto de medios image21/image22/image24/image25 en Parte III para documentar cualquier diferencia con la composición visual del PDF p.35–36.
+
+
+- MAN-M5-CLOSE-002: mantener el detalle de multímetro y probador de línea en M1 §1.4; en M5 §5.3 dejar solo criterios de suspensión y escalamiento. Actualizar matriz de trazabilidad para reflejar la migración.

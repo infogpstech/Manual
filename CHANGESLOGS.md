@@ -432,3 +432,8 @@
 
 
 - Corrección de escapes regex del detector idempotente ST-907 (extensiones .png/.jpeg/.webp y límite de palabra figure); backup previo `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
+
+
+## 2026-12-09 — MAN-M5-CLOSE-002 · evitar duplicación entre M1 y M5
+- La verificación de M1 §1.4 confirma que multímetro y probador de línea, sus limitaciones y precauciones ya están en el destino solicitado. M5 conservará solo el resumen de criterios de suspensión, no una copia del procedimiento de herramientas.
+- Se actualizará la matriz de trazabilidad: Parte III, herramientas a M1 §1.4; selección del relé por tensión a M7.

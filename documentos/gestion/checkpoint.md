@@ -3265,3 +3265,6 @@
 
 
 - El detector idempotente ST-907 quedó con escapes de regex normalizados para extensión de imagen y etiqueta figure. Backup previo: `6e7e03be54cda7905e00d9bf5d9159bc335ae8d8`.
+
+
+- MAN-M5-CLOSE-002: M1 §1.4 ya contiene el detalle de multímetro/probador y sus precauciones. M5 §5.3 conservará únicamente el resumen de criterios para suspender, evitando duplicar instrucciones de herramientas. Backups registrados en Auditoria_MAN-M5-VISUAL-004.

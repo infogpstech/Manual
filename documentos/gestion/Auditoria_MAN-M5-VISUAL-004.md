@@ -157,3 +157,11 @@ Los blobs siguientes son copias inmutables exactas del contenido previo a la imp
 - Se amplió la extracción focalizada para incluir Partes I, II y III del DOCX, no solo II/III, porque los apartados 5.1/5.2 pueden proceder de la Parte I.
 - Para Parte III se imprimen también los contextos de las referencias de medios `image21`, `image22`, `image24` y `image25`, con el fin de documentar la discrepancia de orden Word/PDF sin asumir que el orden de relaciones OOXML equivale al orden visual de la página.
 - El cotejo visual PDF p.36 mantiene la secuencia conectores amarillos → cables entrelazados; el orden de referencias Word queda sujeto a comprobación contextual.
+
+
+## MAN-M5-CLOSE-002 — separar detalle de herramientas y resumen de seguridad (2026-12-09)
+
+- La revisión de M1 §1.4 confirma que el detalle de multímetro y probador de línea, sus tipos, limitaciones y precauciones ya está ubicado en el destino solicitado, junto con los criterios técnicos de uso. Repetir en M5 la lista de uso del probador y el multímetro duplicaría el contenido que se trasladó a M1.
+- Ajuste: M5 §5.3 conservará solo el resumen de suspensión de intervención: falta de diagrama/documentación, conductor o señal no identificados/multiplexados, método no autorizado, posible afectación de sistemas críticos/redes y acceso a alta tensión en híbridos/eléctricos. El detalle de uso de instrumentos permanece en M1 §1.4.
+- El criterio de seguridad en M5 no se elimina; se compacta para evitar duplicación y mantenerlo en el módulo de prevención.
+- Backup previo: M5 `c479d8902761342fa5dde36e5368ee050cd9c48f`; M7 `9be54a80a979ef06a62a88cb80c96ff1a3359f21`; QA `d34cc22da5487b1bbdf5ed9013bae003e0d520e6`; integrador `c9b05a4189fa6490c616b11c1a1e1bb9fbaf4017`; matriz `7d200a501b4e1a58919ca5cd247f74c184b06fe0`.
