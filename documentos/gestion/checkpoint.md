@@ -2880,3 +2880,7 @@
 
 ### MAN-M3-PAPER-FORMS-001 — checkpoint de cierre documental
 - Se registró cierre y evidencia en `documentos/gestion/Plan_MAN-M3-SOURCE-SEQ-004.md`, commit `f9d718462aa3ffd4d0c51d29caf7317bb06a9d21`.
+
+
+### MAN-M3-PAPER-FORMS-001 — checkpoint de cierre documental
+- Se registró cierre y evidencia en `documentos/gestion/CHANGESLOGS.md`, commit `c28180683d9da0893114d6c9e88e1715cc19c36c`.
