@@ -2689,3 +2689,10 @@
 - La primera fotografía de inspección exterior se ajustó al 94 % del máximo para aproximarse a la anchura fuente.
 - CSS actualizado: commit `46acbda12d3d5bd27e9b84a8daa46df21db88ecd`; blob previo `292dba2295d7dcfcf67d60c57c4e82f7e70bd9a6`; blob nuevo `2ff236d47a8057de3d7e5011e1f9e6e9ea68d387`.
 - QA focalizado M3 y suite responsive activados por los commits de implementación; resultados pendientes de cierre.
+
+
+### MAN-M3-VISUAL-003 — corrección tras QA de baterías (2026-12-08)
+- El QA focalizado de baterías del run `48210569119` reportó FAIL en los tres anchos (390, 768 y 1366 px). El script exige dos columnas para el par de diagramas y para la galería interior; la versión anterior apilaba ambos grupos en móvil/tablet.
+- Se corrigió el responsive para conservar dos columnas con proporciones diferenciadas también en móvil: galería interior mantiene el patrón escalonado y el par de baterías conserva la relación de ancho 1.74:1.
+- CSS commit: `62b82858a1a09668491fc0866ea9ca6aa5ec33d1`; blob previo `2ff236d47a8057de3d7e5011e1f9e6e9ea68d387`; blob nuevo `81c3191a14fab538cd0d3c85af06ffeb08b9fd8c`.
+- Se debe repetir QA focalizado tras el nuevo commit y revisar capturas; el FAIL anterior no se considera corregido hasta confirmar PASS.
