@@ -2317,3 +2317,10 @@
 - QA de los cambios nuevos pendiente; no cerrar M3 sin capturas y medición de overflow.
 
 - Auditoría M3 actualizada para pares horizontales responsive en commit `c31f0a9bd6cd325d260f2d3265d980fdb30520ff`.
+
+
+## Checkpoint MAN-M3-VIS-013 — extractor idempotente para atributos lazy (2026-12-08)
+- El workflow de extracción run `48191917665` falló en etapa 43 porque `INSERT17` comparaba el HTML completo de la etiqueta `img`; al añadirse `loading="lazy" decoding="async"`, el script interpretó la imagen existente como ausente y duplicó image17.
+- Corrección: script `integrar_infografia_m3.py` ahora detecta por ruta `src` y exige una sola referencia, independientemente de atributos de carga; commit `5a9070e7933e57700e714b47d046ca07f442e8db`.
+- HTML: se añadió etiqueta accesible al grupo de aseguramiento del área, commit `47b539609cc717948aaad59426d01cc7141a5ffa`, para disparar nueva validación con el extractor corregido.
+- QA responsive de pares horizontales y extractor nuevos pendientes.
