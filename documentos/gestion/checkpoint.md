@@ -3118,3 +3118,10 @@
 - La figura `m1_inspeccion_de_vehiculo_10.png` es la referencia de relé de la página 35, según CSS; no sustituye la figura distinta de la página 20. La extracción exacta de esta última sigue pendiente.
 - Backups de scripts: `m3-battery-sequence.cjs` `f3ae326dfadc5aeb2bd8167706843197232cbf83`; `m3-image-layout.cjs` `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.
 - Reejecución tras corregir las pruebas: pendiente.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — accesibilidad del acordeón y commit de pruebas — 2026-12-09
+- Actualizados `m3-battery-sequence.cjs` y `m3-image-layout.cjs` en `58358d71f2885a6f9cf4daf5fcbc092f579871ac`: test de encendido valida las dos imágenes separadas; test responsive valida orden y carga de las siete figuras de herramientas.
+- El nuevo acordeón 3.1 incorpora ID, `role=region` y `aria-labelledby` para asociar control y panel.
+- Backup exacto de M3 antes del ajuste accesible: `43fc67a37d4923251b612bd45fa496d416b7f280`.
+- Workflow de validación posterior al cambio: pendiente.

@@ -56,3 +56,7 @@ No modificar `main`. Al completar la revisión visual, cerrar esta tarea y conti
 - Se añadió a la prueba de layout una validación de orden DOM, carga, texto alternativo, proporción y apilado de las siete figuras de herramientas.
 - Respaldos exactos de scripts: batería `f3ae326dfadc5aeb2bd8167706843197232cbf83`; layout `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.
 - Reejecución del workflow tras esta corrección: pendiente.
+
+- Accesibilidad: el acordeón 3.1 tiene ID estable y el panel está asociado mediante `aria-labelledby` y `role="region"`.
+- Commit de pruebas: `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
+- Backup previo a ajuste de accesibilidad M3: `43fc67a37d4923251b612bd45fa496d416b7f280`.

@@ -12618,3 +12618,5 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - Actualizado el test de baterías para comprobar las dos imágenes separadas del encendido que sustituyeron a la imagen conjunta en una tarea previa.
 - Añadidas aserciones responsive de las siete figuras de herramientas: orden, carga, alt, límites de tamaño y apilado vertical.
 - Pendiente reejecutar workflow y resolver la extracción exacta de la figura de relé de página 20.
+
+- Añadida asociación accesible entre el control del nuevo acordeón 3.1 y su panel. Tests actualizados en commit `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.

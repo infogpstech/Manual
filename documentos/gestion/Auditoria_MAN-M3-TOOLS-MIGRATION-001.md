@@ -75,3 +75,6 @@ Migración estructural y de contenido aplicada; QA estático PASS. La tarea perm
 - Se actualizó `m3-battery-sequence.cjs` para comprobar ambas imágenes separadas y se amplió `m3-image-layout.cjs` para verificar orden, carga, alt, proporción y apilado de las siete figuras de herramientas en siete anchos. No se eliminan comprobaciones existentes.
 - La imagen `m1_inspeccion_de_vehiculo_10.png` permanece en 3.3.3: su nota CSS la identifica como referencia de la página 35, por lo que no se reutiliza como sustituto de la figura de relé de la página 20. La figura independiente exacta de p.20 sigue pendiente de localizar.
 - Respaldos de pruebas: `m3-battery-sequence.cjs` `f3ae326dfadc5aeb2bd8167706843197232cbf83`; `m3-image-layout.cjs` `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.
+
+- Accesibilidad del nuevo acordeón de herramientas: botón identificado y panel con `role="region"` y `aria-labelledby`; añadido para navegación asistida sin alterar la presentación.
+- Commit de pruebas actualizado: `58358d71f2885a6f9cf4daf5fcbc092f579871ac`.
