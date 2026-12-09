@@ -32,3 +32,11 @@ Las figuras de herramientas son independientes, centradas, con proporción prese
 Cerrar cuando las capturas web se hayan comparado con las páginas fuente, las dos discrepancias gráficas se hayan resuelto o formalmente aceptado y la navegación entre M3/M5 se haya probado.
 
 - Commit de implementación aplicado: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.
+
+
+## QA renderizado
+
+- PASS: captura real de M3 en Chromium en siete anchos; sin overflow horizontal ni imágenes rotas.
+- PASS: revisión visual de capturas a 390 y 1440 px; secuencia de herramientas legible y vertical.
+- Corrección de prueba: la expectativa antigua de una imagen de encendido combinada se reemplazó por las dos imágenes vigentes; se añadieron aserciones específicas para las siete imágenes de herramientas.
+- Pendiente: reejecutar el workflow después del cambio de pruebas y cerrar sus resultados.

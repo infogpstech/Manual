@@ -46,7 +46,7 @@ const failures=[],results=[];
      const flowColumns=flow?getComputedStyle(flow).gridTemplateColumns.split(' ').filter(Boolean).length:0;
      const flowBadgeOverflow=flowSteps.some(step=>{const badge=step.querySelector('.m3-process-flow__number');return badge&&badge.scrollWidth>badge.clientWidth;});
      const procedureColumns=document.querySelector('.procedure-steps>li')?getComputedStyle(document.querySelector('.procedure-steps>li')).gridTemplateColumns.split(' ').filter(Boolean).length:0;
-     const requiredIgnition=['m3_freno_estacionamiento.webp','m3_cambio_manual_velocidades.webp','m3_selector_cambios.webp','m3_pedal_freno_arranque.webp','m3_giro_llave_y_testigos.webp','m3_boton_start_stop.webp','m1_inspeccion_de_vehiculo_7.png'];
+     const requiredIgnition=['m3_freno_estacionamiento.webp','m3_cambio_manual_velocidades.webp','m3_selector_cambios.webp','m3_pedal_freno_arranque.webp','m3_giro_llave_y_testigos1.jpg','m3_giro_llave_y_testigos2.jpg','m3_boton_start_stop.webp','m1_inspeccion_de_vehiculo_7.png'];
      const ignitionImages=requiredIgnition.map(src=>{const found=Array.from(document.querySelectorAll('img')).filter(img=>(img.getAttribute('src')||'').includes(src));return {src,count:found.length,loaded:found.length===1&&found[0].complete&&found[0].naturalWidth>0,alt:found[0]?.getAttribute('alt')||''};});
      const startInstall=document.getElementById('m3-inicio-procedimiento-instalacion');
      const preinstall=document.getElementById('m3-consideraciones-preinstalacion');

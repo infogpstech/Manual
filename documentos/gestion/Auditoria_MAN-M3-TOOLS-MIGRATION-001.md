@@ -65,3 +65,13 @@
 Migración estructural y de contenido aplicada; QA estático PASS. La tarea permanece abierta únicamente para las verificaciones visuales y discrepancias de imagen indicadas.
 
 - Commit de implementación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.
+
+
+## QA renderizado y actualización de pruebas — 2026-12-09
+
+- El job `Chromium · QA focalizado de imágenes M3` del run `48329733183` terminó PASS en 7 anchos (320, 360, 390, 430, 768, 1024 y 1440 px); cero fallos de carga, alt ausentes o desbordamiento horizontal.
+- Se inspeccionaron capturas completas en 390 y 1440 px. La sección 3.1 conserva flujo vertical, imágenes centradas y proporción; el checklist logístico aparece después del catálogo.
+- El job de secuencia de baterías falló por una expectativa obsoleta: el test todavía buscaba `m3_giro_llave_y_testigos.webp`, imagen conjunta que ya había sido sustituida en la tarea previa por `m3_giro_llave_y_testigos1.jpg` y `m3_giro_llave_y_testigos2.jpg`. El reporte confirma que el resto de sus verificaciones pasó en los tres anchos.
+- Se actualizó `m3-battery-sequence.cjs` para comprobar ambas imágenes separadas y se amplió `m3-image-layout.cjs` para verificar orden, carga, alt, proporción y apilado de las siete figuras de herramientas en siete anchos. No se eliminan comprobaciones existentes.
+- La imagen `m1_inspeccion_de_vehiculo_10.png` permanece en 3.3.3: su nota CSS la identifica como referencia de la página 35, por lo que no se reutiliza como sustituto de la figura de relé de la página 20. La figura independiente exacta de p.20 sigue pendiente de localizar.
+- Respaldos de pruebas: `m3-battery-sequence.cjs` `f3ae326dfadc5aeb2bd8167706843197232cbf83`; `m3-image-layout.cjs` `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.

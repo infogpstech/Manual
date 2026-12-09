@@ -3107,3 +3107,14 @@
 - HEAD verificado tras la publicación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`; árbol `d8b4fd137890dbe2dbd01e3db103a3b5ac8ab612`.
 - El commit documental actual registra la trazabilidad exacta de la implementación; ambos commits incluyen checkpoint.
 - No se modificó `main`.
+
+
+## MAN-M3-TOOLS-MIGRATION-001 — QA renderizado y pruebas — 2026-12-09
+
+- El run `48329733183` ejecutó Chromium para el manual.
+- M3 image layout: PASS en 7 viewports (320, 360, 390, 430, 768, 1024 y 1440 px); sin imágenes rotas, alt ausentes ni overflow horizontal. Capturas 390/1440 inspeccionadas.
+- La prueba M3 de baterías falló solo por esperar el nombre antiguo `m3_giro_llave_y_testigos.webp`; la tarea previa ya había separado esa figura en `m3_giro_llave_y_testigos1.jpg` y `m3_giro_llave_y_testigos2.jpg`. Los demás criterios del reporte pasaron.
+- Se actualizó el test para validar ambas imágenes y se añadieron comprobaciones específicas del orden y la presentación de las siete figuras de herramientas.
+- La figura `m1_inspeccion_de_vehiculo_10.png` es la referencia de relé de la página 35, según CSS; no sustituye la figura distinta de la página 20. La extracción exacta de esta última sigue pendiente.
+- Backups de scripts: `m3-battery-sequence.cjs` `f3ae326dfadc5aeb2bd8167706843197232cbf83`; `m3-image-layout.cjs` `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.
+- Reejecución tras corregir las pruebas: pendiente.

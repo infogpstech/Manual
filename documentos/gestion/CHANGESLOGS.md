@@ -12610,3 +12610,11 @@ Artefactos publicados: fuentes-extraidas, fuentes-texto-trazabilidad, qa-visual-
 - QA estático PASS; captura renderizada móvil/escritorio pendiente. Se registran dos discrepancias gráficas de fuente: figura de remachadora p.19 y recurso independiente de relé p.20.
 - Detalle: `Auditoria_MAN-M3-TOOLS-MIGRATION-001.md`; plan: `Plan_MAN-M3-TOOLS-MIGRATION-001.md`.
 - Commit de implementación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.
+
+
+## 2026-12-09 — MAN-M3-TOOLS-MIGRATION-001 — QA y pruebas
+
+- QA Chromium de imágenes M3 PASS en 7 viewports (320–1440 px); capturas móvil/escritorio revisadas.
+- Actualizado el test de baterías para comprobar las dos imágenes separadas del encendido que sustituyeron a la imagen conjunta en una tarea previa.
+- Añadidas aserciones responsive de las siete figuras de herramientas: orden, carga, alt, límites de tamaño y apilado vertical.
+- Pendiente reejecutar workflow y resolver la extracción exacta de la figura de relé de página 20.

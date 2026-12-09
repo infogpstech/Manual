@@ -59,6 +59,22 @@ const results = [];
 
         const metrics = await page.evaluate(() => {
           const materials = Array.from(document.querySelectorAll('.img-container.img-m3-materials'));
+          const toolPanel = document.querySelector('#m3-herramientas-equipamiento');
+          const toolImages = Array.from(document.querySelectorAll('#m3-herramientas-equipamiento .m3-tool-figure img')).map(image => {
+            const rect = image.getBoundingClientRect();
+            const container = image.closest('.m3-tool-figure')?.getBoundingClientRect();
+            return {
+              src: (image.getAttribute('src') || '').split('/').pop(),
+              loaded: image.complete && image.naturalWidth > 0,
+              alt: image.getAttribute('alt') || '',
+              width: Math.round(rect.width),
+              height: Math.round(rect.height),
+              containerWidth: container ? Math.round(container.width) : 0,
+              top: Math.round(rect.top + scrollY),
+              maxHeight: getComputedStyle(image).maxHeight,
+              objectFit: getComputedStyle(image).objectFit
+            };
+          });
           const functions = Array.from(document.querySelectorAll('.img-container.img-m3-functions'));
           const materialMetrics = materials.map(container => {
             const image = container.querySelector('img');
@@ -129,6 +145,8 @@ const results = [];
             documentWidth: docWidth,
             horizontalOverflow: docWidth > innerWidth + 1,
             contentWidth: Math.round(contentWidth),
+            toolPanelPresent: !!toolPanel,
+            tools: toolImages,
             materials: materialMetrics,
             functions: functionMetrics,
             sourceFigures,
@@ -148,6 +166,25 @@ const results = [];
           };
         });
 
+        const expectedTools = [
+          'm5_multimetro_digital.svg',
+          'm1_herramientas_necesarias_1.png',
+          'm1_herramientas_necesarias_2.png',
+          'm1_herramientas_necesarias_4.png',
+          'm1_herramientas_necesarias_5.png',
+          'm1_herramientas_necesarias_6.png',
+          'm1_herramientas_necesarias_3.png'
+        ];
+        if (!metrics.toolPanelPresent || metrics.tools.length !== expectedTools.length ||
+            JSON.stringify(metrics.tools.map(image => image.src)) !== JSON.stringify(expectedTools)) {
+          failures.push(`${width}px: herramientas ausentes o fuera del orden de la fuente ${JSON.stringify(metrics.tools.map(image => image.src))}`);
+        }
+        if (metrics.tools.some((image, index, all) =>
+          !image.loaded || !image.alt.trim() || image.width <= 0 || image.height <= 0 ||
+          image.width > Math.min(560, metrics.contentWidth) || image.height > 420 ||
+          image.objectFit !== 'contain' || (index > 0 && image.top <= all[index - 1].top))) {
+          failures.push(`${width}px: figuras de herramientas sin cargar, desproporcionadas o no apiladas ${JSON.stringify(metrics.tools)}`);
+        }
         if (metrics.materials.length !== 3) failures.push(`${width}px: se esperaban 3 imágenes de materiales; hay ${metrics.materials.length}`);
         if (metrics.materials.some(image => !image.loaded || image.height > 140 || image.width > metrics.contentWidth || !image.src)) {
           failures.push(`${width}px: materiales sin cargar o fuera de escala ${JSON.stringify(metrics.materials)}`);

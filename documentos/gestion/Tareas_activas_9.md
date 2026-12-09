@@ -47,3 +47,12 @@
 ## Continuidad
 No modificar `main`. Al completar la revisión visual, cerrar esta tarea y continuar con la siguiente prioridad del registro general.
 - Commit de implementación: `c4cb0180e5380a36ac4b0a2759d6d79e9a164c80`.
+
+
+## Seguimiento de QA renderizado — 2026-12-09
+
+- PASS: `QA focalizado de imágenes M3`, 7 viewports (320–1440 px), sin fallos ni overflow; capturas revisadas a 390 y 1440 px.
+- La prueba de baterías detectó únicamente una expectativa obsoleta sobre la imagen de encendido combinada. Se actualizó para validar las dos imágenes separadas ya aprobadas en la tarea anterior.
+- Se añadió a la prueba de layout una validación de orden DOM, carga, texto alternativo, proporción y apilado de las siete figuras de herramientas.
+- Respaldos exactos de scripts: batería `f3ae326dfadc5aeb2bd8167706843197232cbf83`; layout `c84d7a3eb1902797b1b9cab516213fcbef93ef3f`.
+- Reejecución del workflow tras esta corrección: pendiente.
