@@ -375,3 +375,17 @@
 - **Prueba visual en navegador:** no ejecutada; no se declara aprobación visual.
 - **Commits:** auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; limpieza de navegación `c533b12a515d9a5fc055d95991f5d558b8ea796b`.
 
+
+
+
+### MAN-M3-MAIN-SECTIONS-004 — reorganización secuencial de secciones principales
+
+- **Alcance:** módulo 3, desde la documentación de recepción hasta las consideraciones de preinstalación.
+- **Hallazgo:** los apartados 3.1.2 a 3.1.13 estaban numerados como subtemas de 3.1 aunque representan bloques principales; algunos contenidos carecían de acordeón principal y la navegación filtraba los acordeones internos mediante reglas especiales.
+- **Estructura objetivo:** 3.1 Formularios de recepción; 3.2 Recepción del vehículo (aproximación, identificación y área de trabajo); 3.3 Protocolo de inspección vehicular (inspección interior, encendido, testigos, funciones, aspectos, inspección interior/exterior y comunicación); 3.4 Inicio del procedimiento de instalación (inicio y registro de la Orden de Trabajo); 3.5 Consideraciones de preinstalación.
+- **Regla:** solo los encabezados principales 3.1, 3.2, 3.3, 3.4 y 3.5 serán botones acordeón. Todos los subtemas serán encabezados normales con numeración jerárquica secuencial.
+- **Archivos afectados:** `modulos/modulo3.html` y `assets/js/navigation.js`.
+- **Respaldos exactos previos:** HTML blob `033122c5b2be1ea8ff5bde8ad46676019d1ef7df`; JS blob `ef097f183f0819d5034aa16b4773c2a9ff3427a9`.
+- **Dependencias/riesgos:** balance de paneles y contenedores; asociación única entre botón y panel; preservación de identificadores de ancla existentes; navegación y búsqueda lateral de cada acordeón y sus subtemas.
+- **Restricción de contenido:** conservar íntegramente párrafos, imágenes, listas, tablas y advertencias; limitar los cambios a estructura, títulos y numeración.
+- **Estado:** hallazgos registrados antes de la implementación.
