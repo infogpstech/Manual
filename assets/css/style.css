@@ -1354,3 +1354,74 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m2-gv75w-table th:nth-child(1),.m2-gv75w-table td:nth-child(1){width:30%}
 .m2-gv75w-table th:nth-child(2),.m2-gv75w-table td:nth-child(2){width:70%}
 @media(max-width:700px){.m2-gv75w-table th:nth-child(1),.m2-gv75w-table td:nth-child(1){width:34%}.m2-gv75w-table th:nth-child(2),.m2-gv75w-table td:nth-child(2){width:66%}}
+
+
+/* MAN-M3-INTERIOR-ALIGN-001 — imágenes asociadas a cada elemento de inspección interior */
+.m3-interior-inspection .m3-interior-review-list{
+ display:grid;
+ gap:14px;
+ margin:12px 0 20px;
+ padding:0;
+ list-style:none;
+}
+.m3-interior-inspection .m3-interior-review-list>li{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(150px,38%);
+ align-items:center;
+ gap:14px;
+ min-width:0;
+ padding:12px;
+ border:1px solid var(--border);
+ border-radius:8px;
+ background:var(--surface-soft);
+}
+.m3-interior-inspection .m3-interior-review-list>li:nth-child(2){
+ grid-template-columns:minmax(150px,38%) minmax(0,1fr);
+}
+.m3-interior-inspection .m3-interior-review-list .img-container,
+.m3-interior-inspection .m3-spare-equipment>.img-container{
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+}
+.m3-interior-inspection .m3-interior-review-list img,
+.m3-interior-inspection .m3-spare-equipment img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:250px;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m3-interior-inspection .m3-spare-equipment{
+ display:grid;
+ grid-template-columns:minmax(150px,38%) minmax(0,1fr);
+ align-items:center;
+ gap:14px;
+ margin:12px 0 20px;
+}
+.m3-interior-inspection .m3-spare-equipment ul{
+ min-width:0;
+ margin:0;
+ padding-left:1.25rem;
+}
+@media(max-width:700px){
+ .m3-interior-inspection .m3-interior-review-list>li{
+  grid-template-columns:minmax(0,1fr) minmax(100px,40%);
+  gap:8px;
+  padding:8px;
+ }
+ .m3-interior-inspection .m3-interior-review-list>li:nth-child(2){
+  grid-template-columns:minmax(100px,40%) minmax(0,1fr);
+ }
+ .m3-interior-inspection .m3-spare-equipment{
+  grid-template-columns:minmax(100px,40%) minmax(0,1fr);
+  gap:8px;
+ }
+ .m3-interior-inspection .m3-interior-review-list img,
+ .m3-interior-inspection .m3-spare-equipment img{
+  max-height:190px;
+ }
+}
