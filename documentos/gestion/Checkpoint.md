@@ -189,3 +189,15 @@
 - **Prueba visual en navegador:** pendiente. No se declara aprobación visual.
 - **Commits:** auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; HTML `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a` y ajuste final `17c7186ab259492b83ef9e461dd854b371a3e7b1`; auditoría de cierre `9410eae8a9124be9521c6ceb28b25d375164c000`; changelog `e61811d2c57c086955904e5878f2bfe3009ffc4e`.
 - **Siguiente paso:** inspección visual del acordeón en escritorio y móvil cuando esté disponible el render del navegador/CI.
+
+
+## Continuidad — MAN-M4-M5-ORDER-SECURITY-001 (auditoría inicial, 2026-12-10)
+- **Rama:** `redesign/manual-ux-2026-11-30`; **main:** protegida, no modificar.
+- **HEAD observado al iniciar:** `01c8146d353bff4e96edb3ed0b704d13ecb5774f`.
+- **Solicitud:** concentrar en el módulo 4 las medidas de orden, higiene, protección, seguridad y precaución; mover «Identificación de cables especiales y circuitos sensibles» después del bloque de higiene/seguridad; retirar del módulo 4 «Identificación del voltaje y selección del relé»; trasladar el bloque «Arnés y conexiones» al módulo 5.
+- **Arquitectura actual:** módulo 4 tiene cuatro acordeones para ensamble, empalmes/encintado, terminales remachables y calidad/entrega. Módulo 5 tiene tres acordeones con seguridad personal/vehicular, prevención de accidentes y prevención de cortocircuitos/manejo de herramientas. El índice lateral solo genera sublistas de subtemas automáticamente para módulo 3.
+- **Archivos respaldados:** `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/modulo4.html.bak` (blob original `e78be8458b41546e161f0084e4161e48cfc994aa`); `modulo5.html.bak` (blob original `0e0eb5ecce0d9e8d88d4e6c0f21a0726e5192dc4`); `navigation.js.bak` (blob original `4402fb4039f3fb11c6865c51e1435df44440004f`).
+- **Fuente parcial cotejada:** `documentos/fuentes/manual/manual.html`, página 37, apartado 4.4 de higiene y limpieza. Los Word fuente IV y V existen, pero no pudieron decodificarse mediante el conector y requieren cotejo completo antes de cerrar la migración.
+- **Imágenes:** existen los cuatro recursos `m4_higiene_orden1.png` a `m4_higiene_orden4.png`; su asociación individual al texto está pendiente de inspección visual.
+- **Normativa:** se consultaron NORMAS_DESARROLLO, CONTEXT-001, VIS-REF-001, CAPTION-001 y README.txt. `Normas_repositorio.md` no está presente ni en la rama de trabajo ni en `main`.
+- **Estado:** auditoría registrada; respaldos creados; implementación pendiente de completar el cotejo de las fuentes y la identificación visual de las cuatro imágenes. `main` no fue modificada.
