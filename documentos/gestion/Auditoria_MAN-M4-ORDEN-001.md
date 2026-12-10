@@ -40,3 +40,34 @@
 - Verificar que se conserven todas las referencias de imagen existentes en M4.
 - Comprobar jerarquía, IDs, acordeones, listas, referencias internas, balance de etiquetas y ausencia de desbordamiento horizontal.
 - Ejecutar Code Review y, si el entorno lo permite, validación visual móvil/escritorio. No declarar aprobación visual sin render real.
+
+
+## Implementación y revisión estática
+
+- Respaldo previo creado antes de editar: `documentos/gestion/respaldos/MAN-M4-ORDEN-001/modulo4.html.bak`, blob original `7b8d8b14d50dddff9e484baa2751b76bf00d4af1`.
+- `modulos/modulo4.html`: se reorganizó en tres acordeones principales: 4.1 Seguridad y prevención; 4.2 Orden e higiene; 4.3 Verificación y entrega.
+- El contenido de identificación de cables especiales se integró dentro de seguridad. Se conservan coaxial, fibra óptica, cables comunes, conectores amarillos/SRS, pares trenzados, CAN/LIN y precauciones de alta tensión.
+- Se consolidaron las listas repetidas de verificación: el checklist único incorpora pruebas manuales, dispositivo y puesta en marcha, recorrido del arnés, reinstalación e inspección de paneles. El apartado de higiene se verifica mediante una confirmación breve que remite a §4.2.
+- Se conservaron los pasos de coordinación con Monitoreo, el modelo de mensaje, los requisitos fotográficos de Tracklink y ControlCar, la toma de energía, el corte de motor y la tierra de chasis, así como la protección de datos y el criterio de aceptación.
+- Las 22 referencias de imágenes del respaldo se conservan con la misma frecuencia; no se eliminó ni sustituyó ningún recurso. Las cuatro imágenes `m4_higiene_orden1.png`–`m4_higiene_orden4.png` están asociadas a bloques explicativos.
+- Se crearon 18 composiciones texto-imagen con CSS específico dentro de M4. En escritorio se presentan en columnas; en móvil se apilan. No se modificó CSS compartido, JavaScript, navegación ni M5.
+
+### Resultados de validación estática
+
+- PASS: un único elemento `main`, un cierre correspondiente, 64 aperturas y 64 cierres de `div`.
+- PASS: un bloque `style` correctamente cerrado.
+- PASS: tres acordeones principales con la jerarquía 4.1–4.3.
+- PASS: IDs únicos.
+- PASS: 22 referencias de imagen, todas presentes en el árbol de recursos de la rama.
+- PASS: 18 pares de texto e imagen; no hay figuras informativas huérfanas en la estructura nueva.
+- PASS: no permanece el encabezado de identificación de voltaje/selección de relé ni los encabezados duplicados de checklist/verificación anterior.
+- PASS: comparación multiconjunto de referencias de imagen contra el respaldo: delta vacío.
+- Revisión de código estática: sin problemas bloqueantes detectados en la estructura, el alcance o las referencias. La validación no equivale a una revisión de renderizado.
+
+### Limitaciones y pendientes de QA visual
+
+- No se ejecutó el navegador local en esta sesión; por tanto, no se declara aprobación visual en 320–1440 px ni se certifica carga real de imágenes en navegador.
+- `scripts/qa/m4-visual-layout.cjs` contiene expectativas heredadas de una estructura anterior de M4 (ensamble, empalmes, terminales, periféricos y 33 imágenes). No es un validador válido para esta nueva organización sin actualizar sus aserciones; no se ejecutó para evitar falsos resultados.
+- La inspección gráfica directa de los cuatro archivos de higiene no estuvo disponible mediante el conector de archivos binarios. Se mantuvieron sus recursos, secuencia y textos alternativos neutrales; su correspondencia visual fina debe confirmarse con render.
+- No se encontró `documentos/gestion/Normas_repositorio.md`; se aplicaron las normas disponibles y se mantuvo intacto `NORMAS_DESARROLLO.md`.
+- La rama `main` no se modificó.
