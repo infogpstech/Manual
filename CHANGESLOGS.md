@@ -1,3 +1,11 @@
+## 2026-12-10 — MAN-M4-ORDEN-001
+- `modulos/modulo4.html`: reorganización del contenido en tres secciones progresivas: seguridad y prevención; orden e higiene; verificación y entrega.
+- Se integró la identificación de cables especiales y circuitos sensibles dentro de seguridad, y se consolidaron las listas repetidas de verificación en un checklist único.
+- Se preservaron las 22 referencias de imágenes originales; 18 figuras informativas quedaron asociadas a bloques de texto mediante composición responsiva local al módulo.
+- Se conservaron los procedimientos de Monitoreo, evidencias fotográficas y criterios de aceptación. No se modificaron M5, CSS compartido, navegación ni la rama protegida `main`.
+- Validación estática PASS: estructura de contenedores balanceada, IDs únicos, tres acordeones, 22 referencias de imágenes sin diferencias frente al respaldo y recursos existentes en el árbol de la rama.
+- QA de navegador pendiente: el script M4 existente conserva expectativas de una estructura anterior y requiere actualización antes de ser utilizado como prueba válida.
+
 ## 2026-12-09 — MAN-M2-CONTEXT-001 / ajuste final de jerarquía y ancho
 - Se establece el encabezado 1.1 como subapartado de «1. Clasificación y capacidades» y se amplía la galería inicial al 100 % del ancho disponible del panel, manteniendo límites responsivos.
 - Se corrige un delimitador de formato en la referencia al archivo del checkpoint. Sin cambios adicionales de contenido o recursos.
