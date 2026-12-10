@@ -692,3 +692,12 @@
 - Validación estática: balance de etiquetas, asociación de botones y paneles, estructura de cinco acordeones principales, numeración y referencias internas. Prueba visual en navegador pendiente.
 - Respaldo previo: HTML `facd90de2e9d6e57a6b9c99375bf8140dc71478c`; JS `1879d7869682af8d989505a90178047359733a2e`.
 - Auditoría inicial `d19e4e38282daecfeebbd26b5a1b5a3fb230c3e8`; commits HTML y navegación registrados en la auditoría del cambio.
+
+
+## 2026-12-10 — MAN-M3-OT-POSITION-005
+- modulos/modulo3.html: se trasladó «Registro de la Orden de Trabajo» desde §3.4.1 al protocolo de inspección vehicular, como §3.3.8, inmediatamente después de la inspección exterior y antes de la comunicación con el cliente.
+- «Comunicación de resultados al cliente» pasó a §3.3.9 y su subapartado de informe a §3.3.9.1.
+- Se verificó que la comunicación ya incluía la solicitud de teléfono y firma; se precisó la redacción para indicar expresamente que el técnico debe solicitar el número de contacto y la firma del cliente.
+- Se conservó el identificador m3-registro-orden-trabajo y el contenido de registro de información de instalación. No se modificó la navegación ni otros módulos.
+- Respaldo previo HTML: facd90de2e9d6e57a6b9c99375bf8140dc71478c. Auditoría registrada en Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md.
+- Validación estática focalizada; revisión visual en navegador pendiente. main permanece sin modificaciones.
