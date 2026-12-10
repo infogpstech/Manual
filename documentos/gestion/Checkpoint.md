@@ -213,3 +213,6 @@
 - Pendiente antes de cierre: verificación contra la fuente completa, inspección visual de las cuatro imágenes, pruebas de navegación/acordeones, diff y Code Review.
 
 - Ajuste posterior: numeración secundaria aplicada a los subtemas de M4 y M5. La navegación lateral utiliza los acordeones principales y refleja la nueva jerarquía.
+
+- Cotejo completado: sección de higiene contrastada con la sección 4.4 de la fuente; se conservaron sus indicaciones principales. Validación estática confirma tres acordeones principales por módulo, ausencia de la sección de voltaje/relé, preservación de las 43 referencias de imágenes anteriores y adición de las cuatro imágenes de higiene.
+- Pendiente de cierre: inspección visual individual de las cuatro imágenes, búsqueda completa de precauciones en la fuente, pruebas de navegador móvil/escritorio y Code Review.
