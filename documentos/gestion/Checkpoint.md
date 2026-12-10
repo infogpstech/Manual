@@ -211,3 +211,5 @@
 - Imágenes m4_higiene_orden1.png a m4_higiene_orden4.png incorporadas en el segmento de higiene; su correspondencia visual exacta requiere inspección individual.
 - Respaldos originales: `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
 - Pendiente antes de cierre: verificación contra la fuente completa, inspección visual de las cuatro imágenes, pruebas de navegación/acordeones, diff y Code Review.
+
+- Ajuste posterior: numeración secundaria aplicada a los subtemas de M4 y M5. La navegación lateral utiliza los acordeones principales y refleja la nueva jerarquía.
