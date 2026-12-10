@@ -343,7 +343,7 @@
 - **Hallazgo:** «Verificación del sistema de baterías» se presenta como encabezado y contenido continuo, sin control de expansión propio; por ello no se identifica como un tema independiente en la navegación lateral.
 - **Acción:** convertir §3.2.1 «Verificación del sistema de baterías» en un botón acordeón con panel hermano. Mantener dentro del panel la explicación, los diagramas de conexión, la fotografía y los subapartados relacionados.
 - **Jerarquía:** retirar el número duplicado del encabezado anterior «Identificación del voltaje de operación» y ajustar los dos subapartados de baterías a §3.2.1.1 y §3.2.1.2.
-- **Navegación:** el índice lateral obtiene automáticamente los botones `.accordion` del módulo y los presenta como temas seleccionables; el nuevo botón utiliza un identificador estable `m3-verificacion-sistema-baterias`.
+- **Navegación:** el índice lateral obtiene automáticamente los botones `.accordion` del módulo y los presenta como temas seleccionables; el nuevo botón utiliza un identificador estable `m3-verificacion-sistema-baterias`. El índice agrupa este botón debajo del enlace padre «3.2. Consideraciones de preinstalación».
 - **Respaldo previo:** `modulos/modulo3.html` blob `3360ce95034bbea3e1d38e01f46518a16dbbf16b`.
 - **Alcance:** solo estructura y numeración vinculadas a §3.2.1. No se modifican imágenes, texto técnico ni estilos compartidos.
 - **Estado:** implementación registrada; revisión estática posterior a la escritura.
