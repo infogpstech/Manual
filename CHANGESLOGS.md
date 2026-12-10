@@ -659,3 +659,5 @@
 - El tema queda disponible en el índice lateral mediante el identificador `m3-verificacion-sistema-baterias`.
 - Se eliminó el número duplicado del encabezado «Identificación del voltaje de operación» y se ajustó la numeración de los dos subapartados de baterías a 3.2.1.1 y 3.2.1.2.
 - Respaldo previo: blob HTML `3360ce95034bbea3e1d38e01f46518a16dbbf16b`. Revisión visual real en navegador pendiente; `main` permanece sin modificaciones.
+
+- `assets/js/navigation.js`: el índice lateral agrupa «Verificación del sistema de baterías» como subtema de «3.2. Consideraciones de preinstalación», conservando su enlace directo al panel.
