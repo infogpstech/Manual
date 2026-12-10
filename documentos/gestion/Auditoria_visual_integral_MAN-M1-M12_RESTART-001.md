@@ -370,8 +370,8 @@
 - **Navegación:** se actualizó la condición del índice lateral del módulo 3 para incluir el acordeón §3.2 y enumerar como subtemas los encabezados identificados de su panel, incluida §3.2.1 y §3.2.2. Se conserva el identificador de ancla `m3-verificacion-sistema-baterias`.
 - **Archivos modificados:** `modulos/modulo3.html` y `assets/js/navigation.js`. No se modificaron CSS, imágenes ni contenido técnico.
 - **Respaldos exactos previos:** HTML blob `da69c959adbcc855efa77ac06be26ed874bd1b20`; JavaScript blob `9dc7f3a9c77db521d045e379ba589cf83c2c9fcb`.
-- **Validación estática:** PASS — etiquetas `div` y `button` balanceadas; el botón y panel de §3.2 tienen una asociación única; §3.1.14 y §3.2.1 no tienen botones acordeón; no quedan encabezados numerados 3.2.1.1 ni 3.2.1.2; el índice reconoce §3.2 y sus subtemas.
+- **Validación estática:** PASS — etiquetas `div` y `button` balanceadas; el botón y panel de §3.2 tienen una asociación única; §3.1.14 y §3.2.1 no tienen botones acordeón; no quedan encabezados numerados 3.2.1.1 ni 3.2.1.2; el índice reconoce §3.2 y sus subtemas; se retiró también la agrupación heredada del antiguo botón §3.2.1.
 - **Code Review estático:** PASS — los cambios se limitan a la jerarquía HTML y a la regla del índice lateral relacionada con el nuevo acordeón.
 - **Prueba visual en navegador:** no ejecutada; no se declara aprobación visual.
-- **Commits:** auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`.
+- **Commits:** auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; limpieza de navegación `c533b12a515d9a5fc055d95991f5d558b8ea796b`.
 
