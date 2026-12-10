@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Seguridad y prevención de riesgos
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout m5-module">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>5. Seguridad y prevención de riesgos</h1>
+   </header>
+   <main>
+    <button class="accordion" type="button">
+     5.1. Medidas de Seguridad Personal y Vehicular
+    </button>
+    <div class="panel" id="m2_i_medidas_de_seguridad"><div class="text-block">
+      <p>Antes de desarmar cualquier parte del vehículo, tome precauciones para evitar que los accesorios o las herramientas dañen o rayen la carrocería y los plásticos. Para ello, cumpla las siguientes condiciones:</p>
+      <h3>Espacio de trabajo adecuado</h3>
+      <p>Verifique que haya suficiente espacio alrededor del vehículo para trabajar de forma segura, especialmente cerca de la puerta del conductor o de la puerta donde se realizará la instalación. Asegúrese de que la puerta pueda abrirse completamente y de que exista suficiente separación entre vehículos.</p>
+      <h3>Información del modelo del vehículo</h3>
+      <p>Reúna los datos del modelo y las áreas donde se puede trabajar sin riesgos, especialmente si es la primera instalación en ese modelo. Consulte fuentes confiables, como técnicos con experiencia, el manual del vehículo o información técnica en internet. Esto permite adaptar el trabajo a las características del vehículo.</p>
+      <h3>Guantes y gabacha</h3>
+      <p>Utilice guantes de seguridad para proteger las manos de posibles heridas y una gabacha para proteger el uniforme.</p>
+      <h3>Precauciones con la vestimenta</h3>
+      <p>Si usa pantalones de mezclilla o jeans, verifique que no tengan pines metálicos en los bolsillos. Evite llevar llaves, lápices o bolígrafos en ellos, ya que podrían rayar los plásticos del vehículo. Se recomienda utilizar un overol o gabacha para mayor protección.</p>
+      <p>Estas medidas ayudan a prevenir daños y permiten trabajar de forma segura.</p>
+     </div>
+     <div class="m5-figure-grid m5-figure-grid--three m5-safety-figures" role="group" aria-label="Espacio de trabajo y equipo de protección personal">
+      <div class="img-container"><img src="../assets/images/m2_i_medidas_de_seguridad_1.png" alt="Dos vehículos estacionados uno junto al otro, mostrando el espacio disponible entre ambos."/></div>
+      <div class="img-container"><img src="../assets/images/m2_i_medidas_de_seguridad_2.png" alt="Par de guantes de protección para realizar trabajos de instalación."/></div>
+      <div class="img-container"><img src="../assets/images/m2_i_medidas_de_seguridad_3.png" alt="Camisa de trabajo de manga corta para uso durante la instalación."/></div>
+     </div>
+<div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     5.2. Prevención de Accidentes
+    </button>
+    <div class="panel" id="m2_tecnicas_de_prevencion_de_accidentes">
+     <div class="text-block">
+      <h3>Técnicas de prevención de accidentes</h3>
+      <p>Los cuidados anteriores forman parte de una instalación segura. También es importante utilizar las herramientas correctamente y tomar precauciones para evitar daños en el vehículo.</p>
+      <p>Antes de comenzar, verifique el estado de las herramientas. Mantenerlas en óptimas condiciones ayuda a realizar un trabajo seguro y de calidad.</p>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN:</strong>
+       <p>Mantenga conectada la batería durante la instalación. No la desconecte como práctica general ni como alternativa para facilitar la identificación de líneas. La desconexión sin respaldo de energía (Memory Saver) puede provocar pérdida de configuraciones, activación de testigos o fallas en módulos electrónicos.</p>
+       <p>En vehículos modernos, también puede ocasionar:</p>
+       <ul>
+        <li><strong>Desprogramación de módulos:</strong> pérdida de ajustes básicos en cuerpos de aceleración, techos corredizos y vidrios eléctricos.</li>
+        <li><strong>Códigos DTC:</strong> fallas de comunicación o bajo voltaje que pueden requerir un escáner para borrarse.</li>
+        <li><strong>Bloqueo de radio:</strong> algunos sistemas de audio pueden solicitar un código de seguridad al volver a funcionar.</li>
+        <li><strong>Sistemas Start-Stop:</strong> el sensor de estado de carga de la batería (IBS) puede requerir una recalibración.</li>
+       </ul>
+       <p>En algunos modelos Honda, ciertos testigos pueden permanecer encendidos después de reconectar la batería y apagarse únicamente después de conducir el vehículo. El técnico no debe conducirlo para intentar apagarlos.</p>
+       <p>Si el procedimiento del fabricante exige aislar un circuito específico, siga ese procedimiento antes de intervenir. No realice pruebas energizadas cuando el procedimiento indique aislamiento; tampoco intervenga circuitos SRS/airbag ni líneas de comunicación sensibles con herramientas no autorizadas.</p>
+      </div>
+     </div>
+     
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_tecnicas_de_prevencion_de_accidentes_1.png" alt="Herramientas manuales colocadas en el bolsillo trasero de un pantalón de trabajo junto al vehículo."/>
+     </div>
+     
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     5.3. Prevención de Cortocircuito y Manejo de Herramientas
+    </button>
+    <div class="panel" id="m2_prevencion_de_corto_circuito">
+     <div class="text-block">
+      <h3>Prevención de cortocircuitos</h3>
+      <p>Al utilizar herramientas para cortar o retirar el aislamiento de un cable, verifique que cuenten con guardas aisladoras, es decir, recubrimientos de goma en la mayor parte de las superficies metálicas.</p>
+      <p>Si la herramienta presenta áreas extensas de metal expuesto, aísle esas zonas con cinta aislante o ductos de goma retráctiles.</p>
+      <p>Evite que la herramienta entre en contacto con el chasis y mantenga suficiente espacio entre los cables. Así se reduce el riesgo de cortar accidentalmente un conductor durante el remachado o el corte.</p>
+     </div>
+<div class="m5-figure-grid m5-figure-grid--three m5-short-circuit-figures" role="group" aria-label="Herramientas aisladas y probador de línea">
+<div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_1.png" alt="Comparación de dos probadores de línea: uno con cable expuesto señalado como incorrecto y otro con cable protegido señalado como correcto."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_2.png" alt="Pinza con recubrimiento aislante adicional en la zona de los mangos."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_3.png" alt="Probador de línea encendido al comprobar un conductor dentro del arnés del vehículo."/>
+     </div>
+</div>
+     <div class="text-block">
+      <h3>Técnicas de uso de herramientas</h3>
+      <p>Al utilizar una herramienta, preste atención a la forma de sujetarla. Los componentes del vehículo son delicados y pueden dañarse con facilidad. Para retirar un tornillo con un destornillador, sujételo firmemente con una mano y utilice la otra como apoyo o guía para evitar resbalones que puedan rayar las superficies cercanas.</p>
+      <p><strong>Control de la fuerza:</strong> aplique la fuerza de manera gradual y controlada. Evite ejercer demasiada presión desde el inicio, ya que el destornillador podría deslizarse y causar daños en el área circundante.</p>
+     </div>
+<div class="m5-figure-grid m5-figure-grid--two m5-tool-technique-pair" role="group" aria-label="Ejemplos de apoyo y uso del destornillador">
+<div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_5.png" alt="Dos ejemplos de uso de un destornillador al trabajar sobre piezas del tablero y molduras interiores."/>
+     </div>
+</div>
+     <div class="text-block">
+      <p><strong>Protección de superficies:</strong> coloque un paño o material protector alrededor del tornillo para evitar que un deslizamiento accidental raye o dañe el acabado del vehículo.</p>
+     </div>
+<div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo."/>
+     </div>
+     <div class="text-block">
+      <h3>Identificación de cables</h3>
+      <p>Antes de cortar o probar un conductor, identifique su tipo y función para evitar daños en los componentes del vehículo. No realice cortes ni pruebas con el probador de línea en cables cuya función no esté confirmada. Una intervención inadecuada puede dañar cables coaxiales o de fibra óptica de cámaras de reversa, activar testigos de sensores de retroalimentación o, en el peor de los casos, provocar la detonación de una bolsa de aire.</p>
+     </div>
+<div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN:</strong>
+       <p>Antes de conectar, cortar o modificar un circuito, confirme su función mediante el diagrama y el procedimiento aplicable al vehículo. Suspenda el trabajo si no puede identificar con certeza el conductor, si la señal es desconocida, multiplexada o controlada electrónicamente, si no existe documentación suficiente, si se requiere una herramienta o método no autorizado, o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN ni salidas de módulos de control.</p>
+       <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal autorizado para ese tipo de vehículo. No continúe por ensayo ni sustituya la documentación del fabricante por el color o la ubicación del conductor.</p>
+      </div>
+     </div>
+     <div class="text-block">
+      <p>Para distinguir un cable coaxial de uno de fibra óptica en un arnés del vehículo, revise las siguientes características:</p>
+     </div>
+<div class="img-container">
+      <img src="../assets/images/m2_prevencion_de_corto_circuito_7.png" alt="Arnés de cables del vehículo con conductores expuestos y empalmes visibles."/>
+     </div>
+     <div class="text-block">
+      <h3>Cable coaxial</h3>
+      <p><strong>Estructura:</strong> tiene un conductor central de cobre, rodeado por un aislante de plástico, una malla metálica o trenzado de cobre (pantalla) y una cubierta exterior. Es más grueso que la mayoría de los cables eléctricos.</p>
+      <p><strong>Conector:</strong> suele utilizar conectores específicos, como BNC o F-type, con forma cilíndrica en sus extremos.</p>
+      <p><strong>Color:</strong> puede variar; suele ser negro o blanco. La cubierta es robusta para protegerlo de interferencias electromagnéticas.</p>
+      <p><strong>Rigidez y textura:</strong> es relativamente rígido frente a los cables eléctricos comunes y puede sentirse áspero o con relieve.</p>
+      <h3>Fibra óptica</h3>
+      <p>Aunque pocos modelos incorporan cables de comunicación de fibra óptica, conviene conocer sus características:</p>
+      <ul>
+       <li><strong>Estructura:</strong> no contiene metal. Utiliza un núcleo de vidrio o plástico que transmite luz, protegido por capas de recubrimiento, refuerzo de aramida y una cubierta exterior.</li>
+       <li><strong>Diámetro:</strong> puede ser más fino que el cable coaxial; al tacto suele ser delicado y flexible.</li>
+       <li><strong>Color y marcas:</strong> puede ser de colores vivos, como amarillo o verde, y llevar marcas o etiquetas de advertencia.</li>
+       <li><strong>Conectores:</strong> utiliza conectores especiales como SC, LC o ST, diseñados para alinear los núcleos de las fibras.</li>
+      </ul>
+      <h3>Cables eléctricos comunes</h3>
+      <ul>
+       <li><strong>Estructura:</strong> pueden tener varios filamentos de cobre o un solo núcleo, cubiertos por aislamiento plástico, sin malla ni blindaje metálico.</li>
+       <li><strong>Diámetro y rigidez:</strong> suelen ser más delgados y flexibles que los cables coaxiales y de fibra óptica.</li>
+       <li><strong>Color:</strong> varía según la función, como tierra, alimentación o señal.</li>
+      </ul>
+      <p>Estas características permiten distinguir visualmente y al tacto los tipos de cables presentes en el arnés de un vehículo.</p>
+     </div>
+     <figure class="img-container figure-block-horizontal">
+      <img src="../assets/images/m5_cable_coaxial_fibra_optica.webp" alt="Comparación de la estructura interna de un cable coaxial, con conductor central de cobre y malla trenzada, y una fibra óptica, con revestimiento, cladding, núcleo y rayo de luz."/>
+      <figcaption>Comparación visual de la estructura de un cable coaxial y uno de fibra óptica.</figcaption>
+     </figure>
+<div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/>
+      <div>
+       <strong>IMPORTANTE:</strong>
+       <p>Algunos arneses automotrices indican cables con funciones delicadas, como los de activación de las bolsas de aire. Estos cables suelen estar cubiertos con tubos protectores y conectores de color amarillo, que sirven como advertencia visual. También es común encontrar cables trenzados entre sí, los cuales suelen estar asociados con sensores del vehículo. Identifíquelos correctamente y evite pruebas o cortes que puedan afectar su funcionamiento.</p>
+      </div>
+     </div>
+     <div class="text-block">
+      <p>Estos cuidados ayudan a mantener el área de trabajo segura y minimizan el riesgo de daños durante la instalación.</p>
+     </div>
+<div class="m5-cable-image-pair" role="group" aria-label="Conectores amarillos y cables entrelazados">
+      <div class="img-container">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_9.png" alt="Conector eléctrico amarillo con seguro morado y conductores conectados."/>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_10.png" alt="Conductores de distintos colores entrelazados, señalados con una flecha roja."/>
+      </div>
+     </div>
+
+     
+     
+     
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+   </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>
