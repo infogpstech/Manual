@@ -310,3 +310,15 @@
 - **Restricciones:** no modificar texto, imágenes, atributos de imagen, rutas, CSS, JavaScript ni otros módulos.
 - **Respaldo previo:** blob exacto de `modulos/modulo1.html`: `a72907ece987fddb554c5a9631ed34d9885ae9d8`.
 - **Estado:** auditoría completada; implementación pendiente.
+
+
+#### Resolución MAN-M1-ACCORDION-DIVS-001
+
+- **Implementación:** se reubicó un único cierre de `div` desde el final de la composición inicial del multímetro hasta el cierre natural del panel, después del bloque de materiales. El bloque de contenido del multímetro ahora incluye sus instrucciones, precauciones y medición de corriente; todos los bloques de herramientas y preparación logística permanecen dentro del acordeón.
+- **Presentación:** se conservaron los seis bloques `.m1-tool-intro`, con imagen a la izquierda y título/primer párrafo en la columna derecha. Los seis títulos siguen dentro de `.m1-tool-copy` y preceden a su primer párrafo. No se modificaron CSS ni JavaScript.
+- **Integridad:** no se modificaron textos, referencias de imágenes, atributos `alt`, rutas, cantidad de imágenes ni otros módulos.
+- **Validación estructural:** PASS — etiquetas balanceadas; sin cierres huérfanos o anidación incorrecta; seis composiciones de herramienta y doce imágenes dentro de `#m1-herramientas-equipamiento`; los siete encabezados de herramientas y «Preparación logística y materiales» están dentro del panel; el panel cierra antes de `</main>`.
+- **Code Review estático:** PASS — el cambio productivo se limita al orden de los cierres `div`; sin cambios de texto, imagen, CSS o JS.
+- **Prueba visual en navegador:** no ejecutada; no se declara aprobación visual.
+- **Respaldo exacto previo:** blob `a72907ece987fddb554c5a9631ed34d9885ae9d8`.
+- **Commits:** auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; implementación/corrección `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a`, `17c7186ab259492b83ef9e461dd854b371a3e7b1`.
