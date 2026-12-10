@@ -382,10 +382,13 @@
 
 - **Alcance:** módulo 3, desde la documentación de recepción hasta las consideraciones de preinstalación.
 - **Hallazgo:** los apartados 3.1.2 a 3.1.13 estaban numerados como subtemas de 3.1 aunque representan bloques principales; algunos contenidos carecían de acordeón principal y la navegación filtraba los acordeones internos mediante reglas especiales.
-- **Estructura objetivo:** 3.1 Formularios de recepción; 3.2 Recepción del vehículo (aproximación, identificación y área de trabajo); 3.3 Protocolo de inspección vehicular (inspección interior, encendido, testigos, funciones, aspectos, inspección interior/exterior y comunicación); 3.4 Inicio del procedimiento de instalación (inicio y registro de la Orden de Trabajo); 3.5 Consideraciones de preinstalación.
-- **Regla:** solo los encabezados principales 3.1, 3.2, 3.3, 3.4 y 3.5 serán botones acordeón. Todos los subtemas serán encabezados normales con numeración jerárquica secuencial.
-- **Archivos afectados:** `modulos/modulo3.html` y `assets/js/navigation.js`.
-- **Respaldos exactos previos:** HTML blob `033122c5b2be1ea8ff5bde8ad46676019d1ef7df`; JS blob `ef097f183f0819d5034aa16b4773c2a9ff3427a9`.
-- **Dependencias/riesgos:** balance de paneles y contenedores; asociación única entre botón y panel; preservación de identificadores de ancla existentes; navegación y búsqueda lateral de cada acordeón y sus subtemas.
-- **Restricción de contenido:** conservar íntegramente párrafos, imágenes, listas, tablas y advertencias; limitar los cambios a estructura, títulos y numeración.
-- **Estado:** hallazgos registrados antes de la implementación.
+- **Estructura implementada:** 3.1 Formularios de recepción; 3.2 Recepción del vehículo (3.2.1 aproximación, 3.2.2 identificación y 3.2.3 área de trabajo); 3.3 Protocolo de inspección vehicular (3.3.1 inspección visual, 3.3.2 encendido, 3.3.3 testigos, 3.3.4 funciones eléctricas, 3.3.5 aspectos y funcionalidades, 3.3.6 inspección interior, 3.3.7 inspección exterior y 3.3.8 comunicación de resultados); 3.4 Inicio del procedimiento de instalación (3.4.1 registro de la Orden de Trabajo); 3.5 Consideraciones de preinstalación (3.5.1 baterías y 3.5.2 selección del relé).
+- **Regla aplicada:** solo los encabezados principales 3.1 a 3.5 son botones acordeón. Los subtemas son encabezados normales con numeración jerárquica secuencial.
+- **Navegación:** el índice lateral reconoce todos los acordeones principales del módulo 3 y muestra únicamente los encabezados de cada panel como subtemas. Se eliminó el filtro que ocultaba los nuevos acordeones y se retiró una variable que dejó de ser necesaria.
+- **Referencias internas:** se actualizó la referencia de §3.1.6 a §3.3.1.
+- **Archivos modificados:** `modulos/modulo3.html` y `assets/js/navigation.js`. Se conservaron los identificadores de ancla preexistentes y el contenido técnico, imágenes, listas y advertencias.
+- **Respaldos exactos previos:** HTML blob `facd90de2e9d6e57a6b9c99375bf8140dc71478c`; JS blob `1879d7869682af8d989505a90178047359733a2e`.
+- **Validación estática:** balance de etiquetas, paneles y botones; asociación única de cada botón con su panel; numeración principal y secundaria; ausencia de numeración antigua en títulos y referencias; revisión de la lógica del índice lateral.
+- **Prueba visual en navegador:** pendiente; no se declara aprobación visual.
+- **Commits de implementación:** auditoría inicial `d19e4e38282daecfeebbd26b5a1b5a3fb230c3e8`; HTML `2a9a1bed75f902314887340b5972a5b7147411c7`; navegación `a5d566fa2a7027f8d8b920454ae4e6d9447ac09b`; corrección de contenedores `9cc5471497639883de6e00c2cdabb8eb9ef48adf`; balance y numeración secundaria `23641a0f8097c46d3a0ca5887893f78ad6780b36`; referencia cruzada `9651c77fd4555128c039d21b85f82e0854c463ab`; limpieza de navegación `2e56a6accfa0b88d291dbaafc5d2583e23b9e19e`.
+
