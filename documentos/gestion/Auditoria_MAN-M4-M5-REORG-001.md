@@ -34,3 +34,17 @@
 - En M5 se numeraron los subtemas de ensamble, empalmes y terminales sin crear acordeones adicionales.
 - La navegación lateral se construye a partir de los botones `.accordion`; por tanto, refleja los tres apartados principales de M4 y los tres de M5 sin requerir cambios en `navigation.js`.
 - La inspección automática de balance de etiquetas confirma que M5 está balanceado. M4 presenta el mismo desbalance de dos cierres `div` que ya existía en el respaldo previo; no se introdujo por esta reorganización.
+
+
+## Validación estática y cotejo de fuente
+- La sección de higiene fue cotejada con la sección 4.4 «Higiene y Limpieza Durante y Después de la Instalación» de `documentos/fuentes/manual/manual.html`. Se conservaron las reglas de limpieza durante la instalación, protección de superficies, organización de herramientas, retiro de residuos, limpieza final y entrega del vehículo.
+- M4 contiene tres acordeones principales (4.1, 4.2 y 4.3); M5 contiene tres (5.1, 5.2 y 5.3). Los subtemas se numeraron dentro de cada apartado sin crear acordeones independientes.
+- Validación estática: no quedan referencias al apartado de identificación de voltaje/selección del relé; M5 ya no contiene el encabezado de seguridad personal; M4 incluye las cuatro imágenes nuevas.
+- Integridad gráfica por referencias: se compararon los recursos de M4 y M5 antes y después. Las 43 referencias únicas anteriores siguen presentes; se agregaron las cuatro imágenes de higiene. No se detectaron referencias de imagen perdidas.
+- Navegación: `navigation.js` construye el índice a partir de los botones `.accordion`; no requirió modificación y tomará los nuevos títulos de ambos módulos.
+- Balance de etiquetas: M5 mantiene balance de contenedores `div`. M4 ya presentaba dos cierres `div` adicionales en el respaldo anterior; el mismo balance permanece después del cambio, por lo que no es una regresión de esta tarea.
+
+## Pendientes de cierre
+- Inspeccionar visualmente cada archivo `m4_higiene_orden1.png`–`m4_higiene_orden4.png` para confirmar que su ubicación coincide exactamente con el contenido representado. Los textos alternativos se dejaron neutrales para no atribuirles un contenido no verificado.
+- Completar la búsqueda integral de todas las precauciones de la fuente original y cotejar las secciones de seguridad trasladadas, además de la sección 4.4 de higiene ya cotejada.
+- Ejecutar pruebas en navegador (móvil y escritorio), comprobar apertura de acordeones y navegación lateral, revisar diff completo y completar Code Review. La implementación está aplicada, pero la tarea no debe marcarse como cerrada hasta resolver estos puntos.
