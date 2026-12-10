@@ -201,3 +201,13 @@
 - **Imágenes:** existen los cuatro recursos `m4_higiene_orden1.png` a `m4_higiene_orden4.png`; su asociación individual al texto está pendiente de inspección visual.
 - **Normativa:** se consultaron NORMAS_DESARROLLO, CONTEXT-001, VIS-REF-001, CAPTION-001 y README.txt. `Normas_repositorio.md` no está presente ni en la rama de trabajo ni en `main`.
 - **Estado:** auditoría registrada; respaldos creados; implementación pendiente de completar el cotejo de las fuentes y la identificación visual de las cuatro imágenes. `main` no fue modificada.
+
+
+## Continuidad — MAN-M4-M5-REORG-001 (2026-12-10)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece protegida.
+- Reorganización aplicada: M4 inicia con 4.1 «Medidas de Orden, Seguridad y Precaución» y 4.2 «Identificación de cables especiales y circuitos sensibles»; calidad y protocolo de entrega queda en 4.3.
+- M5 recibe ensamble del arnés, empalmes/encintado y terminales remachables como 5.1–5.3.
+- Se retiraron del contenido publicado las dos entradas de «Identificación del voltaje y selección del relé».
+- Imágenes m4_higiene_orden1.png a m4_higiene_orden4.png incorporadas en el segmento de higiene; su correspondencia visual exacta requiere inspección individual.
+- Respaldos originales: `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
+- Pendiente antes de cierre: verificación contra la fuente completa, inspección visual de las cuatro imágenes, pruebas de navegación/acordeones, diff y Code Review.
