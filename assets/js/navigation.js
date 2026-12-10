@@ -586,19 +586,7 @@ document.addEventListener("DOMContentLoaded", () => {
             item.appendChild(sublist);
           }
         }
-        if (number === 3 && button.getAttribute("aria-controls") === "m3-verificacion-sistema-baterias") {
-          const parentItem = document.createElement("li");
-          const parentLink = document.createElement("a");
-          parentLink.href = `${modulePath}#m3-consideraciones-preinstalacion`;
-          parentLink.textContent = "3.2. Consideraciones de preinstalación";
-          const sublist = document.createElement("ul");
-          sublist.className = "toc-sublist";
-          sublist.appendChild(item);
-          parentItem.append(parentLink, sublist);
-          entry.list.appendChild(parentItem);
-        } else {
-          entry.list.appendChild(item);
-        }
+        entry.list.appendChild(item);
       });
       if (number === currentModule && location.hash) {
         navigateToHash(true);
