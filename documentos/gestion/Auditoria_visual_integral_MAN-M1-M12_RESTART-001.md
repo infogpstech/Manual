@@ -335,3 +335,15 @@
 - **§3.1.2 — limitación de recursos:** se solicitaron `m3_procedimiento_recepcion_vehiculo1.png` y `m3_procedimiento_recepcion_vehiculo2.png`, pero no existen en el árbol de la rama. El recurso `manual023.png` sí existe y actualmente se utiliza mediante dos recortes SVG (viewBox distintos); también existe `m3_procedimiento_recepcion_vehiculo.webp`. No se sustituirán los recursos faltantes por imágenes diferentes ni se mantendrá una referencia oculta a `manual023.png` como si fueran los PNG solicitados. La sustitución queda pendiente de disponer de los dos PNG separados.
 - **Alcance de implementación permitido:** HTML de §3.1.7, §3.1.8 y §3.1.10; CSS específico para las nuevas filas de §3.1.10. §3.1.2 queda pendiente de los recursos requeridos. No cambiar contenido ajeno, lógica JavaScript ni estilos globales.
 - **Verificación acordada:** inspección del código modificado y comparación del diff/alcance. No ejecutar pruebas locales ni workflows, por instrucción expresa del usuario.
+
+
+### MAN-M3-BATTERY-ACCORDION-001 — acordeón y navegación lateral
+
+- **Ubicación:** `modulos/modulo3.html`, §3.2 «Consideraciones de preinstalación».
+- **Hallazgo:** «Verificación del sistema de baterías» se presenta como encabezado y contenido continuo, sin control de expansión propio; por ello no se identifica como un tema independiente en la navegación lateral.
+- **Acción:** convertir §3.2.1 «Verificación del sistema de baterías» en un botón acordeón con panel hermano. Mantener dentro del panel la explicación, los diagramas de conexión, la fotografía y los subapartados relacionados.
+- **Jerarquía:** retirar el número duplicado del encabezado anterior «Identificación del voltaje de operación» y ajustar los dos subapartados de baterías a §3.2.1.1 y §3.2.1.2.
+- **Navegación:** el índice lateral obtiene automáticamente los botones `.accordion` del módulo y los presenta como temas seleccionables; el nuevo botón utiliza un identificador estable `m3-verificacion-sistema-baterias`.
+- **Respaldo previo:** `modulos/modulo3.html` blob `3360ce95034bbea3e1d38e01f46518a16dbbf16b`.
+- **Alcance:** solo estructura y numeración vinculadas a §3.2.1. No se modifican imágenes, texto técnico ni estilos compartidos.
+- **Estado:** implementación registrada; revisión estática posterior a la escritura.
