@@ -377,45 +377,51 @@
       <p>Es importante observar la cantidad de baterías y cómo están conectadas, ya que esta configuración determina la tensión y la capacidad del conjunto. En serie, las tensiones se suman y, cuando las baterías son equivalentes, la capacidad nominal en Ah se mantiene como la de una batería individual. En paralelo, la tensión se mantiene y la capacidad total en Ah aumenta. Los diagramas siguientes ilustran ambas configuraciones.</p>
       <h4>3.2.1.2. Verificación del voltaje en la cabina</h4>
       <p>Si la inspección de las baterías no permite determinar claramente la tensión del sistema, se pueden utilizar referencias adicionales dentro de la cabina:</p>
-      <ul>
-       <li><strong>Indicador de voltaje del tablero:</strong> algunos vehículos incorporan un indicador en el tacómetro o en el panel de instrumentos. Si está disponible, utilice su lectura como referencia y confírmela con un multímetro cuando corresponda.</li>
-       <li><strong>Toma de corriente:</strong> mida la tensión disponible con un multímetro. Tenga en cuenta que este circuito puede estar conmutado y no representa por sí solo la tensión nominal del sistema.</li>
-       <li><strong>Brillo del probador de línea:</strong> observe la intensidad de la luz como referencia aproximada. Un brillo más tenue podría indicar un voltaje inferior, mientras que uno más intenso podría indicar un voltaje mayor; esta observación ayuda a seleccionar el relé, pero no sustituye la medición ni la verificación del circuito.</li>
+      <ul class="m3-voltage-checklist">
+       <li>
+        <strong>Indicador de voltaje del tablero:</strong> algunos vehículos incorporan un indicador en el tacómetro o en el panel de instrumentos. Si está disponible, utilice su lectura como referencia y confírmela con un multímetro cuando corresponda.
+        <figure class="img-container m3-voltage-dashboard">
+         <img src="../assets/images/m3_indicador_voltaje_tablero_fuente.png" alt="Panel de instrumentos con un indicador de voltaje independiente." loading="lazy" decoding="async"/>
+         <figcaption>Tablero con indicador de voltaje.</figcaption>
+        </figure>
+       </li>
+       <li>
+        <strong>Toma de corriente:</strong> algunos vehículos disponen de una toma de 12 V o de un adaptador marcado para 12/24 V. Mida la tensión disponible con un multímetro. Tenga en cuenta que este circuito puede estar conmutado y no representa por sí solo la tensión nominal del sistema.
+        <div class="m3-voltage-reference-pair" role="group" aria-label="Adaptador de encendedor y toma de corriente del vehículo">
+         <figure class="img-container">
+          <img src="../assets/images/m3_accesorio_toma_12_24v_fuente.png" alt="Accesorio de encendedor marcado para uso de 12 V y 24 V." loading="lazy" decoding="async"/>
+          <figcaption>Adaptador marcado para uso de 12/24 V.</figcaption>
+         </figure>
+         <figure class="img-container">
+          <img src="../assets/images/m3_toma_encendedor_fuente.jpeg" alt="Toma de corriente de 12 V instalada en el interior de un vehículo." loading="lazy" decoding="async"/>
+          <figcaption>Toma de corriente del vehículo.</figcaption>
+         </figure>
+        </div>
+       </li>
+       <li>
+        <strong>Brillo del probador de línea:</strong> observe la intensidad de la luz como referencia aproximada. Un brillo más tenue podría indicar un voltaje inferior, mientras que uno más intenso podría indicar un voltaje mayor; esta observación ayuda a seleccionar el relé, pero no sustituye la medición ni la verificación del circuito.
+        <div class="m3-tester-photo-pair" role="group" aria-label="Fotografías originales del probador de línea: luz tenue primero y luz intensa después">
+         <figure class="m3-tester-photo">
+          <img src="../assets/images/m3_probador_luz_tenue_fuente.png" alt="Probador de línea encendido con luz tenue; el brillo es una referencia visual y debe confirmarse con multímetro." loading="lazy" decoding="async"/>
+          <figcaption>Luz tenue: referencia visual de menor intensidad.</figcaption>
+         </figure>
+         <figure class="m3-tester-photo">
+          <img src="../assets/images/m3_probador_luz_intensa_fuente.png" alt="Probador de línea encendido con luz intensa; el brillo es una referencia visual y debe confirmarse con multímetro." loading="lazy" decoding="async"/>
+          <figcaption>Luz intensa: referencia visual de mayor intensidad.</figcaption>
+         </figure>
+        </div>
+       </li>
       </ul>
-
-      <div class="m3-voltage-visuals" role="group" aria-label="Secuencia visual para identificar el voltaje: tablero, adaptador, toma de corriente y probador de línea">
-       <figure class="img-container m3-voltage-dashboard">
-        <img src="../assets/images/m3_indicador_voltaje_tablero_fuente.png" alt="Panel de instrumentos con un indicador de voltaje independiente." loading="lazy" decoding="async"/>
-        <figcaption>Tablero con indicador de voltaje.</figcaption>
-       </figure>
-       <figure class="img-container">
-        <img src="../assets/images/m3_accesorio_toma_12_24v_fuente.png" alt="Accesorio de encendedor marcado para uso de 12 V y 24 V." loading="lazy" decoding="async"/>
-        <figcaption>Adaptador marcado para uso de 12/24 V.</figcaption>
-       </figure>
-       <figure class="img-container">
-        <img src="../assets/images/m3_toma_encendedor_fuente.jpeg" alt="Toma de corriente de 12 V instalada en el interior de un vehículo." loading="lazy" decoding="async"/>
-        <figcaption>Toma de corriente del vehículo; mida la tensión disponible.</figcaption>
-       </figure>
-       <div class="m3-tester-photo-pair" role="group" aria-label="Fotografías originales del probador de línea: luz tenue primero y luz intensa después">
-              <figure class="m3-tester-photo">
-        <img src="../assets/images/m3_probador_luz_tenue_fuente.png" alt="Probador de línea encendido con luz tenue; el brillo es una referencia visual y debe confirmarse con multímetro." loading="lazy" decoding="async"/>
-        <figcaption>Luz tenue: referencia visual de menor intensidad</figcaption>
-       </figure>
-              <figure class="m3-tester-photo">
-        <img src="../assets/images/m3_probador_luz_intensa_fuente.png" alt="Probador de línea encendido con luz intensa; el brillo es una referencia visual y debe confirmarse con multímetro." loading="lazy" decoding="async"/>
-        <figcaption>Luz intensa: referencia visual de mayor intensidad</figcaption>
-       </figure>
-       </div>
-      </div>
      </div>
 </div>
-     <div class="text-block">
-      <h3>3.2.3. Selección del relé adecuado</h3>
-      <p>Una vez identificado el voltaje operativo del vehículo, seleccione un relé cuya bobina y especificaciones sean compatibles con ese sistema y con la aplicación autorizada. Un relé incorrecto puede no funcionar adecuadamente o causar fallas. Compruebe la referencia y las características del componente antes de instalarlo; no seleccione el relé únicamente por su apariencia.</p>
-     </div>
-
-     <div class="img-container m3-relay-selection" data-image-layout="static">
-      <img src="../assets/images/m1_inspeccion_de_vehiculo_10.png" alt="Dos relés automotrices ProLink con tensiones nominales distintas y diagramas de terminales impresos; verificar la tensión de bobina antes de seleccionar." loading="lazy" decoding="async"/>
+     <div class="m3-relay-intro">
+      <div class="text-block">
+       <h3>3.2.2. Selección del relé adecuado</h3>
+       <p>Una vez identificado el voltaje operativo del vehículo, seleccione un relé cuya bobina y especificaciones sean compatibles con ese sistema y con la aplicación autorizada. Un relé incorrecto puede no funcionar adecuadamente o causar fallas. Compruebe la referencia y las características del componente antes de instalarlo; no seleccione el relé únicamente por su apariencia.</p>
+      </div>
+      <figure class="img-container m3-relay-selection" data-image-layout="static">
+       <img src="../assets/images/m1_inspeccion_de_vehiculo_10.png" alt="Dos relés automotrices ProLink con tensiones nominales distintas y diagramas de terminales impresos; verificar la tensión de bobina antes de seleccionar." loading="lazy" decoding="async"/>
+      </figure>
      </div>
      <div class="back-to-top">
       <a href="#inicio-modulo">
