@@ -540,9 +540,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const m3OuterButton = m3RootPanel && m3RootPanel.previousElementSibling?.classList.contains("accordion")
         ? m3RootPanel.previousElementSibling
         : null;
-      const m3PreinstallButton = number === 3
-        ? Array.from(page.querySelectorAll(".accordion")).find(button => button.getAttribute("aria-controls") === "m3-consideraciones-preinstalacion")
-        : null;
       page.querySelectorAll(".accordion").forEach((button, index) => {
         if (number === 3 && m3RootPanel && button === m3OuterButton) return;
         const id = `tema-m${number}-${index + 1}`;
