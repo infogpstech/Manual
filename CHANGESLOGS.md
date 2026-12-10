@@ -681,4 +681,4 @@
 - Validación estática: PASS — etiquetas div/button balanceadas; un botón y un panel asociados para §3.2; sin acordeones en §3.1.14 ni §3.2.1; sin encabezados 3.2.1.1/3.2.1.2.
 - Code Review estático: PASS. Validación visual en navegador pendiente.
 - Respaldos previos: HTML `da69c959adbcc855efa77ac06be26ed874bd1b20`; JS `9dc7f3a9c77db521d045e379ba589cf83c2c9fcb`.
-- Commits: auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; cierre de auditoría `6b0c934058c5f31fa0cc0d860a01f3e418a549d9`.
+- Commits: auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; limpieza de navegación `c533b12a515d9a5fc055d95991f5d558b8ea796b`; cierre de auditoría `6b0c934058c5f31fa0cc0d860a01f3e418a549d9`.
