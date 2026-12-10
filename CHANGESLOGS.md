@@ -661,3 +661,13 @@
 - Respaldo previo: blob HTML `3360ce95034bbea3e1d38e01f46518a16dbbf16b`. Revisión visual real en navegador pendiente; `main` permanece sin modificaciones.
 
 - `assets/js/navigation.js`: el índice lateral agrupa «Verificación del sistema de baterías» como subtema de «3.2. Consideraciones de preinstalación», conservando su enlace directo al panel.
+
+
+## 2026-12-10 — MAN-M3-PREINSTALL-LAYOUT-002
+- `modulos/modulo3.html`: se corrigió la numeración de «Selección del relé adecuado» de 3.2.3 a 3.2.2.
+- Las imágenes de tablero, toma de corriente/adaptador y probador de línea se colocaron debajo de sus respectivos elementos de la lista de verificación; adaptador/toma y probador se muestran en pares horizontales.
+- Se añadió al texto de toma de corriente la indicación explícita de medir la tensión disponible con multímetro.
+- La imagen `m1_inspeccion_de_vehiculo_10.png` se integró a la derecha del texto de selección del relé mediante una composición responsiva.
+- `assets/css/style.css`: se añadieron reglas específicas para estas composiciones; no se modificó la lógica de navegación ni acordeones.
+- Respaldo previo: HTML `45f72d84652ff79e8249a980b49100341c09e779`; CSS `b82f4562335d1e271c23b4b05b604606290d0a9f`.
+- Revisión estática posterior; validación visual en navegador pendiente.
