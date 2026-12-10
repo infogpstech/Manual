@@ -671,3 +671,14 @@
 - `assets/css/style.css`: se añadieron reglas específicas para estas composiciones; no se modificó la lógica de navegación ni acordeones.
 - Respaldo previo: HTML `45f72d84652ff79e8249a980b49100341c09e779`; CSS `b82f4562335d1e271c23b4b05b604606290d0a9f`.
 - Revisión estática posterior; validación visual en navegador pendiente.
+
+
+## 2026-12-10 — MAN-M3-SECTION-HIERARCHY-003
+- `modulos/modulo3.html`: §3.1.14 «Registro de la Orden de Trabajo» quedó como sección normal, sin botón acordeón.
+- §3.2 «Consideraciones de preinstalación» ahora es el acordeón principal y contiene todo el contenido de preinstalación hasta §3.2.2.
+- §3.2.1 «Verificación del sistema de baterías» quedó como encabezado normal. Se retiraron los encabezados 3.2.1.1 y 3.2.1.2 y se integraron sus explicaciones dentro de la misma sección, conservando listas e imágenes.
+- `assets/js/navigation.js`: el índice lateral ahora muestra el acordeón §3.2 y sus subtemas identificados, incluida §3.2.1 y §3.2.2.
+- Validación estática: PASS — etiquetas div/button balanceadas; un botón y un panel asociados para §3.2; sin acordeones en §3.1.14 ni §3.2.1; sin encabezados 3.2.1.1/3.2.1.2.
+- Code Review estático: PASS. Validación visual en navegador pendiente.
+- Respaldos previos: HTML `da69c959adbcc855efa77ac06be26ed874bd1b20`; JS `9dc7f3a9c77db521d045e379ba589cf83c2c9fcb`.
+- Commits: auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; cierre de auditoría `6b0c934058c5f31fa0cc0d860a01f3e418a549d9`.
