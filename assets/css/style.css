@@ -1425,3 +1425,56 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
   max-height:190px;
  }
 }
+
+
+/* MAN-M3-RECEPTION-001 — título e fotografía a la izquierda, descripción a la derecha */
+.m3-reception-steps>li.m3-reception-step{
+ display:grid;
+ grid-template-columns:minmax(0,38%) minmax(0,1fr);
+ grid-template-rows:auto 1fr;
+ align-items:start;
+ column-gap:18px;
+ row-gap:8px;
+ margin:0 0 22px;
+ padding:14px;
+ border:1px solid var(--border);
+ border-radius:8px;
+ background:var(--surface-soft);
+}
+.m3-reception-step>strong{
+ grid-column:1;
+ grid-row:1;
+ display:block;
+ margin:0;
+}
+.m3-reception-step>.m3-reception-photo{
+ grid-column:1;
+ grid-row:2;
+ float:none;
+ width:100%;
+ max-width:100%;
+ margin:0;
+}
+.m3-reception-step>.m3-reception-photo img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0;
+ object-fit:contain;
+}
+.m3-reception-step>p{
+ grid-column:2;
+ grid-row:1 / span 2;
+ min-width:0;
+ margin:0;
+}
+@media(max-width:700px){
+ .m3-reception-steps>li.m3-reception-step{
+  grid-template-columns:minmax(0,38%) minmax(0,1fr);
+  column-gap:10px;
+  row-gap:6px;
+  padding:9px;
+ }
+ .m3-reception-step>.m3-reception-photo img{max-height:220px}
+}
