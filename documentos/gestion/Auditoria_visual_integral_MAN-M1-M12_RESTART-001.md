@@ -365,11 +365,13 @@
 ### MAN-M3-SECTION-HIERARCHY-003 — jerarquía de secciones 3.1.14 y 3.2
 
 - **Módulo:** 3, «Recepción y preparación para la instalación».
-- **Hallazgos:** §3.1.14 «Registro de la Orden de Trabajo» está envuelta en un botón acordeón aunque debe ser una sección normal. §3.2 «Consideraciones de preinstalación» está presentada como encabezado normal, aunque debe ser el acordeón principal. §3.2.1 «Verificación del sistema de baterías» tiene un acordeón propio innecesario. Sus contenidos aparecen divididos en dos encabezados secundarios numerados (3.2.1.1 y 3.2.1.2), aunque deben integrarse en una sola sección 3.2.1.
-- **Acciones delimitadas:** retirar únicamente el control y contenedor de acordeón de §3.1.14, conservando su contenido y agregando su encabezado; convertir §3.2 en botón acordeón con panel que contenga todo el contenido hasta §3.2.2; convertir §3.2.1 en encabezado normal dentro de ese panel; retirar los encabezados 3.2.1.1 y 3.2.1.2, conservando e integrando sus párrafos, listas e imágenes en la sección 3.2.1. Mantener §3.2.2 dentro del panel principal.
-- **Navegación:** ajustar la regla específica del índice lateral del módulo 3 para incluir el nuevo acordeón §3.2 y mostrar los encabezados identificados de su panel como subtemas; retirar la agrupación obsoleta del antiguo acordeón §3.2.1.
-- **Dependencias:** modulos/modulo3.html y assets/js/navigation.js; no se requieren cambios de CSS ni de recursos gráficos.
-- **Respaldos exactos previos:** HTML blob da69c959adbcc855efa77ac06be26ed874bd1b20; JavaScript blob 9dc7f3a9c77db521d045e379ba589cf83c2c9fcb.
-- **Riesgos a verificar:** balance de contenedores HTML; asociación botón/panel mediante aria-controls; ausencia de acordeones en §3.1.14 y §3.2.1; presencia de un único acordeón principal §3.2; enlaces y jerarquía de navegación.
-- **Estado:** auditoría completada; implementación autorizada y delimitada a los dos archivos indicados.
+- **Hallazgos:** §3.1.14 estaba envuelta en un acordeón innecesario; §3.2 no tenía acordeón principal; §3.2.1 estaba dentro de un acordeón propio y sus contenidos se dividían mediante los encabezados 3.2.1.1 y 3.2.1.2.
+- **Implementación:** §3.1.14 ahora es un encabezado normal y conserva su contenido. §3.2 ahora es el botón acordeón principal con un panel que contiene la identificación del voltaje, §3.2.1 y §3.2.2. §3.2.1 ahora es un encabezado normal. Se retiraron los encabezados 3.2.1.1 y 3.2.1.2 y se conservaron sus párrafos, lista, imágenes y explicaciones dentro de §3.2.1.
+- **Navegación:** se actualizó la condición del índice lateral del módulo 3 para incluir el acordeón §3.2 y enumerar como subtemas los encabezados identificados de su panel, incluida §3.2.1 y §3.2.2. Se conserva el identificador de ancla `m3-verificacion-sistema-baterias`.
+- **Archivos modificados:** `modulos/modulo3.html` y `assets/js/navigation.js`. No se modificaron CSS, imágenes ni contenido técnico.
+- **Respaldos exactos previos:** HTML blob `da69c959adbcc855efa77ac06be26ed874bd1b20`; JavaScript blob `9dc7f3a9c77db521d045e379ba589cf83c2c9fcb`.
+- **Validación estática:** PASS — etiquetas `div` y `button` balanceadas; el botón y panel de §3.2 tienen una asociación única; §3.1.14 y §3.2.1 no tienen botones acordeón; no quedan encabezados numerados 3.2.1.1 ni 3.2.1.2; el índice reconoce §3.2 y sus subtemas.
+- **Code Review estático:** PASS — los cambios se limitan a la jerarquía HTML y a la regla del índice lateral relacionada con el nuevo acordeón.
+- **Prueba visual en navegador:** no ejecutada; no se declara aprobación visual.
+- **Commits:** auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`.
 
