@@ -27,3 +27,10 @@
 - La correspondencia visual individual de las cuatro imágenes de higiene debe confirmarse inspeccionando sus contenidos gráficos; por ahora se incorporaron en secuencia alrededor de los bloques de higiene.
 - Falta ejecutar validación local/render en navegador y Code Review completo.
 - Debe verificarse el contenido de fuente documental en las secciones completas de orden, higiene y seguridad antes de dar la tarea por cerrada.
+
+
+## Revisión de jerarquía
+- Se asignó numeración secundaria a los subtítulos del primer segmento de M4 y al apartado 4.2; los acordeones principales permanecen únicamente en 4.1, 4.2 y 4.3.
+- En M5 se numeraron los subtemas de ensamble, empalmes y terminales sin crear acordeones adicionales.
+- La navegación lateral se construye a partir de los botones `.accordion`; por tanto, refleja los tres apartados principales de M4 y los tres de M5 sin requerir cambios en `navigation.js`.
+- La inspección automática de balance de etiquetas confirma que M5 está balanceado. M4 presenta el mismo desbalance de dos cierres `div` que ya existía en el respaldo previo; no se introdujo por esta reorganización.
