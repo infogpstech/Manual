@@ -392,3 +392,13 @@
 - **Prueba visual en navegador:** pendiente; no se declara aprobación visual.
 - **Commits de implementación:** auditoría inicial `d19e4e38282daecfeebbd26b5a1b5a3fb230c3e8`; HTML `2a9a1bed75f902314887340b5972a5b7147411c7`; navegación `a5d566fa2a7027f8d8b920454ae4e6d9447ac09b`; corrección de contenedores `9cc5471497639883de6e00c2cdabb8eb9ef48adf`; balance y numeración secundaria `23641a0f8097c46d3a0ca5887893f78ad6780b36`; referencia cruzada `9651c77fd4555128c039d21b85f82e0854c463ab`; limpieza de navegación `2e56a6accfa0b88d291dbaafc5d2583e23b9e19e`.
 
+
+
+### MAN-M3-OT-POSITION-005 — reubicación del registro de la Orden de Trabajo
+
+- Hallazgo: §3.4.1 «Registro de la Orden de Trabajo» estaba ubicado dentro de «Inicio del procedimiento de instalación», aunque su función corresponde al protocolo de inspección y recepción, junto a la comunicación con el cliente.
+- Ubicación: después de §3.3.7 «Inspección física del exterior del vehículo» y antes de «Comunicación de resultados al cliente».
+- Revisión: la comunicación ya contenía la solicitud de un número telefónico y la firma del cliente. Se precisó la redacción para indicar expresamente que el técnico debe solicitarlos.
+- Alcance: trasladar el contenido existente a §3.3.8 y renumerar la comunicación como §3.3.9. Se conserva el identificador m3-registro-orden-trabajo.
+- Respaldo previo: modulos/modulo3.html, blob facd90de2e9d6e57a6b9c99375bf8140dc71478c. No se modifica main.
+- Validación: numeración, ubicación, unicidad del identificador y balance de etiquetas; inspección visual en navegador pendiente.
