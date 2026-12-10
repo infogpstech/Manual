@@ -322,3 +322,16 @@
 - **Prueba visual en navegador:** no ejecutada; no se declara aprobación visual.
 - **Respaldo exacto previo:** blob `a72907ece987fddb554c5a9631ed34d9885ae9d8`.
 - **Commits:** auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; implementación/corrección `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a`, `17c7186ab259492b83ef9e461dd854b371a3e7b1`.
+
+
+### MAN-M3-LAYOUT-001 — reubicación de testigos, advertencias e inspección interior
+
+- **Módulo:** 3 — recepción e inspección del vehículo; apartados §3.1.2 y §3.1.7–§3.1.10.
+- **Respaldo previo:** `modulos/modulo3.html` blob `9b4ba8334c43db3227c4d6ef84908f3086538668`; `assets/css/style.css` blob `cd02d964869e4720e408be49ee9a74e150219db5`.
+- **Acordeones:** el archivo contiene dos botones acordeón, cada uno con su panel hermano y cierres antes del siguiente botón. No se detectaron botones acordeón anidados. Los encabezados dentro de los paneles actuales no repiten literalmente el texto de sus botones; no se retirarán títulos que cumplen una función distinta.
+- **§3.1.7:** la imagen `m3_testigos_tablero_compacto.png` y el texto del indicador EPC están fuera del apartado, después de §3.1.8. Deben integrarse al cierre de §3.1.7.
+- **§3.1.8:** el aviso actual está integrado en un párrafo. Debe convertirse en una nota de precaución independiente con el texto solicitado por el usuario.
+- **§3.1.10:** las cuatro imágenes 16–19 están agrupadas al final en una galería sin asociación directa con cada elemento. Deben integrarse en filas junto a los elementos correspondientes; la imagen 19 debe compartir fila con la lista de herramientas y llanta, debajo de su título. La nota IMPORTANTE debe cerrar la sección después de las imágenes.
+- **§3.1.2 — limitación de recursos:** se solicitaron `m3_procedimiento_recepcion_vehiculo1.png` y `m3_procedimiento_recepcion_vehiculo2.png`, pero no existen en el árbol de la rama. El recurso `manual023.png` sí existe y actualmente se utiliza mediante dos recortes SVG (viewBox distintos); también existe `m3_procedimiento_recepcion_vehiculo.webp`. No se sustituirán los recursos faltantes por imágenes diferentes ni se mantendrá una referencia oculta a `manual023.png` como si fueran los PNG solicitados. La sustitución queda pendiente de disponer de los dos PNG separados.
+- **Alcance de implementación permitido:** HTML de §3.1.7, §3.1.8 y §3.1.10; CSS específico para las nuevas filas de §3.1.10. §3.1.2 queda pendiente de los recursos requeridos. No cambiar contenido ajeno, lógica JavaScript ni estilos globales.
+- **Verificación acordada:** inspección del código modificado y comparación del diff/alcance. No ejecutar pruebas locales ni workflows, por instrucción expresa del usuario.
