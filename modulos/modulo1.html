@@ -193,6 +193,8 @@
        <div class="m1-tool-copy">
         <h2 id="m1-multimetro-digital">Multímetro digital</h2>
         <p>Permite realizar mediciones analíticas de voltaje continuo (V DC), resistencia (&Omega) para verificar tierras, y pruebas de continuidad para comprobar fusibles o líneas eléctricas. Además, puede utilizarse para identificar el consumo de corriente en amperios del vehículo directamente desde la batería. Es una herramienta indispensable durante la instalación, ya que permite validar correctamente los cables antes de realizar cortes,  empalmes o conexiones eléctricas, reduciendo el riesgo de daños en los módulos electrónicos del vehículo.</p>
+       </div>
+       <div>
         <p><strong>Uso Correcto:</strong><br>
        Antes de realizar cualquier medición, colocar la perilla del multímetro en la escala de Voltaje Continuo (V⎓).</p>
       <ul>
@@ -237,29 +239,40 @@
         <h2>
          Probador de línea
         </h2>
-        <p>Este tipo de herramienta es comúnmente utilizado en trabajos de electricidad automotriz, como en la instalación de dispositivos GPS, para verificar la presencia de voltaje en los cables y conexiones del vehículo.</p>
+        <p>Herramienta utilizada para la identificación rápida de polaridad en cables de alimentación constante (+), ACC e ignición mediante indicadores LED o focos incandescentes. Es ampliamente utilizado durante instalaciones de GPS, alarmas y accesorios electrónicos para verificar señales eléctricas de forma rápida y práctica. Existen distintos tipos de probadores de línea, principalmente analógicos e indicadores digitales. Los probadores basicos consisten en un foco incandecente mientras que los digitales básicos utilizan un diodo LED para polarizar la corriente y evitar retornos eléctricos hacia las líneas del vehículo. Este ultimo ayuda a mantener una mayor seguridad electrónica y reduce el riesgo de daños en módulos sensibles</p>
        </div>
       </div>
       <p>
-     Usos en la Instalación de GPS:
-     Verificación de Corriente: Se utiliza para verificar los cables que suministran corriente constante y aquellos que se activan solo al encender el vehículo y las funciones que se activan con un pulso negativo o positivo, como el bloqueo y la apertura. Esto es crucial para conectar el GPS a una fuente de energía adecuada.
-     Identificación de Tierra: Ayuda a encontrar los puntos de tierra correctos, asegurando que el dispositivo GPS esté adecuadamente conectado.
-     Detección de Fallas: Puede emplearse para revisar si una conexión está fallando, lo que es útil en tareas de diagnóstico o mantenimiento preventivo.
-      </p>
-      <h3>Tipos y limitaciones</h3>
-      <p>Existen probadores digitales y probadores con lámpara incandescente. Los digitales permiten identificar señales sin aplicar la misma carga que una lámpara tradicional, pero algunos modelos básicos pueden no reconocer correctamente pulsos negativos de apertura o mostrar presencia de tensión en una línea que no alcanza el nivel requerido por el dispositivo. Por ello, una lectura del probador no sustituye la comprobación con un multímetro.</p>
-      <p>La lámpara incandescente puede ofrecer una referencia visual aproximada de la tensión según la intensidad de iluminación, pero su consumo representa una carga sobre el circuito. No debe utilizarse indiscriminadamente en vehículos modernos: puede afectar salidas electrónicas, módulos de control o redes multiplexadas, e incluso activar sistemas sensibles si se aplica sobre un circuito inadecuado.</p>
-      <h3>Uso y precauciones</h3>
-      <ul>
-       <li>Utilice el probador únicamente en circuitos cuya función y características conozca, como líneas convencionales de alimentación o señales análogas compatibles.</li>
-       <li>Confirme las mediciones críticas con un multímetro digital antes de realizar cortes, empalmes o conexiones permanentes.</li>
-       <li>No utilice una lámpara incandescente sobre líneas de comunicación CAN/LIN, circuitos de airbags ni salidas electrónicas de módulos de control.</li>
-       <li>Ante una señal desconocida, multiplexada o controlada electrónicamente, detenga la prueba y consulte el diagrama y el procedimiento del fabricante.</li>
-      </ul>
-      <h3>Criterios para suspender la intervención</h3>
-      <p>Antes de conectar o modificar un circuito, confirme su función mediante el diagrama y el procedimiento aplicable al vehículo. Suspenda el trabajo si no puede identificar con certeza el conductor, si no existe documentación suficiente, si la medición requiere una herramienta o método no autorizado, o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN ni salidas de módulos de control.</p>
-      <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal autorizado para ese tipo de vehículo. No continúe por ensayo ni sustituya la documentación del fabricante por el color o la ubicación del conductor.</p>
+  <strong>Uso correcto:</strong> Emplea el probador para realizar las siguientes comprobaciones previas a la instalación del GPS o al diagnóstico:
+</p>
 
+<ul>
+  <li><strong>Verificación de corriente:</strong> Comprueba qué cables mantienen alimentación constante y cuáles se activan únicamente al encender el vehículo (IGN).</li>
+  <li><strong>Identificación de pulsos:</strong> Localiza señales activadas por pulso positivo o negativo, como bloqueo y apertura, para conectar el equipo a la fuente adecuada.</li>
+  <li><strong>Identificación de tierra:</strong> Ubica puntos de tierra confiables para asegurar una conexión correcta del dispositivo.</li>
+  <li><strong>Detección de fallas:</strong> Revisa conexiones deficientes durante tareas de diagnóstico o mantenimiento preventivo.</li>
+</ul>
+
+<h3>Tipos y sus limitaciones</h3>
+<ul>
+  <li>
+    <strong>Probador análogo:</strong> Utiliza lámpara incandescente. Es ideal para encontrar líneas de alimentación de 12 V e identifica señales que funcionan con pulso negativo,  La lámpara incandescente ofrece una referencia visual aproximada de tensión según el brillo, pero introduce carga al circuito. No debe usarse de forma indiscriminada en vehículos modernos, ya que puede dañar salidas electrónicas, módulos de control o redes multiplexadas, o activar sistemas sensibles en un circuito inadecuado; sin embargo, segun el voltaje y amnperaje del bulbo incandecente puede quemarse al recibir un voltaje mayor a 12v, tambien estos tipos de probadores pueden provocar que se active un testigo del vehículo, como <em>check engine</em> o la bolsa de aire.
+  </li>
+  <li>
+    <strong>Probador LED:</strong> Utiliza diodos LED para evitar el retorno. Resulta más seguro para buscar líneas positivas e ignición en arneses de funcionamiento desconocido sin activar testigos del tablero; no obstante, no permite distinguir entre una línea de alimentación de 12 V y una de 5 V, ni identificar una línea de apertura de puertas, ni realizar pruebas manuales.
+  </li>
+  <li>
+    <strong>Probador digital de pantalla:</strong> Es muy versátil para identificar líneas y sus voltajes, cables de señal negativa, continuidad y resistencia sin cambiar de configuración; su principal limitación es que no permite encontrar líneas de apertura de puertas ni realizar pruebas manuales, necesita baterias para funcionar.
+  </li>
+</ul>
+
+<h3>Uso y precauciones</h3>
+<ul>
+  <li>Utiliza el probador solo en circuitos seguros y evita probar cables delgados al azar si desconoces el origen del arnés o si el vehículo está encendido.</li>
+  <li>Evita probar líneas trenzadas, redes multiplexadas (BUS CAN) o cables delgados que no correspondan a la puerta del conductor, especialmente con el vehículo encendido.</li>
+  <li>No pruebes líneas en conectores amarillos ni en arneses con cinta o protectores de color amarillo (habitualmente asociados a sistemas de seguridad).</li>
+  <li>Al buscar líneas de alimentación e ignición, comienza siempre por los cables de mayor calibre.</li>
+</ul>
       </div>
 <div class="text-block"><div class="m1-tool-intro">
        <div class="img-container m1-tool-figure" data-image-layout="static">
