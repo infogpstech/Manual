@@ -347,3 +347,15 @@
 - **Respaldo previo:** `modulos/modulo3.html` blob `3360ce95034bbea3e1d38e01f46518a16dbbf16b`.
 - **Alcance:** solo estructura y numeración vinculadas a §3.2.1. No se modifican imágenes, texto técnico ni estilos compartidos.
 - **Estado:** implementación registrada; revisión estática posterior a la escritura.
+
+
+### MAN-M3-PREINSTALL-LAYOUT-002 — numeración y asociación de imágenes en §3.2
+
+- **Módulo:** 3, «Recepción y preparación para la instalación», §3.2 «Consideraciones de preinstalación».
+- **Archivos:** `modulos/modulo3.html` y `assets/css/style.css`.
+- **Respaldo previo:** HTML blob `45f72d84652ff79e8249a980b49100341c09e779`; CSS blob `b82f4562335d1e271c23b4b05b604606290d0a9f`.
+- **Hallazgos:** el apartado de selección del relé estaba numerado 3.2.3 pese a seguir al 3.2.1; las cinco imágenes de verificación de voltaje estaban agrupadas después de la lista y no debajo del elemento correspondiente; la fotografía del relé estaba separada del texto que introduce su selección.
+- **Correcciones:** renumerar la selección del relé como 3.2.2; colocar la imagen del tablero bajo el primer elemento; reunir adaptador y toma de corriente bajo el segundo elemento en dos columnas y explicitar en el texto la medición de tensión disponible; colocar las dos imágenes del probador bajo el tercer elemento en dos columnas; ubicar la fotografía del relé a la derecha de su texto.
+- **Dependencias:** estilos específicos del módulo 3; no se modifica la navegación ni el comportamiento de acordeones.
+- **Alcance:** solo los bloques de §3.2.1.2 y §3.2.2, más sus reglas CSS específicas.
+- **Verificación:** revisión estática de estructura, orden, referencias únicas y alcance del diff. No se declara aprobación visual sin render de navegador.
