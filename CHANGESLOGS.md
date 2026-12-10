@@ -719,3 +719,5 @@
 - Se incorporaron las cuatro imágenes de higiene existentes. La asignación visual exacta queda pendiente de inspección gráfica.
 - Respaldo: `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
 - Ajuste de jerarquía: subtemas numerados bajo 4.1–4.3 y 5.1–5.3; navegación lateral conserva los acordeones principales.
+
+- Validación estática posterior: 43 referencias de imágenes anteriores preservadas y cuatro recursos de higiene añadidos; M4 y M5 tienen tres acordeones principales cada uno. El cotejo de higiene contra la sección 4.4 de la fuente se completó. Inspección visual de imágenes, pruebas de navegador y Code Review quedan pendientes.
