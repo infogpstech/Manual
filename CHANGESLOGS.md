@@ -718,3 +718,4 @@
 - Se eliminaron del contenido publicado las entradas de identificación del voltaje y selección del relé.
 - Se incorporaron las cuatro imágenes de higiene existentes. La asignación visual exacta queda pendiente de inspección gráfica.
 - Respaldo: `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
+- Ajuste de jerarquía: subtemas numerados bajo 4.1–4.3 y 5.1–5.3; navegación lateral conserva los acordeones principales.
