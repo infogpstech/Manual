@@ -298,3 +298,15 @@
 - **Prueba visual en navegador:** no realizada; no se declara validación visual.
 - **Respaldo exacto previo:** `modulos/modulo2.html` blob `4e5ec6d0b569caca423612064c028dadcb07447b`.
 - **Commit HTML:** `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
+
+
+### MAN-M1-ACCORDION-DIVS-001 — auditoría de estructura del acordeón de herramientas
+
+- **Ubicación:** `modulos/modulo1.html`, apartado 1.4 «Herramientas y equipamiento técnico», panel `#m1-herramientas-equipamiento` (aprox. líneas 181–453).
+- **Hallazgo:** el cierre de un `div` después de la composición inicial del multímetro deja fuera del bloque de contenido las instrucciones restantes del multímetro; el siguiente cierre termina prematuramente el panel del acordeón. Como consecuencia, los bloques de probador de línea, destornilladores, cúter, pelacables, remachadora, otras herramientas y preparación de materiales quedan fuera del panel.
+- **Causa estructural:** el cierre del `.text-block` aparece antes de los párrafos, listas y advertencias restantes del multímetro; el cierre del panel aparece inmediatamente después de esos elementos, en vez de al final de la sección 1.4.
+- **Corrección delimitada:** reubicar exclusivamente cierres de `div` para mantener todas las herramientas y la preparación de materiales dentro de `#m1-herramientas-equipamiento`. El `.text-block` del multímetro debe abarcar también sus instrucciones y advertencias; el panel debe cerrarse después de las tres imágenes de materiales y antes de `</main>`.
+- **Presentación de cada herramienta:** conservar la estructura `.m1-tool-intro` con imagen a la izquierda y `.m1-tool-copy` a la derecha; el título `h2` permanece encima del primer párrafo dentro de la columna derecha. La regla CSS existente `.m1-tool-intro` ya establece la composición horizontal adaptable; no requiere cambios.
+- **Restricciones:** no modificar texto, imágenes, atributos de imagen, rutas, CSS, JavaScript ni otros módulos.
+- **Respaldo previo:** blob exacto de `modulos/modulo1.html`: `a72907ece987fddb554c5a9631ed34d9885ae9d8`.
+- **Estado:** auditoría completada; implementación pendiente.
