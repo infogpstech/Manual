@@ -701,3 +701,12 @@
 - Se conservó el identificador m3-registro-orden-trabajo y el contenido de registro de información de instalación. No se modificó la navegación ni otros módulos.
 - Respaldo previo HTML: facd90de2e9d6e57a6b9c99375bf8140dc71478c. Auditoría registrada en Auditoria_visual_integral_MAN-M1-M12_RESTART-001.md.
 - Validación estática focalizada; revisión visual en navegador pendiente. main permanece sin modificaciones.
+
+
+## 2026-12-10 — MAN-M4-M5-ORDER-SECURITY-001 / auditoría inicial
+- Se auditó la estructura actual de `modulos/modulo4.html`, `modulos/modulo5.html` y la generación del índice lateral en `assets/js/navigation.js`.
+- Se identificó el traslado de las medidas de seguridad personal, prevención de accidentes, prevención de cortocircuitos y manejo de herramientas al primer acordeón del módulo 4; el bloque de identificación de cables especiales quedará después de higiene y seguridad.
+- Se identificó el traslado íntegro de «Arnés y conexiones» al módulo 5, con sus cuatro secciones principales y contenido subordinado.
+- Se confirmó la presencia de las cuatro imágenes `m4_higiene_orden1.png` a `m4_higiene_orden4.png`. La asociación visual individual y el cotejo íntegro de los Word fuente IV/V quedan pendientes; no se presume el contenido de las imágenes.
+- Se crearon respaldos exactos previos de módulo 4, módulo 5 y `navigation.js` bajo `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
+- `main` permanece intacta. La implementación no ha comenzado.
