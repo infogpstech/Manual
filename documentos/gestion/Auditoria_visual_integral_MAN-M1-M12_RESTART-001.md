@@ -359,3 +359,17 @@
 - **Dependencias:** estilos específicos del módulo 3; no se modifica la navegación ni el comportamiento de acordeones.
 - **Alcance:** solo los bloques de §3.2.1.2 y §3.2.2, más sus reglas CSS específicas.
 - **Verificación:** revisión estática de estructura, orden, referencias únicas y alcance del diff. No se declara aprobación visual sin render de navegador.
+
+
+
+### MAN-M3-SECTION-HIERARCHY-003 — jerarquía de secciones 3.1.14 y 3.2
+
+- **Módulo:** 3, «Recepción y preparación para la instalación».
+- **Hallazgos:** §3.1.14 «Registro de la Orden de Trabajo» está envuelta en un botón acordeón aunque debe ser una sección normal. §3.2 «Consideraciones de preinstalación» está presentada como encabezado normal, aunque debe ser el acordeón principal. §3.2.1 «Verificación del sistema de baterías» tiene un acordeón propio innecesario. Sus contenidos aparecen divididos en dos encabezados secundarios numerados (3.2.1.1 y 3.2.1.2), aunque deben integrarse en una sola sección 3.2.1.
+- **Acciones delimitadas:** retirar únicamente el control y contenedor de acordeón de §3.1.14, conservando su contenido y agregando su encabezado; convertir §3.2 en botón acordeón con panel que contenga todo el contenido hasta §3.2.2; convertir §3.2.1 en encabezado normal dentro de ese panel; retirar los encabezados 3.2.1.1 y 3.2.1.2, conservando e integrando sus párrafos, listas e imágenes en la sección 3.2.1. Mantener §3.2.2 dentro del panel principal.
+- **Navegación:** ajustar la regla específica del índice lateral del módulo 3 para incluir el nuevo acordeón §3.2 y mostrar los encabezados identificados de su panel como subtemas; retirar la agrupación obsoleta del antiguo acordeón §3.2.1.
+- **Dependencias:** modulos/modulo3.html y assets/js/navigation.js; no se requieren cambios de CSS ni de recursos gráficos.
+- **Respaldos exactos previos:** HTML blob da69c959adbcc855efa77ac06be26ed874bd1b20; JavaScript blob 9dc7f3a9c77db521d045e379ba589cf83c2c9fcb.
+- **Riesgos a verificar:** balance de contenedores HTML; asociación botón/panel mediante aria-controls; ausencia de acordeones en §3.1.14 y §3.2.1; presencia de un único acordeón principal §3.2; enlaces y jerarquía de navegación.
+- **Estado:** auditoría completada; implementación autorizada y delimitada a los dos archivos indicados.
+
