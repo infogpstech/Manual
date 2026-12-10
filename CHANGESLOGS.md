@@ -710,3 +710,11 @@
 - Se confirmó la presencia de las cuatro imágenes `m4_higiene_orden1.png` a `m4_higiene_orden4.png`. La asociación visual individual y el cotejo íntegro de los Word fuente IV/V quedan pendientes; no se presume el contenido de las imágenes.
 - Se crearon respaldos exactos previos de módulo 4, módulo 5 y `navigation.js` bajo `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
 - `main` permanece intacta. La implementación no ha comenzado.
+
+
+## 2026-12-10 — MAN-M4-M5-REORG-001
+- `modulos/modulo4.html`: primer acordeón reorganizado para medidas de orden, seguridad, precaución e higiene; identificación de cables especiales trasladada al apartado 4.2; protocolo de calidad y entrega renumerado como 4.3.
+- `modulos/modulo5.html`: trasladados ensamble del arnés, empalmes/encintado y terminales remachables, renumerados como 5.1–5.3.
+- Se eliminaron del contenido publicado las entradas de identificación del voltaje y selección del relé.
+- Se incorporaron las cuatro imágenes de higiene existentes. La asignación visual exacta queda pendiente de inspección gráfica.
+- Respaldo: `documentos/gestion/respaldos/MAN-M4-M5-2026-12-10/`.
