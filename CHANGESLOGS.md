@@ -682,3 +682,13 @@
 - Code Review estático: PASS. Validación visual en navegador pendiente.
 - Respaldos previos: HTML `da69c959adbcc855efa77ac06be26ed874bd1b20`; JS `9dc7f3a9c77db521d045e379ba589cf83c2c9fcb`.
 - Commits: auditoría inicial `c25f39d519f0173264d4cd7005537f2bb3cfc90b`; HTML `f0efdcf214e31c34933fea811d09532427ba3181`; navegación `cd9e83b750381dd6a40870f0913f89a0bf121e01`; limpieza de navegación `c533b12a515d9a5fc055d95991f5d558b8ea796b`; cierre de auditoría `6b0c934058c5f31fa0cc0d860a01f3e418a549d9`.
+
+
+## 2026-12-10 — MAN-M3-MAIN-SECTIONS-004
+- `modulos/modulo3.html`: se establecieron cinco secciones principales con acordeón: 3.1 Formularios de recepción; 3.2 Recepción del vehículo; 3.3 Protocolo de inspección vehicular; 3.4 Inicio del procedimiento de instalación; y 3.5 Consideraciones de preinstalación.
+- Se reorganizaron los subtemas con numeración jerárquica secuencial: 3.2.1–3.2.3; 3.3.1–3.3.8 (incluidos 3.3.7.1 y 3.3.8.1); 3.4.1; 3.5.1–3.5.2.
+- Se conservaron los identificadores de ancla y el contenido técnico, imágenes, listas y advertencias. Se actualizó la referencia interna de §3.1.6 a §3.3.1.
+- `assets/js/navigation.js`: el índice ahora presenta todos los acordeones principales del módulo 3 y los encabezados de cada panel como subtemas.
+- Validación estática: balance de etiquetas, asociación de botones y paneles, estructura de cinco acordeones principales, numeración y referencias internas. Prueba visual en navegador pendiente.
+- Respaldo previo: HTML `facd90de2e9d6e57a6b9c99375bf8140dc71478c`; JS `1879d7869682af8d989505a90178047359733a2e`.
+- Auditoría inicial `d19e4e38282daecfeebbd26b5a1b5a3fb230c3e8`; commits HTML y navegación registrados en la auditoría del cambio.
