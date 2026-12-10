@@ -1,3 +1,18 @@
+## Continuidad — MAN-M4-ORDEN-001 (2026-12-10)
+- **Repositorio:** `infogpstech/Manual`.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Alcance productivo:** únicamente `modulos/modulo4.html`; M5, estilos compartidos y navegación permanecen sin cambios.
+- **Estructura:** 4.1 Principios y medidas de seguridad; 4.2 Orden e higiene; 4.3 Verificación y entrega.
+- **Organización:** identificación de cables especiales integrada en seguridad; higiene separada; checklist post-instalación único que consolida pruebas manuales, dispositivo, arnés, paneles e inspección visual.
+- **Conservación:** las 22 referencias de imágenes del respaldo se mantienen con igual frecuencia. Las cuatro imágenes de higiene permanecen en secuencia y junto a bloques de texto relacionados.
+- **Respaldo previo:** `documentos/gestion/respaldos/MAN-M4-ORDEN-001/modulo4.html.bak`, blob `7b8d8b14d50dddff9e484baa2751b76bf00d4af1`.
+- **Validación estática:** PASS — tres acordeones, IDs únicos, contenedores y estilos balanceados, 18 composiciones texto-imagen, 22 referencias de imágenes sin diferencias frente al respaldo y rutas presentes.
+- **Code Review estático:** sin blocking issues detectados.
+- **Pendiente:** QA visual real en móvil/escritorio. `scripts/qa/m4-visual-layout.cjs` conserva expectativas antiguas (estructura de ensamble/empalmes/periféricos y 33 imágenes), por lo que requiere actualizarse antes de ejecutar una prueba válida. La inspección visual individual de las cuatro imágenes de higiene también queda pendiente.
+- **Normas:** `NORMAS_DESARROLLO.md` y CONTEXT-001 consultadas y sin modificar. `Normas_repositorio.md` no existe en esta rama; el archivo README disponible es `README.txt`.
+- **Estado:** reorganización y validación estática aplicadas; no declarar aprobación visual hasta completar render de navegador.
+ 
 # Checkpoint — 2026-12-09
 
 - **Repositorio:** `infogpstech/Manual`
