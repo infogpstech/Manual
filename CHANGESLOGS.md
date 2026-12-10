@@ -644,3 +644,11 @@
 - Se conservaron el icono, la estructura, la ubicación, la imagen y el resto del contenido del módulo.
 - Comparación contra el respaldo exacto: PASS; la única diferencia corresponde al párrafo solicitado. Revisión visual real en navegador pendiente.
 - Commit HTML: `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
+
+
+## 2026-12-10 — MAN-M1-ACCORDION-DIVS-001
+- `modulos/modulo1.html`: se reubicó el cierre de `div` que terminaba prematuramente el acordeón 1.4 «Herramientas y equipamiento técnico». Las instrucciones restantes del multímetro, los demás bloques de herramientas y la preparación de materiales quedan dentro del panel.
+- Se conservaron los seis bloques de composición horizontal: imagen a la izquierda y título/primer párrafo a la derecha. No se modificaron textos, imágenes, atributos, CSS, JavaScript ni otros módulos.
+- Validación estática: PASS — etiquetas balanceadas; seis composiciones y doce imágenes dentro del panel; títulos y preparación logística dentro del acordeón.
+- Code Review estático: PASS. Prueba visual en navegador pendiente; no se declara aprobación visual.
+- Respaldo previo: blob `a72907ece987fddb554c5a9631ed34d9885ae9d8`. Commits: auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; implementación/corrección `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a`, `17c7186ab259492b83ef9e461dd854b371a3e7b1`.
