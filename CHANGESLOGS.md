@@ -652,3 +652,10 @@
 - Validación estática: PASS — etiquetas balanceadas; seis composiciones y doce imágenes dentro del panel; títulos y preparación logística dentro del acordeón.
 - Code Review estático: PASS. Prueba visual en navegador pendiente; no se declara aprobación visual.
 - Respaldo previo: blob `a72907ece987fddb554c5a9631ed34d9885ae9d8`. Commits: auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; implementación/corrección `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a`, `17c7186ab259492b83ef9e461dd854b371a3e7b1`.
+
+
+## 2026-12-10 — MAN-M3-BATTERY-ACCORDION-001
+- `modulos/modulo3.html`: «Verificación del sistema de baterías» ahora cuenta con botón acordeón independiente y panel propio, con la explicación, los diagramas de conexión, la fotografía y los subapartados asociados dentro del panel.
+- El tema queda disponible en el índice lateral mediante el identificador `m3-verificacion-sistema-baterias`.
+- Se eliminó el número duplicado del encabezado «Identificación del voltaje de operación» y se ajustó la numeración de los dos subapartados de baterías a 3.2.1.1 y 3.2.1.2.
+- Respaldo previo: blob HTML `3360ce95034bbea3e1d38e01f46518a16dbbf16b`. Revisión visual real en navegador pendiente; `main` permanece sin modificaciones.
