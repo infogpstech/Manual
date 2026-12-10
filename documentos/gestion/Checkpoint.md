@@ -174,3 +174,18 @@
 - **Respaldo exacto:** `modulos/modulo2.html` blob `4e5ec6d0b569caca423612064c028dadcb07447b`.
 - **Commit HTML:** `af82be6a4df4f0c75b61e466ad4c09a9ca4f6ce7`.
 - **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
+
+
+## Continuidad — MAN-M1-ACCORDION-DIVS-001
+- **Rama:** `redesign/manual-ux-2026-11-30`; la rama protegida `main` no se modificó.
+- **Archivo:** `modulos/modulo1.html`, apartado 1.4 «Herramientas y equipamiento técnico».
+- **Hallazgo:** un cierre prematuro de `div` dejaba el acordeón cerrado después de las instrucciones iniciales del multímetro; los bloques de las demás herramientas y la preparación de materiales quedaban fuera del panel.
+- **Corrección:** se reubicó el cierre de `div` para que el contenido completo del multímetro permanezca en su bloque y el panel abarque todos los apartados de herramientas y materiales hasta el final de la sección.
+- **Presentación conservada:** imagen a la izquierda; título y primer párrafo en la columna derecha. Los seis títulos permanecen sobre sus respectivos primeros párrafos. Se reutiliza el CSS existente sin modificarlo.
+- **Restricciones cumplidas:** no se modificaron textos, imágenes, atributos de imagen, rutas, CSS, JavaScript ni otros módulos.
+- **Respaldo exacto previo:** blob de `modulos/modulo1.html` `a72907ece987fddb554c5a9631ed34d9885ae9d8`.
+- **Validación estática:** PASS — etiquetas balanceadas; seis composiciones de herramienta y doce imágenes dentro del panel; siete encabezados de herramientas y preparación logística dentro del acordeón; panel cerrado antes de `</main>`.
+- **Code Review estático:** PASS; sin cambios fuera del alcance.
+- **Prueba visual en navegador:** pendiente. No se declara aprobación visual.
+- **Commits:** auditoría `92c14a558f0472ccf9202c00fd799e5c2101cc9c`; HTML `2fb80aaa13d7dee0ff1c8f4a71721d8aa24a2b4a` y ajuste final `17c7186ab259492b83ef9e461dd854b371a3e7b1`; auditoría de cierre `9410eae8a9124be9521c6ceb28b25d375164c000`; changelog `e61811d2c57c086955904e5878f2bfe3009ffc4e`.
+- **Siguiente paso:** inspección visual del acordeón en escritorio y móvil cuando esté disponible el render del navegador/CI.
