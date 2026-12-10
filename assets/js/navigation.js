@@ -540,8 +540,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const m3OuterButton = m3RootPanel && m3RootPanel.previousElementSibling?.classList.contains("accordion")
         ? m3RootPanel.previousElementSibling
         : null;
+      const m3PreinstallButton = number === 3
+        ? Array.from(page.querySelectorAll(".accordion")).find(button => button.getAttribute("aria-controls") === "m3-consideraciones-preinstalacion")
+        : null;
       page.querySelectorAll(".accordion").forEach((button, index) => {
-        if (number === 3 && m3RootPanel && button !== m3OuterButton) return;
+        if (number === 3 && m3RootPanel && button !== m3OuterButton && button !== m3PreinstallButton) return;
         const id = `tema-m${number}-${index + 1}`;
         button.id = id;
         const panel = button.nextElementSibling;
@@ -552,7 +555,7 @@ document.addEventListener("DOMContentLoaded", () => {
         link.href = `${currentModule ? `modulo${number}.html` : `modulos/modulo${number}.html`}#${id}`;
         link.textContent = label;
         item.appendChild(link);
-        if (number === 3 && panel === m3RootPanel) {
+        if (number === 3 && (panel === m3RootPanel || panel?.id === "m3-consideraciones-preinstalacion")) {
           const nestedTopics = [
             ...Array.from(m3RootPanel.querySelectorAll(".accordion")),
             ...Array.from(m3RootPanel.querySelectorAll("h2[id^='m3-'][data-toc-label], h3[id^='m3-'][data-toc-label], h4[id^='m3-'][data-toc-label]"))
