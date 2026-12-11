@@ -15,6 +15,7 @@
    .m4-module .m4-figure img{display:block;width:100%;height:auto;max-width:100%;max-height:300px;object-fit:contain;margin:0 auto}
    .m4-module .m4-figure figcaption{margin-top:7px;font-size:.82rem;color:var(--muted);line-height:1.4}
    .m4-module .m4-image-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0 22px;align-items:start}
+   .m4-module .m4-image-row .m4-figure img{height:220px;max-height:none;object-fit:contain}
    @media(max-width:700px){.m4-module .m4-image-row{grid-template-columns:minmax(0,1fr);gap:10px}}
    .m4-module .post-install-checklist{padding-left:0;list-style:none}
    .m4-module .post-install-checklist li{margin:8px 0;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface-soft)}
@@ -164,13 +165,42 @@
        <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
       </figure>
       <figure class="img-container m4-figure" data-image-layout="static">
-       <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo." loading="lazy" decoding="async"/>
-      </figure>
-     </div>
-
-     <h3>4.1.6. Identificación de cables especiales y circuitos sensibles</h3>
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímet     <h3>4.1.6. Identificación de cables especiales y circuitos sensibles</h3>
      <div class="text-block">
-      <p>Antes de cortar, conectar o probar un conductor, identifique su tipo y función para evitar daños en los componentes del vehículo. No realice cortes ni pruebas con el probador de línea en cables cuya función no esté confirmada. Una intervención inadecuada puede dañar cables coaxiales o de fibra óptica de cámaras de reversa, activar testigos de sensores de retroalimentación o, en el peor de los casos, provocar la detonación de una bolsa de aire.</p>
+      <p>Antes de intervenir un conductor, identifique su tipo y función mediante el diagrama y el procedimiento aplicable al vehículo. La siguiente tabla resume las diferencias visuales y funcionales entre los cables eléctricos comunes, el par trenzado de comunicación CAN, los cables coaxiales y la fibra óptica. Estas características sirven como guía inicial; el color, la forma o la ubicación por sí solos no confirman la función del circuito.</p>
+     </div>
+     <div class="m4-table-wrap">
+      <table class="m4-comparison-table">
+       <thead>
+        <tr>
+         <th scope="col">Tipo de cable</th>
+         <th scope="col">Estructura e identificación</th>
+         <th scope="col">Uso y precauciones</th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">Cables eléctricos comunes</th>
+         <td>Uno o varios conductores de cobre, sólidos o multifilares, con aislamiento plástico. El color puede variar según el fabricante y la función.</td>
+         <td>Se utilizan para alimentación, tierra y señales. Identifique cada línea con el diagrama y las mediciones autorizadas; no asuma su función por el color.</td>
+        </tr>
+        <tr>
+         <th scope="row">Par trenzado CAN Bus</th>
+         <td>Dos conductores aislados trenzados entre sí, normalmente identificados en el circuito como CAN High (CAN-H) y CAN Low (CAN-L).</td>
+         <td>Transporta comunicación de datos entre módulos mediante señales diferenciales. No separe, corte, puentee ni pruebe sus conductores con métodos exploratorios; conserve el trenzado y consulte el diagrama.</td>
+        </tr>
+        <tr>
+         <th scope="row">Cable coaxial</th>
+         <td>Conductor central de cobre, aislante, malla o pantalla metálica y cubierta exterior. Suele ser más grueso y menos flexible que un cable eléctrico común; puede usar conectores específicos.</td>
+         <td>Se utiliza en señales de alta frecuencia, como vídeo de cámaras de reversa o antenas. Evite aplastarlo, doblarlo bruscamente, cortarlo o probarlo con una lámpara de línea.</td>
+        </tr>
+        <tr>
+         <th scope="row">Fibra óptica</th>
+         <td>Núcleo de vidrio o plástico que transmite luz, con revestimiento y capas de protección. No utiliza un conductor metálico para transmitir la señal.</td>
+         <td>Se emplea para comunicación óptica entre componentes. Es sensible a dobleces, daños y contaminación de conectores; no la corte ni realice pruebas eléctricas sobre ella.</td>
+        </tr>
+       </tbody>
+      </table>
      </div>
      <div class="m4-pair">
       <div class="text-block">
@@ -180,52 +210,25 @@
        <img src="../assets/images/m2_prevencion_de_corto_circuito_7.png" alt="Arnés de cables del vehículo con conductores expuestos y empalmes visibles." loading="lazy" decoding="async"/>
       </figure>
      </div>
-     <div class="warning-box">
-      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
-      <div>
-       <strong>PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN:</strong>
-       <p>Antes de conectar, cortar o modificar un circuito, confirme su función mediante pruebas con el multimetro o probador de linea. Evalue alternativas si no puede identificar con certeza el conductor, si la señal es desconocida, multiplexada o controlada electrónicamente, si no existe documentación suficiente, si se requiere una herramienta o método no confiable, o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN, fibra óptica, coaxiales ni salidas de módulos de control.</p>
-       <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal con mayor experiencia para ese tipo de vehículo. No continúe sin haber recibido orientación o informacion verificada sobre ese vehiculo.</p>
-      </div>
-     </div>
      <div class="m4-pair">
       <div class="text-block">
-       <p>Para distinguir un cable coaxial de uno de fibra óptica en un arnés del vehículo, observe su estructura, cubierta, flexibilidad y conectores. No determine su función únicamente por el color o por su ubicación dentro del arnés.</p>
-       <h4>Cable coaxial</h4>
-       <p>Tiene un conductor central de cobre, rodeado por un aislante de plástico, una malla metálica o trenzado de cobre (pantalla) y una cubierta exterior. Es más grueso que la mayoría de los cables eléctricos. Suele utilizar conectores específicos, como BNC o F-type, con forma cilíndrica en sus extremos. Su color puede variar; suele ser negro o blanco. La cubierta es robusta para protegerlo de interferencias electromagnéticas. Es relativamente rígido frente a los cables eléctricos comunes y puede sentirse áspero o con relieve.</p>
+       <p>El cable coaxial y la fibra óptica tienen construcciones diferentes, aunque ambos pueden utilizarse para transmitir señales de comunicación. Antes de manipularlos, identifique su estructura y sus conectores; no realice cortes ni pruebas con el probador de línea.</p>
       </div>
       <figure class="img-container m4-figure" data-image-layout="static">
        <img src="../assets/images/m5_cable_coaxial_fibra_optica.webp" alt="Comparación de la estructura interna de un cable coaxial y uno de fibra óptica." loading="lazy" decoding="async"/>
        <figcaption>Comparación de la estructura de un cable coaxial y uno de fibra óptica.</figcaption>
       </figure>
      </div>
-     <h4>Fibra óptica</h4>
-     <div class="text-block">
-      <p>Aunque pocos modelos incorporan cables de comunicación de fibra óptica, conviene conocer sus características:</p>
-      <ul>
-       <li><strong>Estructura:</strong> no contiene metal. Utiliza un núcleo de vidrio o plástico que transmite luz, protegido por capas de recubrimiento, refuerzo de aramida y una cubierta exterior.</li>
-       <li><strong>Diámetro:</strong> puede ser más fino que el cable coaxial; al tacto suele ser delicado y flexible.</li>
-       <li><strong>Color y marcas:</strong> puede ser de colores vivos, como amarillo o verde, y llevar marcas o etiquetas de advertencia.</li>
-       <li><strong>Conectores:</strong> utiliza conectores especiales como SC, LC o ST, diseñados para alinear los núcleos de las fibras.</li>
-      </ul>
-      <h4>Cables eléctricos comunes</h4>
-      <ul>
-       <li><strong>Estructura:</strong> pueden tener varios filamentos de cobre o un solo núcleo, cubiertos por aislamiento plástico, sin malla ni blindaje metálico.</li>
-       <li><strong>Diámetro y rigidez:</strong> suelen ser más delgados y flexibles que los cables coaxiales y de fibra óptica.</li>
-       <li><strong>Color:</strong> varía según la función, como tierra, alimentación o señal.</li>
-      </ul>
-      <p>Estas características ayudan a reconocer visualmente los tipos de cables presentes en el arnés, pero no sustituyen la identificación mediante diagramas y procedimientos aplicables al vehículo.</p>
-     </div>
      <div class="warning-box">
       <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/>
       <div>
-       <strong>IMPORTANTE:</strong>
-       <p>Algunos arneses automotrices indican cables con funciones delicadas, como los de activación de las bolsas de aire. Estos cables suelen estar cubiertos con tubos protectores y conectores de color amarillo, que sirven como advertencia visual. También es común encontrar cables trenzados entre sí, los cuales suelen estar asociados con sensores del vehículo. Identifíquelos correctamente y evite pruebas o cortes que puedan afectar su funcionamiento.</p>
+       <strong>IMPORTANTE — SISTEMAS SRS Y AIRBAGS:</strong>
+       <p>Algunos arneses automotrices identifican los circuitos de activación de bolsas de aire mediante tubos protectores y conectores de color amarillo. Estos elementos son señales visuales de precaución. Identifique correctamente el circuito y no realice pruebas ni cortes que puedan afectar su funcionamiento.</p>
       </div>
      </div>
      <div class="m4-pair">
       <div class="text-block">
-       <p>Los conectores amarillos y sus seguros asociados deben tratarse como una señal de precaución: pueden corresponder a sistemas de seguridad, incluidos los airbags. No desconecte, mida, corte ni pruebe estos circuitos sin el procedimiento específico del fabricante y la autorización correspondiente.</p>
+       <p>Los conectores amarillos y sus seguros asociados deben tratarse como componentes de sistemas de seguridad, incluidos los airbags. No desconecte, mida, corte ni pruebe estos circuitos sin el procedimiento específico del fabricante y la autorización correspondiente.</p>
       </div>
       <figure class="img-container m4-figure" data-image-layout="static">
        <img src="../assets/images/m2_prevencion_de_corto_circuito_9.png" alt="Conector eléctrico amarillo con seguro morado y conductores conectados." loading="lazy" decoding="async"/>
@@ -233,10 +236,21 @@
      </div>
      <div class="m4-pair">
       <div class="text-block">
-       <p>Los pares de conductores trenzados pueden formar parte de redes de comunicación o señales de sensores. Mantenga su configuración original y no los separe, corte ni utilice como punto de conexión sin identificar primero el circuito y consultar el diagrama correspondiente.</p>
+       <p>Los pares de conductores trenzados pueden formar parte de redes de comunicación, como CAN, o de señales de sensores. Mantenga su configuración original y no los separe, corte ni utilice como punto de conexión sin identificar primero el circuito y consultar el diagrama correspondiente.</p>
       </div>
       <figure class="img-container m4-figure" data-image-layout="static">
        <img src="../assets/images/m2_prevencion_de_corto_circuito_10.png" alt="Conductores de distintos colores entrelazados, señalados con una flecha roja." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN:</strong>
+       <p>Antes de conectar, cortar o modificar un circuito, confirme su función mediante documentación y métodos de comprobación adecuados al sistema. Si no puede identificar con certeza el conductor, si la señal es desconocida, multiplexada o controlada electrónicamente, si no existe documentación suficiente o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos, deténgase y consulte al responsable técnico. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN, fibra óptica, coaxiales ni salidas de módulos de control.</p>
+       <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal con experiencia en ese tipo de vehículo. No continúe sin orientación técnica verificada.</p>
+      </div>
+     </div>
+s con una flecha roja." loading="lazy" decoding="async"/>
       </figure>
      </div>
 
