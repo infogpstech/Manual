@@ -1,3 +1,17 @@
+## Continuidad — MAN-M5-CUT-REORG-009 (2026-12-11)
+- **Repositorio:** `infogpstech/Manual`.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Alcance productivo:** `modulos/modulo5.html`, `modulos/modulo7.html` y reglas responsive específicas en `assets/css/style.css`.
+- **M5:** retirado «Estrategias de Inmovilización» y su lista para trasladarlos a M7. Añadido el subtítulo «Algunos modelos de moto»; el texto de relé para motocicletas se conserva junto a `moto_kill_switch_referencia.webp` a la izquierda, con caption.
+- **M5:** el texto «Funcionamiento» se conserva a la izquierda de `m2_empalmes_1.png`, con caption. `m2_empalmes_2.png` permanece como figura independiente con caption.
+- **Duplicado:** se retiró de M5 la segunda aparición de `moto_rele_pulso_negativo.webp`; el recurso permanece en M7. No había una segunda referencia de `m2_empalmes_1.png` en el bloque original; queda una sola.
+- **M7:** estrategias agregadas antes de «Corte a la bomba de combustible», en el contexto de tipos de corte.
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-M5-CUT-REORG-009.md`. **Changelog:** `CHANGESLOGS.md`, registro MAN-M5-CUT-REORG-009.
+- **Validación estática:** PASS — M5 y M7 sin errores de anidamiento; CSS balanceado; imágenes, captions y presencia única de la lista comprobadas.
+- **Code Review estático:** PASS, sin bloqueos. **QA visual navegador:** pendiente.
+- **Respaldos:** creados antes de editar, comparados y eliminados después del Code Review. `main` permanece intacta.
+
 ## Continuidad — MAN-M5-RELAY-FIGURES-008 (2026-12-11)
 - **Repositorio:** `infogpstech/Manual`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
