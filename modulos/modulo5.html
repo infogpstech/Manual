@@ -204,9 +204,9 @@
          </table>
         </div>
        </div>
-       <p class="m5-relay-pin-note"><strong>Nota:</strong> La disposición y polaridad de la bobina pueden variar según el modelo. Verifique el diagrama impreso por el fabricante antes de conectar los pines; no asuma una polaridad universal.</p>
+       
 
-            <figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Dos relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el marcado y el diagrama del relé específico.</figcaption></figure>
+            
 
      <div class="text-block">
       <h2>Configuración básica para corte de ignición</h2>
@@ -238,7 +238,10 @@
        <li><strong>Relé activado:</strong> el contacto cambia de 30–87a a 30–87, interrumpiendo la continuidad hacia 87a y realizando el corte del circuito intervenido.</li>
       </ol>
              <h2>Selección del relé según el voltaje</h2>
-      <p>Es fundamental identificar el voltaje operativo del vehículo antes de seleccionar el relé. Los vehículos ligeros suelen utilizar sistemas de 12 V y los pesados generalmente 24 V. Seleccione un relé diseñado para trabajar con el mismo voltaje; uno con tensión nominal incorrecta puede no funcionar adecuadamente, causar fallas o dañar el sistema eléctrico. Compruebe la tensión nominal indicada en la carcasa y el diagrama del componente antes de utilizarlo.</p>
+      <div class="m5-relay-voltage-layout">
+        <div class="m5-relay-voltage-copy"><p>Es fundamental identificar el voltaje operativo del vehículo antes de seleccionar el relé. Los vehículos ligeros suelen utilizar sistemas de 12 V y los pesados generalmente 24 V. Seleccione un relé diseñado para trabajar con el mismo voltaje; uno con tensión nominal incorrecta puede no funcionar adecuadamente, causar fallas o dañar el sistema eléctrico. Compruebe la tensión nominal indicada en la carcasa y el diagrama del componente antes de utilizarlo.</p></div>
+        <figure class="img-container m5-relay-voltage-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el voltaje nominal y el diagrama del relé específico.</figcaption></figure>
+       </div>
 
       <!-- MAN-PARTE-III-MEDIA-001: GV58LAU relay source photos -->
 <div class="text-block"><p><strong>Conjunto de relé y arnés GV58LAU:</strong> las siguientes imágenes muestran primero el conjunto general y después dos vistas de detalle. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p></div>
@@ -257,28 +260,7 @@
  </figure>
 </div>
 <p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
-<h3>Diagnóstico de zumbido o vibración del relé</h3>
-      <p>Si el relé produce un zumbido o vibra repetidamente al recibir la señal de bloqueo, revise su configuración y la alimentación de la bobina. Una posible causa es que la bobina dependa del mismo circuito que el relé interrumpe: al activarse, pierde su alimentación y se desactiva; al restablecerse el circuito, vuelve a activarse. Este ciclo puede repetirse rápidamente y producir el ruido o la vibración.</p>
-      <ol>
-       <li>Apague el sistema antes de revisar o modificar las conexiones. Identifique los dos extremos del conductor intervenido y compruebe que correspondan a los terminales previstos en el diagrama de la configuración utilizada.</li>
-       <li>No invierta los extremos ni cambie los terminales de forma automática. Si la conexión requiere corrección, realícela únicamente según el diagrama del fabricante del vehículo, el esquema del relé y la configuración de bloqueo aplicada. Si no puede confirmar la disposición correcta, detenga la intervención y consulte al responsable técnico.</li>
-       <li>Después de corregir la conexión, compruebe que el relé active y desactive de forma estable, que no produzca zumbidos ni vibraciones anormales y que no presente calentamiento anormal.</li>
-       <li>Confirme que el vehículo responda correctamente a la señal de bloqueo y que, al desactivarla, el circuito recupere su funcionamiento normal.</li>
-      </ol>
-      <p><strong>Importante:</strong> no deje una instalación en la que el relé permanezca vibrando, se active y desactive repetidamente o se caliente de forma anormal. Suspenda la prueba y revise nuevamente la configuración antes de continuar.</p>
-      <h3>Diagnóstico cuando el vehículo no enciende después del bloqueo</h3>
-      <p>Si el vehículo deja de encender después de intervenir el circuito de ignición o de la bomba de combustible, confirme la falla y registre las condiciones en que se presenta. Entre las posibles causas se encuentran un cortocircuito durante el corte del conductor, conexiones incorrectas del relé, una restauración incorrecta del circuito original o la apertura de un fusible de protección. También pueden existir otras interrupciones de alimentación; no atribuya la falla automáticamente al GPS.</p>
-      <ol>
-       <li>Inspeccione primero el circuito intervenido, sus conexiones y los extremos del conductor. Compruebe que la disposición del relé coincida con el diagrama y el método de bloqueo utilizado.</li>
-       <li>Identifique los fusibles relacionados con el circuito intervenido mediante el manual del vehículo, la leyenda de la tapa de la caja o una fuente técnica confiable. Según el método utilizado, pueden estar relacionados los circuitos de ignición, arranque, ECU o bomba de combustible. No suponga que todos aplican a cada vehículo.</li>
-       <li>Compruebe el fusible con un multímetro o un probador automotriz adecuado, utilizando los puntos de prueba y el estado eléctrico requerido por el circuito. Si un lado presenta tensión y el otro no, el fusible podría estar abierto; confirme el resultado antes de retirarlo.</li>
-       <li>Si ninguno de los lados presenta tensión, confirme primero si el circuito debería estar energizado en ese momento. La ausencia de tensión en ambos lados no demuestra por sí sola que el fusible esté dañado.</li>
-       <li>No utilice la función de continuidad sobre un circuito energizado. Antes de retirar o sustituir un fusible, apague el vehículo y siga las precauciones del fabricante.</li>
-       <li>Si se confirma que el fusible está dañado, sustitúyalo únicamente por otro del mismo tipo y amperaje especificado. Nunca coloque uno de mayor capacidad ni puentee sus terminales.</li>
-       <li>Antes de volver a encender el vehículo, revise el cableado y las conexiones de la intervención para descartar un cortocircuito. Si el fusible nuevo vuelve a abrirse, suspenda las pruebas y localice la causa antes de continuar.</li>
-      </ol>
-      <p>Durante la inspección visual, un puente interno fracturado, marcas de quemadura o manchas oscuras pueden indicar daño. El color del fusible es solo una referencia: confirme siempre el valor impreso, el tipo y la especificación correspondiente al vehículo.</p>
-      <h3>Configuración especial: Mitsubishi L200 GL 2025 con encendido de llave</h3>
+<h3>Configuración especial: Mitsubishi L200 GL 2025 con encendido de llave</h3>
       <p>En algunos modelos es necesario modificar la configuración del relé según las características del circuito de ignición. Como caso particular se presenta la Mitsubishi L200 GL modelo 2025 con encendido de llave, donde la señal que llega al switch de encendido corresponde a una señal negativa. Debido a esta característica, no se realiza el puente entre los pines 30 y 86. Esta variante no debe generalizarse a otras versiones, años o modelos de L200.</p>
       <p>En esta configuración particular, los pines 85 y 30 ya no comparten un puente; por ello, la alimentación de la bobina debe ser independiente, recomendablemente mediante un positivo constante, según el diagrama representado. También cambia la disposición de las conexiones de 30 y 87a respecto de la configuración general. Identifique y señalice correctamente la línea que proviene del switch y la que continúa hacia el circuito de arranque para evitar invertirlas. Para distinguirlas, retire parcialmente el aislante y marque únicamente un conductor, preferentemente el correspondiente al pin 30.</p>
       <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: configuración especial de relé Mitsubishi L200" tabindex="0">
