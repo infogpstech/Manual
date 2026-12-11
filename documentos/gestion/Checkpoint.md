@@ -1,3 +1,11 @@
+## Continuidad — MAN-M5-RELAY-IMAGE-RESIZE-012 (2026-12-11)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` intacta.
+- `assets/css/style.css`: las cuatro imágenes ProLink/GV58LAU reducidas exactamente un 10 % en los tres breakpoints. Altura común: escritorio `clamp(64.8px,20.7vw,225px)`; tablet `clamp(64.8px,13.5vw,144px)`; móvil `clamp(64.8px,20.7vw,144px)`. Se usa `width:auto; max-width:100%; object-fit:contain` para conservar proporción y altura común.
+- `modulos/modulo5.html`: sin cambios; las cuatro referencias y captions siguen intactas. `m2_empalmes_2.png` se mantiene por ahora: se comprobó que la fotografía aparece en la página 47 de la fuente original y las normas prohíben retirarla sin justificar duplicación/obsolescencia. Pendiente de excepción expresa.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-IMAGE-RESIZE-012.md`; changelog: `CHANGESLOGS.md`.
+- Validación estática: PASS — alturas 10 % menores en los tres breakpoints, selector compartido, proporción conservada, HTML idéntico al respaldo y cuatro referencias presentes.
+- QA visual navegador: pendiente/no disponible. Respaldos temporales pendientes de limpieza al resolver la solicitud de retirada. `main` intacta.
+
 ## Continuidad — MAN-M5-RELAY-ALIGN-FIX-011 (2026-12-11)
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificar.
 - Se corrigió el fallo del ajuste MAN-M5-RELAY-ALIGN-010: `40vh` no garantizaba la misma altura efectiva porque las figuras tenían anchos de contenedor distintos.
