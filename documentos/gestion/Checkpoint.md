@@ -256,3 +256,15 @@
 - Validación estática: PASS — 22 referencias originales, 24 finales, ninguna eliminada; dos nuevas referencias verificadas en el repositorio; imágenes 3, 4 y 6 presentes una vez; `div` y `figure` balanceados; seis subtemas en secuencia.
 - Code Review estático: PASS. Inspección visual real en navegador pendiente.
 - Commits: auditoría inicial `d7fa9fc8fa4d0690ce757d7198008fe0b765bff8`; distribución `ebf42c4fedc350214ef50d568ca7c2a6bbdc8ba7`; numeración `147bbb03eead159ea1bb9a986daecf037d5580e3`; cierre de auditoría y registros en curso.
+
+
+## Continuidad — MAN-M4-CABLE-COMPARISON-001 (2026-12-11)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` protegida, sin modificaciones.
+- Archivo modificado: `modulos/modulo4.html`.
+- §4.1.5: `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png` comparten altura CSS de 220 px y conservan proporción (`object-fit:contain`). El orden y la cantidad de las demás imágenes de §4.1.5 no cambiaron.
+- §4.1.6: contenido comparativo sustituido por una tabla con cuatro filas de datos: cables eléctricos comunes, par trenzado CAN Bus, coaxial y fibra óptica. La tabla compara estructura/identificación, uso y precauciones; es desplazable horizontalmente en pantallas estrechas.
+- Se conservaron las cuatro imágenes ilustrativas de §4.1.6 con sus rutas, atributos, cantidades y orden. Los iconos de advertencia también se conservan; el icono de PRECAUCIÓN acompaña la nota reubicada al final.
+- La nota IMPORTANTE de conectores amarillos SRS/airbags precede el contenido de conectores; la nota PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN es el último bloque de §4.1.6.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CABLE-COMPARISON-001/modulo4.html.bak` (blob `9f12f5bdb909c12d610947647da6cf42d5484f58`).
+- Validación estática y Code Review: PASS — cuatro filas de datos, todas las imágenes conservadas, orden de imágenes ilustrativas preservado, altura común definida y etiquetas HTML balanceadas. Revisión visual real en navegador pendiente.
+- Commits de implementación: `640f58a5ea1d88319c243dd4f5bdcd3ef379bcd4` y `a952f7936c3db0e22d627a0bb4e486693b0d5af3`. Auditoría inicial `72cac27c2bd099cb7383ed6f0e96975daee9edec`.
