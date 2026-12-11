@@ -1,3 +1,10 @@
+## 2026-12-11 — MAN-M5-REMOVE-MOTO-IMAGE-014
+- Archivo: `modulos/modulo5.html`, bloque de la figura de motocicleta (antes líneas 304–307).
+- Se retiró del manual web la figura que mostraba `m2_empalmes_2.png`, a solicitud expresa del usuario.
+- Se conserva el archivo original `assets/images/m2_empalmes_2.png` en el repositorio; no se borró la fuente. Se mantiene `m2_empalmes_1.png` y el resto de la sección.
+- La retirada queda documentada como excepción solicitada por el usuario a la norma de conservación de imágenes.
+- QA estático y revisión del diff: pendiente de completar. QA visual en navegador pendiente.
+
 ## 2026-12-11 — MAN-M5-RELAY-CONTAINER-ALIGN-013
 - Se igualó la altura de los contenedores de las cuatro figuras ProLink/GV58LAU, además de mantener una altura de imagen compartida por breakpoint.
 - Se utiliza una variable CSS común y se reservan 4rem para los pies de foto. Se conserva la reducción del 10 %, la proporción original y el comportamiento responsive.
