@@ -876,3 +876,13 @@
 - Comparación: 36 imágenes antes y después, con las mismas rutas y orden. No se modificaron CSS, JavaScript ni otros módulos.
 - Validación estática y Code Review: PASS — 286 etiquetas de apertura y 286 de cierre, sin errores de anidamiento; tres acordeones y paneles independientes. QA visual en navegador pendiente.
 - Commits HTML: `405113060f954985008fa141689a304f3598e5fe`, `bcbb6616145069302aa4b1cc0d7ae9cf257f3b1b`. La rama protegida main permanece sin modificaciones.
+
+
+## 2026-12-11 — MAN-M5-RELAY-LAYOUT-006
+- `modulos/modulo5.html`: la imagen `m2_configuracion_del_relee_1.png` se alineó a la derecha del párrafo introductorio de 5.2. Se retiró el tema independiente «Descripción de los Pines» y se presentó el contenido de funcionamiento en una tabla con filas para 85, 86, 30, 87a y 87; `m2_configuracion_del_relee_2.png` quedó a la izquierda de la tabla.
+- Se retiró del manual la figura `m7_rele_carcasa_sellada.png` (se conserva el archivo fuente en `assets/images/`). La imagen `m2_configuracion_del_relee_3.png` se alineó a la derecha de la lista ordenada de configuración básica.
+- Se corrigió el cierre del cuadro «Advertencia técnica» para que no contenga encabezados ni contenido posterior.
+- `assets/css/style.css`: se agregaron reglas responsive específicas para los tres bloques horizontales, la tabla de pines y el cuadro de advertencia.
+- Validación estática: HTML balanceado, sin etiquetas huérfanas o anidamiento incorrecto; tres acordeones independientes; tabla con cinco pines; CSS con llaves balanceadas. Las imágenes del manual pasan de 36 a 35 por la retirada de la figura solicitada.
+- Code Review estático: PASS. QA visual en navegador pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-LAYOUT-006.md`. Respaldos previos creados y retirados después de comparación y revisión, según la norma de limpieza.
