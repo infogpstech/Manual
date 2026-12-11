@@ -1544,7 +1544,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  align-items:center;
 }
 .m5-module .m5-relay-basic-layout{
- grid-template-columns:minmax(0,1fr) minmax(170px,32%);
+ grid-template-columns:minmax(0,1fr) minmax(170px,35.2%);
 }
 .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(170px,32%);align-items:center;}
 .m5-module .m5-relay-intro-copy,
@@ -1579,6 +1579,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  object-fit:contain;
 }
 .m5-module .m5-relay-basic-copy ol{margin-top:0;margin-bottom:0;padding-left:1.35rem}
+.m5-module .m5-relay-basic-figure img{max-height:330px}
 .m5-module .m5-relay-pin-table{
  width:100%;
  table-layout:fixed;
