@@ -19,3 +19,15 @@ Se crean copias íntegras de `assets/css/style.css`, `modulos/modulo5.html` y `d
 
 ## Validación prevista
 Comparar el CSS contra su respaldo, comprobar selectores y media queries, verificar las cuatro referencias y el orden HTML, comprobar balance de llaves y etiquetas, y revisar el diff. QA visual en navegador se declarará únicamente si puede ejecutarse realmente.
+
+
+## Corrección aplicada — MAN-M5-RELAY-ALIGN-FIX-011
+- `assets/css/style.css`: sustituida la altura basada en `40vh` por una altura común responsiva `clamp(72px,23vw,250px)` para ProLink, conjunto GV58LAU y ambas vistas de detalle. Las cuatro imágenes ocupan el ancho de sus figuras y conservan proporción mediante `object-fit:contain`.
+- En móvil (hasta 700 px), el bloque de introducción GV58LAU pasa a una sola columna; el conjunto principal usa todo el ancho disponible y las vistas lateral e inferior se apilan. La columna ProLink se amplía al 34 %. La altura común móvil queda en `clamp(72px,23vw,160px)`.
+- No se modificó `modulos/modulo5.html`: las cuatro referencias, su orden, captions y estructura permanecen idénticos al respaldo. El cambio previo de «Configuración especial» también permanece intacto.
+- Comparación contra respaldos: HTML idéntico; CSS con únicamente sustitución del bloque de altura y ajustes responsive específicos descritos.
+- Validación estática: cssBraceBalance=PASS; fourCssSelectors=PASS; commonHeight=PASS; mobileStack=PASS; allFourImageRefs=PASS; noHtmlChanges=PASS; backupCssDiff=PASS; cssHasNo40vhImageHeight=PASS.
+- Code Review estático: no se identifican cambios fuera de las figuras indicadas; `object-fit:contain` evita deformación. Las cajas de imagen comparten la misma altura CSS en cada breakpoint.
+- QA visual en navegador: no disponible en esta ejecución; no se declara inspección visual real.
+- Los respaldos permanecen temporalmente para la comparación final y se retirarán después de la revisión.
+- `main` permanece sin cambios.
