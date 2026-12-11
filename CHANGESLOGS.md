@@ -780,4 +780,5 @@
 - Respaldo: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-IMAGE-RESTORE-002.md`.
 - Commit HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
+- Validación estática y Code Review: PASS — imágenes 4 y 6 únicas, en orden y en la fila de §4.1.5; introducción independiente en §4.1.6; estructura HTML balanceada; tabla y secciones posteriores presentes. Inspección visual en navegador pendiente.
 - `main` permanece sin cambios.
