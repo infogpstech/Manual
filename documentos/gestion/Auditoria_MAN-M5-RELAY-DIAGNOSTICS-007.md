@@ -21,7 +21,7 @@ Se crearon copias íntegras antes de modificar:
 - `documentos/gestion/respaldos/MAN-M5-RELAY-DIAGNOSTICS-007/modulo8.html.bak`
 - `documentos/gestion/respaldos/MAN-M5-RELAY-DIAGNOSTICS-007/style.css.bak`
 
-Se compararon los cambios con estos respaldos. Los archivos temporales se eliminarán tras la revisión final, conforme a la norma de limpieza.
+Se compararon los cambios con estos respaldos. Los tres respaldos se compararon con las versiones previas registradas y se eliminaron después de la revisión final, conforme a la norma de limpieza.
 
 ## Implementación
 1. Se retiró de M5 el texto solicitado sobre disposición y polaridad de la bobina.
@@ -41,4 +41,4 @@ Se compararon los cambios con estos respaldos. Los archivos temporales se elimin
 - QA visual en navegador: pendiente; no se declara validación visual en móvil ni escritorio.
 
 ## Estado
-Implementación aplicada y validada estáticamente. Pendiente completar limpieza de respaldos temporales y confirmar los registros finales.
+Implementación aplicada y validada estáticamente. Implementación, verificación estática, Code Review, registro y limpieza de respaldos temporales completados.
