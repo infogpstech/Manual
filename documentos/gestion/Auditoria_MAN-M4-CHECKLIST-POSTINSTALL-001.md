@@ -35,5 +35,5 @@ La sección está dentro de `#m4-verificacion-entrega` y contiene cinco grupos: 
 ## Tarea ejecutable
 Actualizar únicamente el bloque identificado por `id="m4-checklist-postinstalacion"` en `modulos/modulo4.html`, consolidando redundancias y haciendo observables todos los criterios. Registrar respaldo, validación y commit en `CHANGESLOGS.md`.
 
-## Limitación de fuentes
-La versión auditada conserva una comprobación GNSS que no aparece en la propuesta proporcionada para esta actualización. Se mantendrá para evitar retirar una verificación técnica existente. El archivo `documentos/manual.pdf` no está disponible en la rama consultada; no se eliminarán contenidos técnicos existentes por falta de cotejo con esa fuente.
+## Cotejo con la fuente original
+Se revisó el apartado 8.8 «Verificación Post Instalación» de `documentos/fuentes/manual/manual.html` (páginas 101–102 del manual fuente). Se conservaron sus criterios de instalación oculta y asegurada, protección de componentes, sujeción del cableado, fijaciones, integridad de paneles, ausencia de vibraciones, funcionamiento de componentes reconectados y limpieza. Los puntos coincidentes se consolidaron sin eliminar sus comprobaciones. La verificación GNSS que ya existía en la versión web se mantuvo como control adicional, pues no duplica la comprobación de transmisión de datos.
