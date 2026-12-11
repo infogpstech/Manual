@@ -30,3 +30,17 @@ Corregir la ubicación de `m2_prevencion_de_corto_circuito_6.png`: debe acompañ
 ## Respaldo previo
 `documentos/gestion/respaldos/MAN-M4-REGRESSION-FIX-001/modulo4.html.bak`
 Blob del archivo original respaldado: `6f5b8e5b7fb1fbdcac74629e68384b3e5ca954ed`
+
+
+## Implementación y Code Review estático — 2026-12-11
+
+- Se corrigió el marcado de `m2_prevencion_de_corto_circuito_6.png`: el atributo `alt` quedó completo y la etiqueta `img` se cerró correctamente.
+- La imagen 6 salió de la composición de §4.1.5 y ahora acompaña al párrafo introductorio de §4.1.6. La imagen 4 permanece en §4.1.5.
+- Durante la validación estructural se detectó además un fragmento duplicado e incompleto después del bloque PRECAUCIÓN, así como el marcado truncado de la imagen 10 de par trenzado. Se restauró el bloque completo de texto e imagen 10 y se eliminó el fragmento residual, conservando la imagen 10 una sola vez.
+- Comparación de recursos: todas las rutas y cantidades de imágenes del respaldo exacto previo a esta tarea se conservan; no se eliminó ninguna referencia.
+- Verificación estática: PASS — pila de etiquetas HTML vacía, cero desajustes de apertura/cierre; imagen 6 aparece una vez después del encabezado 4.1.6 y dentro de su bloque introductorio; texto alternativo completo; imagen 10 completa y presente una vez; tabla con cuatro filas de datos; secciones 4.1, 4.2 y 4.3 presentes, con encabezados 4.2.1–4.2.2 y 4.3.1–4.3.5; advertencias conservadas y en orden.
+- Code Review estático: PASS — los defectos estructurales que ocultaban el contenido posterior quedaron corregidos. Inspección visual real en navegador pendiente; no se declara validación visual.
+- Respaldo exacto del estado anterior a esta corrección: `documentos/gestion/respaldos/MAN-M4-REGRESSION-FIX-001/modulo4.html.bak` (blob `6f5b8e5b7fb1fbdcac74629e68384b3e5ca954ed`).
+- Commits de respaldo y auditoría inicial: `db630dd01cae2ffd4cf5c180f6bd3a98a05d0867` y `8279d2ea3ff16a86bade452afbcd323d76c85d79`.
+- Commits de corrección HTML: `57af63704e49503722adcfaca0b30586ef0ac9d7`, `2e18d1dcfa99eaa14b9dd3d76a88d53030f2ddd9`, `711673dd6f706630fced39d482c8618c9e7ca4fd` y `b8075196993881479da937621c333a5dabeb5329`.
+- `main` permanece sin modificaciones.
