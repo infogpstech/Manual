@@ -1,3 +1,14 @@
+## Continuidad — MAN-M5-RELAY-ALIGN-010 (2026-12-11)
+- **Repositorio:** `infogpstech/Manual`.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Alcance:** `modulos/modulo5.html` y `assets/css/style.css`.
+- **Imágenes ProLink/GV58LAU:** ProLink, conjunto GV58LAU, vista inferior y vista lateral ahora comparten caja de altura `40vh`; la vista lateral ya tenía ese límite. Se conserva proporción con `object-fit:contain`.
+- **Configuración especial:** el título se movió encima de las imágenes 5 y 4. Se mantiene el orden, tamaño, alineación, atributos y posición de las figuras; el subtítulo «Mitsubishi L200 GL» permanece en el bloque de texto.
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-M5-RELAY-ALIGN-010.md`. **Changelog:** MAN-M5-RELAY-ALIGN-010.
+- **Comparación con respaldos:** exacta y sin cambios no solicitados. **Validación estática y Code Review:** PASS. **QA visual navegador:** pendiente.
+- **Respaldos:** creados, cotejados y eliminados después de la revisión. `main` intacta.
+
 ## Continuidad — MAN-M5-CUT-REORG-009 (2026-12-11)
 - **Repositorio:** `infogpstech/Manual`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
