@@ -729,3 +729,12 @@
 - Ajuste de jerarquía: subtemas numerados bajo 4.1–4.3 y 5.1–5.3; navegación lateral conserva los acordeones principales.
 
 - Validación estática posterior: 43 referencias de imágenes anteriores preservadas y cuatro recursos de higiene añadidos; M4 y M5 tienen tres acordeones principales cada uno. El cotejo de higiene contra la sección 4.4 de la fuente se completó. Inspección visual de imágenes, pruebas de navegador y Code Review quedan pendientes.
+
+
+## 2026-12-11 — MAN-M4-IMAGE-PLACEMENT-001
+- `modulos/modulo4.html`: la imagen `m2_tecnicas_de_prevencion_de_accidentes_1.png` se colocó en la columna derecha del primer párrafo de §4.1.3, sobre pantalones de mezclilla y objetos en los bolsillos.
+- El párrafo sobre guantes, gabacha u overol se separó en una composición propia y conserva a la derecha la imagen de guantes `m2_i_medidas_de_seguridad_2.png`.
+- Se conservaron todos los textos, rutas, atributos y referencias de imágenes del módulo. No se modificaron CSS compartido ni otros módulos.
+- Validación estática y Code Review: PASS. Render visual en navegador pendiente.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-001/modulo4.html.bak`.
+- Commit: `d9a8106396dbea19774d1310b10b346d9fd163a6`. `main` permanece sin cambios.
