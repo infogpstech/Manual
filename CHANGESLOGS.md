@@ -840,3 +840,12 @@
 - Hallazgo preexistente no modificado: el HTML ya presentaba una diferencia de un `<div>` abierto respecto de `</div>` antes de esta tarea (45/44); después del cambio mantiene la misma diferencia (44/43). No se alteró marcado ajeno al alcance.
 - Code Review estático del diff: sin cambios fuera de §5.1.1 ni problemas nuevos detectados. Inspección visual en navegador pendiente.
 - Commit de implementación: `ccbe3a76d953821a5856d3b5d3b393d72a118217`. `main` permanece sin modificaciones.
+
+## 2026-12-11 — MAN-M5-IMAGE-SIZE-002
+- Corrección posterior a revisión visual: las figuras `m4_puntos_conexion_arnes.jpg` (§5.1.3) y `m4_ruta_cableado_puerta_estribo.jpg` (§5.1.4) ahora incluyen `data-image-layout="static"`, igual que `m4_calibres_cableado_referencia.png`.
+- Causa raíz: `assets/js/image-layout.js` procesaba las dos figuras por no estar marcadas como estáticas, agregaba clases `figure-layout-large/medium/small` y aplicaba límites dinámicos de ancho/altura (incluido 260 px para medium/small), anulando el tamaño CSS previsto. El script excluye explícitamente figuras con `data-image-layout="static"`.
+- Se conserva la regla existente `.m5-module .m5-wide-figure` de ancho 80 %, imagen al 100 % del contenedor, altura automática y `object-fit:contain`. No se modificaron CSS ni JavaScript globales.
+- Se mantienen las posiciones originales en §§5.1.3 y 5.1.4.
+- Respaldo: `documentos/gestion/respaldos/MAN-M5-IMAGE-SIZE-002/modulo5.html.bak`.
+- Validación estática: PASS — ambas figuras tienen el mismo atributo estático que la imagen de referencia; CSS 80 % confirmado; JavaScript excluye elementos estáticos; respaldo previo creado; posiciones conservadas.
+- Commit de corrección: `7505952bbcaaa4069063f2ce7d6ea34801e3e6f3`. Inspección visual de navegador posterior al cambio aún pendiente.
