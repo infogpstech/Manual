@@ -28,3 +28,19 @@
 
 ## Estado inicial
 Auditoría completada antes de cualquier cambio productivo.
+
+## Implementación y Code Review
+- `modulos/modulo5.html`: se movió únicamente `<h2>Configuración especial</h2>` desde `.m5-special-copy` al inicio de `.m5-special-images`, encima de las dos figuras.
+- Se conservaron sin cambios el orden de las imágenes 5 → 4, sus elementos `figure`, clases, atributos, tamaño CSS, alineación y contenedor.
+- El subtítulo `<h3>Mitsubishi L200 GL</h3>` permanece en `.m5-special-copy`, en la misma posición respecto del texto.
+- `assets/css/style.css`: se agregó una regla acotada a las figuras ProLink y GV58LAU que fija una caja de imagen de `40vh`, igual al límite de altura que ya tenía la vista lateral. Se conserva `object-fit:contain` para no deformar los recursos. La regla abarca ProLink, conjunto GV58LAU, vista inferior y vista lateral.
+- Se añadieron únicamente márgenes y tamaño móvil para el título trasladado.
+- Comparación contra respaldos: PASS. Se reconstruyó el HTML esperado aplicando únicamente el movimiento del título; coincidencia exacta. El CSS actual coincide exactamente con el respaldo más el bloque nuevo de reglas.
+- Validación estática: PASS — M5 sin errores de anidamiento; CSS con llaves balanceadas; cuatro imágenes referenciadas una sola vez; título encima del grupo; orden 5 → 4; subtítulo presente en su ubicación; atributos de imagen sin cambios.
+- Code Review estático: PASS, sin blocking issues ni cambios fuera del alcance.
+- QA visual real en navegador: pendiente; no se afirma haber comprobado el render visual en dispositivos.
+- Los respaldos se crearon antes de editar y se utilizaron para comparar. Se eliminarán después de cerrar la revisión.
+- `main` no fue modificada.
+
+## Estado
+Implementación, auditoría, comparación y revisión estática completadas. Pendiente únicamente QA visual en navegador.
