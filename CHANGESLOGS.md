@@ -1,3 +1,15 @@
+
+## 2026-12-11 — MAN-M5-CUT-REORG-009
+- `modulos/modulo5.html`: se retiró «Estrategias de Inmovilización» y su lista para trasladarlos al módulo 7, sin cambiar el texto de los tres métodos.
+- `modulos/modulo7.html`: se incorporó el resumen de estrategias antes de «Corte a la bomba de combustible», junto a los apartados de tipos de corte.
+- M5: se añadió el subtítulo «Algunos modelos de moto». El párrafo de relé para motocicletas comparte fila con `moto_kill_switch_referencia.webp` a la izquierda; se conserva el pie de foto original.
+- M5: el párrafo «Funcionamiento» comparte fila con `m2_empalmes_1.png` a la derecha, con caption. Se conserva `m2_empalmes_2.png` como figura independiente con su caption.
+- Se retiró de M5 la referencia duplicada a `moto_rele_pulso_negativo.webp`, que ya aparece en M7. El recurso de imagen no se eliminó del repositorio.
+- `assets/css/style.css`: reglas responsive nuevas limitadas a `.m5-module`; las composiciones se apilan en pantallas de hasta 700 px.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-CUT-REORG-009.md`.
+- Validación estática y Code Review: PASS. M5/M7 balanceados, CSS balanceado, lista trasladada una sola vez y referencias de imágenes verificadas. QA visual en navegador pendiente.
+- Respaldos previos creados, comparados y eliminados después de Code Review. `main` permanece sin cambios.
+
 ## 2026-12-10 — MAN-M4-ORDEN-001
 - `modulos/modulo4.html`: reorganización del contenido en tres secciones progresivas: seguridad y prevención; orden e higiene; verificación y entrega.
 - Se integró la identificación de cables especiales y circuitos sensibles dentro de seguridad, y se consolidaron las listas repetidas de verificación en un checklist único.
