@@ -770,3 +770,14 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-REGRESSION-FIX-001.md`.
 - Commits HTML: `57af63704e49503722adcfaca0b30586ef0ac9d7`, `2e18d1dcfa99eaa14b9dd3d76a88d53030f2ddd9`, `711673dd6f706630fced39d482c8618c9e7ca4fd`, `b8075196993881479da937621c333a5dabeb5329`.
 - `main` permanece sin cambios.
+
+
+## 2026-12-11 — MAN-M4-IMAGE-RESTORE-002
+- `modulos/modulo4.html`: se restituyó el contenedor horizontal `.m4-image-row` en §4.1.5 con las imágenes `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png`.
+- §4.1.6 conserva su párrafo introductorio en un bloque de texto independiente; la imagen 6 ya no aparece junto a ese texto.
+- Se conserva la tabla comparativa, las advertencias y el contenido posterior.
+- Esta entrada corrige la interpretación registrada en MAN-M4-REGRESSION-FIX-001: la imagen 6 no debía moverse; debía separarse de ella únicamente el texto introductorio de §4.1.6.
+- Respaldo: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-IMAGE-RESTORE-002.md`.
+- Commit HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
+- `main` permanece sin cambios.
