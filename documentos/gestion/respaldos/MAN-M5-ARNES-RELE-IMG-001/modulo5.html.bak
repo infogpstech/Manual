@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Arnés y conexiones
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout m5-module">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>5. Arnés y conexiones</h1>
+   </header>
+   <main>
+    <button class="accordion" type="button">5.1. Ensamble del Arnés Eléctrico</button>
+<div class="panel" id="m5-ensamble-arnes">
+     <div class="text-block">
+      <p>
+       El arnés eléctrico del GPS es el componente crítico que integra el dispositivo con la arquitectura eléctrica del vehículo. Un ensamble correcto garantiza no solo la operación continua del rastreo, sino también la seguridad contra cortocircuitos o fallos en el sistema de encendido.
+      </p>
+      <h2>5.1.1. Ensamble del arnés</h2>
+      <p>
+       Antes de integrar físicamente el arnés, defina el modelo del dispositivo GPS y las funciones que se instalarán, como el bloqueo de motor y la apertura de seguros, así como los accesorios requeridos (micrófono, altavoz, antenas, botón de pánico, entre otros).
+      </p>
+      <ol>
+       <li>
+        <strong>
+         Planificación:
+        </strong>
+        Determine la ubicación final del GPS para calcular las longitudes de cable necesarias.
+       </li>
+       <li>
+        <strong>
+         Agrupación por Función:
+        </strong>
+        Organice los cables en grupos (Alimentación, Señales de Entrada, Salidas de Control).
+       </li>
+       <li>
+        <strong>
+         Preparación de Terminales:
+        </strong>
+        Utilice terminales remachables para las conexiones al relé y puntos de tierra.
+       </li>
+       <li>
+        <strong>
+         Protección:
+        </strong>
+        Aplique encintado profesional (estilo automotriz) para proteger los empalmes y dar rigidez estructural al mazo de cables.
+       </li>
+      </ol>
+             <div class="img-container m4-assembly-source-figure">
+        <img src="../assets/images/m2_arnes_gv58lau_conector_fuente.jpeg" alt="Arnés de conexión del dispositivo GV58LAU con sus conductores y conector multipin." loading="lazy" decoding="async"/>
+       </div>
+       <div class="img-container m4-assembly-source-figure">
+        <img src="../assets/images/m2_arnes_gv58lau_fusible_fuente.png" alt="Arnés del dispositivo GPS con conductores agrupados, conector y portafusible de protección." loading="lazy" decoding="async"/>
+       </div>
+       <figure class="img-container m4-assembly-source-diagram" data-image-layout="static">
+        <img src="../assets/images/m2_arnes_gv300_conexiones_fuente.png" alt="Diagrama del arnés GV300 que identifica alimentación positiva, tierra, ignición, bloqueo, apertura de seguros y botón de pánico." loading="lazy" decoding="async"/>
+        <figcaption>Referencia de conexiones y funciones del arnés GV300. Confirme siempre el diagrama correspondiente al modelo instalado.</figcaption>
+       </figure>
+            <div class="text-block" id="m4-gv300-connections">
+      <h2>5.1.2. Unidades GV300</h2>
+      <p>
+       Para los modelos GV300W y GV310LAU, el protocolo de ensamble estándar es:
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Pin 11 (Rojo) y Pin 6 (Negro):
+        </strong>
+        Línea principal de energía.
+       </li>
+       <li>
+        <strong>
+         Pin 14 (Azul):
+        </strong>
+        Conexión al Pin 86 del relé de bloqueo.
+       </li>
+       <li>
+        <strong>
+         Pin 3 (Blanco):
+        </strong>
+        Conexión a la señal de ignición del vehículo.
+       </li>
+             <li>
+        <strong>
+         Señal de apertura (amarillo, según el esquema de referencia):
+        </strong>
+        Conexión al circuito de apertura de los seguros de las puertas, cuando la variante y el sistema de cierre del vehículo admitan esta función.
+       </li>
+      </ul>
+      <p>El esquema de referencia del arnés GV300 identifica también una salida amarilla para apertura de seguros. La presencia de esta función, el pin asignado y el tipo de señal pueden variar según la variante del dispositivo y el vehículo. Confirme el diagrama específico y la polaridad antes de intervenir; no identifique una línea únicamente por su color. Para el procedimiento de identificación y comprobación del circuito de cierre, consulte el apartado 7.2.2 del módulo 7.</p>
+      </div>
+      <div class="warning-box" id="m4-distribution-warning">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div><strong>Importante:</strong> Al planificar la distribución del sistema, evite concentrar la unidad GPS, los puntos de alimentación, las conexiones, el relé y el botón de pánico en una sola zona o detrás de un mismo panel. Ubique cada componente de manera discreta y protegida, sin exponerlo a manipulación accidental, pero conserve el acceso previsto para diagnóstico y mantenimiento. Distribuya su ubicación según el diseño del vehículo.</div>
+      </div>
+<div class="text-block" id="m4-extension-arnes">
+      <h3>5.1.3. Extensión del arnés</h3>
+      <p>El tamaño del arnés debe calcularse en función de la ubicación de los puntos de conexión y del recorrido que seguirá el cableado hasta el lugar donde se instalará el dispositivo GPS. Se debe considerar todo el trayecto para garantizar una longitud suficiente que permita una instalación segura, ordenada y sin tensión en los conductores.</p>
+      <p>Los puntos de conexión pueden encontrarse en distintas zonas del vehículo, según su diseño y arquitectura eléctrica:</p>
+      <ol>
+       <li><strong>Switch de encendido o botón de encendido:</strong> en estos puntos es posible realizar el corte de ignición para el apagado remoto. En vehículos con sistema Push Start, también puede encontrarse la señal de ignición, siempre que el sistema electrónico del vehículo lo permita.</li>
+       <li><strong>Detrás del clúster (odómetro):</strong> en algunos vehículos, el arnés principal pasa por detrás del clúster de instrumentos. En esta zona suelen encontrarse cables de ignición, alimentación positiva, puntos de conexión a tierra y, en algunos casos, el cable para realizar el corte de ignición.</li>
+       <li><strong>Fusilera de cabina:</strong> generalmente ubicada en el lado del conductor, concentra diversos circuitos eléctricos del vehículo. En este punto es común encontrar alimentación protegida, cables para el bloqueo remoto (corte de corriente) y, en algunos modelos, las señales para la apertura de seguros.</li>
+       <li><strong>Posapié o estribos:</strong> en muchos vehículos, especialmente en el estribo izquierdo, pasa el cableado de alimentación de la bomba de combustible, lo que permite realizar el corte para la inmovilización remota. Además, en esta zona pueden encontrarse líneas de alimentación y, debido a la proximidad con el cableado de la puerta del conductor, señales para la apertura de los seguros.</li>
+      </ol>
+      <figure class="img-container m2-extension-harness-figure">
+       <img src="../assets/images/m4_puntos_conexion_arnes.jpg" alt="Ubicaciones de referencia para identificar conexiones: switch o botón Push Start, detrás del odómetro, fusilera de cabina y posapié del piloto." loading="lazy" decoding="async"/>
+       <figcaption>Puntos del vehículo donde pueden localizarse conexiones para las funciones del GPS.</figcaption>
+      </figure>
+      <p>Al ensamblar el arnés, se deben considerar los puntos de conexión previamente definidos, la longitud adicional de los conductores y la ubicación del botón de pánico, las conexiones para la apertura de seguros, el punto de corte de motor y los puntos de alimentación. Esta planificación permite que el arnés tenga la longitud adecuada y facilite una instalación ordenada y segura.</p>
+     </div>
+
+      <h2>5.1.4. Distribución, tendido y protección del cableado</h2>
+      <p>
+       El cableado debe instalarse de forma ordenada y protegida, procurando conservar una ruta similar a la del arnés original del vehículo. Durante el tendido, se deben considerar los siguientes puntos:
+      </p>
+      <ul>
+       <li>Seguir, en lo posible, el recorrido del arnés original del vehículo.</li>
+       <li>Sujetar los cables mediante fajillas o sujetadores adecuados para evitar vibraciones, roces o movimientos durante la conducción.</li>
+       <li>Mantener el cableado alejado de fuentes de calor, piezas móviles y bordes metálicos.</li>
+       <li>Evitar que los cables queden aplastados por paneles u otros componentes.</li>
+       <li>Utilizar protección adicional cuando exista riesgo de contacto con superficies cortantes.</li>
+       <li>Dejar suficiente holgura para evitar tensión sobre conectores y terminales.</li>
+       <li>Mantener el tendido ordenado y sin afectar la apariencia original del vehículo.</li>
+      </ul>
+      <figure class="img-container m7-source-figure">
+       <img src="../assets/images/m4_ruta_cableado_puerta_estribo.jpg" alt="Ejemplo de tendido del cableado por la zona de puerta y estribo, integrado con el recorrido del arnés del vehículo." loading="lazy" decoding="async">
+       <figcaption>Ejemplo de recorrido y aseguramiento del arnés en la zona de puerta y estribo.</figcaption>
+      </figure>
+      
+            <h3>5.1.5. Selección de cables y terminales</h3>
+      <p>Seleccione el calibre de cada conductor según la corriente que deberá transportar y las especificaciones del dispositivo y del vehículo. Utilice cables con aislamiento adecuado para evitar cortocircuitos y no sustituya un conductor por otro de menor capacidad cuando la función requiera mayor corriente.</p>
+<p>El cable calibre 16 de color café se utiliza para las conexiones del relé y el circuito de corte remoto, mientras que el calibre 22 se emplea para extender el arnés del dispositivo GPS. Estas referencias no reemplazan la selección según la corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</p>
+<figure class="img-container" data-image-layout="static"><img src="../assets/images/m4_calibres_cableado_referencia.png" alt="Cable conductor café calibre 16 y conductores calibre 22 para la extensión del arnés del dispositivo GPS." loading="lazy" decoding="async"/><figcaption>Cable café calibre 16 para conexiones del relé y circuito de corte remoto; calibre 22 para extensiones del arnés. Confirme siempre la capacidad de corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</figcaption></figure>
+<figure class="img-container" data-image-layout="static"><img src="../assets/images/m4_empalmes_escalonados.png" alt="Ejemplo de empalmes escalonados en varios conductores antes de agrupar y aislar el arnés." loading="lazy" decoding="async"/><figcaption>Ejemplo de uniones escalonadas para evitar concentrar todos los empalmes en un mismo punto del arnés.</figcaption></figure>
+       <div class="warning-box" id="m4-gauge-warning">
+        <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+        <div><strong>Importante:</strong> El cable calibre 22 no debe utilizarse para reemplazar el calibre 16 en el circuito de corte de corriente, ya que no cumple con la capacidad requerida para esta función. Asimismo, debe respetarse el código de colores del arnés del dispositivo GPS para evitar errores de conexión.</div>
+       </div>
+      
+<h2>5.1.6. Ubicación y fijación de la unidad GPS</h2>
+      <p>
+       La unidad GPS debe quedar firmemente sujeta y ubicada en un lugar discreto que permita realizar futuras tareas de mantenimiento o diagnóstico. Para seleccionar el punto de instalación, se deben considerar las siguientes condiciones:
+      </p>
+      <ul>
+       <li>Evitar lugares expuestos al agua, humedad, calor excesivo o golpes.</li>
+       <li>Comprobar que la unidad no interfiera con otros componentes del vehículo.</li>
+       <li>Verificar que los conectores queden completamente insertados y asegurados.</li>
+       <li>Evitar doblar o forzar excesivamente los cables conectados al dispositivo.</li>
+      </ul>
+      
+      <h2 id="m4-relay-motocicletas">5.1.7. Configuración de relé para motocicletas con apagado por pulso negativo</h2>
+      <p>En determinados modelos de motocicleta, el apagado del motor puede activarse mediante un pulso negativo aplicado al circuito del interruptor de apagado (kill switch) del mando derecho o a una entrada de control indicada por el fabricante. Esta configuración no es universal: confirme el tipo de señal y el diagrama eléctrico específico antes de intervenir.</p>
+      <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho de motocicleta con interruptor rojo de apagado del motor o kill switch."/><figcaption>Referencia del interruptor de apagado en el mando derecho</figcaption></figure>
+      <p>La salida del GPS debe aislarse del circuito original mediante un relé adecuado. No conecte directamente ambas señales: el aislamiento evita retornos de corriente que pueden provocar apagados intempestivos o fallas en el sistema eléctrico.</p>
+      <figure class="source-image-figure"><img loading="lazy" src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de referencia del relé para activar el apagado de motocicleta mediante pulso negativo."/><figcaption>Diagrama de referencia del relé para pulso negativo</figcaption></figure>
+      <ul>
+       <li>En la configuración ilustrada para este tipo de circuito, el pin 87a no se utiliza; la conmutación entrega el pulso negativo al sistema de apagado.</li>
+       <li>La señal negativa debe tomarse de un punto de masa confiable, siguiendo el esquema del fabricante y verificando continuidad y polaridad.</li>
+       <li>Esta variante no requiere cortar el conductor original del interruptor cuando el circuito admite la activación por pulso negativo; no aplique esta condición a otros modelos sin validación.</li>
+      </ul>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>Advertencia técnica</strong><p>La configuración depende del modelo y del sistema de encendido. No intervenga CDI, ECU, bobina ni circuitos de seguridad sin el diagrama específico y autorización técnica. Si no puede confirmar la señal de apagado y la compatibilidad del relé, detenga el procedimiento.</p></div></div>
+
+     </div>
+     
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+<button class="accordion" type="button">
+     5.2. Técnicas de Empalme y Encintado
+    </button>
+    <div class="panel" id="m2_empalmes">
+      <div class="text-block">
+       <h3>5.2.1. Empalme Wester Short</h3>
+       <p>El empalme Wester Short es una técnica utilizada en instalaciones eléctricas para realizar uniones firmes en aplicaciones de baja tensión. Es parecido al empalme Wester Union, pero más corto y sencillo de realizar.</p>
+       <p>Este método se utiliza para extender el arnés del dispositivo GPS y conectar el pulsador del botón de pánico.</p>
+       <p>A continuación, se presenta una demostración del empalme Wester Short:</p>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_empalmes_3.png" alt="Secuencia fotográfica del empalme Wester corto: preparación de los extremos, cruce y enrollado de conductores, compactación con pinza y unión final."/>
+      </div>
+      <div class="text-block">
+       <h4>5.2.1.1. Aspectos a considerar</h4>
+       <ol>
+        <li><strong>Preparación de los conductores:</strong> Retire únicamente la longitud de aislamiento necesaria para realizar la unión, evitando exponer más conductor del requerido.</li>
+        <li><strong>Alineación de los cables:</strong> Coloque los extremos pelados uno junto al otro, de forma que los conductores queden alineados y paralelos.</li>
+        <li><strong>Torsión de los conductores:</strong> Con alicates, enrolle ambos conductores de cobre de manera uniforme y ajustada. Mantenga los giros firmes para reducir el riesgo de separación o contacto deficiente.</li>
+       </ol>
+       <h4>5.2.1.2. Recomendación</h4>
+       <p>Si los cables que se empalman comparten el mismo conector y se dirigen al mismo destino, realice las uniones en puntos diferentes para evitar que entren en contacto entre sí y provoquen cortocircuitos o fallas. Aplique cinta aislante de forma firme y uniforme en cada empalme, sin dejar partes expuestas. Aísle cada unión por separado antes de agrupar el arnés; no deje filamentos de cobre expuestos ni permita que un empalme entre en contacto con otro conductor o con el chasis. Mantenga la unión sin tensión mecánica y utilice protección adecuada para el entorno.</p>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_empalmes_4.png" alt="Dos conductores unidos mediante un empalme y cubiertos parcialmente con cinta aislante."/>
+      </div>
+      <div class="text-block">
+       <h3>5.2.2. Empalmes tipo T para derivaciones</h3>
+       <p>Los empalmes tipo T se utilizan para realizar derivaciones sin interrumpir la continuidad del conductor. Pueden emplearse para tomar alimentación positiva constante o derivar señales de control por pulso negativo, como las utilizadas en el cierre centralizado y en algunos sistemas de encendido por botón.</p>
+       <p>En las instalaciones GPS se utiliza una variante en la que el cable derivado sigue una dirección específica y no necesariamente forma una «T». Cubra el empalme y ambos conductores con cinta aislante firme para evitar que la unión se afloje o quede expuesta a factores externos.</p>
+      </div>
+      <div class="text-block">
+       <h3>5.2.3. Encintado del arnés</h3>
+       <p>El encintado protege las conexiones y ayuda a mantener el cableado agrupado. Para realizarlo de forma ordenada, siga estas recomendaciones:</p>
+       <ol>
+        <li><strong>Cubrir empalmes y conexiones:</strong> Envuelva cada unión con cinta aislante, sin dejar partes expuestas. Esto ayuda a proteger las conexiones contra humedad, polvo y otros factores externos.</li>
+        <li><strong>Encintar los cables juntos:</strong> Después de cubrir cada empalme, recubra el arnés para mantener los conductores agrupados y evitar que se desplacen.</li>
+        <li><strong>Asegurar el encintado final:</strong> Finalice con una vuelta adicional en cada extremo para reducir el riesgo de que la cinta se despegue.</li>
+       </ol>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_empalmes_7.png" alt="Secuencia fotográfica de los pasos para entrelazar y torcer los conductores de un empalme."/>
+      </div>
+      <div class="img-container">
+       <img src="../assets/images/m2_empalmes_6.png" alt="Caja de fusibles bajo el tablero; una flecha verde señala un empalme expuesto en uno de los cables del arnés."/>
+      </div>
+
+      <div class="text-block">
+       <h4>5.2.3.1. Técnicas de encintado</h4>
+       <p><strong>Fijación inicial de la cinta:</strong> Asegure el inicio de la cinta con el pulgar para evitar que se desplace. Mantenga una tensión uniforme y procure no tocar la superficie adhesiva para conservar su adherencia.</p>
+       <p><strong>Corte preciso de la cinta:</strong> Evite rasgarla con los dedos. Para realizar el corte mecánico, presione el arnés con la última vuelta y, sin dejar espacio, estire la cinta firmemente en un movimiento rápido para cortarla. Este método reduce el contacto con la superficie adhesiva y mejora la durabilidad. Practique la técnica antes de aplicarla en una instalación.</p>
+       <p><strong>Encintado de empalmes:</strong> Utilice un tramo de cinta suficiente para cubrir completamente la unión y asegurarla con la guarda de goma de los cables. Presione el inicio de la cinta sobre el empalme y envuélvalo con tensión firme y uniforme.</p>
+       <p>También se recomienda cubrir las uniones remachadas para evitar que queden conductores expuestos y reducir el riesgo de cortocircuitos.</p>
+       <p>Un encintado correcto ayuda a mantener el arnés protegido y ordenado.</p>
+      </div>
+      <div class="img-container" data-image-layout="static">
+       <img src="../assets/images/m2_empalmes_10.png" alt="Dos conductores con sus empalmes cubiertos con cinta aislante."/>
+      </div>
+      <div class="img-container" data-image-layout="static">
+       <img src="../assets/images/m2_empalmes_8.png" alt="Arnés eléctrico del vehículo con conectores y varios conductores de colores agrupados."/>
+      </div>
+      <div class="img-container" data-image-layout="static">
+       <img src="../assets/images/m2_empalmes_9.png" alt="Manos aplicando cinta aislante para cubrir un empalme de conductores."/>
+      </div>
+          <div class="warning-box">
+     <img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/>
+     <div>
+      <strong>
+       POR QUÉ EVITAR LA SOLDADURA EN AUTOMOTRIZ:
+      </strong>
+      <p>
+       Aunque parece la unión más sólida, la soldadura de estaño presenta desventajas críticas en entornos vehiculares:
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Fragilización del Cobre (Efecto Mecha):
+        </strong>
+        El estaño asciende por el cable bajo el aislamiento, creando un tramo rígido. La vibración del motor fracturará el cable justo donde termina la rigidez.
+       </li>
+       <li>
+        <strong>
+         Fallas por Vibración:
+        </strong>
+        Las uniones mecánicas (remachadas o trenzadas) absorben mejor la vibración que una unión rígida de soldadura.
+       </li>
+       <li>
+        <strong>
+         Resistencia Térmica:
+        </strong>
+        Una mala soldadura ("soldadura fría") genera una alta resistencia que puede provocar sobrecalentamiento local.
+       </li>
+      </ul>
+      <p><em>Criterio de selección:</em> El método de unión debe elegirse según el tipo de conductor, la función del circuito, el espacio disponible y el procedimiento aprobado para el vehículo. El empalme Western Union no debe presentarse como una norma técnica universal ni sustituir una conexión especificada por el fabricante. Utilice únicamente métodos validados para la aplicación y proteja la unión con materiales adecuados para el entorno.</p>
+      <p><strong>Alcance de esta advertencia:</strong> se refiere a empalmes generales del arnés y no establece una prohibición absoluta de soldadura. Algunos periféricos cuentan con un procedimiento específico. En el servicio de micrófono descrito en el apartado de periféricos se utilizan conductores esmaltados con puntas estañadas; se recomienda soldar y aislar cada unión por separado. Si no es posible soldar, puede utilizarse la unión tipo cola de rata como alternativa condicionada. Aplique ese método únicamente al procedimiento y equipo correspondientes, sin extrapolarlo a otros circuitos.</p>
+     </div>
+    </div>
+      <div class="back-to-top">
+       <a href="#inicio-modulo">↑ Volver al inicio del módulo</a>
+      </div>
+     </div>
+    <button class="accordion" type="button">
+     5.3. Uso de Terminales Remachables
+    </button>
+    <div class="panel" id="m2_uso_de_terminales_remachables">
+     <div class="text-block">
+      <p>Los terminales remachables son fundamentales en instalaciones eléctricas, ya que permiten conexiones seguras y duraderas. Su aplicación va desde asegurar cables y personalizar configuraciones de relés hasta unir cables de manera confiable. A continuación, algunas recomendaciones sobre el uso adecuado de estos terminales:
+     Terminales hembra
+     Aseguran Conexiones: Los terminales remachables ofrecen una sujeción firme que evita que los cables se sueLTEn, incluso en condiciones de vibración o movimiento. Esto es esencial en conexiones críticas, como aquellas utilizadas en relés de corte de ignición.
+     Personalización de Configuraciones: Permiten adaptar configuraciones de un relé según los requisitos específicos de la instalación, facilitando la organización y disposición de los cables en el sistema eléctrico.
+     Proceso de Remachado: Asegúrese de utilizar una remachadora de buena calidad y el terminal adecuado para el calibre del cable. Un remachado adecuado asegura un contacto confiable y minimiza el riesgo de fallas.
+     Técnicas para remachar
+     Para lograr un remache confiable, es importante colocar el "diente" de la tenaza remachadora en el lado adecuado del terminal. Este lado corresponde a la parte opuesta a la fisura del remache, permitiendo una presión óptima sobre los cables y garantizando una conexión duradera.
+     Cuando se deban remachar dos cables juntos, es recomendable entrelazar sus hebras y peinarlas uniformemente. Esto asegura que ambos cables se deslicen sin problemas dentro del orificio del remache, facilitando un ajuste firme y seguro. No corte hebras para forzar su entrada: utilice un terminal dimensionado y especificado para la cantidad y el calibre de los conductores. Si no caben sin forzar, seleccione una conexión aprobada alternativa.
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_1.png" alt="Terminales eléctricos hembra aislados de color azul."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_3.png" alt="Terminal eléctrica de unión aislada con recubrimiento azul."/>
+     </div>
+     <div class="text-block">
+      Al realizar un empalme en el que el cable derivado tiene un calibre menor que el cable fuente, es recomendable remachar el cable de mayor calibre para que este ejerza presión sobre el de menor calibre. Esto ayuda a asegurar una conexión firme y confiable, garantizando la estabilidad de la unión.
+     En casos donde tanto el cable fuente como el derivado tienen el mismo calibre pequeño, se recomienda retirar el aislante de una terminal tipo unión. Luego, con un probador de línea, expanda la terminal lo suficiente para permitir un remachado firme de ambos cables de bajo calibre, asegurando así una conexión adecuada y segura.
+     Es importante recordar que la aplicación de la cinta aislante debe de ser la apropiada cuando se realice esta técnica.
+     El uso de terminales es crucial para asegurar conexiones firmes y seguras, especialmente en puntos de conexión que no son cables. En el caso de instalaciones en el chasis o directamente en los bornes de las baterías, las terminales ofrecen un contacto sólido que minimiza la resistencia eléctrica y asegura la estabilidad de la conexión.
+     Importancia de las Terminales en Conexiones Especiales:
+     Al conectar cables al chasis, las terminales de anillo o de horquilla son ideales para asegurar un buen contacto. Estas terminales permiten fijar el cable al metal con tornillos, asegurando una conexión firme y sin riesgo de aflojamiento por vibración.
+     Es importante asegurarse de que el tornillo esté en contacto directo con el metal del chasis para lograr una conexión a tierra efectiva. En algunos casos, si el chasis está pintado o cubierto con algún recubrimiento, esto puede interferir con la conductividad y causar fallas en la conexión. Utilice únicamente un punto de tierra identificado y aprobado para el vehículo. La superficie de contacto debe estar limpia y ser conductora, sin pintura, óxido, grasa ni recubrimientos aislantes. Si el punto está cubierto, presenta corrosión o no puede confirmarse su idoneidad, no improvise ni perfore otra zona: consulte la documentación del vehículo o al responsable técnico.</p><p>La terminal y el conductor deben quedar firmemente sujetos, sin tensión mecánica ni posibilidad de aflojarse por vibración. Compruebe que el terminal no se mueva y que no queden filamentos expuestos ni contacto accidental con otros conductores o partes metálicas.
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_4.png" alt="Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_5.png" alt="Terminal de conexión instalada en un conductor dentro de un arnés eléctrico del vehículo."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_6.png" alt="Terminal de anillo fijada con un tornillo a un punto metálico del chasis del vehículo."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_7.png" alt="Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella."/>
+     </div>
+     <div class="text-block">
+      Para conexiones directas a los bornes de la batería, las terminales aseguran una conexión estable y evitan el deslizamiento o el aflojamiento, lo cual es fundamental en sistemas de GPS y otros dispositivos que requieren alimentación continua y confiable.
+     Recomendaciones: Es importante utilizar método donde no se requiera desconectar la terminal de la batería o una terminal del chasis, para en casos que no contemos con la terminal adecuada, podemos utilizar una terminal redonda donde cortemos una porción lo suficientemente aplica para que el tornillo de la terminal pueda pasar, asegurándonos siempre que la terminal no pierda contacto con el chasis o la batería. También seleccione el tipo de terminal adecuado (anillo, horquilla, etc.) según el tipo de conexión. Asegure que las terminales estén correctamente crimadas para evitar desconexiones accidentales, y que el remachado no haya cortado el cable. Usar terminales correctamente ayuda a garantizar una instalación segura, estable y de calidad en sistemas eléctricos automotrices, estas prácticas optimizan la funcionalidad y seguridad de las instalaciones eléctricas en vehículos, asegurando que las conexiones permanezcan firmes y confiables.
+     </div>
+     <div class="text-block">
+      <h3>5.3.1. Botón de pánico</h3>
+      <p>Estos pulsadores funcionan como dispositivos de alerta. Al presionarlos, envían un pulso negativo que se mantiene únicamente mientras el botón permanece presionado; al soltarlo, la señal se interrumpe. Esta función temporal permite generar alertas momentáneas.</p>
+      <p>Generalmente, estos pulsadores no están polarizados, por lo que sus dos terminales pueden conectarse según la función prevista. En los sistemas GPS o de alarma se utilizan para enviar una señal negativa a la entrada destinada a la alerta de pánico.</p>
+      <h4>5.3.1.1. Instalación</h4>
+      <p>La integración básica de este periférico no suele presentar complicaciones, salvo que el pulsador esté dañado. La conexión consiste en empalmar una de sus terminales al cable del GPS destinado a la entrada negativa de la alerta de pánico. La otra terminal debe conectarse a una señal negativa constante.</p>
+      <p>Si el pulsador identifica sus terminales por colores, siga esa identificación. En los modelos con cables rojo y negro, el cable negro generalmente se conecta al negativo constante. En muchos casos, este conductor se empalma con el negativo del GPS para compartir la misma conexión a tierra.</p>
+      <p><strong>Importante:</strong> el botón debe quedar oculto, pero accesible para el conductor. Seleccione un punto práctico que permita accionarlo cuando sea necesario y que no quede a simple vista.</p>
+     </div>
+<div class="m2-peripheral-gallery" role="group" aria-label="Figuras del botón de pánico">
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_2.png" alt="Botón de pánico redondo con cable de conexión de dos conductores." loading="lazy" decoding="async"/><figcaption>Pulsador de pánico redondo.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_1.png" alt="Botón de pánico cableado con pulsador rojo y conductores verdes." loading="lazy" decoding="async"/><figcaption>Pulsador de pánico rectangular con sus conductores.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_3.png" alt="Empalme entre conductores del botón de pánico, cubierto con cinta aislante." loading="lazy" decoding="async"/><figcaption>Empalme y aislamiento del cableado del pulsador.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_4.png" alt="Pulsador de pánico instalado de forma discreta en un panel interior del vehículo." loading="lazy" decoding="async"/><figcaption>Ejemplo de ubicación del pulsador instalado en el vehículo.</figcaption></figure>
+</div>
+     <div class="text-block">
+      <ol>
+       <li><strong>Debajo del volante:</strong> en la parte inferior del tablero, cerca del volante, para facilitar el acceso al conductor sin dejar el botón a la vista.</li>
+       <li><strong>Detrás de una tapa o panel desmontable:</strong> aprovechando cubiertas que puedan retirarse fácilmente, como las tapas de fusibles o los compartimentos del tablero.</li>
+       <li><strong>En la base del asiento:</strong> en la parte lateral o en la base del asiento del conductor, donde permanezca discreto y accesible.</li>
+       <li><strong>Dentro de la consola central o el apoyabrazos:</strong> si existe un compartimento adecuado, puede ubicarse allí para que el conductor acceda al abrirlo sin comprometer la visibilidad.</li>
+      </ol>
+      </div>
+<figure class="img-container m4-panic-location-figure">
+       <img src="../assets/images/m2_boton_de_panico_5.png" alt="Botón de pánico oculto en una abertura lateral del tablero del vehículo." loading="lazy" decoding="async"/>
+       <figcaption>Ejemplo de ubicación discreta del botón de pánico.</figcaption>
+      </figure>
+      <section class="text-block" id="m4-viabilidad-bloqueo-remoto">
+       <h2>5.3.2. Evaluación de viabilidad del bloqueo remoto</h2>
+       <p>No todos los vehículos admiten una función de apagado o bloqueo remoto. Antes de considerar esta intervención, evalúe la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible, el método previsto y la documentación técnica específica del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
+       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
+       <ul>
+        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
+        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
+        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Escale la evaluación al responsable técnico o al fabricante cuando sea necesario.</li>
+       </ul>
+       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
+      </section>
+      <section class="text-block" id="m4-power-source">
+      <h2>5.3.3. Selección de la fuente de alimentación</h2>
+      <p>Antes de conectar el dispositivo y sus accesorios, identifique una fuente adecuada y estable de acuerdo con la documentación del vehículo y las especificaciones del equipo. No utilice conductores de sensores ni circuitos que formen parte de sistemas críticos como fuente de alimentación.</p>
+      <p>Compruebe que el circuito seleccionado pueda soportar el consumo del GPS y de los accesorios conectados, utilizando los datos técnicos del fabricante y la información aplicable al vehículo. Si no puede confirmar la capacidad o la función del circuito, detenga la conexión y consulte al responsable técnico. No deduzca la función de un conductor únicamente por su color o ubicación.</p>
+      </section>
+      <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+    </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>
