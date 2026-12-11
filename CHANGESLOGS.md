@@ -886,3 +886,15 @@
 - Validación estática: HTML balanceado, sin etiquetas huérfanas o anidamiento incorrecto; tres acordeones independientes; tabla con cinco pines; CSS con llaves balanceadas. Las imágenes del manual pasan de 36 a 35 por la retirada de la figura solicitada.
 - Code Review estático: PASS. QA visual en navegador pendiente.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-LAYOUT-006.md`. Respaldos previos creados y retirados después de comparación y revisión, según la norma de limpieza.
+
+
+## 2026-12-11 — MAN-M5-RELAY-DIAGNOSTICS-007
+- `modulos/modulo5.html`: se retiró la nota sobre la disposición y polaridad de la bobina. La imagen `m7_reles_prolink_12v_24v.png` se ubicó a la derecha del párrafo del tema «Selección del relé según el voltaje», compartiendo el espacio horizontal.
+- Se retiraron de M5 los apartados «Diagnóstico de zumbido o vibración del relé» y «Diagnóstico cuando el vehículo no enciende después del bloqueo». Los detalles se integraron en los apartados equivalentes ya existentes en §8.3 de `modulos/modulo8.html`, sin crear duplicados.
+- M8: se incorporó la explicación de la posible oscilación repetitiva de la bobina y la comprobación conforme al diagrama exacto. En el diagnóstico de no-arranque se añadió la referencia a señales visuales de daño en fusibles, manteniendo la confirmación por tipo, amperaje y procedimiento de medición.
+- `assets/css/style.css`: la imagen `m2_configuracion_del_relee_3.png` aumenta un 10 % relativo en escritorio (columna 32 % a 35.2 %) y móvil (30 % a 33 %); el límite de altura aumenta de 300 px a 330 px. Se conserva `height:auto` y `object-fit:contain`.
+- Respaldo previo de M5, M8 y CSS creado y comparado; archivos temporales retirados después de Code Review, conforme a la limpieza del repositorio.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-DIAGNOSTICS-007.md`.
+- Validación estática: PASS — M5 283/283 etiquetas, M8 287/287, CSS balanceado; temas diagnósticos fuera de M5 e integrados en M8; imagen ProLink en su sección y esquema de corte con referencias únicas. Inspección visual en navegador pendiente.
+- La fuente original específica de M5/M8 no se localizó en la biblioteca accesible; se conservaron e integraron los detalles ya existentes en el manual web, sin declarar cotejo externo.
+- `main` permanece sin modificaciones.
