@@ -759,3 +759,14 @@
 - Validación estática: PASS — cuatro filas de datos, referencias preservadas, imágenes ilustrativas en orden, altura común de imágenes y etiquetas balanceadas. Code Review estático PASS. Inspección visual en navegador pendiente.
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CABLE-COMPARISON-001/modulo4.html.bak`.
 - Commits de implementación: `640f58a5ea1d88319c243dd4f5bdcd3ef379bcd4` y `a952f7936c3db0e22d627a0bb4e486693b0d5af3`.
+
+
+## 2026-12-11 — MAN-M4-REGRESSION-FIX-001
+- `modulos/modulo4.html`: se reparó el marcado HTML truncado de `m2_prevencion_de_corto_circuito_6.png`; la imagen se movió desde §4.1.5 para acompañar la introducción de §4.1.6. La imagen 4 permanece en §4.1.5.
+- Se restauró el bloque completo de texto e imagen `m2_prevencion_de_corto_circuito_10.png` y se eliminó un fragmento residual duplicado que provocaba desajustes en el marcado.
+- Se conservaron las rutas y cantidades de imágenes del respaldo previo, la tabla comparativa, las advertencias y las secciones 4.2 y 4.3.
+- Validación estática y Code Review: PASS — cero desajustes en la estructura de etiquetas; imagen 6 única y en la introducción 4.1.6; imagen 10 completa; tabla de cuatro filas de datos; secciones y encabezados posteriores presentes. Inspección visual en navegador pendiente.
+- Respaldo: `documentos/gestion/respaldos/MAN-M4-REGRESSION-FIX-001/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-REGRESSION-FIX-001.md`.
+- Commits HTML: `57af63704e49503722adcfaca0b30586ef0ac9d7`, `2e18d1dcfa99eaa14b9dd3d76a88d53030f2ddd9`, `711673dd6f706630fced39d482c8618c9e7ca4fd`, `b8075196993881479da937621c333a5dabeb5329`.
+- `main` permanece sin cambios.
