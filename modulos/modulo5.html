@@ -280,55 +280,31 @@
        </div>
        <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
        <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
-      <h2>
-       Estrategias de Inmovilización
-      </h2>
-      <ul>
-       <li>
-        <strong>
-         Corte de Ignición:
-        </strong>
-        Inmediato. Puede generar DTC.
-       </li>
-       <li>
-        <strong>
-         Corte de Bomba:
-        </strong>
-        Gradual y más limpio electrónicamente.
-       </li>
-       <li>
-        <strong>
-         Corte de Motor de Arranque:
-        </strong>
-        Impide un nuevo arranque después de apagar el motor; no detiene el vehículo mientras está en marcha.
-       </li>
-      </ul>
-     <div class="text-block">
-      Relay para algunos modelos de motocicletas
-     En algunos modelos de motocicletas, el apagado se realiza enviando un pulso negativo al botón corta corriente, o a la bobina de alta, cabe aclarar que, si bien el apagado podría funcionar sin el relay, se recomienda utilizar el relay para aislar la señal de GPS y la del apagado de la moto, de lo contrario podría ocurrir apagados inesperados.
-     A continuación, una configuración sobre el caso de motos con apagado con negativo
-     </div>
-     <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: sistema Kill Switch y empalmes de motocicleta" tabindex="0">
-<figure class="img-container m7-source-figure">
-      <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor Kill Switch identificado." loading="lazy" decoding="async"/>
-      <figcaption>Interruptor Kill Switch en el mando derecho de la motocicleta. Confirme su función y conductores con el diagrama del modelo atendido.</figcaption>
-     </figure>
-     <figure class="img-container m7-source-figure">
-      <img src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de relé de interfaz para enviar un pulso negativo al circuito Kill Switch de una motocicleta." loading="lazy" decoding="async"/>
-      <figcaption>Interfaz con relé para una señal negativa de apagado en motocicleta. No extrapole terminales ni conexiones sin comprobar el esquema del modelo.</figcaption>
-     </figure>
-     <div class="img-container">
-      <img src="../assets/images/m2_empalmes_1.png" alt="Diagrama de relé para motocicleta que muestra las conexiones al interruptor corta corriente y los terminales 30, 85, 86 y 87a."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m2_empalmes_2.png" alt="Interruptor corta corriente de motocicleta integrado en el conjunto de mandos del manillar."/>
-     </div>
-</div>
-<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
-     <div class="text-block">
-      Funcionamiento: Como se puede observar en el diagrama, el pin 87a ya no se utiliza, debido a que en este caso lo que necesitamos enviar un pulso negativo contante al sistema de apagado de la motocicleta, en este caso ya no es necesario realizar ningún corte en los cables de la motocicleta.
-     Se recomienda tomar la señal negativa de la batería de la motocicleta, esto es para minimizar problemas.
-     </div>
+      
+     <h3>Algunos modelos de moto</h3>
+      <div class="m5-moto-intro-layout">
+       <figure class="img-container m5-moto-kill-figure">
+        <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor Kill Switch identificado." loading="lazy" decoding="async"/>
+        <figcaption>Interruptor Kill Switch en el mando derecho de la motocicleta. Confirme su función y conductores con el diagrama del modelo atendido.</figcaption>
+       </figure>
+       <div class="m5-moto-copy">
+        <p><strong>Relay para algunos modelos de motocicletas.</strong> En algunos modelos de motocicletas, el apagado se realiza enviando un pulso negativo al botón corta corriente, o a la bobina de alta, cabe aclarar que, si bien el apagado podría funcionar sin el relay, se recomienda utilizar el relay para aislar la señal de GPS y la del apagado de la moto, de lo contrario podría ocurrir apagados inesperados. A continuación, una configuración sobre el caso de motos con apagado con negativo.</p>
+       </div>
+      </div>
+      <div class="m5-moto-function-layout">
+       <div class="m5-moto-copy">
+        <p><strong>Funcionamiento:</strong> Como se puede observar en el diagrama, el pin 87a ya no se utiliza, debido a que en este caso lo que necesitamos enviar un pulso negativo contante al sistema de apagado de la motocicleta, en este caso ya no es necesario realizar ningún corte en los cables de la motocicleta.</p>
+        <p>Se recomienda tomar la señal negativa de la batería de la motocicleta, esto es para minimizar problemas.</p>
+       </div>
+       <figure class="img-container m5-moto-empalmes-figure">
+        <img src="../assets/images/m2_empalmes_1.png" alt="Diagrama de relé para motocicleta que muestra las conexiones al interruptor corta corriente y los terminales 30, 85, 86 y 87a." loading="lazy" decoding="async"/>
+        <figcaption>Diagrama de relé para motocicleta con las conexiones al interruptor corta corriente y los terminales 30, 85, 86 y 87a.</figcaption>
+       </figure>
+      </div>
+      <figure class="img-container m5-moto-extra-figure">
+       <img src="../assets/images/m2_empalmes_2.png" alt="Interruptor corta corriente de motocicleta integrado en el conjunto de mandos del manillar." loading="lazy" decoding="async"/>
+       <figcaption>Interruptor corta corriente de motocicleta integrado en el conjunto de mandos del manillar.</figcaption>
+      </figure>
       <div class="back-to-top">
        <a href="#inicio-modulo">↑ Volver al inicio del módulo</a>
       </div>
