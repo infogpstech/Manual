@@ -27,4 +27,19 @@ Corregir la distribución de la imagen `m2_prevencion_de_corto_circuito_6.png` y
 5. Ejecutar Code Review estático y actualizar checkpoint/changelog.
 
 ## Estado
-Auditoría inicial completada. Implementación pendiente.
+Auditoría e implementación completadas.
+
+## Implementación
+- Se restauró `.m4-image-row` al final de §4.1.5 con las imágenes 4 y 6 juntas, en el orden original.
+- La imagen 6 ya no forma parte de un `.m4-pair` con la introducción de §4.1.6.
+- El párrafo introductorio permanece en §4.1.6 dentro de un `.text-block` independiente.
+- No se modificaron la tabla, las advertencias ni el contenido posterior.
+
+## Respaldo y commits
+- Respaldo exacto: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`; blob previo `f603068ecc64800217bf7b7a47dce72c64d8505e`.
+- Auditoría inicial: `be14c7b2fbaf9f510ab2fb874bcf116360fac6e7`.
+- Respaldo: `b9b05772523653e55136d3898b8c0b91c1c86148`.
+- Implementación HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
+
+## Validación
+Pendiente de verificación final tras recuperar el archivo actualizado.
