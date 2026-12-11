@@ -738,3 +738,14 @@
 - Validación estática y Code Review: PASS. Render visual en navegador pendiente.
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-001/modulo4.html.bak`.
 - Commit: `d9a8106396dbea19774d1310b10b346d9fd163a6`. `main` permanece sin cambios.
+
+
+## 2026-12-11 — MAN-M4-IMAGE-PLACEMENT-002
+- `modulos/modulo4.html`: los párrafos tercero y cuarto de §4.1.3 se agruparon frente a `m2_i_medidas_de_seguridad_3.png`.
+- §4.1.4: `m2_prevencion_bateria_1.webp` quedó junto al primer párrafo; `m2_prevencion_de_testigos_1_.webp` quedó a la derecha del bloque con la lista no ordenada.
+- §4.1.5: `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png` comparten contenedor horizontal debajo del párrafo de protección de superficies. Las demás imágenes del apartado no se modificaron.
+- Se corrigió la secuencia de encabezados 4.1.1 a 4.1.6.
+- Comparación estática: 22 referencias de imagen previas y 24 finales; ninguna referencia eliminada; dos recursos añadidos y verificados en el repositorio. Etiquetas `div` y `figure` balanceadas.
+- Code Review estático: PASS. Revisión visual en navegador pendiente.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-002/modulo4.html.bak`.
+- Commits de implementación: `ebf42c4fedc350214ef50d568ca7c2a6bbdc8ba7` y `147bbb03eead159ea1bb9a986daecf037d5580e3`.
