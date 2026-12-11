@@ -857,3 +857,12 @@
 - Se preservaron el contenido técnico y las 16 referencias de imágenes del bloque. El índice lateral lo incorpora mediante el generador existente de `assets/js/navigation.js`; no se modificó JavaScript ni CSS.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-ACCORDION-003.md`. Respaldo previo creado y utilizado para comparar el bloque.
 - Validación estática de estructura, secuencia, referencias de imágenes y compatibilidad con los scripts de acordeones. QA visual en navegador pendiente.
+
+## 2026-12-11 — MAN-M5-ACCORDION-HIERARCHY-004
+- Corrección de jerarquía en `modulos/modulo5.html`: los acordeones principales 5.1, 5.2 y 5.3 quedan al mismo nivel, como secciones independientes del módulo 5.
+- Se cerró el panel de 5.1 antes del botón de 5.2 y se eliminó el cierre sobrante que anidaba 5.2 dentro de 5.1.
+- Los subtítulos internos 5.1.1 a 5.1.6 y los apartados interiores de las demás secciones permanecen como encabezados normales, sin acordeones adicionales.
+- Se mantiene la integración automática con el panel lateral mediante los botones `.accordion` existentes. No se modificaron JavaScript ni CSS.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M5-ACCORDION-HIERARCHY-004/modulo5.html.bak`.
+- Validación estática: se detectan tres botones principales (5.1, 5.2, 5.3), los paneles 5.1 y 5.2 cierran antes de la siguiente sección, y los scripts existentes siguen incluyendo los botones en la navegación lateral.
+- QA visual en navegador pendiente.
