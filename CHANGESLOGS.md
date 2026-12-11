@@ -801,5 +801,6 @@
 - Se conservaron los cinco grupos del checklist y el contenido de las demás secciones del módulo. No se modificaron estilos, scripts, otros módulos ni `main`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-CHECKLIST-POSTINSTALL-001.md`.
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CHECKLIST-POSTINSTALL-001/modulo4.html.bak`.
-- Commit HTML: `b2ee1c148936fc0ef54249c590e938fd8864922f`.
-- Validación estática y Code Review pendientes de ejecución.
+- Commits HTML: `b2ee1c148936fc0ef54249c590e938fd8864922f`, `15ea19ec56e341ba321b0013cba08253128a76dc`.
+- Validación estática: PASS — respaldo íntegro disponible; únicamente cambió el bloque `#m4-checklist-postinstalacion`; 28 ítems en cinco grupos; etiquetas HTML balanceadas; expresiones circulares y condicionales vagas solicitadas ausentes; comprobación GNSS y criterios de la fuente original conservados; secciones 4.3.2–4.3.5 intactas.
+- Code Review estático: PASS — sin cambios fuera del alcance, sin alteraciones de estilos/scripts ni de otros módulos. Inspección visual en navegador pendiente.
