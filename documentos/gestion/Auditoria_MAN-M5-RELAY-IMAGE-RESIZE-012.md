@@ -34,3 +34,6 @@ Comparar el CSS con su respaldo; comprobar las tres alturas responsive y el mism
 - QA visual real en navegador: pendiente/no disponible; no se afirma inspección visual.
 - Respaldos se conservarán hasta completar la decisión pendiente sobre la fotografía y después se limpiarán.
 - `main` permanece sin cambios.
+
+- Limpieza: los cuatro respaldos temporales se compararon y eliminaron después de la revisión estática y Code Review.
+- Estado final de esta ejecución: reducción de tamaño aplicada y registrada; la retirada de `m2_empalmes_2.png` permanece pendiente de autorización como excepción, porque es una imagen fuente original.
