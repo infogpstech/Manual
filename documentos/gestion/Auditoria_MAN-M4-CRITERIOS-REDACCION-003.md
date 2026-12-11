@@ -37,3 +37,18 @@
 
 ## Tarea ejecutable
 Crear respaldo íntegro de `modulos/modulo4.html`, editar únicamente el contenido textual de §4.3.2–§4.3.5 y la advertencia final, comparar el archivo con el respaldo, verificar estructura HTML y registrar los cambios en `CHANGESLOGS.md`.
+
+
+## Implementación y validación
+- `modulos/modulo4.html`: se revisó y corrigió el texto de §§4.3.2–4.3.5 y la advertencia final. Se conservaron las secciones anteriores a 4.3.2.
+- §4.3.2: se concretó el registro de IMEI y SIM según el tipo de dispositivo; se uniformaron Central de Monitoreo, Orden de Trabajo, Orden de Instalación y lugar de instalación; se ordenaron envío, confirmación, coordinación, ubicación y pruebas.
+- §4.3.3: el modelo de mensaje ahora identifica el servicio indicado en la Orden de Instalación, las funciones registradas en la Orden de Trabajo, el lugar de instalación y las observaciones. Se especificaron WhatsApp, Telegram y llamada telefónica por medios corporativos.
+- §4.3.4: se vinculó el registro fotográfico con el servicio indicado en la Orden de Instalación y su formulario; se conservaron los requisitos de Tracklink y ControlCar, y se precisó el registro de conexiones realmente realizadas. Se distingue «corte de motor» de «corte de encendido» sin tratarlos como equivalentes. Se mantuvo la protección de evidencias sensibles.
+- §4.3.5: se relacionó la aceptación con el checklist 4.3.1, las funciones instaladas incluidas en la Orden de Trabajo y los documentos del servicio indicado en la Orden de Instalación. Se precisó el tratamiento de fallas, pruebas pendientes y cierres administrativos excepcionales.
+- Advertencia final: se indicó comprobar que la información de conexión corresponda al modelo exacto y detener la conexión si esa información no está disponible.
+- Comparación con el respaldo íntegro: PASS. El contenido anterior a §4.3.2 y posterior al bloque editado permanece idéntico. No se modificaron CSS, JavaScript, imágenes, otros módulos ni la rama `main`.
+- Validación estructural: PASS — 121 etiquetas revisadas en el bloque; sin etiquetas sin cerrar ni cierres desordenados. Secciones 4.3.2–4.3.5 presentes.
+- Búsqueda de expresiones: PASS — no aparecen en el bloque las expresiones «procedimiento vigente», «protocolo asignado», «cuando aplique», «cuando corresponda», «formulario vigente», «canal autorizado», «procedimiento autorizado», «responsable correspondiente», «documentación del modelo», «plataforma autorizada» ni «Centro de Monitoreo».
+- Code Review estático: sin hallazgos bloqueantes detectados. La inspección visual en navegador queda pendiente.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CRITERIOS-REDACCION-003/modulo4.html.bak` (blob `f94907c7a63156b2b3a96855ad27c1b53a16b019`).
+- Commits: auditoría inicial `0eb1b9aa110e7f29766b18b37c4129fa8826c8d9`; respaldo `d9598e8b19d4206bebd887425b38c67050e4f884`; HTML `cf3ff926b1c1eebc3c88213d02205b9e1b38d409`, `516014af7b703e813fe40e5e1856c79e26449f7a`.
