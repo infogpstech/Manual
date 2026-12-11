@@ -14,6 +14,8 @@
    .m4-module .m4-figure{width:100%;max-width:100%;min-width:0;margin:0;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-soft)}
    .m4-module .m4-figure img{display:block;width:100%;height:auto;max-width:100%;max-height:300px;object-fit:contain;margin:0 auto}
    .m4-module .m4-figure figcaption{margin-top:7px;font-size:.82rem;color:var(--muted);line-height:1.4}
+   .m4-module .m4-image-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0 22px;align-items:start}
+   @media(max-width:700px){.m4-module .m4-image-row{grid-template-columns:minmax(0,1fr);gap:10px}}
    .m4-module .post-install-checklist{padding-left:0;list-style:none}
    .m4-module .post-install-checklist li{margin:8px 0;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface-soft)}
    @media(max-width:700px){.m4-module .m4-pair{grid-template-columns:minmax(0,1fr);gap:8px}.m4-module .m4-figure{width:min(100%,420px);justify-self:center}.m4-module .m4-figure img{max-height:none}.m4-module .post-install-checklist li{padding:8px}}
@@ -42,7 +44,7 @@
     <div class="panel" id="m4-seguridad">
      <div class="text-block">
       <p>La seguridad debe aplicarse antes, durante y después de intervenir el vehículo. El técnico debe preparar el área, protegerse, identificar los sistemas que va a manipular y utilizar métodos adecuados para evitar lesiones, cortocircuitos y daños en los componentes electrónicos o en los acabados del vehículo.</p>
-     <h3>Información del vehículo y planificación</h3>
+     <h3>4.1.2. Información del vehículo y planificación</h3>
      <div class="text-block">
       <p>Reúna la información técnica del modelo e identifique las áreas seguras de intervención, especialmente si es su primera instalación en ese vehículo. Consulte el catálogo de cortes de GPSpedia, el manual del vehículo, recursos en línea y a técnicos con experiencia. Esta preparación previa le permitirá contar con lo necesario para trabajar con seguridad.</p> 
      </div>
@@ -81,22 +83,24 @@
      <div class="m4-pair">
       <div class="text-block">
        <p>La ropa de trabajo debe permitir movimientos seguros y no tener elementos sueltos que puedan engancharse en piezas móviles. Utilice manga y protección adecuadas para la tarea, manteniendo siempre libres los controles y mecanismos del vehículo.</p>
+       <p>No coloque herramientas en los bolsillos traseros ni en otros lugares desde los que puedan caer o entrar en contacto con la carrocería, los asientos o los paneles. Mantenga las herramientas en una superficie o recipiente destinado para ello y retírelas del vehículo cuando no las esté utilizando.</p>
       </div>
       <figure class="img-container m4-figure" data-image-layout="static">
        <img src="../assets/images/m2_i_medidas_de_seguridad_3.png" alt="Camisa de trabajo de manga corta para uso durante la instalación." loading="lazy" decoding="async"/>
       </figure>
      </div>
-     <div class="m4-pair">
-      <div class="text-block">
-       <p>No coloque herramientas en los bolsillos traseros ni en otros lugares desde los que puedan caer o entrar en contacto con la carrocería, los asientos o los paneles. Mantenga las herramientas en una superficie o recipiente destinado para ello y retírelas del vehículo cuando no las esté utilizando.</p>
-      </div>
 
-     </div>
-
-     <h3>4.1.4.Precauciones</h3>
+     <h3>4.1.4. Precauciones</h3>
      <div class="m4-pair">
       <div class="text-block">
        <p>Mantenga conectada la batería durante la instalación. No la desconecte como práctica general ni como alternativa para facilitar la identificación de líneas. La desconexión sin respaldo de energía (Memory Saver) puede provocar pérdida de configuraciones, activación de testigos o fallas en módulos electrónicos.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_bateria_1.webp" alt="Precauciones para mantener la batería del vehículo durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
        <p>En vehículos modernos, también puede ocasionar:</p>
        <ul>
         <li><strong>Desprogramación de módulos:</strong> pérdida de ajustes básicos en cuerpos de aceleración, techos corredizos y vidrios eléctricos.</li>
@@ -107,7 +111,7 @@
        <p>En algunos modelos Honda, ciertos testigos pueden permanecer encendidos después de reconectar la batería y apagarse únicamente después de conducir el vehículo. El técnico no debe conducirlo para intentar apagarlos.</p>
       </div>
       <figure class="img-container m4-figure" data-image-layout="static">
-       <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
+       <img src="../assets/images/m2_prevencion_de_testigos_1_.webp" alt="Testigos del tablero de instrumentos del vehículo." loading="lazy" decoding="async"/>
       </figure>
      </div>
      <div class="warning-box">
@@ -152,10 +156,13 @@
        <img src="../assets/images/m2_prevencion_de_corto_circuito_5.png" alt="Dos ejemplos de uso de un destornillador al trabajar sobre piezas del tablero y molduras interiores." loading="lazy" decoding="async"/>
       </figure>
      </div>
-     <div class="m4-pair">
-      <div class="text-block">
-       <p>Coloque un paño o material protector alrededor del área de trabajo para evitar que un deslizamiento accidental raye o dañe el acabado del vehículo. Mantenga protegidos los instrumentos, paneles y molduras cercanos.</p>
-      </div>
+     <div class="text-block">
+      <p>Coloque un paño o material protector alrededor del área de trabajo para evitar que un deslizamiento accidental raye o dañe el acabado del vehículo. Mantenga protegidos los instrumentos, paneles y molduras cercanos.</p>
+     </div>
+     <div class="m4-image-row">
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
+      </figure>
       <figure class="img-container m4-figure" data-image-layout="static">
        <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo." loading="lazy" decoding="async"/>
       </figure>
