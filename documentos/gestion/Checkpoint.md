@@ -231,3 +231,15 @@
 
 - Cotejo completado: sección de higiene contrastada con la sección 4.4 de la fuente; se conservaron sus indicaciones principales. Validación estática confirma tres acordeones principales por módulo, ausencia de la sección de voltaje/relé, preservación de las 43 referencias de imágenes anteriores y adición de las cuatro imágenes de higiene.
 - Pendiente de cierre: inspección visual individual de las cuatro imágenes, búsqueda completa de precauciones en la fuente, pruebas de navegador móvil/escritorio y Code Review.
+
+
+## Continuidad — MAN-M4-IMAGE-PLACEMENT-001 (2026-12-11)
+- **Rama:** `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin cambios.
+- **Archivo:** `modulos/modulo4.html`, §4.1.3 «Protección personal y vestimenta».
+- **Cambio:** `m2_tecnicas_de_prevencion_de_accidentes_1.png` quedó a la derecha del primer párrafo sobre pantalones de mezclilla y objetos en los bolsillos. El texto siguiente sobre guantes/vestimenta y su imagen de guantes permanecen juntos en una segunda composición.
+- **Integridad:** textos, rutas y atributos de imagen conservados; comparación de referencias de imágenes antes/después idéntica.
+- **Respaldo previo:** `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-001/modulo4.html.bak`.
+- **Validación estática:** PASS — imágenes solicitadas presentes una vez; etiquetas `div` y `figure` balanceadas; estructura anterior corregida.
+- **Code Review estático:** PASS, sin bloqueantes. Inspección visual real en navegador pendiente; no se declara aprobación visual.
+- **Commit:** `d9a8106396dbea19774d1310b10b346d9fd163a6`.
+- **Siguiente paso:** continuar con la siguiente instrucción de organización del módulo 4.
