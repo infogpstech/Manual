@@ -1,6 +1,6 @@
 ## 2026-12-11 — MAN-M5-RELAY-ALIGN-FIX-011
 - `assets/css/style.css`: corregida la altura de las imágenes ProLink, conjunto GV58LAU, vista lateral y vista inferior. Se sustituye el límite `40vh` por una altura responsiva común `clamp(72px,23vw,250px)`, con ancho de figura completo y `object-fit:contain`.
-- En móvil, se amplía la columna ProLink, la figura principal GV58LAU pasa a una fila de ancho completo y las vistas lateral e inferior se apilan. Altura móvil común: `clamp(72px,23vw,160px)`.
+- En tablet (hasta 1100 px), la figura principal GV58LAU pasa a una fila de ancho completo y las vistas lateral e inferior se apilan; la altura común es `clamp(72px,15vw,160px)` y la columna ProLink se amplía al 40 %. En móvil, la altura común es `clamp(72px,23vw,160px)` y la columna ProLink queda al 34 %.
 - `modulos/modulo5.html` permanece sin cambios: orden, referencias y captions conservados. El título «Configuración especial» mantiene su ubicación sobre las imágenes.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-ALIGN-FIX-011.md`. Respaldos íntegros creados antes de la modificación y usados para comparación.
 - Validación estática y Code Review: PASS. QA visual real en navegador pendiente.
