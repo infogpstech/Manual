@@ -866,3 +866,13 @@
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M5-ACCORDION-HIERARCHY-004/modulo5.html.bak`.
 - Validación estática: se detectan tres botones principales (5.1, 5.2, 5.3), los paneles 5.1 y 5.2 cierran antes de la siguiente sección, y los scripts existentes siguen incluyendo los botones en la navegación lateral.
 - QA visual en navegador pendiente.
+
+## 2026-12-11 — MAN-M5-RELAY-PANEL-REPAIR-005
+- `modulos/modulo5.html`: se corrigieron los límites de los acordeones principales. El panel 5.1 cierra antes del botón 5.2; el panel `#m5-relay-config` contiene la descripción de pines, funcionamiento, imágenes, configuraciones y diagnósticos del relé, y cierra antes del botón 5.3.
+- Se convirtió la descripción de los pines 30, 87, 87a, 85 y 86 en una lista HTML semántica. No existen tablas HTML en este archivo; la presentación irregular se debía a contenido suelto y a contenedores mal cerrados.
+- Se corrigieron cierres y anidamiento de párrafos en la sección 5.3, conservando el contenido e imágenes.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M5-RELAY-PANEL-REPAIR-005/modulo5.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-PANEL-REPAIR-005.md`.
+- Comparación: 36 imágenes antes y después, con las mismas rutas y orden. No se modificaron CSS, JavaScript ni otros módulos.
+- Validación estática y Code Review: PASS — 286 etiquetas de apertura y 286 de cierre, sin errores de anidamiento; tres acordeones y paneles independientes. QA visual en navegador pendiente.
+- Commits HTML: `405113060f954985008fa141689a304f3598e5fe`, `bcbb6616145069302aa4b1cc0d7ae9cf257f3b1b`. La rama protegida main permanece sin modificaciones.
