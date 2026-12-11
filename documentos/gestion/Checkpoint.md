@@ -1,3 +1,18 @@
+## Continuidad — MAN-M5-RELAY-DIAGNOSTICS-007 (2026-12-11)
+- **Repositorio:** `infogpstech/Manual`.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Alcance:** `modulos/modulo5.html`, `modulos/modulo8.html`, `assets/css/style.css`, auditoría y changelog.
+- **M5:** retirada la nota de polaridad de la bobina; imagen ProLink trasladada junto al texto de selección por voltaje; retirados los dos temas de diagnóstico que corresponden a M8.
+- **M8:** integrados en §8.3 los detalles complementarios del zumbido/oscilación del relé y de la falla de arranque posterior al bloqueo, aprovechando los apartados existentes.
+- **Imagen del esquema de corte:** aumento del 10 % relativo (32 % a 35.2 % escritorio; 30 % a 33 % móvil; altura máxima 300 px a 330 px), con proporción y adaptación conservadas.
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-M5-RELAY-DIAGNOSTICS-007.md`.
+- **Changelog:** `CHANGESLOGS.md`, registro MAN-M5-RELAY-DIAGNOSTICS-007.
+- **Validación estática:** PASS — M5 283/283 etiquetas; M8 287/287; CSS balanceado; temas en M8 y ausentes en M5; imágenes en las posiciones previstas.
+- **Code Review estático:** PASS. **QA visual navegador:** pendiente.
+- **Fuente original específica M5/M8:** no localizada en la biblioteca accesible; no se declara cotejo documental externo.
+- **Estado:** implementación registrada; limpiar respaldos temporales tras revisión final. `main` sin cambios.
+
 ## Continuidad — MAN-M4-ORDEN-001 (2026-12-10)
 - **Repositorio:** `infogpstech/Manual`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
