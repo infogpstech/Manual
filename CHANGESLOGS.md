@@ -804,3 +804,15 @@
 - Commits HTML: `b2ee1c148936fc0ef54249c590e938fd8864922f`, `15ea19ec56e341ba321b0013cba08253128a76dc`.
 - Validación estática: PASS — respaldo íntegro disponible; únicamente cambió el bloque `#m4-checklist-postinstalacion`; 28 ítems en cinco grupos; etiquetas HTML balanceadas; expresiones circulares y condicionales vagas solicitadas ausentes; comprobación GNSS y criterios de la fuente original conservados; secciones 4.3.2–4.3.5 intactas.
 - Code Review estático: PASS — sin cambios fuera del alcance, sin alteraciones de estilos/scripts ni de otros módulos. Inspección visual en navegador pendiente.
+
+## 2026-12-11 — MAN-M4-PRUEBAS-MONITOREO-002
+- `modulos/modulo4.html`, líneas 379–400, §4.3.2: se estandarizó el nombre «Central de Monitoreo» y se reordenó el procedimiento en registro, envío de solicitud/evidencias, confirmación, coordinación, ubicación, comprobación de funciones y periféricos, y cierre de pruebas.
+- La Orden de Trabajo ahora exige registrar tipo de trabajo y servicio, IMEI/SIM cuando correspondan, y detallar en observaciones el modelo de unidad, funciones instaladas y lugar de instalación.
+- Se identificaron los medios de contacto corporativos de WhatsApp, Telegram y teléfono, manteniendo la protección de evidencias, identificadores y datos del cliente.
+- Se detallaron las pruebas de botón de pánico, apertura de seguros y bloqueo/apagado remoto; las pruebas de inmovilización requieren vehículo detenido y asegurado, con freno de estacionamiento aplicado, y nunca se realizan en movimiento.
+- Los periféricos se verifican solo si están físicamente instalados y activos en la configuración del equipo. Se añadió confirmación del resultado y registro de incidencias en la Orden de Trabajo.
+- Se cotejó el contenido con el apartado 8.4 del manual fuente, páginas impresas 22–23. No se eliminaron pasos fuente; se reorganizaron y precisaron.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-PRUEBAS-MONITOREO-002.md`.
+- Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M4-PRUEBAS-MONITOREO-002/modulo4.html.bak`.
+- Commits de implementación HTML: `30371d618e9f13df4ebb8a067d748d02c1002878`, `29a2c4ed971b36e25ca17eb607c36e7ce7d42360`, `44a3b9e4e22bead1dc24087bf1b9c17933efd3aa`.
+- Validación estática y comparación de alcance: PASS. Code Review estático: sin hallazgos bloqueantes ni no bloqueantes. Inspección visual en navegador pendiente.
