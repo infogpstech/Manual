@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Configuración y diagnóstico
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>8. Configuración y diagnóstico</h1>
+   </header>
+   <main>
+    <button class="accordion" type="button">
+     8.1. Diagnóstico Técnico y Resolución de Fallas
+    </button>
+    <div class="panel" id="m3_diagnostico">
+     <div class="text-block">
+      <h2>8.1.1. Diagnóstico inicial</h2>
+      <p>Antes de realizar una intervención, confirme la falla y registre las condiciones en las que se presenta. El diagnóstico debe seguir un orden que permita identificar su posible origen sin modificar innecesariamente la instalación o los sistemas originales del vehículo.</p>
+      <ol class="diagnostic-flow">
+       <li>Identifique el síntoma y confirme cuándo se presenta.</li>
+       <li>Inspeccione visualmente el dispositivo, el arnés y los accesorios, sin desconectar ni modificar circuitos durante esta primera revisión.</li>
+       <li>Observe los indicadores del dispositivo y registre la información disponible.</li>
+       <li>Consulte con el personal de monitoreo el estado del equipo y las pruebas remotas disponibles.</li>
+       <li>Compare los resultados para determinar si existe evidencia de relación con el GPS o su instalación.</li>
+       <li>Realice una intervención únicamente cuando la causa esté identificada y exista un procedimiento autorizado para el modelo del vehículo.</li>
+      </ol>
+      <p>La tabla siguiente orienta la primera verificación. No sustituye los procedimientos técnicos del fabricante ni autoriza intervenciones eléctricas.</p>
+     </div>
+     <div class="text-block">
+      <h2>8.1.2. Fallas comunes</h2>
+      <div class="table-scroll table-scroll--wide" role="region" aria-label="Fallas comunes y primera verificación segura" tabindex="0">
+      <table class="control-table">
+       <thead>
+        <tr>
+         <th>
+          Falla
+         </th>
+         <th>
+          Primera verificación segura
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Sin GPS
+         </td>
+         <td>
+          Verificar orientación de antena (Cielo).
+         </td>
+        </tr>
+        <tr>
+         <td>
+          No reporta
+         </td>
+         <td>
+          Verificar LED celular y saldo SIM.
+         </td>
+        </tr>
+        <tr>
+         <td>Vehículo no enciende después de activar el bloqueo</td>
+         <td>Confirme con Monitoreo si la función de bloqueo permanece activa por una solicitud vigente de un usuario autorizado o de un tercero autorizado según las condiciones del servicio (por ejemplo, una entidad financiera cuando corresponda). Registre la confirmación y derive cualquier revisión eléctrica al procedimiento autorizado. No modifique relés ni fusibles durante el triage.</td>
+        </tr>
+        <tr>
+         <td>Un accesorio no responde</td>
+         <td>Revise visualmente el accesorio y su cableado; confirme su compatibilidad y solicite una prueba con monitoreo cuando corresponda.</td>
+        </tr>
+        <tr>
+         <td>Movimiento registrado con el vehículo apagado</td>
+         <td>Registre cuándo ocurre y remita la revisión de la señal de ignición al procedimiento de identificación correspondiente del M7.</td>
+        </tr>
+        <tr>
+         <td>El botón de pánico no responde o genera alertas constantes</td>
+         <td>Inspeccione su estado físico, fijación y cableado visible; confirme la recepción de la señal con monitoreo.</td>
+        </tr>
+        <tr>
+         <td>El cliente reporta descarga de batería</td>
+         <td>Registre las condiciones del reclamo y solicite una evaluación técnica. No atribuya la causa al GPS sin resultados que lo demuestren.</td>
+        </tr>
+        <tr>
+         <td>El relé produce zumbido o vibración</td>
+         <td>Suspenda la prueba y solicite revisión del técnico responsable. No cambie terminales ni conexiones sin un procedimiento aprobado.</td>
+        </tr>
+       </tbody>
+      </table>
+      </div>
+       <p class="table-scroll-hint">Desliza horizontalmente para ver todas las columnas.</p>
+      
+     </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </div>
+
+    <button class="accordion" type="button">
+     8.2. Revisión de fallas del dispositivo GPS
+    </button>
+    <div class="panel" id="m8-revision-fallas-dispositivo">
+     <div class="text-block">
+      <p>Cuando el dispositivo presenta pérdida de ubicación, reportes retrasados o funcionamiento irregular, el objetivo inicial es identificar el síntoma y reunir información suficiente para orientar la revisión. No se debe sustituir el equipo ni modificar la instalación antes de confirmar el origen de la falla.</p>
+      <h3>8.2.1. La unidad no obtiene ubicación</h3>
+      <p>Entre las posibles causas se encuentran una unidad que ya no cuenta con soporte, un daño físico, una interrupción de alimentación, condiciones de recepción GNSS desfavorables o una anomalía que requiere revisión técnica. La ausencia de ubicación por sí sola no confirma que el dispositivo esté dañado. En algunos equipos, la batería interna puede mantener temporalmente la operación después de perder alimentación externa; al agotarse, la unidad puede dejar de reportar. Compruebe la alimentación externa y no atribuya el problema a daño interno sin pruebas.</p>
+      <ul>
+       <li>Registrar el modelo del equipo, el estado visible de sus indicadores y las condiciones en las que se presenta la falla.</li>
+       <li>Considerar una posible interrupción de alimentación cuando los indicadores o la información disponible lo sugieran. Registrar el hallazgo y derivar cualquier comprobación eléctrica a personal autorizado y al procedimiento aprobado para el vehículo; no desconectar ni reconectar conductores durante el triage inicial.</li>
+       <li>Comprobar si el problema ocurre en una ubicación específica o si se mantiene en diferentes lugares.</li>
+       <li>Solicitar al centro de monitoreo la revisión del estado del dispositivo y de la información disponible en plataforma.</li>
+       <li>Confirmar con el responsable técnico si el modelo continúa vigente y cuenta con soporte.</li>
+       <li>Si la desconexión se relaciona con trabajos posteriores en el vehículo realizados por personal externo, documente el hallazgo y evalúe con el responsable técnico una ubicación alternativa más protegida y oculta, para reducir el riesgo de nueva manipulación o desconexión accidental. No reubique el equipo sin autorización y registro.</li>
+      </ul>
+      <p>Si el modelo está descontinuado y ya no cuenta con soporte, o si se confirma una falla física del equipo después de las comprobaciones correspondientes, gestione el reemplazo por una unidad vigente y compatible. Se debe preferir una unidad REC (reprogramada y recuperada); una unidad nueva se reserva para casos excepcionales en los que no exista una REC disponible o el servicio requiera específicamente una unidad nueva.</p>
+      <h3>8.2.2. La unidad reporta ubicaciones con saltos o retrasos</h3>
+      <p>Este comportamiento puede relacionarse con los intervalos de transmisión configurados, la cobertura de la red de comunicación, las condiciones de recepción de la señal GNSS o una falla del dispositivo. La plataforma puede mostrar posiciones desactualizadas aunque el equipo haya obtenido una ubicación posteriormente.</p>
+      <ul>
+       <li>Registrar fecha, hora, ubicación y frecuencia con la que se observa el retraso.</li>
+       <li>Comparar si el comportamiento se presenta en una zona determinada o durante todo el recorrido.</li>
+       <li>Solicitar a monitoreo la revisión de los reportes recibidos y de los parámetros que puedan comprobarse desde la plataforma.</li>
+       <li>Cuando la cobertura y el modelo lo justifiquen, solicitar a personal autorizado que evalúe la configuración de transmisión y la posible instalación de una antena GPS externa para mejorar la recepción GNSS. Confirmar compatibilidad y procedimiento específico antes de intervenir.</li>
+      </ul>
+      <h3>8.2.3. La unidad presenta funcionamiento irregular</h3>
+      <p>Si el dispositivo pierde comunicación o presenta indicadores anormales, registre el comportamiento y realice únicamente una inspección visual externa. No desconecte conectores ni manipule circuitos durante el triage inicial. Si se observan daños, humedad, cables expuestos o señales de manipulación, suspenda la intervención y solicite revisión técnica.</p>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     8.3. Atención de reclamos y revisión de la instalación
+    </button>
+    <div class="panel" id="m8-atencion-reclamos">
+     <div class="text-block">
+      <p>Cuando un cliente reporte una anomalía y la relacione con el GPS, el técnico debe escuchar el reclamo, comprender cuándo ocurre y evitar atribuir la causa al dispositivo antes de realizar una evaluación. Una falla puede estar relacionada con el equipo, sus accesorios, la instalación o un sistema independiente del vehículo.</p>
+      <h3>El vehículo no arranca después de una prueba de bloqueo</h3>
+      <p>Si el vehículo no arranca después de una prueba autorizada de bloqueo, suspenda nuevas pruebas de inmovilización y mantenga el vehículo detenido en un lugar seguro. No repita la orden de bloqueo, no puentee conductores ni intente invertir conexiones para recuperar el arranque. El problema puede relacionarse con una protección abierta, una conexión defectuosa, un relé con funcionamiento incorrecto o una condición independiente del GPS; se debe confirmar la causa antes de intervenir.</p>
+      <ol>
+       <li>Registre cuándo ocurrió la falla, qué función se estaba comprobando y qué comportamiento presentó el vehículo.</li>
+       <li>Realice únicamente una inspección visual inicial de las conexiones y componentes accesibles. Si hay conductores expuestos, olor a quemado, calentamiento o daño visible, suspenda la intervención.</li>
+       <li>Si el procedimiento autorizado lo permite, aísle el equipo GPS de forma segura y restaure las conexiones originales del vehículo antes de volver a intentar el arranque. No desconecte la batería como alternativa ni puentee conductores.</li>
+       <li>Consulte el manual del vehículo y el diagrama OEM para identificar las protecciones relacionadas con el circuito que se estaba evaluando. Según la arquitectura pueden existir referencias de ignición, arranque, ECU o bomba de combustible; los nombres y ubicaciones cambian entre modelos. Consulte M7 §7.5 como orientación para interpretar las leyendas, no como asignación universal.</li>
+       <li>La comprobación de un fusible debe realizarse con el instrumento y el estado eléctrico indicados por el fabricante. No utilice continuidad en un circuito energizado. La ausencia de tensión en ambos puntos de prueba no demuestra por sí sola que el fusible esté fundido: confirme si el circuito debía estar alimentado en ese estado.</li>
+       <li>Si se confirma que un fusible está abierto, sustituya únicamente por el mismo tipo y amperaje especificado. Nunca instale uno de mayor capacidad ni puentee sus terminales. Si el reemplazo vuelve a abrirse, detenga la prueba y solicite diagnóstico técnico.</li>
+       <li>La revisión del relé debe basarse en el diagrama exacto de la instalación y del vehículo. No cambie terminales, invierta conductores ni aplique pinouts genéricos para intentar recuperar el arranque.</li>
+       <li>Cuando el diagrama de la instalación y el tipo de relé lo contemplen, verifique el estado de los terminales 30 y 87a. Confirme la configuración exacta antes de medir; no extrapole esta referencia a otros relés o vehículos.</li>
+       <li>Después de corregir una causa confirmada, un técnico autorizado deberá verificar la restauración del circuito y coordinar con Monitoreo las pruebas correspondientes antes de cerrar el reclamo.</li>
+      </ol>
+      <h4>Terminales del relé defectuosas</h4>
+      <p>Una conexión floja, incorrecta o deteriorada puede generar resistencia, calentamiento y pérdida de continuidad en los terminales del relé. La corrosión, el sarro o el recalentamiento pueden interrumpir el circuito y afectar el funcionamiento del vehículo. La inspección y cualquier corrección deben realizarlas personal autorizado, con el diagrama de la instalación y el procedimiento correspondiente; no cambie terminales ni conexiones por ensayo.</p>
+      <h4>Circuito expuesto o corto a tierra</h4>
+      <p>El aislamiento dañado o una conexión incorrecta puede permitir que un conductor entre en contacto con una parte metálica del chasis. Esta condición puede activar una protección, abrir un fusible o impedir el arranque. Si se observa un conductor expuesto, daño o posible contacto con el chasis, suspenda la prueba y solicite revisión técnica. No puentee la protección ni vuelva a energizar el circuito hasta que se determine la causa y se compruebe su integridad.</p>
+      <p>Si el procedimiento autorizado permite aislar el equipo y restaurar por completo las conexiones originales, pero el vehículo continúa sin arrancar, la causa puede ser independiente del GPS. No continúe modificando la instalación: derive el vehículo a diagnóstico automotriz. Entre las causas externas posibles se encuentran batería descargada o dañada, terminales flojas o corroídas, fallas del sistema de encendido, falta de combustible, restricciones de admisión, inmovilizador, sensores, módulos o problemas mecánicos. Estas condiciones deben ser evaluadas por personal competente y no se deben atribuir al GPS sin evidencia.</p>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>DETENER Y ESCALAR:</strong><p>Si no se identifica con certeza el fusible, el relé o el circuito afectado, o si la falla persiste después de la comprobación autorizada, no continúe con pruebas exploratorias. Solicite el diagrama de servicio y apoyo del responsable técnico.</p></div></div>
+      <h3>Movimiento registrado con el vehículo apagado</h3>
+      <p>Cuando la plataforma registra movimiento mientras el vehículo está apagado, una posible causa es una señal de ignición inestable o un falso contacto en su conexión. No se debe asumir que el GPS detecta movimiento físico incorrectamente sin revisar primero la referencia de encendido.</p>
+      <p>En la configuración descrita en este manual, cuando el cable blanco del arnés del GPS se empalma con el cable café que llega al pin 85 del relé, revise esa unión; si el cable blanco se conecta directamente a un conductor de ignición, inspeccione ese empalme. Confirme el cableado real y el diagrama antes de intervenir: no es una asignación universal.</p>
+      <ul>
+       <li>Registre cuándo aparece la alerta y compare el estado mostrado en plataforma con la condición real del vehículo.</li>
+       <li>Revise visualmente el conector principal, el aislamiento y el empalme de la señal IGN; busque holgura, humedad, corrosión o tensión mecánica.</li>
+       <li>Solicite a personal autorizado la comprobación de la señal con el vehículo apagado, en IGN y con el motor en marcha, siguiendo el procedimiento OEM.</li>
+       <li>Si el comportamiento es intermitente, revise la estabilidad de la conexión y el recorrido del arnés. No deduzca la función por color ni utilice pinouts genéricos.</li>
+       <li>Después de una corrección autorizada, confirme el estado de ignición con Monitoreo y registre el resultado.</li>
+      </ul>
+      <h3>Botón de pánico con alertas constantes o sin respuesta</h3>
+      <p>La falla puede deberse a un botón atascado o permanentemente presionado, un cable remachado o aplastado, aislamiento deteriorado, contacto accidental con el chasis, falso contacto, conexiones expuestas o incorrectamente aisladas, o desprendimiento del adhesivo de fijación.</p>
+      <ul>
+       <li>Compruebe el estado físico del botón y confirme que no quede presionado, obstruido o desprendido.</li>
+       <li>Inspeccione visualmente el cableado, los empalmes, el aislamiento y los puntos donde el arnés pueda quedar aplastado o rozar con piezas del vehículo.</li>
+       <li>Coordine con Monitoreo una prueba manual para confirmar si la señal se recibe de forma correcta o permanece activa sin pulsar el botón.</li>
+       <li>Según el diagnóstico, reemplace el botón, rehaga las conexiones, cambie su ubicación o vuelva a fijarlo. Si el cableado queda expuesto a vibración, aplastamiento o roce, reubíquelo y asegúrelo con cinta aislante y fajillas plásticas, sin comprimir ni dañar el aislamiento.</li>
+       <li>Repita la prueba manual y la validación remota antes de cerrar el reclamo.</li>
+      </ul>
+      <h3>Fallas externas al dispositivo GPS</h3>
+      <p>Si la instalación y el dispositivo no presentan una falla comprobada, la anomalía puede originarse en otro sistema del vehículo. El técnico instalador debe limitarse a reconocer posibles causas y orientar al cliente; no debe realizar reparaciones mecánicas o electrónicas fuera de su competencia.</p>
+      <ul>
+       <li>Batería descargada, deteriorada o con capacidad insuficiente.</li>
+       <li>Terminales de batería flojas, sucias o corroídas.</li>
+       <li>Fallas en bobinas, sistema de encendido, fusibles o relés propios del vehículo.</li>
+       <li>Falta de combustible o fallas en el sistema de alimentación.</li>
+       <li>Restricciones en la admisión de aire.</li>
+       <li>Problemas de reconocimiento de llave o inmovilizador.</li>
+       <li>Fallas de sensores, módulos electrónicos o componentes mecánicos.</li>
+      </ul>
+      <h4>Diagnóstico externo</h4>
+      <p>Para que un motor de combustión funcione correctamente deben cumplirse, entre otras, condiciones relacionadas con energía eléctrica, combustible, aire, chispa, compresión y sincronización. Por ello, una falla de arranque puede tener causas independientes del GPS. El técnico instalador debe reconocerlas y orientar al cliente, sin realizar reparaciones que excedan su función.</p>
+      <h5>Batería descargada</h5>
+      <p>Una batería descargada es una de las causas más frecuentes de una falla de arranque. Como referencia inicial, puede verificarse el voltaje de la batería en reposo, sin desconectarla como alternativa de diagnóstico. Una lectura significativamente baja puede indicar que no dispone de energía suficiente para accionar correctamente el sistema de arranque y los módulos del vehículo.</p>
+      <h5>Terminales de batería defectuosas</h5>
+      <p>Las terminales flojas, corroídas, sucias o con mal contacto pueden impedir que llegue suficiente corriente al sistema de arranque, incluso cuando se utiliza una fuente externa de energía.</p>
+      <h5>Batería dañada</h5>
+      <p>Una batería puede presentar una falla interna que le impida almacenar carga correctamente o provocar una descarga rápida. En estos casos, el problema puede persistir aunque se haya realizado una carga.</p>
+      <p>Además de las causas ya enumeradas, pueden presentarse fallas mecánicas relacionadas con la compresión o la sincronización del motor.</p>
+      <p>Registre los hallazgos y recomiende una evaluación en un taller o agencia competente cuando la causa exceda el alcance del técnico GPS. La coincidencia temporal con la instalación no demuestra que el GPS haya provocado la falla.</p>
+      <h3>Evaluación de un relé con zumbido o vibración</h3>
+      <p>Si durante una prueba el relé produce un zumbido, una vibración repetitiva o un sonido anormal al recibir la señal de bloqueo, la prueba debe suspenderse. Este comportamiento puede estar relacionado con una configuración incorrecta, una alimentación inestable o una conexión que provoca cambios repetidos en el estado del relé; no debe asumirse una causa única sin revisar el circuito.</p>
+      <ul>
+       <li>Registrar en qué condición aparece el ruido y qué función se estaba comprobando.</li>
+       <li>Evitar mantener activada la señal de bloqueo mientras el relé presenta vibración repetitiva o calentamiento.</li>
+       <li>No invertir conductores, cambiar terminales ni modificar los pines del relé por ensayo. La revisión debe basarse en el diagrama de la configuración instalada y en el procedimiento autorizado para ese vehículo.</li>
+       <li>Solicitar la revisión del técnico responsable y repetir las pruebas únicamente después de validar la configuración.</li>
+      </ul>
+      <p>Antes de cerrar el reclamo, debe comprobarse mediante el procedimiento autorizado que el relé cambia de estado de forma estable, que no presenta ruidos ni calentamiento anormal y que el vehículo conserva el funcionamiento previsto al desactivar el bloqueo.</p>
+      <h3>Revisión de funcionalidades y accesorios adicionales</h3>
+      <p>Las fallas de apertura de seguros, micrófono, parlante, buzzer y sensores pueden estar relacionadas con incompatibilidad, daños del accesorio, deterioro del cableado, conexiones incorrectas o una fijación inadecuada. La revisión inicial debe seguir este orden:</p>
+      <ol>
+       <li>Confirmar la falla mediante una prueba funcional autorizada y registrar el resultado.</li>
+       <li>Comprobar que el accesorio sea compatible con el modelo de GPS y con la función contratada.</li>
+       <li>Inspeccionar visualmente el accesorio, los conectores, el aislamiento y el recorrido visible del cableado.</li>
+       <li>Verificar la identificación de alimentación, tierra y señales con la documentación técnica correspondiente; no deducir funciones únicamente por el color del conductor.</li>
+       <li>Coordinar con el centro de monitoreo las pruebas que correspondan a la funcionalidad instalada.</li>
+      </ol>
+      <p>La corrección dependerá de la causa confirmada y podrá requerir reparar una conexión, sustituir un accesorio o revisar su ubicación y fijación. Si se detectan varias conexiones defectuosas o una instalación que no cumple los requisitos técnicos, se debe evaluar una corrección integral en lugar de acumular reparaciones parciales. Todo cambio debe quedar documentado.</p>
+      <p>La descarga de batería puede estar relacionada con el estado de la batería, períodos prolongados de estacionamiento, trayectos cortos, luces o accesorios activos, módulos que no entran en reposo, fallas del sistema de carga o consumo en otro circuito. Estas son causas posibles, no conclusiones; la coincidencia temporal con la instalación del GPS no demuestra que el dispositivo sea responsable.</p>
+      <h3>Registro del reclamo</h3>
+      <ol>
+       <li>Describir el síntoma con las palabras del cliente e identificar cuándo comenzó y bajo qué condiciones aparece.</li>
+       <li>Completar la recepción y revisión del vehículo conforme al procedimiento de M3, registrando las condiciones preexistentes y las anomalías observadas.</li>
+       <li>Consultar la Orden de Trabajo y las fotografías de la instalación para conocer el equipo y las funciones que se instalaron.</li>
+       <li>Inspeccionar visualmente el dispositivo, los accesorios y el cableado visible, sin desconectar ni modificar conexiones durante la revisión inicial.</li>
+       <li>Solicitar al centro de monitoreo la comprobación del estado del servicio y registrar los resultados recibidos.</li>
+       <li>Derivar cualquier prueba eléctrica, restauración de circuitos o intervención sobre relés a un técnico autorizado y al procedimiento aprobado para el vehículo.</li>
+      </ol>
+      <h3>Conclusión y comunicación</h3>
+      <p>La conclusión debe basarse en la información documentada y en las pruebas autorizadas. Si no existe evidencia suficiente para relacionar el reclamo con el GPS o su instalación, no se debe afirmar que el dispositivo es la causa. Informe al responsable correspondiente, comunique al cliente el estado de la revisión según el protocolo de la empresa y registre las acciones pendientes.</p>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>PRECAUCIÓN:</strong><p>No realice pruebas de corte, puentes, desconexión de batería, mediciones de corriente ni restauración de circuitos siguiendo instrucciones genéricas. Estas actividades requieren un procedimiento aprobado para el modelo del vehículo y la autorización técnica correspondiente.</p></div></div>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     8.4. Diagnóstico de descarga de la batería del vehículo
+    </button>
+    <div class="panel" id="m8-diagnostico-descarga-bateria">
+     <div class="text-block">
+      <p>Cuando un cliente reporte dificultades de arranque después de instalar un GPS, no atribuya la descarga al localizador únicamente por la coincidencia temporal. La evaluación debe distinguir entre el consumo propio del equipo, una instalación que altera el modo de reposo del vehículo y otras causas, como una batería deteriorada o una falla del sistema de carga.</p>
+      <h3>8.4.1. Batería interna del GPS y batería del vehículo</h3>
+      <p>Algunos localizadores incorporan una batería interna de respaldo. Su capacidad no representa el consumo que el dispositivo toma de la batería automotriz. Como referencias nominales indicadas en la documentación de los modelos de este manual:</p>
+      <ul>
+       <li>GV310LAU: 250 mAh.</li>
+       <li>GV58LAU: 190 mAh.</li>
+       <li>GV75W: 1100 mAh.</li>
+      </ul>
+      <p>Confirme siempre el modelo y la revisión exactos en la ficha técnica vigente. El consumo externo puede variar según la configuración, la cobertura, las transmisiones, el modo de reposo y el estado de la batería interna. Una batería interna descargada, deteriorada o desconectada puede modificar el comportamiento energético; no se debe asumir que el consumo permanece constante.</p>
+      <h3>8.4.2. Interpretación de consumos acumulados</h3>
+      <p>El consumo acumulado se estima mediante la relación:</p>
+      <p><strong>Consumo (Ah) = corriente (A) × tiempo (h)</strong></p>
+      <p>En una medición registrada de una unidad GV310LAU se obtuvo una lectura puntual de 0,58 mA. Es un ejemplo de medición, no una especificación universal ni un valor garantizado del modelo. Si una corriente de 0,58 mA se mantuviera de forma continua, el cálculo teórico sería:</p>
+      <div class="table-scroll" role="region" aria-label="Consumo teórico acumulado a 0,58 miliamperios" tabindex="0">
+       <table class="control-table">
+        <thead><tr><th>Tiempo estacionado</th><th>Consumo acumulado</th></tr></thead>
+        <tbody>
+         <tr><td>1 día</td><td>0,01392 Ah</td></tr>
+         <tr><td>7 días</td><td>0,09744 Ah</td></tr>
+         <tr><td>15 días</td><td>0,2088 Ah</td></tr>
+         <tr><td>30 días</td><td>0,4176 Ah</td></tr>
+         <tr><td>60 días</td><td>0,8352 Ah</td></tr>
+         <tr><td>90 días</td><td>1,2528 Ah</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p>En una batería de referencia de 60 Ah, 0,4176 Ah representan aproximadamente el 0,70 % de su capacidad nominal. Este cálculo no certifica el consumo real del GPS: la corriente cambia según los estados de funcionamiento y las condiciones de prueba.</p>
+      <h3>8.4.3. Revisión inicial de la instalación</h3>
+      <ol>
+       <li>Recopile el tiempo que permaneció estacionado el vehículo, cuándo comenzó el problema, la antigüedad de la batería, la frecuencia de uso y los accesorios eléctricos adicionales. Registre las respuestas en la Orden de Trabajo.</li>
+       <li>Inspeccione visualmente alimentación, tierra, señal de ignición, fusibles, portafusibles, terminales, empalmes y aislamiento. Busque conexiones flojas, conductores expuestos, derivaciones no autorizadas o contacto accidental con el chasis.</li>
+       <li>Verifique que la fuente de alimentación sea adecuada para el dispositivo y que no mantenga despiertos módulos que deberían entrar en reposo. La presencia de 12 V en un conductor no demuestra por sí sola que sea apto para alimentar un accesorio.</li>
+       <li>Si se detecta una alimentación incorrecta o inestable, la corrección debe seguir el diagrama del vehículo, las especificaciones del GPS y las protecciones eléctricas aprobadas. Una conexión directa a batería requiere protección y dimensionamiento adecuados; aumentar el calibre del cable no reduce por sí mismo el consumo.</li>
+      </ol>
+      <h3>8.4.4. Comparación del consumo parasitario</h3>
+      <p>Cuando la revisión inicial no explique la falla, un técnico autorizado puede comparar el consumo total del vehículo con el GPS conectado y desconectado, siempre que el procedimiento sea compatible con el vehículo y el equipo. Ambas mediciones deben realizarse bajo condiciones equivalentes: puertas y accesos cerrados, accesorios apagados, llave de proximidad alejada cuando corresponda y tiempo de reposo indicado por el fabricante.</p>
+      <p>Antes de iniciar la observación, confirme que el sensor del capó y los demás accesos supervisados electrónicamente indiquen correctamente que están cerrados, incluida la compuerta trasera cuando corresponda. Mantenga apagadas las luces interiores y evite abrir puertas o accionar mandos mientras los módulos entran en reposo. Si una apertura o una activación despierta algún módulo, espere nuevamente el tiempo de reposo indicado por el fabricante antes de considerar estable la lectura.</p>
+      <p>En muchos vehículos convencionales, el consumo estabilizado puede situarse aproximadamente entre 20 y 50 mA; es solo una referencia general y el límite aceptable debe consultarse en la documentación del fabricante, ya que algunos modelos admiten otros valores. Una lectura de referencia incluida en la fuente ilustra una condición de 180 mA con el GPS instalado y 35 mA con el GPS desconectado, con una diferencia de 145 mA. Es un ejemplo, no un límite ni un resultado atribuible automáticamente al consumo directo del GPS: la conexión podría mantener activos otros módulos del vehículo.</p>
+      <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/><div><strong>PRECAUCIÓN EN LAS MEDICIONES:</strong><p>La medición de corriente en serie puede provocar daños si se conecta incorrectamente o si se excede la capacidad del instrumento. Utilice equipo y procedimiento adecuados, o una pinza amperimétrica de corriente continua con resolución suficiente. Nunca conecte un multímetro configurado para medir corriente directamente entre los bornes positivo y negativo de la batería. No desconecte la batería ni el GPS para realizar esta comparación sin autorización y sin verificar las consecuencias para los módulos y las funciones del servicio.</p></div></div>
+      <p>Si la diferencia entre ambas pruebas es significativa, investigue la instalación y si algún módulo permanece activo. No concluya que el GPS consume por sí solo toda la diferencia. Si no existe una variación relevante, amplíe la evaluación hacia la batería, el sistema de carga y otros circuitos.</p>
+      <h3>Prueba temporal de alimentación por ignición</h3>
+      <p>Si la comparación de consumo no permite identificar la causa y el procedimiento técnico lo autoriza, puede evaluarse temporalmente que el GPS reciba alimentación únicamente cuando el vehículo esté encendido, utilizando una línea de ignición previamente identificada y verificada. Esta prueba no es aplicable a todas las unidades: confirme que el modelo, firmware y configuración permitan este modo de alimentación antes de realizarla.</p>
+      <p>Coordine previamente con Monitoreo los ajustes o comandos de ahorro energético que correspondan. Tenga en cuenta que, durante la prueba, el GPS podría dejar de reportar mientras el vehículo permanezca estacionado y algunas unidades podrían perder funciones que requieren alimentación permanente, como determinados reportes durante el estacionamiento o alertas por desconexión de batería. No mantenga esta configuración como permanente si no es compatible con el servicio contratado y no cuenta con autorización técnica.</p>
+      <p>Si las condiciones del servicio lo requieren, cualquier suspensión temporal de funciones adicionales deberá ser autorizada y compatible con el equipo y el vehículo. Al finalizar la evaluación, restaure la configuración necesaria y compruebe el funcionamiento completo del GPS y de las funciones contratadas antes de cerrar el servicio.</p>
+      <p>Si el problema no se repite durante esta prueba, el resultado puede indicar una relación con el consumo o con el comportamiento de la instalación durante el estacionamiento, pero no demuestra por sí solo que el GPS esté defectuoso. Cualquier cambio posterior debe basarse en los resultados registrados y en la compatibilidad del servicio.</p>
+      <h3>8.4.5. Evaluación de la batería</h3>
+      <p>Una batería puede mostrar tensión en reposo aparentemente adecuada y, aun así, no disponer de capacidad suficiente para arrancar. Los siguientes valores son orientativos para baterías convencionales de plomo-ácido de 12 V, medidas en reposo y a temperatura moderada; no sustituyen las especificaciones del fabricante ni una prueba de capacidad.</p>
+      <div class="table-scroll" role="region" aria-label="Referencias orientativas de tensión en reposo de una batería de 12 voltios" tabindex="0">
+       <table class="control-table">
+        <thead><tr><th>Tensión en reposo</th><th>Interpretación orientativa</th></tr></thead>
+        <tbody>
+         <tr><td>12,6–12,8 V</td><td>Cargada o prácticamente cargada</td></tr>
+         <tr><td>12,4–12,5 V</td><td>Carga parcial</td></tr>
+         <tr><td>12,2–12,3 V</td><td>Carga considerablemente reducida</td></tr>
+         <tr><td>12,0–12,1 V</td><td>Muy descargada</td></tr>
+         <tr><td>Menos de 12,0 V</td><td>Descarga importante o posible anomalía; requiere comprobación</td></tr>
+        </tbody>
+       </table>
+      </div>
+      <p>Para determinar el estado de la batería, registre la tensión en reposo, inspeccione su carcasa y terminales y realice una prueba de conductancia o de carga con un equipo apropiado. Una lectura aislada no confirma que la batería esté en buen estado ni que esté deteriorada.</p>
+      <p><strong>Comprobación de autodescarga:</strong> si existe sospecha de que la batería pierde carga aun estando fuera del vehículo, puede evaluarse su retención de carga mediante un procedimiento de banco autorizado y siguiendo las especificaciones del fabricante. La fuente menciona una nueva medición después de un periodo de 24 a 48 horas con la batería aislada; este método no debe aplicarse automáticamente en el vehículo, porque desconectar la batería puede afectar módulos, alarmas, llaves, memorias y otros sistemas que requieren un procedimiento de respaldo o reaprendizaje. Solo realice la prueba de aislamiento cuando el fabricante lo permita y se hayan previsto sus consecuencias. La pérdida de tensión durante ese periodo es un indicio que debe confirmarse con una prueba de capacidad o conductancia; no constituye por sí sola un diagnóstico definitivo.</p>
+      <h3>8.4.6. Revisión del sistema de carga y otras causas</h3>
+      <p>Si el GPS y su instalación no explican la descarga, evalúe la batería y el sistema de carga. Entre las posibles causas se encuentran un alternador o regulador defectuoso, correa desgastada, conexiones deficientes, terminales corroídas, fusibles principales dañados, módulos que no entran en reposo, luces o accesorios activos, períodos prolongados de estacionamiento y trayectos cortos.</p>
+      <ol>
+       <li>Con el motor apagado, mida la tensión directamente en los bornes de la batería y registre el valor inicial.</li>
+       <li>Encienda el motor y vuelva a medir en los bornes de la batería con el motor al ralentí. Registre la lectura y las condiciones de la prueba.</li>
+       <li>Compare los resultados con las especificaciones del fabricante. En sistemas convencionales, una tensión aproximada de 13,8–14,7 V puede ser habitual, pero depende de la temperatura, la batería y las condiciones de operación.</li>
+      </ol>
+      <p>Los vehículos con alternadores inteligentes pueden modificar la tensión de carga y operar fuera de ese intervalo. Por ello, una lectura aislada no basta para determinar que el alternador está defectuoso. Si se requiere comprobar la corriente de carga, utilice una pinza amperimétrica de corriente continua y las pruebas indicadas por el fabricante. Inspeccione también el estado de la correa, las conexiones, los terminales, los fusibles principales y las posibles caídas de tensión en los circuitos.</p>
+      <h3>Conclusión y registro</h3>
+      <p>La conclusión debe basarse en mediciones reproducibles y condiciones documentadas. Registre el estado visual y eléctrico de la instalación, las líneas verificadas, los consumos medidos, las condiciones de reposo, la comparación con el GPS conectado y desconectado cuando corresponda, las correcciones efectuadas y el resultado de las pruebas. Si no se encuentra una diferencia significativa, investigue la batería, el sistema de carga y los demás circuitos sin excluir ni atribuir responsabilidades por suposición.</p>
+     </div>
+    </div>
+   </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>
