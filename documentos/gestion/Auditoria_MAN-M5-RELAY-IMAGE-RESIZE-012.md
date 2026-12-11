@@ -37,3 +37,10 @@ Comparar el CSS con su respaldo; comprobar las tres alturas responsive y el mism
 
 - Limpieza: los cuatro respaldos temporales se compararon y eliminaron después de la revisión estática y Code Review.
 - Estado final de esta ejecución: reducción de tamaño aplicada y registrada; la retirada de `m2_empalmes_2.png` permanece pendiente de autorización como excepción, porque es una imagen fuente original.
+
+
+## Ajuste complementario — igualdad de contenedores
+- Se ajustaron los contenedores figure de las cuatro imágenes para compartir exactamente la misma altura dentro de cada breakpoint, además de mantener una altura de imagen común.
+- La altura de imagen se controla mediante una variable CSS responsiva compartida. Cada contenedor reserva además 4rem para el pie de foto.
+- Las alturas de imagen se mantienen: escritorio clamp(64.8px,20.7vw,225px); tablet clamp(64.8px,13.5vw,144px); móvil clamp(64.8px,20.7vw,144px). La altura total del contenedor es la altura de imagen más 4rem.
+- Se conserva la proporción mediante width:auto, max-width:100% y object-fit:contain. No se modifica el HTML ni se eliminan recursos. QA visual en navegador pendiente.
