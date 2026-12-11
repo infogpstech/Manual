@@ -49,3 +49,17 @@ Auditoría estática completada. No se han modificado archivos productivos.
 - El respaldo temporal se eliminó después de completar la comparación, conforme a la norma de limpieza.
 
 Estado: implementación y revisión estática completadas; QA visual pendiente.
+
+## Corrección de jerarquía — MAN-M5-ACCORDION-HIERARCHY-004
+La revisión del resultado anterior confirmó que el panel 5.2 se había insertado dentro del panel 5.1. Se corrigió moviendo el cierre de 5.1 antes del botón 5.2 y retirando el cierre redundante que quedaba después del panel de relés.
+
+### Validaciones
+- Orden de botones acordeón detectado: 5.1, 5.2 y 5.3.
+- El panel de 5.1 cierra antes del botón de 5.2.
+- El panel de 5.2 comienza después de su botón y cierra antes del botón 5.3.
+- Los subtítulos internos de 5.1 permanecen como encabezados y no se convierten en controles acordeón.
+- `navigation.js` sigue recorriendo los botones `.accordion` y expandiendo paneles contenedores; `main.js` inicializa esos botones.
+- No se modificaron scripts ni estilos.
+- La inspección visual del navegador sigue pendiente.
+
+Estado: corrección de jerarquía aplicada y validación estática completada.
