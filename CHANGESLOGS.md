@@ -898,3 +898,14 @@
 - Validación estática: PASS — M5 283/283 etiquetas, M8 287/287, CSS balanceado; temas diagnósticos fuera de M5 e integrados en M8; imagen ProLink en su sección y esquema de corte con referencias únicas. Inspección visual en navegador pendiente.
 - La fuente original específica de M5/M8 no se localizó en la biblioteca accesible; se conservaron e integraron los detalles ya existentes en el manual web, sin declarar cotejo externo.
 - `main` permanece sin modificaciones.
+
+## 2026-12-11 — MAN-M5-RELAY-FIGURES-008
+- `modulos/modulo5.html`: las imágenes `m2_configuracion_del_relee_5.png` y `m2_configuracion_del_relee_4.png` se agruparon verticalmente en una columna izquierda junto al texto de «Configuración especial».
+- Se cambió el encabezado a «Configuración especial» y se agregó el subtítulo «Mitsubishi L200 GL». Se conservaron los dos párrafos explicativos, la indicación «Importante» y el texto de seguridad.
+- La introducción «Conjunto de relé y arnés GV58LAU» y la imagen general ahora comparten una fila horizontal. Se conserva el caption de la imagen y su tamaño natural disponible; las vistas lateral e inferior se muestran juntas en una fila inferior, con sus captions.
+- Se retiró de M5 la referencia a `m7_probador_linea_brillo_alto.png` sin borrar el archivo. El HTML actual de M3 no contiene esa referencia exacta; M3 conserva sus dos recursos propios `m3_probador_luz_tenue_fuente.png` y `m3_probador_luz_intensa_fuente.png`, por lo que no se modificó.
+- `assets/css/style.css`: nuevas reglas responsive acotadas a `.m5-module`; no se alteraron estilos globales de secuencias.
+- Recursos comprobados en `assets/images/`: dos imágenes Mitsubishi, tres imágenes GV58LAU y la imagen M7 del probador.
+- Validación estática PASS: HTML M5/M3 balanceado, CSS balanceado, imágenes y contenedores con referencias únicas, orden correcto y captions conservados. Code Review estático sin bloqueos.
+- QA visual en navegador pendiente; no se declara comprobación visual.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-FIGURES-008.md`. `main` permanece sin cambios.
