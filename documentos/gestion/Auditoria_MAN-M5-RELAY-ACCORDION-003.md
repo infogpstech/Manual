@@ -36,3 +36,14 @@ Convertir el contenido actualmente titulado «5.1.7. Configuración y conexión 
 
 ## Estado de la auditoría
 Auditoría estática completada. No se han modificado archivos productivos.
+
+## Implementación y verificación
+- `modulos/modulo5.html`: se sustituyó el encabezado interno 5.1.7 por el botón acordeón «5.2. Configuración del relé» y se creó el panel `#m5-relay-config`.
+- El panel nuevo quedó anidado dentro de 5.1 y se cerró antes del acordeón 5.3. No se modificaron los textos técnicos ni las referencias de imágenes del bloque.
+- El panel lateral se alimenta automáticamente desde los botones `.accordion`; la nueva sección queda incluida sin cambios en `navigation.js`. La navegación por hash abre el acordeón objetivo y sus contenedores.
+- Comparación contra el respaldo: se conservaron las 16 referencias de imágenes de la sección de relés y el contenido original del bloque; la diferencia corresponde al nuevo botón y al contenedor acordeón.
+- Verificación estática: botón y panel presentes; ID del panel único; secuencia 5.1 → 5.2 → 5.3; tres botones acordeón en M5; scripts existentes compatibles.
+- No se modificaron `assets/js/main.js`, `assets/js/navigation.js` ni `assets/css/style.css`.
+- Validación visual en navegador no ejecutada en esta sesión.
+
+Estado: implementación y revisión estática completadas; QA visual pendiente.
