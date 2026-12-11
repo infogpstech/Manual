@@ -10,7 +10,7 @@
 - **Auditoría:** `documentos/gestion/Auditoria_MAN-M5-RELAY-FIGURES-008.md`.
 - **Changelog:** registro MAN-M5-RELAY-FIGURES-008 en `CHANGESLOGS.md`.
 - **Validación estática:** PASS; M5/M3 balanceados, CSS balanceado, referencias únicas y recursos presentes. Code Review estático sin bloqueos.
-- **QA visual navegador:** pendiente. Respaldos previos creados y cotejados; limpiar temporales al cierre. `main` intacta.
+- **QA visual navegador:** pendiente. Respaldos previos creados, cotejados y eliminados tras Code Review. `main` intacta.
 
 ## Continuidad — MAN-M5-RELAY-DIAGNOSTICS-007 (2026-12-11)
 - **Repositorio:** `infogpstech/Manual`.
