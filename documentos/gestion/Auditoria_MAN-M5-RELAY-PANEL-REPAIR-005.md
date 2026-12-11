@@ -26,5 +26,15 @@ El marcado defectuoso puede sacar contenido de los paneles desplegables, anidar 
 5. Convertir las cuatro líneas de pines en una lista HTML semántica, sin crear una tabla.
 6. Comparar con el respaldo, validar etiquetas y referencias de imágenes, ejecutar Code Review estático y registrar el cambio en `CHANGESLOGS.md`.
 
+## Implementación y verificación
+- Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M5-RELAY-PANEL-REPAIR-005/modulo5.html.bak`.
+- `modulos/modulo5.html`: se cerró el panel 5.1 antes del botón 5.2; se mantuvo abierto `#m5-relay-config` hasta terminar su contenido y se cerró antes del botón 5.3. Los tres acordeones principales quedan independientes.
+- Se convirtió la descripción de pines en una lista HTML real. No se encontró ninguna etiqueta `<table>` en el archivo antes ni después del cambio; el aspecto irregular estaba asociado a contenido suelto y a contenedores mal cerrados.
+- Se corrigió el anidamiento de párrafos en el bloque de terminales y se estructuraron sus encabezados sin retirar contenido.
+- Comparación con respaldo: 36 imágenes antes y después, mismas rutas y mismo orden. No se modificaron imágenes, estilos, scripts ni otros módulos.
+- Validación estructural: 286 etiquetas de apertura y 286 de cierre; sin etiquetas huérfanas, anidadas incorrectamente ni contenedores sin cerrar. Tres botones principales y tres paneles identificados; 5.1 cierra antes de 5.2 y 5.2 cierra antes de 5.3.
+- Code Review estático: PASS — no se detectan errores estructurales pendientes en el archivo revisado.
+- QA visual en navegador: pendiente; no se afirma validación visual.
+
 ## Estado
-Auditoría completada antes de modificar el HTML. Respaldo e implementación pendientes.
+Corrección implementada y validada estáticamente.
