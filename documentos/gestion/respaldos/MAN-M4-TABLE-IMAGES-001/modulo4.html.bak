@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Medidas de orden, seguridad y precaución
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ 
+  <style>
+   .m4-module .m4-pair{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(190px,.75fr);gap:18px;align-items:center;margin:14px 0 22px;min-width:0}
+   .m4-module .m4-pair>.text-block{min-width:0;margin:0}
+   .m4-module .m4-figure{width:100%;max-width:100%;min-width:0;margin:0;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-soft)}
+   .m4-module .m4-figure img{display:block;width:100%;height:auto;max-width:100%;max-height:300px;object-fit:contain;margin:0 auto}
+   .m4-module .m4-figure figcaption{margin-top:7px;font-size:.82rem;color:var(--muted);line-height:1.4}
+   .m4-module .m4-image-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0 22px;align-items:start}
+   .m4-module .m4-image-row .m4-figure img{height:220px;max-height:none;object-fit:contain}
+   .m4-module .m4-table-wrap{width:100%;overflow-x:auto;margin:14px 0 22px}
+   .m4-module .m4-comparison-table{width:100%;min-width:620px;border-collapse:collapse;table-layout:fixed;font-size:.9rem;line-height:1.45;background:var(--surface)}
+   .m4-module .m4-comparison-table th,.m4-module .m4-comparison-table td{padding:11px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+   .m4-module .m4-comparison-table thead th{background:var(--surface-soft);font-weight:700}
+   .m4-module .m4-comparison-table tbody th{width:20%;background:var(--surface-soft);font-weight:700}
+
+   @media(max-width:700px){.m4-module .m4-image-row{grid-template-columns:minmax(0,1fr);gap:10px}}
+   .m4-module .post-install-checklist{padding-left:0;list-style:none}
+   .m4-module .post-install-checklist li{margin:8px 0;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface-soft)}
+   @media(max-width:700px){.m4-module .m4-pair{grid-template-columns:minmax(0,1fr);gap:8px}.m4-module .m4-figure{width:min(100%,420px);justify-self:center}.m4-module .m4-figure img{max-height:none}.m4-module .post-install-checklist li{padding:8px}}
+  </style>
+ 
+
+ </head>
+ <body>
+  <div class="manual-layout">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>4. Medidas de Orden, Seguridad y Precaución</h1>
+   </header>
+   <main class="m4-module">
+    <button class="accordion" type="button">4.1. Principios y medidas de seguridad</button>
+    <div class="panel" id="m4-seguridad">
+     <div class="text-block">
+      <p>La seguridad debe aplicarse antes, durante y después de intervenir el vehículo. El técnico debe preparar el área, protegerse, identificar los sistemas que va a manipular y utilizar métodos adecuados para evitar lesiones, cortocircuitos y daños en los componentes electrónicos o en los acabados del vehículo.</p>
+     <h3>4.1.1. Información del vehículo y planificación</h3>
+     <div class="text-block">
+      <p>Reúna la información técnica del modelo e identifique las áreas seguras de intervención, especialmente si es su primera instalación en ese vehículo. Consulte el catálogo de cortes de GPSpedia, el manual del vehículo, recursos en línea y a técnicos con experiencia. Esta preparación previa le permitirá contar con lo necesario para trabajar con seguridad.</p> 
+     </div>
+
+     <h3>4.1.2. Preparación del área de trabajo</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Verifique que haya suficiente espacio alrededor del vehículo para trabajar de forma segura, especialmente cerca de la puerta del conductor o de la puerta donde se realizará la instalación. Asegúrese de que la puerta pueda abrirse completamente y de que exista suficiente separación entre vehículos.</p>
+       <p>Antes de comenzar la instalación, verifique que el área de trabajo esté despejada y cuente con privacidad. Evite zonas concurridas o con tránsito constante de personas ajenas a la labor, y asegúrese de poder ubicar las herramientas y materiales sin obstruir el paso ni representar un riesgo para el técnico o el vehículo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_i_medidas_de_seguridad_1.png" alt="Dos vehículos estacionados uno junto al otro, mostrando el espacio disponible entre ambos." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+
+     
+     </div>
+
+     <h3>4.1.3. Protección personal y vestimenta</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Revise la vestimenta antes de trabajar el vehículo. Si utiliza pantalones de mezclilla o jeans, compruebe que no tengan pines metálicos sobresalientes en los bolsillos. No lleve llaves, lápices, bolígrafos ni herramientas en los bolsillos que puedan rayar los plásticos o la tapicería al apoyarse o entrar y salir del vehículo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_tecnicas_de_prevencion_de_accidentes_1.png" alt="Herramientas manuales colocadas en el bolsillo trasero de un pantalón de trabajo junto al vehículo." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Utilice guantes de seguridad adecuados para proteger las manos de posibles heridas y una gabacha u overol para proteger el uniforme y reducir el contacto de la ropa con las superficies del vehículo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_i_medidas_de_seguridad_2.png" alt="Par de guantes de protección para realizar trabajos de instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>La ropa de trabajo debe permitir movimientos seguros y no tener elementos sueltos que puedan engancharse en piezas móviles. Utilice manga y protección adecuadas para la tarea, manteniendo siempre libres los controles y mecanismos del vehículo.</p>
+       <p>No coloque herramientas en los bolsillos traseros ni en otros lugares desde los que puedan caer o entrar en contacto con la carrocería, los asientos o los paneles. Mantenga las herramientas en una superficie o recipiente destinado para ello y retírelas del vehículo cuando no las esté utilizando.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_i_medidas_de_seguridad_3.png" alt="Camisa de trabajo de manga corta para uso durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+
+     <h3>4.1.4. Precauciones</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Mantenga conectada la batería durante la instalación. No la desconecte como práctica general ni como alternativa para facilitar la identificación de líneas. La desconexión sin respaldo de energía (Memory Saver) puede provocar pérdida de configuraciones, activación de testigos o fallas en módulos electrónicos.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_bateria_1.webp" alt="Precauciones para mantener la batería del vehículo durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>En vehículos modernos, también puede ocasionar:</p>
+       <ul>
+        <li><strong>Desprogramación de módulos:</strong> pérdida de ajustes básicos en cuerpos de aceleración, techos corredizos y vidrios eléctricos.</li>
+        <li><strong>Códigos DTC:</strong> fallas de comunicación o bajo voltaje que pueden requerir un escáner para borrarse.</li>
+        <li><strong>Bloqueo de radio:</strong> algunos sistemas de audio pueden solicitar un código de seguridad al volver a funcionar.</li>
+        <li><strong>Sistemas Start-Stop:</strong> el sensor de estado de carga de la batería (IBS) puede requerir una recalibración.</li>
+       </ul>
+       <p>En algunos modelos Honda, ciertos testigos pueden permanecer encendidos después de reconectar la batería y apagarse únicamente después de conducir el vehículo. El técnico no debe conducirlo para intentar apagarlos.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_testigos_1_.webp" alt="Testigos del tablero de instrumentos del vehículo." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN:</strong>
+       <p>El proceso estandar de instalación no requiere desconectar la bateria, solo tener la precaucion de evitar corto circuitos al momento de intervenir una linea, usar una herraminta o manipular la fusilera.</p>
+      </div>
+     </div>
+
+     <h3>4.1.5. Prevención de cortocircuitos y uso de herramientas</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Al utilizar herramientas para cortar o retirar el aislamiento de un cable, verifique que cuenten con guardas aisladoras, es decir, recubrimientos de goma en la mayor parte de las superficies metálicas. Si la herramienta presenta áreas extensas de metal expuesto, aísle esas zonas con cinta aislante o ductos de goma retráctiles.</p>
+       <p>Evite que la herramienta entre en contacto con el chasis y mantenga suficiente espacio entre los cables. Así se reduce el riesgo de provocar un cortocircuito o cortar accidentalmente un conductor durante el remachado o el corte.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_1.png" alt="Comparación de dos probadores de línea: uno con cable expuesto señalado como incorrecto y otro con cable protegido señalado como correcto." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Antes de utilizar pinzas u otras herramientas metálicas cerca de conductores, compruebe que sus mangos y zonas de sujeción tengan aislamiento íntegro. No utilice herramientas con recubrimientos rotos, flojos o deteriorados.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_2.png" alt="Pinza con recubrimiento aislante adicional en la zona de los mangos." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Utilice el probador de línea únicamente cuando el conductor y el método de comprobación estén identificados y autorizados para ese circuito. No realice pruebas exploratorias sobre cables desconocidos, circuitos electrónicos sensibles ni redes de comunicación.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_3.png" alt="Probador de línea encendido al comprobar un conductor dentro del arnés del vehículo." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Al retirar tornillos o sujetadores, sujete firmemente el destornillador y utilice la otra mano como apoyo o guía, sin colocarla en la trayectoria de la herramienta. Aplique la fuerza de manera gradual y controlada; evite ejercer demasiada presión desde el inicio, ya que el destornillador podría resbalar y dañar las superficies cercanas.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_5.png" alt="Dos ejemplos de uso de un destornillador al trabajar sobre piezas del tablero y molduras interiores." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="text-block">
+      <p>Coloque un paño o material protector alrededor del área de trabajo para evitar que un deslizamiento accidental raye o dañe el acabado del vehículo. Mantenga protegidos los instrumentos, paneles y molduras cercanos.</p>
+     </div>
+     <div class="m4-image-row">
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
+      </figure>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+
+     <h3>4.1.6. Identificación de cables especiales y circuitos sensibles</h3>
+     <div class="text-block">
+      <p>Antes de intervenir un conductor, identifique su tipo y función mediante el diagrama y el procedimiento aplicable al vehículo. La siguiente tabla resume las diferencias visuales y funcionales entre los cables eléctricos comunes, el par trenzado de comunicación CAN, los cables coaxiales y la fibra óptica. Estas características sirven como guía inicial; el color, la forma o la ubicación por sí solos no confirman la función del circuito.</p>
+     </div>
+     <div class="m4-table-wrap">
+      <table class="m4-comparison-table">
+       <thead>
+        <tr>
+         <th scope="col">Tipo de cable</th>
+         <th scope="col">Estructura e identificación</th>
+         <th scope="col">Uso y precauciones</th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">Cables eléctricos comunes</th>
+         <td>Uno o varios conductores de cobre, sólidos o multifilares, con aislamiento plástico. El color puede variar según el fabricante y la función.</td>
+         <td>Se utilizan para alimentación, tierra y señales. Identifique cada línea con el diagrama y las mediciones autorizadas; no asuma su función por el color.</td>
+        </tr>
+        <tr>
+         <th scope="row">Par trenzado CAN Bus</th>
+         <td>Dos conductores aislados trenzados entre sí, normalmente identificados en el circuito como CAN High (CAN-H) y CAN Low (CAN-L).</td>
+         <td>Transporta comunicación de datos entre módulos mediante señales diferenciales. No separe, corte, puentee ni pruebe sus conductores con métodos exploratorios; conserve el trenzado y consulte el diagrama.</td>
+        </tr>
+        <tr>
+         <th scope="row">Cable coaxial</th>
+         <td>Conductor central de cobre, aislante, malla o pantalla metálica y cubierta exterior. Suele ser más grueso y menos flexible que un cable eléctrico común; puede usar conectores específicos.</td>
+         <td>Se utiliza en señales de alta frecuencia, como vídeo de cámaras de reversa o antenas. Evite aplastarlo, doblarlo bruscamente, cortarlo o probarlo con una lámpara de línea.</td>
+        </tr>
+        <tr>
+         <th scope="row">Fibra óptica</th>
+         <td>Núcleo de vidrio o plástico que transmite luz, con revestimiento y capas de protección. No utiliza un conductor metálico para transmitir la señal.</td>
+         <td>Se emplea para comunicación óptica entre componentes. Es sensible a dobleces, daños y contaminación de conectores; no la corte ni realice pruebas eléctricas sobre ella.</td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Revise el estado general del arnés antes de intervenirlo. La presencia de conductores expuestos, empalmes o reparaciones anteriores exige identificar cada línea y comprobar que el trabajo previsto no altere otros circuitos. No utilice la apariencia del cable como única confirmación de su función.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_7.png" alt="Arnés de cables del vehículo con conductores expuestos y empalmes visibles." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>El cable coaxial y la fibra óptica tienen construcciones diferentes, aunque ambos pueden utilizarse para transmitir señales de comunicación. Antes de manipularlos, identifique su estructura y sus conectores; no realice cortes ni pruebas con el probador de línea.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m5_cable_coaxial_fibra_optica.webp" alt="Comparación de la estructura interna de un cable coaxial y uno de fibra óptica." loading="lazy" decoding="async"/>
+       <figcaption>Comparación de la estructura de un cable coaxial y uno de fibra óptica.</figcaption>
+      </figure>
+     </div>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon.png" alt=""/>
+      <div>
+       <strong>IMPORTANTE — SISTEMAS SRS Y AIRBAGS:</strong>
+       <p>Algunos arneses automotrices identifican los circuitos de activación de bolsas de aire mediante tubos protectores y conectores de color amarillo. Estos elementos son señales visuales de precaución. Identifique correctamente el circuito y no realice pruebas ni cortes que puedan afectar su funcionamiento.</p>
+      </div>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Los conectores amarillos y sus seguros asociados deben tratarse como componentes de sistemas de seguridad, incluidos los airbags. No desconecte, mida, corte ni pruebe estos circuitos sin el procedimiento específico del fabricante y la autorización correspondiente.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_9.png" alt="Conector eléctrico amarillo con seguro morado y conductores conectados." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Los pares de conductores trenzados pueden formar parte de redes de comunicación, como CAN, o de señales de sensores. Mantenga su configuración original y no los separe, corte ni utilice como punto de conexión sin identificar primero el circuito y consultar el diagrama correspondiente.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_10.png" alt="Conductores de distintos colores entrelazados, señalados con una flecha roja." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="warning-box">
+      <img class="warning-icon warning-icon--m5m6" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN:</strong>
+       <p>Antes de conectar, cortar o modificar un circuito, confirme su función mediante documentación y métodos de comprobación adecuados al sistema. Si no puede identificar con certeza el conductor, si la señal es desconocida, multiplexada o controlada electrónicamente, si no existe documentación suficiente o si la intervención puede afectar sistemas de seguridad, redes de comunicación o módulos electrónicos, deténgase y consulte al responsable técnico. No realice pruebas exploratorias en circuitos de airbags, CAN/LIN, fibra óptica, coaxiales ni salidas de módulos de control.</p>
+       <p>En vehículos híbridos o eléctricos, no intervenga cableado de alta tensión ni componentes de propulsión. Si el trabajo requiere acceder a esos sistemas o no puede distinguirse con certeza el circuito de baja tensión, deténgase y derive la evaluación a personal con experiencia en ese tipo de vehículo. No continúe sin orientación técnica verificada.</p>
+      </div>
+     </div>
+     <div class="back-to-top"><a href="#inicio-modulo">↑ Volver al inicio del módulo</a></div>
+    </div>
+
+    <button class="accordion" type="button">4.2. Orden e higiene</button>
+    <div class="panel" id="m4-orden-higiene">
+     <div class="text-block">
+      <p>El orden y la limpieza forman parte de la calidad de una instalación profesional. Mantenga una conducta ordenada durante todo el proceso para evitar que herramientas, materiales, residuos o suciedad afecten el interior o exterior del vehículo.</p>
+     </div>
+     <h3>4.2.1. Orden y limpieza durante la instalación</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Mantenga las manos limpias y utilice guantes adecuados cuando sea necesario para evitar manchas en tapicería, plásticos, techo, volante y otros componentes. Utilice protectores al trabajar sobre asientos, alfombras, paneles o superficies delicadas.</p>
+       <p>Mantenga las herramientas organizadas y evite colocarlas directamente sobre superficies que puedan rayarse o dañarse. No coloque tornillos, clips, conectores u otras piezas sobre los asientos, el tablero o superficies que puedan sufrir daños.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m4_higiene_orden1.png" alt="Primera imagen de la secuencia visual de orden e higiene durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Evite consumir alimentos, bebidas o cualquier sustancia que pueda derramarse dentro del vehículo durante el trabajo. Retire inmediatamente residuos de cable, cinta aislante, plástico, termocontráctil, empaques y demás materiales utilizados durante la instalación.</p>
+       <p>Guarde las piezas desmontadas y los materiales de trabajo en lugares destinados para ello. Mantenga despejadas las áreas de paso y no deje herramientas o componentes sueltos dentro del habitáculo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m4_higiene_orden2.png" alt="Segunda imagen de la secuencia visual de orden e higiene durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+
+     <h3>4.2.2. Limpieza al finalizar el trabajo</h3>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Una vez terminada la instalación y antes de entregar el vehículo, realice una inspección visual y limpie el área de trabajo. Retire todos los residuos generados durante la instalación, así como herramientas, tornillos, clips, cables y materiales que hayan quedado dentro del vehículo.</p>
+       <p>Revise el área donde estuvo estacionado el vehículo y retire los recortes o restos de cable generados durante la instalación. Limpie cualquier huella, polvo o suciedad provocada durante el trabajo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m4_higiene_orden3.png" alt="Tercera imagen de la secuencia visual de orden e higiene durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="m4-pair">
+      <div class="text-block">
+       <p>Revise especialmente el tablero, las puertas, los asientos, las alfombras, la consola y las zonas donde se hayan desmontado paneles. Retire restos de cinta adhesiva, adhesivos o materiales de protección que no formen parte de la instalación. Compruebe que los paneles y las superficies queden en condiciones similares a las encontradas antes de iniciar el trabajo.</p>
+       <p>Realice la limpieza con productos y métodos adecuados para cada superficie, evitando sustancias que puedan manchar, decolorar, deteriorar o dañar los materiales originales del vehículo.</p>
+      </div>
+      <figure class="img-container m4-figure" data-image-layout="static">
+       <img src="../assets/images/m4_higiene_orden4.png" alt="Cuarta imagen de la secuencia visual de orden e higiene durante la instalación." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="text-block">
+      <p><strong>Importante:</strong> El vehículo debe entregarse limpio, ordenado y libre de residuos derivados de la instalación. La responsabilidad del técnico no termina al comprobar el funcionamiento del GPS; también debe garantizar que el vehículo se devuelva en condiciones adecuadas de limpieza y presentación.</p>
+     </div>
+     <div class="back-to-top"><a href="#inicio-modulo">↑ Volver al inicio del módulo</a></div>
+    </div>
+
+    <button class="accordion" type="button">4.3. Verificación y entrega</button>
+    <div class="panel" id="m4-verificacion-entrega">
+     <div class="text-block">
+      <p>Antes de cerrar la instalación, compruebe el funcionamiento del dispositivo, la integridad de los componentes, la reinstalación de los paneles y la condición general del vehículo. Marque cada punto después de verificarlo. Las funciones condicionales solo se comprueban cuando forman parte del servicio instalado; registre como no aplicable o pendiente lo que corresponda. Una prueba obligatoria fallida o pendiente impide aceptar la instalación.</p>
+     </div>
+     <h3>4.3.1. Checklist único de verificación post-instalación</h3>
+     <div class="text-block" id="m4-checklist-postinstalacion">
+      <h4>Pruebas manuales</h4>
+      <ul class="post-install-checklist">
+       <li><span aria-hidden="true">☐</span> Alimentación positiva verificada de acuerdo con la documentación del modelo.</li>
+       <li><span aria-hidden="true">☐</span> Señal de ignición verificada: la entrada IGN cambia de estado conforme al funcionamiento del vehículo y a la configuración del GPS.</li>
+       <li><span aria-hidden="true">☐</span> Comunicación comprobada con el personal o la plataforma autorizada; el dispositivo transmite datos y aparece asociado al servicio correcto.</li>
+       <li><span aria-hidden="true">☐</span> Posicionamiento GNSS verificado mediante una ubicación válida y comparado con la posición real del vehículo. Considere las condiciones de recepción; los indicadores LED por sí solos no confirman la ubicación.</li>
+       <li><span aria-hidden="true">☐</span> Función de bloqueo o inmovilización comprobada cuando esté instalada y exista un procedimiento específico autorizado. Nunca realice pruebas con el vehículo en movimiento.</li>
+       <li><span aria-hidden="true">☐</span> Apertura de seguros comprobada cuando la función esté instalada y sea compatible con el sistema del vehículo.</li>
+       <li><span aria-hidden="true">☐</span> Botón de pánico comprobado cuando forme parte del servicio; confirme que la activación se recibe en el sistema de monitoreo.</li>
+       <li><span aria-hidden="true">☐</span> Micrófono, parlante, buzzer, sensores y otros accesorios comprobados según las funciones admitidas por el modelo y su configuración. No asuma capacidades que no estén documentadas.</li>
+      </ul>
+
+      <h4>Dispositivo, componentes y puesta en marcha</h4>
+      <ul class="post-install-checklist">
+       <li><span aria-hidden="true">☐</span> Unidad GPS ubicada conforme al procedimiento aprobado, firmemente asegurada y accesible para futuras labores de diagnóstico.</li>
+       <li><span aria-hidden="true">☐</span> La ubicación no deforma ni presiona paneles, alfombras o tapicería y evita zonas de despliegue de airbags y otros sistemas de seguridad.</li>
+       <li><span aria-hidden="true">☐</span> Arnés correctamente conectado, protegido y sujeto, sin tensión ni conectores forzados.</li>
+       <li><span aria-hidden="true">☐</span> Relés y componentes adicionales correctamente instalados, protegidos y asegurados contra golpes, humedad y calor excesivo.</li>
+       <li><span aria-hidden="true">☐</span> Ningún componente interfiere con piezas móviles, ventilación, mecanismos, controles ni funciones del vehículo.</li>
+       <li><span aria-hidden="true">☐</span> Indicadores de estado del GPS verificados según la documentación del modelo y la configuración del servicio; no se aplica una secuencia universal de luces.</li>
+       <li><span aria-hidden="true">☐</span> Cuando el procedimiento del modelo lo indique, la conexión se realizó con el vehículo apagado; el conector quedó completamente insertado y asegurado.</li>
+       <li><span aria-hidden="true">☐</span> La unidad completó el proceso de inicio y estableció comunicación antes de continuar con las pruebas. Si no alcanza el estado esperado, la incidencia quedó registrada para diagnóstico o revisión con Monitoreo.</li>
+      </ul>
+
+      <h4>Recorrido y protección del arnés</h4>
+      <ul class="post-install-checklist">
+       <li><span aria-hidden="true">☐</span> El tendido sigue, cuando el diseño lo permite, rutas similares a las del cableado original.</li>
+       <li><span aria-hidden="true">☐</span> El arnés está alejado de bordes metálicos, esquinas, bisagras, rieles de asiento, pedales, dirección, palanca de cambios, puertas y otros puntos móviles o de aplastamiento.</li>
+       <li><span aria-hidden="true">☐</span> Los cables no quedan tensos, doblados de forma forzada ni expuestos a rozamiento; las fijaciones evitan vibraciones y desplazamientos.</li>
+       <li><span aria-hidden="true">☐</span> La unidad, los empalmes y los conectores están protegidos sin presión excesiva. El encintado no tira de los cables, desplaza terminales o pines ni acumula material que deforme paneles o impida su montaje.</li>
+      </ul>
+
+      <h4>Reinstalación e inspección de paneles</h4>
+      <ul class="post-install-checklist">
+       <li><span aria-hidden="true">☐</span> Todos los paneles plásticos retirados fueron reinstalados en su posición original.</li>
+       <li><span aria-hidden="true">☐</span> Clips, grapas, pines, seguros y tornillos fueron colocados en sus posiciones correspondientes.</li>
+       <li><span aria-hidden="true">☐</span> Los conectores y componentes desconectados durante el desmontaje fueron reconectados y verificados.</li>
+       <li><span aria-hidden="true">☐</span> El arnés no quedó atrapado, aplastado ni rozando detrás de los paneles.</li>
+       <li><span aria-hidden="true">☐</span> Los paneles encajan correctamente, sin deformaciones, traslapes ni presión sobre la unidad o el cableado; no existen paneles flojos, separados o mal alineados.</li>
+       <li><span aria-hidden="true">☐</span> No existen rayones, abolladuras, fisuras, fracturas ni marcas provocadas durante el desmontaje.</li>
+       <li><span aria-hidden="true">☐</span> No quedan espacios o separaciones anormales; no hay piezas con movimientos, ruidos o vibraciones anormales.</li>
+       <li><span aria-hidden="true">☐</span> Los mecanismos de asientos, puertas, dirección, pedales y controles conservan su recorrido libre.</li>
+       <li><span aria-hidden="true">☐</span> Todos los componentes que fueron desconectados funcionan correctamente.</li>
+      </ul>
+
+      <h4>Orden e higiene</h4>
+      <ul class="post-install-checklist">
+       <li><span aria-hidden="true">☐</span> Se completó la sección 4.2 y se confirmó que el vehículo y el área de trabajo quedan limpios, ordenados y libres de herramientas, piezas y residuos.</li>
+      </ul>
+     </div>
+
+     <h3>4.3.2. Pruebas con el Centro de Monitoreo</h3>
+     <div class="text-block">
+      <p>Una vez completadas las pruebas manuales y la documentación de la instalación, coordine con el Centro de Monitoreo la validación del dispositivo y de las funciones instaladas desde la plataforma. Esta etapa complementa las comprobaciones manuales; no las sustituye.</p>
+      <ol>
+       <li>Complete la Orden de Trabajo y los formularios correspondientes. Registre el tipo de trabajo y servicio, el identificador del equipo (IMEI y SIM cuando corresponda), las funciones instaladas, el lugar donde se realizó el trabajo y las observaciones relevantes. Los datos deben coincidir con lo instalado y verificado en el vehículo.</li>
+       <li>Envíe al Centro de Monitoreo, mediante el canal autorizado, la solicitud de pruebas junto con las evidencias requeridas y un resumen claro de la instalación. Comparta la información únicamente con los destinatarios que correspondan según el proceso vigente.</li>
+       <li>Espere la confirmación de recepción de la información y las evidencias. Después, coordine con el oficial de monitoreo el inicio de las pruebas y permanezca disponible junto al vehículo durante la validación.</li>
+       <li>Siga las indicaciones del oficial para comprobar la ubicación reportada y la respuesta de las funciones que realmente forman parte del servicio instalado. Realice acciones en el vehículo únicamente cuando sean solicitadas y estén contempladas en un procedimiento autorizado.</li>
+       <li>Las pruebas de bloqueo o apagado remoto requieren un procedimiento autorizado y validado para el vehículo y el servicio. No improvise cortes, puentes ni intervenciones eléctricas, y no realice pruebas de inmovilización con el vehículo en movimiento.</li>
+       <li>Cuando existan periféricos o accesorios, participe únicamente en las comprobaciones correspondientes al equipo instalado y a las funciones admitidas por su configuración. No dé por confirmada una capacidad que no haya sido verificada.</li>
+      </ol>
+      <p>Para la prueba de ubicación, comunique por el canal autorizado la posición física del vehículo y uno o más puntos de referencia cercanos, de manera que el oficial pueda compararlos con la ubicación reportada por la plataforma. No envíe ubicaciones ni datos identificables por canales no autorizados.</p>
+     </div>
+
+     <h3>4.3.3. Modelo de mensaje para solicitar las pruebas</h3>
+     <div class="text-block">
+      <p>Utilice un mensaje breve que permita a Monitoreo identificar el trabajo y preparar las pruebas. Complete únicamente los datos que correspondan a la Orden de Trabajo:</p>
+      <blockquote>
+       <p>Buenos días/tardes. Solicito apoyo para realizar las pruebas de [instalación / revisión / reinstalación] del servicio [Tracklink / ControlCar].</p>
+       <p>Funciones instaladas: [bloqueo, apertura, botón de pánico, antena, micrófono, parlante u otras].</p>
+       <p>Lugar de trabajo: [instalaciones / plantel del cliente / agencia / otro].</p>
+       <p>Consideraciones: [observaciones relevantes para las pruebas]. Adjunto la evidencia requerida por el canal autorizado.</p>
+      </blockquote>
+      <p>El mensaje debe coincidir con las funciones realmente instaladas y con la documentación de la Orden de Trabajo. No incluya identificadores sensibles ni fotografías fuera del sistema o canal corporativo autorizado.</p>
+     </div>
+
+     <h3>4.3.4. Registro fotográfico según el servicio</h3>
+     <div class="text-block">
+      <p>El registro fotográfico debe corresponder al servicio contratado y al formulario vigente. Los requisitos varían según el servicio:</p>
+      <p>Cuando corresponda al procedimiento y al servicio, documente también las conexiones de <strong>toma de energía, corte de motor y tierra de chasis</strong>. Registre únicamente las intervenciones realmente realizadas y utilice el formulario vigente.</p>
+      <p><strong>Servicio Tracklink</strong></p>
+      <ul>
+       <li>Identificación física del vehículo (chasis).</li>
+       <li>Ambos lados del dispositivo, de forma que el personal autorizado pueda comprobar los identificadores IMEI y SIM.</li>
+       <li>Comprobación del botón de pánico y su registro en el formulario de servicio.</li>
+       <li>Formulario de Tracklink completado con los datos reales de la instalación.</li>
+      </ul>
+      <p><strong>Servicio ControlCar</strong></p>
+      <ul>
+       <li>Identificación física del vehículo, vista general exterior y lectura del odómetro.</li>
+       <li>Datos de la orden de instalación y formulario de ControlCar completado.</li>
+       <li>Ambos lados del dispositivo para comprobar los identificadores IMEI y SIM.</li>
+       <li>Evidencia de las conexiones eléctricas y registro interno de la instalación, según el procedimiento autorizado.</li>
+      </ul>
+      <p><strong>Protección de las evidencias:</strong> tome fotografías claras y enfocadas, limitadas a lo necesario para documentar el servicio. Los identificadores del equipo, formularios, datos del cliente y cualquier imagen que revele la ubicación precisa del dispositivo o de un botón de pánico deben enviarse exclusivamente por los canales internos autorizados y almacenarse con acceso restringido. No publique estas fotografías en repositorios, páginas web, grupos abiertos ni materiales de difusión. Si el procedimiento exige documentar una ubicación sensible, conserve esa evidencia únicamente en el sistema interno aprobado.</p>
+      <p>Antes de cerrar el trabajo, confirme que las fotografías y los formularios correspondan al vehículo, al dispositivo y a las funciones realmente instaladas. No sustituya los formatos vigentes por capturas o plantillas improvisadas.</p>
+     </div>
+
+     <h3>4.3.5. Criterio de aceptación y cierre</h3>
+     <div class="text-block">
+      <p>Una instalación se considera «en norma» únicamente cuando todos los puntos aplicables del checklist se han verificado satisfactoriamente, las pruebas con Monitoreo que correspondan han concluido y la documentación y evidencias están completas. Las funciones no instaladas deben identificarse como no aplicables, no quedar sin resultado.</p>
+      <p>Si alguna prueba obligatoria presenta una falla o permanece pendiente, informe al oficial de monitoreo y registre la incidencia en la Orden de Trabajo. La instalación no debe declararse «en norma» ni cerrarse como aprobada mientras exista una prueba obligatoria sin verificar, una falla sin corregir, un daño al vehículo o documentación incompleta. Cualquier cierre administrativo excepcional debe ser autorizado por el responsable correspondiente, quedar identificado como pendiente y no presentarse como aceptación técnica.</p>
+      <p><strong>Condición de aceptación:</strong> cualquier incumplimiento de seguridad, conexión incorrecta, componente suelto, cableado inseguro, daño físico, prueba obligatoria pendiente o documentación incompleta debe corregirse y verificarse antes de emitir la aceptación técnica y cerrar el trabajo.</p>
+     </div>
+     <div class="warning-box">
+      <img class="warning-icon" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <strong>IMPORTANTE:</strong>
+       <p>Si no dispone de la documentación del dispositivo y del periférico para la variante exacta, no realice conexiones por aproximación. Detenga la intervención y consulte al responsable técnico.</p>
+      </div>
+     </div>
+     <div class="back-to-top"><a href="#inicio-modulo">↑ Volver al inicio del módulo</a></div>
+    </div>
+   </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>
