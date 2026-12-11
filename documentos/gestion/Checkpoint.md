@@ -11,7 +11,7 @@
 - **Validación estática:** PASS — M5 283/283 etiquetas; M8 287/287; CSS balanceado; temas en M8 y ausentes en M5; imágenes en las posiciones previstas.
 - **Code Review estático:** PASS. **QA visual navegador:** pendiente.
 - **Fuente original específica M5/M8:** no localizada en la biblioteca accesible; no se declara cotejo documental externo.
-- **Estado:** implementación registrada; limpiar respaldos temporales tras revisión final. `main` sin cambios.
+- **Estado:** implementación registrada; respaldos temporales comparados y eliminados tras revisión final. `main` sin cambios.
 
 ## Continuidad — MAN-M4-ORDEN-001 (2026-12-10)
 - **Repositorio:** `infogpstech/Manual`.
