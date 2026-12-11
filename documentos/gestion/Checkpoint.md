@@ -243,3 +243,16 @@
 - **Code Review estático:** PASS, sin bloqueantes. Inspección visual real en navegador pendiente; no se declara aprobación visual.
 - **Commit:** `d9a8106396dbea19774d1310b10b346d9fd163a6`.
 - **Siguiente paso:** continuar con la siguiente instrucción de organización del módulo 4.
+
+
+## Continuidad — MAN-M4-IMAGE-PLACEMENT-002 (2026-12-11)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificaciones.
+- Archivo modificado: `modulos/modulo4.html`.
+- §4.1.3: párrafos tercero y cuarto agrupados en el bloque de texto que comparte espacio horizontal con `m2_i_medidas_de_seguridad_3.png`.
+- §4.1.4: `m2_prevencion_bateria_1.webp` acompaña al primer párrafo; `m2_prevencion_de_testigos_1_.webp` se ubica a la derecha del bloque con la lista no ordenada.
+- §4.1.5: `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png` comparten contenedor horizontal debajo del párrafo de protección de superficies. Las demás imágenes de §4.1.5 permanecen sin cambios de orden o asociación.
+- Numeración secuencial: 4.1.1 Información del vehículo y planificación; 4.1.2 Preparación del área de trabajo; 4.1.3 Protección personal y vestimenta; 4.1.4 Precauciones; 4.1.5 Prevención de cortocircuitos y uso de herramientas; 4.1.6 Identificación de cables especiales y circuitos sensibles.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-002/modulo4.html.bak` (blob `e300fb2349d744e04cfb9ab56c163b27e8f3321d`).
+- Validación estática: PASS — 22 referencias originales, 24 finales, ninguna eliminada; dos nuevas referencias verificadas en el repositorio; imágenes 3, 4 y 6 presentes una vez; `div` y `figure` balanceados; seis subtemas en secuencia.
+- Code Review estático: PASS. Inspección visual real en navegador pendiente.
+- Commits: auditoría inicial `d7fa9fc8fa4d0690ce757d7198008fe0b765bff8`; distribución `ebf42c4fedc350214ef50d568ca7c2a6bbdc8ba7`; numeración `147bbb03eead159ea1bb9a986daecf037d5580e3`; cierre de auditoría y registros en curso.
