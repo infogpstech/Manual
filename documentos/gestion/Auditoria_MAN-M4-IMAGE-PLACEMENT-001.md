@@ -26,3 +26,16 @@ En §4.1.3 «Protección personal y vestimenta», la figura m2_tecnicas_de_preve
 - Confirmar orden DOM: primer párrafo a la izquierda y figura de prevención a la derecha; el texto sobre guantes permanece asociado a su figura.
 - Confirmar balance de etiquetas y ausencia de cambios fuera del bloque objetivo.
 - Code Review estático focalizado. No declarar inspección visual de navegador si no se ejecuta render real.
+
+
+## Implementación y revisión estática — 2026-12-11
+
+- Respaldo exacto previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-001/modulo4.html.bak`.
+- `modulos/modulo4.html`: la imagen `m2_tecnicas_de_prevencion_de_accidentes_1.png` ahora es el elemento de la columna derecha de una composición `.m4-pair`, frente al párrafo sobre pantalones de mezclilla y objetos en los bolsillos.
+- El párrafo siguiente sobre guantes, gabacha u overol se separó en una segunda composición y conserva a su derecha la imagen `m2_i_medidas_de_seguridad_2.png`.
+- No se modificaron textos, rutas, atributos de las imágenes ni estilos. Las referencias de imagen del módulo son idénticas antes/después, incluyendo orden y cantidad.
+- Validación estática: PASS — imagen solicitada presente una vez; imagen de guantes presente una vez; balance de etiquetas `div` y `figure`; estructura anidada anterior eliminada.
+- Code Review estático: PASS — el cambio se limita al bloque 4.1.3; sin problemas bloqueantes ni cambios ajenos al alcance.
+- Validación visual en navegador: pendiente; no se declara aprobación visual.
+- Commit de implementación: `d9a8106396dbea19774d1310b10b346d9fd163a6`.
+- `main` permanece sin modificaciones.
