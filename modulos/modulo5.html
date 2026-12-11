@@ -173,78 +173,64 @@
 <button class="accordion" type="button">5.2. Configuración del relé</button>
      <div class="panel" id="m5-relay-config">
 
-      <p>Un relay de 5 pines es un interruptor eléctrico controlado por una señal, que permite abrir o cerrar circuitos de manera remota. Es ideal para el corte de ignición o alimentación eléctrica de la bomba de combustible en sistemas de seguridad de vehículos, ya que permite apagar el vehículo e impedir que se encienda hasta que se desactive el relay. </p>
+      <div class="m5-relay-intro-layout">
+        <div class="m5-relay-intro-copy">
+         <p>Un relay de 5 pines es un interruptor eléctrico controlado por una señal, que permite abrir o cerrar circuitos de manera remota. Es ideal para el corte de ignición o alimentación eléctrica de la bomba de combustible en sistemas de seguridad de vehículos, ya que permite apagar el vehículo e impedir que se encienda hasta que se desactive el relay.</p>
+        </div>
+        <figure class="img-container m5-relay-intro-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_1.png" alt="Relé automotriz Bosch con numeración y diagrama de sus terminales impreso en la carcasa." loading="lazy" decoding="async"/>
+        </figure>
+       </div>
 
+       <h2>Funcionamiento del relé de 5 pines</h2>
+       <p>El relé es un interruptor electromecánico fundamental para el corte de ignición. Su funcionamiento se basa en una bobina que, al ser energizada, genera un campo magnético que mueve un contacto físico.</p>
+       <div class="m5-relay-pin-layout">
+        <figure class="img-container m5-relay-pin-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_2.png" alt="Vista inferior de un relé con las terminales 30, 85, 86, 87 y 87a identificadas." loading="lazy" decoding="async"/>
+        </figure>
+        <div class="m5-relay-pin-table-wrap">
+         <table class="m5-relay-pin-table">
+          <caption>Función y funcionamiento de los terminales del relé de cinco pines</caption>
+          <thead>
+           <tr><th scope="col">Pin</th><th scope="col">Función</th><th scope="col">Funcionamiento</th></tr>
+          </thead>
+          <tbody>
+           <tr><th scope="row">85</th><td>Extremo de la bobina.</td><td>En una instalación estándar, se conecta a una señal positiva de 12 V para alimentar la bobina.</td></tr>
+           <tr><th scope="row">86</th><td>Extremo de la bobina.</td><td>Se conecta a la salida de bloqueo del GPS (pulso negativo). Al activarse el bloqueo desde la plataforma, la bobina se energiza.</td></tr>
+           <tr><th scope="row">30</th><td>Común.</td><td>Es el punto de entrada de la señal que se desea interrumpir. Se conecta al extremo del cable de ignición que proviene del llavín.</td></tr>
+           <tr><th scope="row">87a</th><td>Normalmente cerrado (NC).</td><td>En reposo, el pin 30 está conectado internamente al 87a. Aquí se conecta el cable que continúa hacia el sistema de encendido. Al activarse el relé, esta conexión se abre y corta el flujo eléctrico.</td></tr>
+           <tr><th scope="row">87</th><td>Normalmente abierto (NO).</td><td>Se utiliza en aplicaciones donde se desea activar un componente, como una sirena o luces, cuando el bloqueo está activo.</td></tr>
+          </tbody>
+         </table>
+        </div>
+       </div>
+       <p class="m5-relay-pin-note"><strong>Nota:</strong> La disposición y polaridad de la bobina pueden variar según el modelo. Verifique el diagrama impreso por el fabricante antes de conectar los pines; no asuma una polaridad universal.</p>
 
-     <h2>Descripción de los Pines</h2>
-      <ul>
-       <li>Pin 30: Entrada de corriente. Es el pin al que normalmente se conecta el suministro de corriente que se desea controlar.</li>
-       <li>Pin 87: Salida normalmente abierta (NO). Cuando el relay está activado, este pin se conecta al pin 30, permitiendo el paso de corriente.</li>
-       <li>Pin 87a: Salida normalmente cerrada (NC). Cuando el relay está desactivado, este pin está conectado al pin 30, permitiendo el flujo de corriente por defecto.</li>
-       <li>Pin 85 y 86: extremos de la bobina. En configuraciones convencionales pueden tener polaridad definida, pero debe verificarse el diagrama impreso del fabricante del relé antes de conectarlos; no asumir una polaridad universal.</li>
-      </ul>
-      <h2>
-       Funcionamiento del relé de 5 pines
-      </h2>
-      <p>
-       El relé es un interruptor electromecánico fundamental para el corte de ignición. Su funcionamiento se basa en una bobina que, al ser energizada, genera un campo magnético que mueve un contacto físico.
-      </p>
-      <ul>
-       <li>
-        <strong>
-         Pin 85 y 86:
-        </strong>
-        Corresponden a los extremos de la bobina. En una instalación estándar, el pin 85 se conecta a una señal positiva (12V) y el 86 a la salida de bloqueo del GPS (pulso negativo). Al activarse el bloqueo desde la plataforma, la bobina se energiza.
-       </li>
-       <li>
-        <strong>
-         Pin 30 (Común):
-        </strong>
-        Es el punto de entrada de la señal que deseamos interrumpir. Debe conectarse al extremo del cable de ignición que proviene del llavín.
-       </li>
-       <li>
-        <strong>
-         Pin 87a (Normalmente Cerrado - NC):
-        </strong>
-        En reposo, el pin 30 está conectado internamente al 87a. Aquí se conecta el cable que continúa hacia el sistema de encendido del motor. Al activarse el relé, esta conexión se abre, cortando el flujo eléctrico y apagando el vehículo.
-       </li>
-       <li>
-        <strong>
-         Pin 87 (Normalmente Abierto - NO):
-        </strong>
-        Se utiliza para aplicaciones donde se desea activar un componente (como una sirena o luces) cuando el bloqueo está activo.
-       </li>
-      </ul>
-     <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: identificación y componentes de relés" tabindex="0">
-<div class="img-container">
-      <img src="../assets/images/m2_configuracion_del_relee_1.png" alt="Relé automotriz Bosch con numeración y diagrama de sus terminales impreso en la carcasa."/>
-     </div>
-     <div class="img-container">
-      <img src="../assets/images/m2_configuracion_del_relee_2.png" alt="Vista inferior de un relé con las terminales 30, 85, 86, 87 y 87a identificadas."/>
-     </div>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_carcasa_sellada.png" alt="Relé automotriz de carcasa sellada, mostrado en la sección fuente sobre relés de 12 V o 24 V." loading="lazy" decoding="async"/><figcaption>Relé de carcasa sellada. Confirme la tensión nominal y la disposición de terminales en el marcado del componente.</figcaption></figure>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Dos relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el marcado y el diagrama del relé específico.</figcaption></figure>
-</div>
-<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
+            <figure class="img-container m7-source-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Dos relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el marcado y el diagrama del relé específico.</figcaption></figure>
+
      <div class="text-block">
       <h2>Configuración básica para corte de ignición</h2>
       <p>La siguiente configuración corresponde al procedimiento general y se utiliza en muchos vehículos cuya arquitectura eléctrica coincide con este esquema. Puede emplearse para interrumpir la alimentación de ignición o de la bomba de combustible, siempre que el circuito y el tipo de señal hayan sido identificados para el vehículo atendido. No debe asumirse como una conexión universal: existen modelos que requieren una configuración distinta, como el caso particular de la Mitsubishi L200 GL 2025 con encendido de llave que se explica más adelante.</p>
-      <ol>
+      <div class="m5-relay-basic-layout">
+        <div class="m5-relay-basic-copy">
+         <ol>
        <li><strong>Pin 30:</strong> se conecta a la línea de alimentación de ignición del vehículo o de la bomba de combustible. Es la entrada de corriente al relé.</li>
        <li><strong>Pin 87a:</strong> se conecta al circuito de ignición del vehículo, por ejemplo, a la línea que lleva la corriente al encendido. Con el relé desactivado, la corriente fluye de 30 a 87a y el vehículo puede arrancar normalmente.</li>
        <li><strong>Pin 87:</strong> se deja desconectado o se utiliza para una función adicional cuando el diseño lo requiera. En esta configuración no se necesita para realizar el corte.</li>
        <li><strong>Pin 85:</strong> en el esquema general se realiza un puente con el pin 30 para alimentar la bobina. También se contempla conectar en este punto la señal de ignición (cable blanco), según la configuración del arnés y del equipo.</li>
        <li><strong>Pin 86:</strong> se utiliza como activador y recibe la salida negativa del GPS. Como ejemplos se identifican el cable azul del GV300 y el cable verde del GV58LAU; confirmar siempre el modelo y el diagrama del dispositivo instalado.</li>
       </ol>
-      <div class="img-container">
-       <img src="../assets/images/m2_configuracion_del_relee_3.png" alt="Diagrama de la configuración general del relé para corte de ignición, con terminales 30, 85, 86, 87 y 87a." loading="lazy" decoding="async"/>
-      </div>
-     <div class="text-block">
-      <div class="warning-box">
+        </div>
+        <figure class="img-container m5-relay-basic-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_3.png" alt="Diagrama de la configuración general del relé para corte de ignición, con terminales 30, 85, 86, 87 y 87a." loading="lazy" decoding="async"/>
+        </figure>
+       </div>
+      <div class="warning-box m5-relay-warning">
       <img class="warning-icon warning-icon--m7" src="../assets/images/warning_icon1.png" alt=""/>
       <div>
        <p><strong>Advertencia técnica:</strong> Este esquema de relé de cinco pines es ilustrativo y no debe aplicarse como conexión universal. Antes de intervenir, confirmar el diagrama del fabricante y la validación técnica para la marca, modelo y año. No intervenir circuitos de frenos, dirección, airbags, sistemas de seguridad o alto voltaje. Si no se identifica con certeza el circuito o existe riesgo para un sistema crítico, detener el trabajo y escalar al responsable técnico.</p>
        </div>
+      </div>
       <h3>Funcionamiento de la configuración general</h3>
       <ol>
        <li><strong>Relé desactivado:</strong> el pin 30 mantiene continuidad eléctrica con el pin 87a. La corriente llega a la línea de ignición y el sistema opera con normalidad.</li>
