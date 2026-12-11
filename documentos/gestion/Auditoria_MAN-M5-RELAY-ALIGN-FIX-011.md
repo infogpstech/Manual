@@ -31,3 +31,6 @@ Comparar el CSS contra su respaldo, comprobar selectores y media queries, verifi
 - QA visual en navegador: no disponible en esta ejecución; no se declara inspección visual real.
 - Los respaldos permanecen temporalmente para la comparación final y se retirarán después de la revisión.
 - `main` permanece sin cambios.
+
+- Ajuste de revisión responsive: el reflujo a una columna se amplió a tablet y pantallas estrechas hasta 1100 px, con altura común `clamp(72px,15vw,160px)`; en móvil se conserva altura común `clamp(72px,23vw,160px)`. Esto evita que las dos columnas de detalle reduzcan el alto efectivo por falta de ancho.
+- Revisión final estática: braces=PASS; sharedDesktopHeight=PASS; sharedTabletHeight=PASS; sharedMobileHeight=PASS; tabletLayoutAt1100=PASS; detailStacked=PASS; htmlUnchanged=PASS; refsPresent=PASS; noObsolete40vh=PASS.
