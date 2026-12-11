@@ -49,4 +49,4 @@ Se consultaron `NORMAS_DESARROLLO.md`, `README.txt` y CONTEXT-001. Se buscó doc
 - QA visual en navegador: pendiente; no se declara inspección visual real en móvil/escritorio.
 
 ## Estado
-Implementación, comparación con respaldos, validación estática, Code Review y registro completados. Los respaldos temporales se eliminarán después de esta revisión, conforme a la norma de limpieza.
+Implementación, comparación con respaldos, validación estática, Code Review y registro completados. Los respaldos temporales se compararon con los archivos finales y se eliminaron después del Code Review, conforme a la norma de limpieza.
