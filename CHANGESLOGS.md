@@ -793,3 +793,13 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-TABLE-IMAGES-001.md`.
 - Commit HTML: `abb3c3d2ac639bc83aac14e69dda9530f26fa11f`.
 - `main` permanece sin cambios.
+
+## 2026-12-11 — MAN-M4-CHECKLIST-POSTINSTALL-001
+- `modulos/modulo4.html`, §4.3.1: se eliminaron referencias circulares y condicionales imprecisos; se estandarizaron «Central de Monitoreo», «Orden de Trabajo» y «catálogo de cortes de GPSpedia».
+- Se mantuvo la verificación GNSS y se precisaron las pruebas de alimentación, IGN, comunicación, bloqueo, apertura de seguros, botón de pánico y periféricos.
+- Se consolidaron los puntos redundantes de ajuste de paneles, ruidos/vibraciones y reconexión/operatividad. La limpieza final ahora describe directamente el resultado esperado, sin remitir a §4.2.
+- Se conservaron los cinco grupos del checklist y el contenido de las demás secciones del módulo. No se modificaron estilos, scripts, otros módulos ni `main`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-CHECKLIST-POSTINSTALL-001.md`.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CHECKLIST-POSTINSTALL-001/modulo4.html.bak`.
+- Commit HTML: `b2ee1c148936fc0ef54249c590e938fd8864922f`.
+- Validación estática y Code Review pendientes de ejecución.
