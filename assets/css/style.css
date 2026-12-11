@@ -1494,3 +1494,30 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  }
  .m3-reception-step>.m3-reception-photo img{max-height:220px}
 }
+
+
+/* MAN-M5-IMG-REL-001 — figuras de conexiones y cableado al 80%, sin recorte */
+.m5-module .m5-wide-figure{
+ width:80%;
+ max-width:100%;
+ margin:18px auto;
+}
+.m5-module .m5-wide-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:none;
+ object-fit:contain;
+ margin:0 auto;
+}
+@media(max-width:700px){
+ .m5-module .m5-wide-figure{
+  width:80%;
+  max-width:100%;
+ }
+ .m5-module .m5-wide-figure img{
+  width:100%;
+  height:auto;
+ }
+}
