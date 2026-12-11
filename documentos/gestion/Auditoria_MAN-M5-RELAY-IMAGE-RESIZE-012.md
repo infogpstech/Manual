@@ -44,3 +44,12 @@ Comparar el CSS con su respaldo; comprobar las tres alturas responsive y el mism
 - La altura de imagen se controla mediante una variable CSS responsiva compartida. Cada contenedor reserva además 4rem para el pie de foto.
 - Las alturas de imagen se mantienen: escritorio clamp(64.8px,20.7vw,225px); tablet clamp(64.8px,13.5vw,144px); móvil clamp(64.8px,20.7vw,144px). La altura total del contenedor es la altura de imagen más 4rem.
 - Se conserva la proporción mediante width:auto, max-width:100% y object-fit:contain. No se modifica el HTML ni se eliminan recursos. QA visual en navegador pendiente.
+
+
+## Retirada solicitada — MAN-M5-REMOVE-MOTO-IMAGE-014 (2026-12-11)
+- El usuario reiteró expresamente que la imagen `m2_empalmes_2.png` debía retirarse del manual web.
+- Se eliminó únicamente el bloque `figure` que mostraba esa fotografía en `modulos/modulo5.html` (antes líneas 304–307).
+- Se conserva intacto el archivo original `assets/images/m2_empalmes_2.png` y la fuente documental. La imagen deja de mostrarse en el módulo web, sin borrar el recurso fuente.
+- Se mantiene el diagrama `m2_empalmes_1.png` y el resto del contenido de la sección.
+- Esta retirada se registra como excepción solicitada expresamente por el usuario a la regla de conservación de imágenes originales. La autorización no implica borrar el recurso del repositorio.
+- Validación posterior: comprobar ausencia de la referencia en el HTML, integridad de las etiquetas y que las imágenes/diagramas restantes sigan presentes. QA visual en navegador pendiente.
