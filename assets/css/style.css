@@ -1776,35 +1776,50 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 }
 
 
-/* MAN-M5-RELAY-IMAGE-RESIZE-012 — reducción del 10 % y altura común para ProLink/GV58LAU */
+/* MAN-M5-RELAY-IMAGE-RESIZE-012 — reducción del 10 % y altura común para imágenes y contenedores ProLink/GV58LAU */
+.m5-module{
+ --m5-relay-image-height:clamp(64.8px,20.7vw,225px);
+ --m5-relay-caption-space:4rem;
+}
+.m5-module .m5-relay-voltage-figure,
+.m5-module .m5-gv58-main-figure,
+.m5-module .m5-gv58-detail-figure{
+ display:grid;
+ grid-template-rows:var(--m5-relay-image-height) minmax(0,1fr);
+ height:calc(var(--m5-relay-image-height) + var(--m5-relay-caption-space));
+ box-sizing:border-box;
+ min-width:0;
+}
 .m5-module .m5-relay-voltage-figure img,
 .m5-module .m5-gv58-main-figure img,
 .m5-module .m5-gv58-detail-figure img{
  display:block;
  width:auto;
  max-width:100%;
- height:clamp(64.8px,20.7vw,225px);
+ height:var(--m5-relay-image-height);
  max-height:none;
  margin:0 auto;
  object-fit:contain;
+}
+.m5-module .m5-relay-voltage-figure figcaption,
+.m5-module .m5-gv58-main-figure figcaption,
+.m5-module .m5-gv58-detail-figure figcaption{
+ min-width:0;
+ margin:8px 0 0;
 }
 /* El encabezado de configuración especial se presenta encima del grupo de imágenes. */
 .m5-module .m5-special-images h2{
  margin:0 0 8px;
 }
 @media(max-width:1100px){
+ .m5-module{--m5-relay-image-height:clamp(64.8px,13.5vw,144px)}
  .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(120px,40%)}
  .m5-module .m5-gv58-intro-layout{grid-template-columns:minmax(0,1fr);gap:10px}
  .m5-module .m5-gv58-main-figure{width:100%;max-width:100%}
  .m5-module .m5-gv58-detail-grid{grid-template-columns:minmax(0,1fr);gap:12px}
- .m5-module .m5-relay-voltage-figure img,
- .m5-module .m5-gv58-main-figure img,
- .m5-module .m5-gv58-detail-figure img{height:clamp(64.8px,13.5vw,144px)}
 }
 @media(max-width:700px){
+ .m5-module{--m5-relay-image-height:clamp(64.8px,20.7vw,144px)}
  .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(100px,34%)}
- .m5-module .m5-relay-voltage-figure img,
- .m5-module .m5-gv58-main-figure img,
- .m5-module .m5-gv58-detail-figure img{height:clamp(64.8px,20.7vw,144px)}
  .m5-module .m5-special-images h2{font-size:1.15rem}
 }
