@@ -292,3 +292,13 @@
 - Respaldo exacto: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-IMAGE-RESTORE-002.md`.
 - Validación estática y Code Review: PASS — imágenes 4 y 6 una sola vez, en orden y dentro de `.m4-image-row` en §4.1.5; introducción independiente en §4.1.6; tabla, advertencias y secciones posteriores conservadas; cero desajustes HTML. Inspección visual en navegador pendiente.
+
+
+## Continuidad — MAN-M4-TABLE-IMAGES-001 (2026-12-11)
+- §4.1.5: `m2_prevencion_de_corto_circuito_6.png` queda a la izquierda y `m2_prevencion_de_corto_circuito_4.png` a la derecha, compartiendo `.m4-image-row`. La fila conserva dos columnas en móvil.
+- Tabla §4.1.6: se añadieron imágenes bajo el nombre de cada tipo de cable en la primera columna: circuito común, CAN Bus, coaxial y fibra óptica.
+- Los cuatro archivos de imagen fueron verificados en `assets/images/` de esta rama antes de insertarlos.
+- Respaldo exacto: `documentos/gestion/respaldos/MAN-M4-TABLE-IMAGES-001/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-TABLE-IMAGES-001.md`.
+- Commit HTML: `abb3c3d2ac639bc83aac14e69dda9530f26fa11f`.
+- Validación estática y Code Review: PASS — orden y posición de las imágenes confirmados; cuatro imágenes dentro de la primera columna y debajo del título correcto; tabla, secciones posteriores y estructura HTML conservadas. Inspección visual en navegador pendiente.
