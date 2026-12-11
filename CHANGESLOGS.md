@@ -1,4 +1,13 @@
 
+## 2026-12-11 — MAN-M5-RELAY-ALIGN-010
+- `modulos/modulo5.html`: movido únicamente el encabezado «Configuración especial» al inicio del contenedor de imágenes, por encima de las dos figuras. El subtítulo «Mitsubishi L200 GL» permanece en el bloque de texto.
+- Se conserva el orden de las imágenes `m2_configuracion_del_relee_5.png` y `m2_configuracion_del_relee_4.png`, sin modificar sus atributos, clases, tamaño, alineación ni contenedor.
+- `assets/css/style.css`: las imágenes `m7_reles_prolink_12v_24v.png`, `m7_rele_gv58lau_conjunto_fuente.png`, `m7_rele_gv58lau_vista_inferior_fuente.png` y `m7_rele_gv58lau_vista_lateral_fuente.png` comparten caja de altura `40vh`, con proporción conservada.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-ALIGN-010.md`.
+- Comparación exacta frente a respaldos: PASS. Validación estática HTML/CSS y Code Review: PASS. QA visual en navegador pendiente.
+- Respaldos temporales creados antes de editar, comparados y eliminados tras la revisión. Rama protegida `main` sin cambios.
+
+
 ## 2026-12-11 — MAN-M5-CUT-REORG-009
 - `modulos/modulo5.html`: se retiró «Estrategias de Inmovilización» y su lista para trasladarlos al módulo 7, sin cambiar el texto de los tres métodos.
 - `modulos/modulo7.html`: se incorporó el resumen de estrategias antes de «Corte a la bomba de combustible», junto a los apartados de tipos de corte.
