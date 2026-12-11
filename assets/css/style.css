@@ -1792,11 +1792,17 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m5-module .m5-special-images h2{
  margin:0 0 8px;
 }
-@media(max-width:700px){
- .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(100px,34%)}
+@media(max-width:1100px){
+ .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(120px,40%)}
  .m5-module .m5-gv58-intro-layout{grid-template-columns:minmax(0,1fr);gap:10px}
  .m5-module .m5-gv58-main-figure{width:100%;max-width:100%}
  .m5-module .m5-gv58-detail-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ .m5-module .m5-relay-voltage-figure img,
+ .m5-module .m5-gv58-main-figure img,
+ .m5-module .m5-gv58-detail-figure img{height:clamp(72px,15vw,160px)}
+}
+@media(max-width:700px){
+ .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(100px,34%)}
  .m5-module .m5-relay-voltage-figure img,
  .m5-module .m5-gv58-main-figure img,
  .m5-module .m5-gv58-detail-figure img{height:clamp(72px,23vw,160px)}
