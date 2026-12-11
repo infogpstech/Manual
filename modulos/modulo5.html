@@ -243,38 +243,43 @@
         <figure class="img-container m5-relay-voltage-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el voltaje nominal y el diagrama del relé específico.</figcaption></figure>
        </div>
 
-      <!-- MAN-PARTE-III-MEDIA-001: GV58LAU relay source photos -->
-<div class="text-block"><p><strong>Conjunto de relé y arnés GV58LAU:</strong> las siguientes imágenes muestran primero el conjunto general y después dos vistas de detalle. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p></div>
-<div class="image-sequence image-sequence--m7" role="region" aria-label="Secuencia de vistas del conjunto de relé y arnés GV58LAU" tabindex="0">
- <figure class="img-container">
-  <img src="../assets/images/m7_rele_gv58lau_conjunto_fuente.png" alt="Vista general del dispositivo GPS, el arnés y el relé del conjunto GV58LAU." loading="lazy" decoding="async"/>
-  <figcaption>Vista general del conjunto de dispositivo GPS, arnés y relé GV58LAU.</figcaption>
- </figure>
- <figure class="img-container">
-  <img src="../assets/images/m7_rele_gv58lau_vista_lateral_fuente.png" alt="Vista lateral del relé conectado al arnés GV58LAU, con el lado del pin 86 visible." loading="lazy" decoding="async"/>
-  <figcaption>Vista lateral del relé y el arnés GV58LAU. Confirme la numeración en el diagrama del relé específico.</figcaption>
- </figure>
- <figure class="img-container">
-  <img src="../assets/images/m7_rele_gv58lau_vista_inferior_fuente.png" alt="Vista inferior de un relé de cinco pines conectado al arnés GV58LAU." loading="lazy" decoding="async"/>
-  <figcaption>Vista inferior del relé de cinco pines conectado al arnés GV58LAU.</figcaption>
- </figure>
-</div>
-<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
-<h3>Configuración especial: Mitsubishi L200 GL 2025 con encendido de llave</h3>
-      <p>En algunos modelos es necesario modificar la configuración del relé según las características del circuito de ignición. Como caso particular se presenta la Mitsubishi L200 GL modelo 2025 con encendido de llave, donde la señal que llega al switch de encendido corresponde a una señal negativa. Debido a esta característica, no se realiza el puente entre los pines 30 y 86. Esta variante no debe generalizarse a otras versiones, años o modelos de L200.</p>
-      <p>En esta configuración particular, los pines 85 y 30 ya no comparten un puente; por ello, la alimentación de la bobina debe ser independiente, recomendablemente mediante un positivo constante, según el diagrama representado. También cambia la disposición de las conexiones de 30 y 87a respecto de la configuración general. Identifique y señalice correctamente la línea que proviene del switch y la que continúa hacia el circuito de arranque para evitar invertirlas. Para distinguirlas, retire parcialmente el aislante y marque únicamente un conductor, preferentemente el correspondiente al pin 30.</p>
-      <div class="image-sequence image-sequence--m7" role="region" aria-label="Imágenes relacionadas: configuración especial de relé Mitsubishi L200" tabindex="0">
-<div class="img-container">
-       <img src="../assets/images/m2_configuracion_del_relee_5.png" alt="Diagrama de la configuración especial del relé para Mitsubishi L200 GL 2025 con encendido de llave." loading="lazy" decoding="async"/>
-      </div>
-      <div class="img-container">
-       <img src="../assets/images/m2_configuracion_del_relee_4.png" alt="Ejemplo físico de un relé y su cableado correspondiente a la configuración especial documentada para Mitsubishi L200 2025." loading="lazy" decoding="async"/>
-      </div>
-</div>
-<p class="image-sequence-hint" aria-hidden="true">Desliza horizontalmente para ver las demás imágenes.</p>
-      <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
-      <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
-      <figure class="img-container m7-source-figure"><img src="../assets/images/m7_probador_linea_brillo_alto.png" alt="Probador de línea encendido durante una comprobación sobre el cableado del vehículo." loading="lazy" decoding="async"/><figcaption>Probador de línea encendido durante una comprobación del cableado. No determine el voltaje por la intensidad del brillo.</figcaption></figure>
+             <div class="m5-gv58-intro-layout">
+        <div class="m5-gv58-intro-copy">
+         <p><strong>Conjunto de relé y arnés GV58LAU:</strong> las siguientes imágenes muestran primero el conjunto general y después dos vistas de detalle. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p>
+        </div>
+        <figure class="img-container m5-gv58-main-figure">
+         <img src="../assets/images/m7_rele_gv58lau_conjunto_fuente.png" alt="Vista general del dispositivo GPS, el arnés y el relé del conjunto GV58LAU." loading="lazy" decoding="async"/>
+         <figcaption>Vista general del conjunto de dispositivo GPS, arnés y relé GV58LAU.</figcaption>
+        </figure>
+       </div>
+       <div class="m5-gv58-detail-grid" role="group" aria-label="Vistas lateral e inferior del relé y arnés GV58LAU">
+        <figure class="img-container m5-gv58-detail-figure">
+         <img src="../assets/images/m7_rele_gv58lau_vista_lateral_fuente.png" alt="Vista lateral del relé conectado al arnés GV58LAU, con el lado del pin 86 visible." loading="lazy" decoding="async"/>
+         <figcaption>Vista lateral del relé y el arnés GV58LAU. Confirme la numeración en el diagrama del relé específico.</figcaption>
+        </figure>
+        <figure class="img-container m5-gv58-detail-figure">
+         <img src="../assets/images/m7_rele_gv58lau_vista_inferior_fuente.png" alt="Vista inferior de un relé de cinco pines conectado al arnés GV58LAU." loading="lazy" decoding="async"/>
+         <figcaption>Vista inferior del relé de cinco pines conectado al arnés GV58LAU.</figcaption>
+        </figure>
+       </div>
+       <div class="m5-special-layout">
+        <div class="m5-special-images" role="group" aria-label="Diagrama y ejemplo físico de la configuración especial Mitsubishi L200 GL">
+         <figure class="img-container m5-special-figure">
+          <img src="../assets/images/m2_configuracion_del_relee_5.png" alt="Diagrama de la configuración especial del relé para Mitsubishi L200 GL 2025 con encendido de llave." loading="lazy" decoding="async"/>
+         </figure>
+         <figure class="img-container m5-special-figure">
+          <img src="../assets/images/m2_configuracion_del_relee_4.png" alt="Ejemplo físico de un relé y su cableado correspondiente a la configuración especial documentada para Mitsubishi L200 2025." loading="lazy" decoding="async"/>
+         </figure>
+        </div>
+        <div class="m5-special-copy">
+         <h2>Configuración especial</h2>
+         <h3>Mitsubishi L200 GL</h3>
+         <p>En algunos modelos es necesario modificar la configuración del relé según las características del circuito de ignición. Como caso particular se presenta la Mitsubishi L200 GL modelo 2025 con encendido de llave, donde la señal que llega al switch de encendido corresponde a una señal negativa. Debido a esta característica, no se realiza el puente entre los pines 30 y 86. Esta variante no debe generalizarse a otras versiones, años o modelos de L200.</p>
+         <p>En esta configuración particular, los pines 85 y 30 ya no comparten un puente; por ello, la alimentación de la bobina debe ser independiente, recomendablemente mediante un positivo constante, según el diagrama representado. También cambia la disposición de las conexiones de 30 y 87a respecto de la configuración general. Identifique y señalice correctamente la línea que proviene del switch y la que continúa hacia el circuito de arranque para evitar invertirlas. Para distinguirlas, retire parcialmente el aislante y marque únicamente un conductor, preferentemente el correspondiente al pin 30.</p>
+        </div>
+       </div>
+       <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
+       <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
       <h2>
        Estrategias de Inmovilización
       </h2>
