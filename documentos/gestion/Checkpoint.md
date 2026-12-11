@@ -1,3 +1,13 @@
+## Continuidad — MAN-M5-RELAY-ALIGN-FIX-011 (2026-12-11)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificar.
+- Se corrigió el fallo del ajuste MAN-M5-RELAY-ALIGN-010: `40vh` no garantizaba la misma altura efectiva porque las figuras tenían anchos de contenedor distintos.
+- `assets/css/style.css`: las cuatro imágenes ProLink/GV58LAU comparten altura responsiva `clamp(72px,23vw,250px)`, con `width:100%` y `object-fit:contain`. En móvil: altura `clamp(72px,23vw,160px)`; el GV58LAU principal usa ancho completo y las vistas de detalle se apilan; la columna ProLink aumenta al 34 %.
+- `modulos/modulo5.html`: sin cambios en esta corrección; cuatro referencias, orden, captions y el título «Configuración especial» permanecen intactos.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-ALIGN-FIX-011.md`. Changelog: `CHANGESLOGS.md`.
+- Comparación con respaldos: HTML idéntico; CSS revisado por diff. Validación estática y Code Review: PASS (llaves CSS, selectores, altura común, layout móvil y cuatro referencias).
+- QA visual navegador: pendiente/no disponible en esta ejecución; no se afirma comprobación visual.
+- Respaldos temporales se eliminarán tras la revisión final. `main` intacta.
+
 ## Continuidad — MAN-M5-RELAY-ALIGN-010 (2026-12-11)
 - **Repositorio:** `infogpstech/Manual`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
