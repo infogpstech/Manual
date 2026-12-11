@@ -21,3 +21,16 @@ Copias íntegras de CSS, HTML, checkpoint y changelog creadas antes de la modifi
 
 ## Verificación prevista
 Comparar el CSS con su respaldo; comprobar las tres alturas responsive y el mismo selector común para las cuatro figuras; confirmar las cuatro referencias y que `m2_empalmes_2.png` permanezca intacta hasta obtener autorización; validar balance CSS/HTML y revisar el diff. QA visual de navegador solo se declarará si se ejecuta.
+
+
+## Implementación y verificación
+- `assets/css/style.css`: reducción exacta del 10 % en cada límite de altura responsiva: escritorio 72/23vw/250 px → 64.8/20.7vw/225 px; tablet 72/15vw/160 px → 64.8/13.5vw/144 px; móvil 72/23vw/160 px → 64.8/20.7vw/144 px.
+- Se cambió `width:100%` a `width:auto`, conservando `max-width:100%`, altura explícita compartida y `object-fit:contain`. De este modo la imagen conserva su proporción y la caja de imagen utiliza la misma altura CSS para las cuatro figuras.
+- No se modificó el HTML: el respaldo y el archivo actual son idénticos; se mantienen las cuatro referencias, captions y el orden de presentación.
+- La fotografía `m2_empalmes_2.png` no se retiró: se confirmó que aparece en la página 47 del manual fuente, en el tema de relé para motocicletas. No se ha demostrado que sea duplicada u obsoleta. Su retirada queda pendiente de autorización expresa como excepción a la norma de conservación.
+- Validación estática: cssBraces=PASS; desktopHeight=PASS; tabletHeight=PASS; mobileHeight=PASS; autoWidth=PASS; objectFit=PASS; allFourReferences=PASS; motorcyclePhotoSingleReference=PASS; htmlUnchanged=PASS; cssDifferent=PASS.
+- Diff CSS contra respaldo: únicamente reemplazo del bloque final de dimensiones para las cuatro imágenes; no se modificaron reglas ajenas al alcance.
+- Code Review estático: PASS, sin deformación por escalado no proporcional y con altura CSS compartida en los tres breakpoints.
+- QA visual real en navegador: pendiente/no disponible; no se afirma inspección visual.
+- Respaldos se conservarán hasta completar la decisión pendiente sobre la fotografía y después se limpiarán.
+- `main` permanece sin cambios.
