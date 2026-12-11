@@ -291,4 +291,4 @@
 - Implementación HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
 - Respaldo exacto: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-IMAGE-RESTORE-002.md`.
-- Estado: implementación realizada; verificación final pendiente.
+- Validación estática y Code Review: PASS — imágenes 4 y 6 una sola vez, en orden y dentro de `.m4-image-row` en §4.1.5; introducción independiente en §4.1.6; tabla, advertencias y secciones posteriores conservadas; cero desajustes HTML. Inspección visual en navegador pendiente.
