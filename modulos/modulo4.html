@@ -21,8 +21,9 @@
    .m4-module .m4-comparison-table th,.m4-module .m4-comparison-table td{padding:11px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;overflow-wrap:anywhere}
    .m4-module .m4-comparison-table thead th{background:var(--surface-soft);font-weight:700}
    .m4-module .m4-comparison-table tbody th{width:20%;background:var(--surface-soft);font-weight:700}
+   .m4-module .m4-comparison-table .m4-table-image{display:block;width:100%;max-width:110px;max-height:110px;height:auto;object-fit:contain;margin:8px auto 0}
 
-   @media(max-width:700px){.m4-module .m4-image-row{grid-template-columns:minmax(0,1fr);gap:10px}}
+   @media(max-width:700px){.m4-module .m4-image-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.m4-module .m4-image-row .m4-figure{width:100%;}.m4-module .m4-image-row .m4-figure img{height:145px;max-height:145px}}
    .m4-module .post-install-checklist{padding-left:0;list-style:none}
    .m4-module .post-install-checklist li{margin:8px 0;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface-soft)}
    @media(max-width:700px){.m4-module .m4-pair{grid-template-columns:minmax(0,1fr);gap:8px}.m4-module .m4-figure{width:min(100%,420px);justify-self:center}.m4-module .m4-figure img{max-height:none}.m4-module .post-install-checklist li{padding:8px}}
@@ -168,10 +169,10 @@
      </div>
      <div class="m4-image-row">
       <figure class="img-container m4-figure" data-image-layout="static">
-       <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo." loading="lazy" decoding="async"/>
       </figure>
       <figure class="img-container m4-figure" data-image-layout="static">
-       <img src="../assets/images/m2_prevencion_de_corto_circuito_6.png" alt="Paño suave colocado sobre el tablero para proteger el velocímetro durante el trabajo." loading="lazy" decoding="async"/>
+       <img src="../assets/images/m2_prevencion_de_corto_circuito_4.png" alt="Tablero de instrumentos de un vehículo con varios testigos resaltados mediante un círculo amarillo." loading="lazy" decoding="async"/>
       </figure>
      </div>
 
@@ -190,22 +191,22 @@
        </thead>
        <tbody>
         <tr>
-         <th scope="row">Cables eléctricos comunes</th>
+         <th scope="row">Cables eléctricos comunes<img class="m4-table-image" src="../assets/images/m4_prevencion_Circuito_comun_1.png" alt="Ejemplo de cables eléctricos comunes." loading="lazy" decoding="async"/></th>
          <td>Uno o varios conductores de cobre, sólidos o multifilares, con aislamiento plástico. El color puede variar según el fabricante y la función.</td>
          <td>Se utilizan para alimentación, tierra y señales. Identifique cada línea con el diagrama y las mediciones autorizadas; no asuma su función por el color.</td>
         </tr>
         <tr>
-         <th scope="row">Par trenzado CAN Bus</th>
+         <th scope="row">Par trenzado CAN Bus<img class="m4-table-image" src="../assets/images/m4_prevencion_BUS_CAM_1.png" alt="Ejemplo de par trenzado CAN Bus." loading="lazy" decoding="async"/></th>
          <td>Dos conductores aislados trenzados entre sí, normalmente identificados en el circuito como CAN High (CAN-H) y CAN Low (CAN-L).</td>
          <td>Transporta comunicación de datos entre módulos mediante señales diferenciales. No separe, corte, puentee ni pruebe sus conductores con métodos exploratorios; conserve el trenzado y consulte el diagrama.</td>
         </tr>
         <tr>
-         <th scope="row">Cable coaxial</th>
+         <th scope="row">Cable coaxial<img class="m4-table-image" src="../assets/images/m4_prevencion_Coaxial_1.png" alt="Ejemplo de cable coaxial." loading="lazy" decoding="async"/></th>
          <td>Conductor central de cobre, aislante, malla o pantalla metálica y cubierta exterior. Suele ser más grueso y menos flexible que un cable eléctrico común; puede usar conectores específicos.</td>
          <td>Se utiliza en señales de alta frecuencia, como vídeo de cámaras de reversa o antenas. Evite aplastarlo, doblarlo bruscamente, cortarlo o probarlo con una lámpara de línea.</td>
         </tr>
         <tr>
-         <th scope="row">Fibra óptica</th>
+         <th scope="row">Fibra óptica<img class="m4-table-image" src="../assets/images/m4_prevencion_fiibra_obtica_1.png" alt="Ejemplo de fibra óptica." loading="lazy" decoding="async"/></th>
          <td>Núcleo de vidrio o plástico que transmite luz, con revestimiento y capas de protección. No utiliza un conductor metálico para transmitir la señal.</td>
          <td>Se emplea para comunicación óptica entre componentes. Es sensible a dobleces, daños y contaminación de conectores; no la corte ni realice pruebas eléctricas sobre ella.</td>
         </tr>
