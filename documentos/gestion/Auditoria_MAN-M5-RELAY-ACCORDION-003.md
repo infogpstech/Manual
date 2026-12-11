@@ -45,5 +45,7 @@ Auditoría estática completada. No se han modificado archivos productivos.
 - Verificación estática: botón y panel presentes; ID del panel único; secuencia 5.1 → 5.2 → 5.3; tres botones acordeón en M5; scripts existentes compatibles.
 - No se modificaron `assets/js/main.js`, `assets/js/navigation.js` ni `assets/css/style.css`.
 - Validación visual en navegador no ejecutada en esta sesión.
+- Code review estático: sin hallazgos blocking; el cambio se limita al marcado de la sección y conserva la jerarquía de acordeones.
+- El respaldo temporal se eliminó después de completar la comparación, conforme a la norma de limpieza.
 
 Estado: implementación y revisión estática completadas; QA visual pendiente.
