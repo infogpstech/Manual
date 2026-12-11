@@ -31,3 +31,19 @@
 
 ## Estado de auditoría
 Hallazgos y tareas delimitados. No se han modificado archivos productivos durante la auditoría.
+
+## Implementación y verificación
+- M5: «Estrategias de Inmovilización» y sus tres elementos se retiraron del módulo sin alterar su texto; el apartado se trasladó a M7.
+- M7: el resumen se incorporó en la línea 373, inmediatamente antes de «Corte a la bomba de combustible» y del desarrollo de los tipos de corte. Los tres elementos aparecen una sola vez.
+- M5: se agregó el subtítulo «Algunos modelos de moto». El texto que comienza «Relay para algunos modelos de motocicletas» se conserva debajo del subtítulo y comparte fila con la figura `moto_kill_switch_referencia.webp` a la izquierda, con su caption original.
+- M5: el texto «Funcionamiento» se conserva y comparte fila con `m2_empalmes_1.png` a la derecha; se añadió un figcaption descriptivo.
+- `moto_rele_pulso_negativo.webp` se retiró de M5 porque el mismo recurso ya está presente en el apartado de motocicletas de M7. `m2_empalmes_2.png` se conservó como imagen distinta y con caption.
+- CSS: reglas nuevas acotadas a `.m5-module`; las dos filas pasan a una columna en pantallas de hasta 700 px. No se modificaron reglas globales.
+- Comparación con los respaldos: los únicos archivos productivos modificados fueron M5, M7 y CSS. Diff: M5 +25/-49 líneas; M7 +6/-0; CSS +47/-0. Los cambios corresponden al alcance auditado.
+- Validación estática: PASS — M5 317 etiquetas balanceadas; M7 581 etiquetas balanceadas; CSS con llaves balanceadas; referencias únicas para las imágenes de la composición; estrategia ausente en M5 y presente una vez en M7; captions y párrafos comprobados.
+- Code Review estático: PASS, sin blocking issues. No se detectaron cambios fuera del alcance. No se ejecutó QA visual real en navegador; queda pendiente confirmar el render final en móvil y escritorio.
+- Los tres respaldos se crearon antes de editar, se utilizaron para la comparación y se eliminaron después del Code Review, conforme a la norma de limpieza.
+- La rama protegida `main` no fue modificada.
+
+## Estado
+Implementación, auditoría, comparación, validación estática, Code Review y registros completados. QA visual en navegador pendiente.
