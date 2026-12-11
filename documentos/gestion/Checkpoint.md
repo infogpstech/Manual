@@ -268,3 +268,18 @@
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CABLE-COMPARISON-001/modulo4.html.bak` (blob `9f12f5bdb909c12d610947647da6cf42d5484f58`).
 - Validación estática y Code Review: PASS — cuatro filas de datos, todas las imágenes conservadas, orden de imágenes ilustrativas preservado, altura común definida y etiquetas HTML balanceadas. Revisión visual real en navegador pendiente.
 - Commits de implementación: `640f58a5ea1d88319c243dd4f5bdcd3ef379bcd4` y `a952f7936c3db0e22d627a0bb4e486693b0d5af3`. Auditoría inicial `72cac27c2bd099cb7383ed6f0e96975daee9edec`.
+
+
+## Continuidad — MAN-M4-REGRESSION-FIX-001 (2026-12-11)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
+- Archivo corregido: `modulos/modulo4.html`.
+- Regresión identificada: la etiqueta `img` de `m2_prevencion_de_corto_circuito_6.png` quedó truncada y absorbió el encabezado de §4.1.6 en el atributo `alt`, provocando que el navegador dejara de interpretar correctamente el contenido posterior. También se encontró un fragmento de imagen residual y el marcado incompleto del bloque final de par trenzado.
+- Corrección: imagen 6 trasladada desde §4.1.5 para acompañar el texto introductorio de §4.1.6; atributo alternativo y etiqueta reparados. Imagen 4 permanece en §4.1.5. Se restauró el bloque completo de texto e imagen 10 y se retiró el fragmento huérfano.
+- Integridad: todas las referencias de imágenes y sus cantidades se conservan respecto al respaldo exacto de esta tarea. La tabla comparativa y las notas de advertencia permanecen.
+- Secciones recuperadas estructuralmente: acordeones 4.1, 4.2 y 4.3; apartados 4.2.1–4.2.2 y 4.3.1–4.3.5.
+- Respaldo exacto previo: `documentos/gestion/respaldos/MAN-M4-REGRESSION-FIX-001/modulo4.html.bak` (blob `6f5b8e5b7fb1fbdcac74629e68384b3e5ca954ed`).
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-REGRESSION-FIX-001.md`.
+- Validación estática y Code Review: PASS — cero desajustes en la pila de etiquetas HTML; referencias de imágenes preservadas; imagen 6 única y asociada a la introducción 4.1.6; imagen 10 completa; tabla con cuatro filas de datos; secciones posteriores presentes. Inspección visual en navegador pendiente.
+- Commits HTML: `57af63704e49503722adcfaca0b30586ef0ac9d7`, `2e18d1dcfa99eaa14b9dd3d76a88d53030f2ddd9`, `711673dd6f706630fced39d482c8618c9e7ca4fd`, `b8075196993881479da937621c333a5dabeb5329`.
+- Commits de respaldo/auditoría y actualización de auditoría: `db630dd01cae2ffd4cf5c180f6bd3a98a05d0867`, `8279d2ea3ff16a86bade452afbcd323d76c85d79`, `951afcaa7b2ce6a0823e5b5abeea3c05b8b646e4`.
+- Siguiente paso: inspección visual real del módulo 4 en escritorio y móvil cuando el entorno de navegador esté disponible.
