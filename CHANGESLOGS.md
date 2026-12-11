@@ -829,3 +829,14 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-CRITERIOS-REDACCION-003.md`.
 - Validación estática: PASS — únicamente cambió el bloque desde §4.3.2 hasta la advertencia final; HTML balanceado; expresiones vagas auditadas ausentes. Code Review estático sin hallazgos bloqueantes. Inspección visual en navegador pendiente.
 - Commits de implementación: `cf3ff926b1c1eebc3c88213d02205b9e1b38d409`, `516014af7b703e813fe40e5e1856c79e26449f7a`.
+
+## 2026-12-11 — MAN-M5-ARNES-IMAGES-001
+- `modulos/modulo5.html`, §5.1.1: se sustituyeron las dos figuras antiguas GV58LAU por `m5_arnes_conexiones_gv3xx_1.png` y `m5_arnes_conexiones_gv58lau_1.png`, dentro de un mismo contenedor de dos columnas, inmediatamente después de la lista ordenada y antes de §5.1.2.
+- Se retiraron del HTML las referencias a `m2_arnes_gv58lau_conector_fuente.jpeg` y `m2_arnes_gv58lau_fusible_fuente.png`. Los archivos originales se conservaron en `assets/images`.
+- Las figuras `m4_puntos_conexion_arnes.jpg` (§5.1.3) y `m4_ruta_cableado_puerta_estribo.jpg` (§5.1.4) permanecen en sus posiciones. No se modificó `assets/css/style.css`: las reglas existentes de `.m5-wide-figure` ya establecen 80 % de ancho, altura automática y `object-fit: contain`, sin restricción adicional del contenedor principal; en móvil conservan ancho adaptable.
+- Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M5-ARNES-IMAGES-001/modulo5.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-ARNES-IMAGES-001.md`.
+- Validación estática: PASS — respaldo idéntico al HTML previo; dos imágenes nuevas presentes; referencias antiguas ausentes; pareja después de la lista y antes de §5.1.2; 36 referencias de imagen antes y después; figuras balanceadas; posiciones de §§5.1.3–5.1.4 conservadas.
+- Hallazgo preexistente no modificado: el HTML ya presentaba una diferencia de un `<div>` abierto respecto de `</div>` antes de esta tarea (45/44); después del cambio mantiene la misma diferencia (44/43). No se alteró marcado ajeno al alcance.
+- Code Review estático del diff: sin cambios fuera de §5.1.1 ni problemas nuevos detectados. Inspección visual en navegador pendiente.
+- Commit de implementación: `ccbe3a76d953821a5856d3b5d3b393d72a118217`. `main` permanece sin modificaciones.
