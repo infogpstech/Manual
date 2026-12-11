@@ -1,0 +1,38 @@
+# Auditoría — MAN-M5-RELAY-ACCORDION-003
+
+Fecha: 2026-12-11  
+Rama: `redesign/manual-ux-2026-11-30`  
+Alcance: reorganización de la sección de relés del módulo 5.
+
+## Solicitud
+Convertir el contenido actualmente titulado «5.1.7. Configuración y conexión de relés» en una sección independiente «5.2. Configuración del relé», con su propio botón acordeón y una entrada visible en el panel lateral.
+
+## Estado auditado
+- `modulos/modulo5.html`: el contenido de relés comienza en el encabezado `h2#m5-relay-config`, dentro del panel del acordeón principal 5.1.
+- El bloque de relés continúa hasta el cierre del panel 5.1, inmediatamente antes del acordeón «5.3. Uso de Terminales Remachables».
+- El bloque de relés incluye advertencias, texto, listas, diagramas e imágenes; debe trasladarse como unidad sin eliminar ni reescribir contenido.
+- `assets/js/main.js`: inicializa todos los elementos `.accordion` presentes en el documento, vincula cada botón con el panel hermano inmediato y admite acordeones anidados.
+- `assets/js/navigation.js`: genera el índice lateral recorriendo todos los botones `.accordion` de cada módulo. Asigna enlaces de índice a cada uno; la navegación por hash abre el panel objetivo y sus paneles contenedores.
+- `assets/css/style.css`: contiene estilos generales para botones y paneles acordeón; no requiere cambios para esta estructura.
+
+## Hallazgos
+1. La sección 5.1.7 no tiene un control acordeón independiente; forma parte del panel 5.1.
+2. El generador del panel lateral ya incorpora automáticamente cualquier acordeón adicional, por lo que no se requiere modificar JavaScript.
+3. El acordeón 5.3 existente está inmediatamente después del contenido de relés. El nuevo acordeón 5.2 debe cerrarse antes de ese botón para mantener la jerarquía y el orden actuales.
+4. El contenido de relés contiene material heterogéneo (texto, advertencias, diagramas y secuencias de imágenes); debe preservarse íntegramente.
+
+## Riesgos y dependencias
+- Riesgo de estructura HTML inválida si el nuevo panel no se cierra antes del acordeón 5.3.
+- Riesgo de pérdida de contenido si el bloque se corta antes o después del límite correcto.
+- Dependencias: comportamiento de acordeones en `assets/js/main.js` y generación del índice en `assets/js/navigation.js`.
+
+## Tarea ejecutable
+- Cambiar el encabezado a «5.2. Configuración del relé».
+- Insertar un botón `.accordion` inmediatamente antes del encabezado, con ID estable y texto visible solicitado.
+- Envolver el contenido completo de relés en un panel independiente con ID estable, manteniéndolo dentro del panel 5.1.
+- Cerrar el nuevo panel inmediatamente antes del acordeón 5.3.
+- No modificar el contenido técnico, imágenes, estilos ni JavaScript.
+- Crear respaldo íntegro antes de implementar; comparar el archivo final con el respaldo y validar estructura, IDs, secuencia de acordeones y presencia del enlace lateral generado por la lógica existente.
+
+## Estado de la auditoría
+Auditoría estática completada. No se han modificado archivos productivos.
