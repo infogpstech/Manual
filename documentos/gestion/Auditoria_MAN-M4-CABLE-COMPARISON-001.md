@@ -32,3 +32,19 @@
 - Verificar que las imágenes de §4.1.6 permanezcan sin alteración y que PRECAUCIÓN sea el último bloque de contenido de la sección, después de IMPORTANTE y la imagen/contenido de conectores amarillos.
 - Verificar etiquetas HTML balanceadas, altura común declarada para las dos imágenes y ausencia de cambios fuera del alcance.
 - Code Review estático. No declarar render visual en navegador si no se ejecuta.
+
+
+## Implementación y revisión estática — 2026-12-11
+
+- `modulos/modulo4.html`: las imágenes `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png` comparten ahora una altura de visualización de 220 px mediante una regla exclusiva de `.m4-image-row`; se mantiene `object-fit:contain` para evitar deformación.
+- §4.1.6: el contenido explicativo comparativo fue sustituido por una tabla semántica de tres columnas y cuatro filas de datos: cables eléctricos comunes, par trenzado CAN Bus, cable coaxial y fibra óptica. La tabla diferencia estructura/identificación, uso y precauciones. El contenedor permite desplazamiento horizontal en pantallas estrechas.
+- Se conservaron las cuatro imágenes ilustrativas de §4.1.6: `m2_prevencion_de_corto_circuito_7.png`, `m5_cable_coaxial_fibra_optica.webp`, `m2_prevencion_de_corto_circuito_9.png` y `m2_prevencion_de_corto_circuito_10.png`. Rutas, atributos, cantidades y orden de estas cuatro imágenes son idénticos al respaldo.
+- También se conservaron los dos iconos de advertencia. El icono `warning_icon1.png` acompaña a su bloque PRECAUCIÓN trasladado al final de §4.1.6; por ello cambia el orden DOM de los iconos, no se sustituye ni elimina recurso.
+- La nota IMPORTANTE sobre los conectores amarillos de los sistemas SRS/airbags permanece antes del contenido gráfico de conectores; la nota PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN quedó como último bloque de la sección.
+- §4.1.5: comparación de referencias contra el respaldo confirma que todas las imágenes conservan exactamente su orden y cantidad.
+- Validación estática: PASS — tabla con cuatro filas de datos y cinco filas HTML contando encabezado; cuatro tipos de cable presentes; referencias de imagen de §4.1.6 conservadas por cantidad; las cuatro imágenes ilustrativas mantienen orden; las dos imágenes de §4.1.5 conservan orden y reciben altura CSS común; etiquetas `div`, `table`, `tbody` y `tr` balanceadas.
+- Code Review estático: PASS — alcance limitado a la altura de las dos imágenes indicadas y el contenido/advertencias de §4.1.6.
+- Validación visual real en navegador: pendiente; no se declara aprobación visual.
+- Respaldo exacto previo: `documentos/gestion/respaldos/MAN-M4-CABLE-COMPARISON-001/modulo4.html.bak` (blob `9f12f5bdb909c12d610947647da6cf42d5484f58`).
+- Commits de implementación: `640f58a5ea1d88319c243dd4f5bdcd3ef379bcd4` (contenido de §4.1.6 y altura de imágenes) y `a952f7936c3db0e22d627a0bb4e486693b0d5af3` (estilos de tabla).
+- `main` permanece sin modificaciones.
