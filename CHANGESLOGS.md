@@ -749,3 +749,13 @@
 - Code Review estático: PASS. Revisión visual en navegador pendiente.
 - Respaldo previo: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-002/modulo4.html.bak`.
 - Commits de implementación: `ebf42c4fedc350214ef50d568ca7c2a6bbdc8ba7` y `147bbb03eead159ea1bb9a986daecf037d5580e3`.
+
+
+## 2026-12-11 — MAN-M4-CABLE-COMPARISON-001
+- `modulos/modulo4.html`: se normalizó a 220 px la altura de las imágenes `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png`, manteniendo su proporción.
+- §4.1.6: se reemplazó el texto comparativo por una tabla de cuatro tipos de cable: eléctricos comunes, par trenzado CAN Bus, coaxial y fibra óptica. Se comparan estructura/identificación, uso y precauciones.
+- Las cuatro imágenes ilustrativas de §4.1.6 mantienen sus rutas, atributos, cantidades y orden. Los iconos de advertencia permanecen; el icono de PRECAUCIÓN se desplazó junto con su nota al final de la sección.
+- La nota IMPORTANTE de conectores amarillos SRS/airbags se mantiene antes de la advertencia final. La nota PRECAUCIÓN — CRITERIOS PARA SUSPENDER LA INTERVENCIÓN cierra §4.1.6.
+- Validación estática: PASS — cuatro filas de datos, referencias preservadas, imágenes ilustrativas en orden, altura común de imágenes y etiquetas balanceadas. Code Review estático PASS. Inspección visual en navegador pendiente.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M4-CABLE-COMPARISON-001/modulo4.html.bak`.
+- Commits de implementación: `640f58a5ea1d88319c243dd4f5bdcd3ef379bcd4` y `a952f7936c3db0e22d627a0bb4e486693b0d5af3`.
