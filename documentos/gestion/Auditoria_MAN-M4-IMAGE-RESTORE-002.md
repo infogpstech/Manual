@@ -42,4 +42,4 @@ Auditoría e implementación completadas.
 - Implementación HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
 
 ## Validación
-Pendiente de verificación final tras recuperar el archivo actualizado.
+PASS — verificación estática final: imagen 4 e imagen 6 aparecen una sola vez y en ese orden dentro de `.m4-image-row` en §4.1.5; el párrafo introductorio está en un `.text-block` independiente inmediatamente después del encabezado 4.1.6; imagen 6 no aparece en el bloque introductorio; tabla conservada (5 filas HTML, incluida cabecera); secciones 4.2 y 4.3 presentes; pila de etiquetas balanceada, cero desajustes. Code Review estático: PASS. Inspección visual real en navegador: pendiente.
