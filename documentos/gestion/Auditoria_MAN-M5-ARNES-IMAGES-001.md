@@ -36,3 +36,12 @@
 
 - No modificar otros módulos, navegación, JavaScript ni la rama protegida `main`.
 - La retirada se limita a las referencias del manual; los recursos antiguos permanecen en `assets/images`.
+
+## Validación posterior y revisión de alcance
+
+- Respaldo comparado con el archivo previo: contenido idéntico.
+- El diff productivo se limita al bloque de dos imágenes de §5.1.1. Se sustituyeron dos contenedores `div` por un contenedor de pareja y dos figuras; el total de referencias `img` permanece en 36.
+- La estructura de `figure` queda balanceada (20 aperturas y 20 cierres). La diferencia de un `div` ya existía en el respaldo previo (45 aperturas y 44 cierres) y permanece sin variación neta tras el cambio (44 aperturas y 43 cierres); no se corrigió porque es ajena al alcance autorizado.
+- Las reglas de `.m5-wide-figure` ya fijan 80 % del ancho disponible y mantienen proporción natural con `height:auto` y `object-fit:contain`. El contenedor de página no restringe más ese ancho. Las reglas de la pareja `.m5-figure-grid--two` permiten dos columnas en escritorio y una columna en móvil.
+- Revisión estática del diff: sin cambios en CSS, JavaScript, navegación ni otros módulos. No se detectan nuevas incidencias dentro del alcance.
+- Pendiente: inspección visual real en navegador móvil y escritorio; no se declara ejecutada.
