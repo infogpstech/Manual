@@ -389,3 +389,10 @@
 - Se igualó la altura de los contenedores de las cuatro figuras ProLink/GV58LAU dentro de cada breakpoint. La altura de imagen sigue siendo común y responsiva; se reservan 4rem para captions.
 - Se conserva la proporción con width:auto, max-width:100% y object-fit:contain. No se modificó el HTML ni se borraron recursos.
 - QA visual en navegador pendiente.
+
+
+## Continuidad — MAN-M5-REMOVE-MOTO-IMAGE-014 (2026-12-11)
+- En la rama `redesign/manual-ux-2026-11-30` se retiró de `modulos/modulo5.html` la figura que mostraba `m2_empalmes_2.png`, por solicitud expresa del usuario.
+- El recurso original `assets/images/m2_empalmes_2.png` permanece intacto en el repositorio; solo se quitó su presentación en el manual web.
+- Se conservan el diagrama `m2_empalmes_1.png` y el resto de la sección.
+- Verificar ausencia de referencia en el HTML y balance de etiquetas. QA visual en navegador pendiente. La rama protegida `main` no se modifica.
