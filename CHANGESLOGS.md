@@ -849,3 +849,11 @@
 - Respaldo: `documentos/gestion/respaldos/MAN-M5-IMAGE-SIZE-002/modulo5.html.bak`.
 - Validación estática: PASS — ambas figuras tienen el mismo atributo estático que la imagen de referencia; CSS 80 % confirmado; JavaScript excluye elementos estáticos; respaldo previo creado; posiciones conservadas.
 - Commit de corrección: `7505952bbcaaa4069063f2ce7d6ea34801e3e6f3`. Inspección visual de navegador posterior al cambio aún pendiente.
+
+
+## 2026-12-11 — MAN-M5-RELAY-ACCORDION-003
+- `modulos/modulo5.html`: la sección «5.1.7. Configuración y conexión de relés» se reorganizó como acordeón independiente «5.2. Configuración del relé», con panel propio `#m5-relay-config`.
+- El nuevo acordeón se mantiene dentro del panel principal 5.1 y termina antes del acordeón 5.3 «Uso de Terminales Remachables».
+- Se preservaron el contenido técnico y las 16 referencias de imágenes del bloque. El índice lateral lo incorpora mediante el generador existente de `assets/js/navigation.js`; no se modificó JavaScript ni CSS.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-ACCORDION-003.md`. Respaldo previo creado y utilizado para comparar el bloque.
+- Validación estática de estructura, secuencia, referencias de imágenes y compatibilidad con los scripts de acordeones. QA visual en navegador pendiente.
