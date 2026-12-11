@@ -29,4 +29,24 @@ Revisión de las composiciones de imágenes y jerarquía de «Configuración esp
 Se consultaron `NORMAS_DESARROLLO.md`, `README.txt` y CONTEXT-001. Se buscó documentación fuente relacionada con GV58LAU y Mitsubishi L200 GL en la biblioteca accesible; no se localizó un documento fuente pertinente. La tarea solicitada es de estructura y presentación, por lo que se preservará el texto y los recursos actuales sin reinterpretar el procedimiento.
 
 ## Estado de auditoría
-Hallazgos y alcance registrados antes de modificar archivos. Siguiente fase: respaldos íntegros, implementación limitada, comparación, Code Review y verificación estática.
+## Implementación y verificación
+- Se creó un respaldo íntegro de M5 y CSS antes de editar. Ambos respaldos se cotejaron con las versiones finales.
+- M5: las imágenes `m2_configuracion_del_relee_5.png` y `m2_configuracion_del_relee_4.png` ahora están en una sola columna vertical a la izquierda del texto, dentro de `.m5-special-layout`.
+- Jerarquía: el tema se titula «Configuración especial» y utiliza «Mitsubishi L200 GL» como subtítulo. Se conservaron los dos párrafos técnicos, la nota «Importante» y el párrafo de seguridad.
+- GV58LAU: el párrafo y la imagen general comparten una fila horizontal. La figura conserva su caption; se usa `width:auto`, `height:auto`, `max-height:40vh` y `object-fit:contain` para conservar el tamaño natural disponible y la proporción. Las vistas lateral e inferior están en una cuadrícula de dos columnas debajo, cada una con su caption.
+- Se retiró de M5 la referencia a `m7_probador_linea_brillo_alto.png`, sin borrar el recurso. En el HTML de M3 no estaba esa referencia exacta; M3 ya usa `m3_probador_luz_tenue_fuente.png` y `m3_probador_luz_intensa_fuente.png`. M3 se dejó sin cambios para evitar retirar las imágenes que sí corresponden a su tema.
+- Las seis imágenes implicadas existen en `assets/images/` en la rama de trabajo.
+- CSS nuevo limitado a `.m5-module`; no se modificaron reglas globales de secuencias ni el HTML de M3.
+
+## Verificación estática y Code Review
+- M5 y M3: análisis de etiquetas sin cierres huérfanos, sin anidamiento incorrecto y sin etiquetas abiertas.
+- CSS: llaves balanceadas.
+- Los dos recursos Mitsubishi aparecen una vez cada uno y dentro del contenedor de imágenes vertical.
+- Las tres imágenes GV58LAU aparecen una vez cada una; la imagen general precede a las dos vistas de detalle.
+- Encabezado y subtítulo aparecen una sola vez; se conserva el texto técnico y de seguridad.
+- La referencia del probador M7 ya no aparece en M5 ni en M3; el archivo fuente permanece en el repositorio.
+- Code Review estático: PASS, sin bloqueos estructurales detectados.
+- QA visual en navegador: pendiente; no se declara inspección visual real en móvil/escritorio.
+
+## Estado
+Implementación, comparación con respaldos, validación estática, Code Review y registro completados. Los respaldos temporales se eliminarán después de esta revisión, conforme a la norma de limpieza.
