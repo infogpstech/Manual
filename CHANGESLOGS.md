@@ -1,3 +1,12 @@
+## 2026-12-11 — MAN-M5-RELAY-IMAGE-RESIZE-012
+- `assets/css/style.css`: las imágenes `m7_reles_prolink_12v_24v.png`, `m7_rele_gv58lau_conjunto_fuente.png`, `m7_rele_gv58lau_vista_lateral_fuente.png` y `m7_rele_gv58lau_vista_inferior_fuente.png` reducen su altura un 10 % en los breakpoints de escritorio, tablet y móvil. Alturas comunes: `clamp(64.8px,20.7vw,225px)`, `clamp(64.8px,13.5vw,144px)` y `clamp(64.8px,20.7vw,144px)`, respectivamente.
+- Se ajustó el ancho a `auto` con `max-width:100%` y `object-fit:contain` para mantener la proporción y la altura CSS común.
+- `modulos/modulo5.html` no se modificó; las cuatro imágenes y captions conservan su estructura y orden.
+- `m2_empalmes_2.png` permanece temporalmente en el manual: la imagen corresponde a la fotografía incluida en la página 47 de la fuente original. Según las normas de conservación, su retirada requiere justificar que es duplicada u obsoleta o autorizar una excepción expresa.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-IMAGE-RESIZE-012.md`. Respaldos íntegros creados antes de editar.
+- Validación estática y Code Review: PASS. QA visual en navegador pendiente.
+- `main` sin modificaciones.
+
 ## 2026-12-11 — MAN-M5-RELAY-ALIGN-FIX-011
 - `assets/css/style.css`: corregida la altura de las imágenes ProLink, conjunto GV58LAU, vista lateral y vista inferior. Se sustituye el límite `40vh` por una altura responsiva común `clamp(72px,23vw,250px)`, con ancho de figura completo y `object-fit:contain`.
 - En tablet (hasta 1100 px), la figura principal GV58LAU pasa a una fila de ancho completo y las vistas lateral e inferior se apilan; la altura común es `clamp(72px,15vw,160px)` y la columna ProLink se amplía al 40 %. En móvil, la altura común es `clamp(72px,23vw,160px)` y la columna ProLink queda al 34 %.
