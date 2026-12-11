@@ -1774,3 +1774,22 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-moto-empalmes-figure figcaption,
  .m5-module .m5-moto-extra-figure figcaption{font-size:.82rem;line-height:1.35}
 }
+
+
+/* MAN-M5-RELAY-ALIGN-010 — altura uniforme de imágenes ProLink/GV58LAU */
+.m5-module .m5-relay-voltage-figure img,
+.m5-module .m5-gv58-main-figure img,
+.m5-module .m5-gv58-detail-figure img{
+ width:auto;
+ max-width:100%;
+ height:40vh;
+ max-height:40vh;
+ object-fit:contain;
+}
+/* El encabezado de configuración especial se presenta encima del grupo de imágenes. */
+.m5-module .m5-special-images h2{
+ margin:0 0 8px;
+}
+@media(max-width:700px){
+ .m5-module .m5-special-images h2{font-size:1.15rem}
+}
