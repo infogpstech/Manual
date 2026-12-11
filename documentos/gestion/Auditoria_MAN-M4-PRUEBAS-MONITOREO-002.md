@@ -40,3 +40,17 @@ La sección web actual conserva parte de esos pasos, pero los concentra en seis 
 
 ## Tarea ejecutable
 Actualizar únicamente el bloque comprendido entre el encabezado `4.3.2` y el cierre de su `div.text-block` en `modulos/modulo4.html`. Crear respaldo íntegro del archivo antes de editar, comparar el resultado con el respaldo y registrar auditoría, validación y commits en `CHANGESLOGS.md`.
+
+
+## Implementación y Code Review
+- Bloque actualizado: `modulos/modulo4.html`, líneas 379–400.
+- Se cambió «Centro de Monitoreo» por «Central de Monitoreo» en el encabezado y en el procedimiento.
+- Se precisó el registro de tipo de trabajo, servicio, IMEI/SIM cuando corresponda y la inclusión del modelo de unidad, funciones y lugar de instalación en observaciones.
+- Se identificaron los medios de contacto: cuenta o número corporativo de WhatsApp/Telegram y línea telefónica de la Central de Monitoreo. Se mantuvo la protección de fotografías, identificadores y datos del cliente.
+- Se separaron envío, confirmación de recepción, coordinación de inicio y permanencia junto al vehículo.
+- Se integró la ubicación física y sus puntos de referencia en un único paso.
+- Se detallaron las pruebas de botón de pánico, apertura de seguros y bloqueo/apagado remoto; estas dos últimas funciones se identifican como aplicables según la Orden de Trabajo. La prueba de inmovilización exige vehículo detenido y asegurado, freno de estacionamiento aplicado y prohíbe expresamente realizarla en movimiento.
+- Se acotó la comprobación de periféricos a los componentes físicos instalados y activos en la configuración del equipo.
+- Se incorporó la confirmación del resultado y el registro de incidencias en la Orden de Trabajo, en coherencia con 4.3.5.
+- Comparación con el respaldo: únicamente cambió el bloque 4.3.2. El encabezado y el contenido de 4.3.3 en adelante permanecen idénticos.
+- Code Review estático: sin hallazgos bloqueantes ni no bloqueantes. La inspección visual en navegador queda pendiente.
