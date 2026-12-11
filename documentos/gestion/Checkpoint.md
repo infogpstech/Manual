@@ -382,3 +382,10 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M4-TABLE-IMAGES-001.md`.
 - Commit HTML: `abb3c3d2ac639bc83aac14e69dda9530f26fa11f`.
 - Validación estática y Code Review: PASS — orden y posición de las imágenes confirmados; cuatro imágenes dentro de la primera columna y debajo del título correcto; tabla, secciones posteriores y estructura HTML conservadas. Inspección visual en navegador pendiente.
+
+
+## Continuidad — MAN-M5-RELAY-CONTAINER-ALIGN-013 (2026-12-11)
+- Rama de trabajo: redesign/manual-ux-2026-11-30; rama protegida main sin modificar.
+- Se igualó la altura de los contenedores de las cuatro figuras ProLink/GV58LAU dentro de cada breakpoint. La altura de imagen sigue siendo común y responsiva; se reservan 4rem para captions.
+- Se conserva la proporción con width:auto, max-width:100% y object-fit:contain. No se modificó el HTML ni se borraron recursos.
+- QA visual en navegador pendiente.
