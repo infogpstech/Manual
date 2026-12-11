@@ -816,3 +816,16 @@
 - Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M4-PRUEBAS-MONITOREO-002/modulo4.html.bak`.
 - Commits de implementación HTML: `30371d618e9f13df4ebb8a067d748d02c1002878`, `29a2c4ed971b36e25ca17eb607c36e7ce7d42360`, `44a3b9e4e22bead1dc24087bf1b9c17933efd3aa`.
 - Validación estática y comparación de alcance: PASS. Code Review estático: sin hallazgos bloqueantes ni no bloqueantes. Inspección visual en navegador pendiente.
+
+
+## 2026-12-11 — MAN-M4-CRITERIOS-REDACCION-003
+- `modulos/modulo4.html`: se revisaron los textos de §§4.3.2–4.3.5 y la advertencia final para eliminar expresiones circulares y condiciones imprecisas, unificar terminología y ordenar las instrucciones.
+- §4.3.2: se concretó el registro de IMEI/SIM según el dispositivo y se uniformaron Central de Monitoreo, Orden de Trabajo, Orden de Instalación y lugar de instalación.
+- §4.3.3: se ajustó el modelo de mensaje con los datos de las órdenes, funciones instaladas y lugar de instalación; se identificaron WhatsApp, Telegram y llamada telefónica por medios corporativos.
+- §4.3.4: se relacionó el registro fotográfico con el servicio indicado en la Orden de Instalación; se conservaron los requisitos de Tracklink y ControlCar, se precisaron las conexiones realmente realizadas y se distinguió corte de motor de corte de encendido.
+- §4.3.5: se concretaron los criterios de aceptación según checklist, funciones instaladas y documentación del servicio; se precisó el registro de fallas y pruebas pendientes.
+- La advertencia final ahora exige comprobar que la información de conexión corresponda al modelo exacto antes de conectar.
+- Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M4-CRITERIOS-REDACCION-003/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-CRITERIOS-REDACCION-003.md`.
+- Validación estática: PASS — únicamente cambió el bloque desde §4.3.2 hasta la advertencia final; HTML balanceado; expresiones vagas auditadas ausentes. Code Review estático sin hallazgos bloqueantes. Inspección visual en navegador pendiente.
+- Commits de implementación: `cf3ff926b1c1eebc3c88213d02205b9e1b38d409`, `516014af7b703e813fe40e5e1856c79e26449f7a`.
