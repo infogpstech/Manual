@@ -283,3 +283,12 @@
 - Commits HTML: `57af63704e49503722adcfaca0b30586ef0ac9d7`, `2e18d1dcfa99eaa14b9dd3d76a88d53030f2ddd9`, `711673dd6f706630fced39d482c8618c9e7ca4fd`, `b8075196993881479da937621c333a5dabeb5329`.
 - Commits de respaldo/auditoría y actualización de auditoría: `db630dd01cae2ffd4cf5c180f6bd3a98a05d0867`, `8279d2ea3ff16a86bade452afbcd323d76c85d79`, `951afcaa7b2ce6a0823e5b5abeea3c05b8b646e4`.
 - Siguiente paso: inspección visual real del módulo 4 en escritorio y móvil cuando el entorno de navegador esté disponible.
+
+
+## Corrección de distribución de imágenes — MAN-M4-IMAGE-RESTORE-002 (2026-12-11)
+- Aclaración que corrige el registro anterior de MAN-M4-REGRESSION-FIX-001: la imagen `m2_prevencion_de_corto_circuito_6.png` no debía trasladarse a §4.1.6. Debe permanecer en §4.1.5 junto a `m2_prevencion_de_corto_circuito_4.png`, dentro de `.m4-image-row`.
+- La introducción textual de §4.1.6 se mantiene como un bloque independiente `.text-block`, sin imagen asociada.
+- Implementación HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
+- Respaldo exacto: `documentos/gestion/respaldos/MAN-M4-IMAGE-RESTORE-002/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-IMAGE-RESTORE-002.md`.
+- Estado: implementación realizada; verificación final pendiente.
