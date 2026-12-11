@@ -45,3 +45,20 @@
 - Las reglas de `.m5-wide-figure` ya fijan 80 % del ancho disponible y mantienen proporción natural con `height:auto` y `object-fit:contain`. El contenedor de página no restringe más ese ancho. Las reglas de la pareja `.m5-figure-grid--two` permiten dos columnas en escritorio y una columna en móvil.
 - Revisión estática del diff: sin cambios en CSS, JavaScript, navegación ni otros módulos. No se detectan nuevas incidencias dentro del alcance.
 - Pendiente: inspección visual real en navegador móvil y escritorio; no se declara ejecutada.
+
+## Incidencia posterior y corrección — MAN-M5-IMAGE-SIZE-002
+
+### Causa raíz confirmada
+Las dos figuras tenían la clase `.m5-wide-figure`, pero no el atributo `data-image-layout="static"` de la figura de referencia `m4_calibres_cableado_referencia.png`. Por ello `assets/js/image-layout.js` las incluía en el ajuste automático: evaluaba sus dimensiones naturales, agregaba clases de tamaño y fijaba estilos inline de ancho y altura, pudiendo reducirlas al 50 %/260 px. El CSS de 80 % quedaba parcialmente sobreescrito.
+
+### Corrección
+- Se añadió `data-image-layout="static"` a las figuras de `m4_puntos_conexion_arnes.jpg` y `m4_ruta_cableado_puerta_estribo.jpg`, replicando el mecanismo de la imagen de referencia.
+- Se mantuvieron las clases `.m5-wide-figure`, las ubicaciones, las leyendas y las rutas de imagen.
+- No se modificaron CSS ni JavaScript compartidos; la regla existente ya da 80 % de ancho y conserva la relación de aspecto.
+
+### Validación
+- Ambas figuras objetivo y la referencia usan `data-image-layout="static"`.
+- La regla CSS del 80 % y el ancho de imagen del 100 % del contenedor con `height:auto` siguen vigentes.
+- `image-layout.js` excluye las figuras estáticas.
+- Respaldo previo guardado en la ruta indicada.
+- No se ejecutó una inspección real de navegador; la validación confirmada es estática.
