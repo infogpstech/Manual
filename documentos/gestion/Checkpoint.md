@@ -1,3 +1,17 @@
+## Continuidad — MAN-M5-RELAY-FIGURES-008 (2026-12-11)
+- **Repositorio:** `infogpstech/Manual`.
+- **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
+- **Rama protegida:** `main` — NO MODIFICAR.
+- **Alcance:** M5 y estilos exclusivos del módulo 5; M3 inspeccionado, sin modificaciones.
+- **Configuración especial:** las imágenes `m2_configuracion_del_relee_5.png` y `m2_configuracion_del_relee_4.png` quedaron apiladas en un contenedor a la izquierda del texto. Encabezado «Configuración especial» y subtítulo «Mitsubishi L200 GL». Se preservaron los párrafos, la nota importante y la indicación de seguridad.
+- **GV58LAU:** párrafo y figura general en fila horizontal; caption conservado y tamaño natural disponible. Las vistas lateral e inferior quedaron en una pareja horizontal inferior, con captions.
+- **Probador:** retirado de M5 el uso de `m7_probador_linea_brillo_alto.png`; archivo retenido. La referencia exacta no estaba en M3, que usa las imágenes `m3_probador_luz_tenue_fuente.png` y `m3_probador_luz_intensa_fuente.png`.
+- **CSS:** reglas responsive nuevas limitadas a `.m5-module`.
+- **Auditoría:** `documentos/gestion/Auditoria_MAN-M5-RELAY-FIGURES-008.md`.
+- **Changelog:** registro MAN-M5-RELAY-FIGURES-008 en `CHANGESLOGS.md`.
+- **Validación estática:** PASS; M5/M3 balanceados, CSS balanceado, referencias únicas y recursos presentes. Code Review estático sin bloqueos.
+- **QA visual navegador:** pendiente. Respaldos previos creados y cotejados; limpiar temporales al cierre. `main` intacta.
+
 ## Continuidad — MAN-M5-RELAY-DIAGNOSTICS-007 (2026-12-11)
 - **Repositorio:** `infogpstech/Manual`.
 - **Rama de trabajo:** `redesign/manual-ux-2026-11-30`.
