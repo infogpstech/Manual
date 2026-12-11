@@ -30,3 +30,20 @@
 - Comparar todas las referencias de imágenes del módulo antes/después; solo deben cambiar las posiciones de las cuatro imágenes indicadas, sin perder ni duplicar recursos.
 - Verificar asociaciones DOM, orden de las imágenes de §4.1.5, balance de etiquetas y numeración 4.1.1–4.1.6.
 - Code Review estático focalizado; no declarar inspección visual de navegador si no se ejecuta render real.
+
+
+## Implementación, comparación y Code Review estático — 2026-12-11
+
+- `modulos/modulo4.html`: los párrafos tercero y cuarto de §4.1.3 se integraron en un solo bloque de texto frente a `m2_i_medidas_de_seguridad_3.png`.
+- §4.1.4: el primer párrafo sobre mantener conectada la batería comparte composición con `m2_prevencion_bateria_1.webp`. El bloque de consecuencias y la lista no ordenada comparten composición con `m2_prevencion_de_testigos_1_.webp`, a la derecha.
+- §4.1.5: el párrafo sobre proteger las superficies quedó a ancho completo; debajo se creó un contenedor de dos columnas con `m2_prevencion_de_corto_circuito_4.png` y `m2_prevencion_de_corto_circuito_6.png`. Las demás imágenes de §4.1.5 conservan orden, cantidad y ubicación.
+- Numeración corregida en secuencia: 4.1.1 Información del vehículo y planificación; 4.1.2 Preparación del área de trabajo; 4.1.3 Protección personal y vestimenta; 4.1.4 Precauciones; 4.1.5 Prevención de cortocircuitos y uso de herramientas; 4.1.6 Identificación de cables especiales y circuitos sensibles.
+- Se verificó que los dos recursos nuevos existen en `assets/images/` en la rama de trabajo.
+- Comparación contra el respaldo exacto: 22 referencias originales y 24 finales; no se eliminó ninguna referencia. Las dos referencias añadidas corresponden a las imágenes nuevas de batería y testigos. Las imágenes 3, 4 y 6 indicadas aparecen una vez cada una.
+- Integridad estructural: 66 etiquetas `div` de apertura/cierre y 20 etiquetas `figure` de apertura/cierre; todas balanceadas.
+- Validación de §4.1.5: las imágenes 1, 2, 3 y 5 permanecen en su secuencia y contexto; solo se incorporó la imagen 4 al contenedor solicitado junto a la imagen 6.
+- Code Review estático: PASS — cambios acotados a las ubicaciones solicitadas; no se modificaron otros módulos ni recursos gráficos.
+- Inspección visual real en navegador: pendiente; no se declara aprobación visual.
+- Respaldos: `documentos/gestion/respaldos/MAN-M4-IMAGE-PLACEMENT-002/modulo4.html.bak`, blob previo `e300fb2349d744e04cfb9ab56c163b27e8f3321d`.
+- Commits de implementación: `ebf42c4fedc350214ef50d568ca7c2a6bbdc8ba7` (distribución de imágenes) y `147bbb03eead159ea1bb9a986daecf037d5580e3` (secuencia de numeración).
+- `main` permanece sin modificaciones.
