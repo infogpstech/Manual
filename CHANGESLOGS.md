@@ -1,3 +1,8 @@
+## 2026-12-11 — MAN-M5-RELAY-CONTAINER-ALIGN-013
+- Se igualó la altura de los contenedores de las cuatro figuras ProLink/GV58LAU, además de mantener una altura de imagen compartida por breakpoint.
+- Se utiliza una variable CSS común y se reservan 4rem para los pies de foto. Se conserva la reducción del 10 %, la proporción original y el comportamiento responsive.
+- Auditoría complementaria: documentos/gestion/Auditoria_MAN-M5-RELAY-IMAGE-RESIZE-012.md. QA visual en navegador pendiente. La rama main permanece intacta.
+
 ## 2026-12-11 — MAN-M5-RELAY-IMAGE-RESIZE-012
 - `assets/css/style.css`: las imágenes `m7_reles_prolink_12v_24v.png`, `m7_rele_gv58lau_conjunto_fuente.png`, `m7_rele_gv58lau_vista_lateral_fuente.png` y `m7_rele_gv58lau_vista_inferior_fuente.png` reducen su altura un 10 % en los breakpoints de escritorio, tablet y móvil. Alturas comunes: `clamp(64.8px,20.7vw,225px)`, `clamp(64.8px,13.5vw,144px)` y `clamp(64.8px,20.7vw,144px)`, respectivamente.
 - Se ajustó el ancho a `auto` con `max-width:100%` y `object-fit:contain` para mantener la proporción y la altura CSS común.
