@@ -782,3 +782,14 @@
 - Commit HTML: `8a88fb9196f3fcbfb8cbe342a51fd00662bff220`.
 - Validación estática y Code Review: PASS — imágenes 4 y 6 únicas, en orden y en la fila de §4.1.5; introducción independiente en §4.1.6; estructura HTML balanceada; tabla y secciones posteriores presentes. Inspección visual en navegador pendiente.
 - `main` permanece sin cambios.
+
+
+## 2026-12-11 — MAN-M4-TABLE-IMAGES-001
+- `modulos/modulo4.html`: se colocó la imagen 6 a la izquierda y la imagen 4 a la derecha dentro de la misma fila de §4.1.5; el diseño conserva las dos columnas también en móvil.
+- Tabla §4.1.6: se insertaron las imágenes de circuito común, CAN Bus, coaxial y fibra óptica en la primera columna de sus respectivas filas, debajo del nombre del cable.
+- Se limitaron las dimensiones de las imágenes de la tabla para mantener la proporción y evitar que desborden la columna.
+- Validación estática y Code Review: PASS — referencias únicas y en posiciones correctas, cinco filas de tabla, secciones posteriores presentes y etiquetas HTML balanceadas. Inspección visual en navegador pendiente.
+- Respaldo: `documentos/gestion/respaldos/MAN-M4-TABLE-IMAGES-001/modulo4.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M4-TABLE-IMAGES-001.md`.
+- Commit HTML: `abb3c3d2ac639bc83aac14e69dda9530f26fa11f`.
+- `main` permanece sin cambios.
