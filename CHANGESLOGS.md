@@ -959,3 +959,12 @@
 - Validación estática PASS: HTML M5/M3 balanceado, CSS balanceado, imágenes y contenedores con referencias únicas, orden correcto y captions conservados. Code Review estático sin bloqueos.
 - QA visual en navegador pendiente; no se declara comprobación visual.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-FIGURES-008.md`. `main` permanece sin cambios.
+
+
+## 2026-12-12 — MAN-M5-RELAY-HEADING-009
+- `modulos/modulo5.html`, §5.2: el caption «Función y funcionamiento de los terminales del relé de cinco pines» se sustituyó por el encabezado «Funcionamiento», ubicado inmediatamente encima de la composición de `m2_configuracion_del_relee_2.png` y la tabla.
+- `assets/css/style.css`: se añadió alineación izquierda y margen superior para el encabezado, sin alterar la cuadrícula de imagen y tabla.
+- Validación estática y Code Review: PASS — cinco terminales conservados, imagen y tabla presentes, encabezado en posición correcta, HTML y CSS balanceados. Inspección visual en navegador pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-HEADING-009.md`. Respaldos comparados y retirados tras revisión.
+- Commits: HTML `4befcbd73ea534dce466e2e638796d8459aeae39`; CSS `6d9aa9d0a3a3b3c2edb1e06e572af6dc73814506`.
+- `main` permanece sin modificaciones.
