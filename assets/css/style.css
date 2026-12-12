@@ -1811,8 +1811,8 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  min-width:0;
  margin:8px 0 0;
 }
-/* El encabezado de configuración especial se presenta encima del grupo de imágenes. */
-.m5-module .m5-special-images h2{
+/* El encabezado de configuración especial se presenta encima de las imágenes y del texto explicativo. */
+.m5-module .m5-special-heading{
  margin:0 0 8px;
 }
 @media(max-width:1100px){
@@ -1825,5 +1825,5 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:700px){
  .m5-module{--m5-relay-image-height:clamp(64.8px,20.7vw,144px)}
  .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(100px,34%)}
- .m5-module .m5-special-images h2{font-size:1.15rem}
+ .m5-module .m5-special-heading{font-size:1.15rem}
 }
