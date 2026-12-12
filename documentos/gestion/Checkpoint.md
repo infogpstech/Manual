@@ -396,3 +396,12 @@
 - El recurso original `assets/images/m2_empalmes_2.png` permanece intacto en el repositorio; solo se quitó su presentación en el manual web.
 - Se conservan el diagrama `m2_empalmes_1.png` y el resto de la sección.
 - Verificar ausencia de referencia en el HTML y balance de etiquetas. QA visual en navegador pendiente. La rama protegida `main` no se modifica.
+
+
+## Continuidad — MAN-M5-RELAY-HEADING-009 (2026-12-12)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificaciones.
+- §5.2 de `modulos/modulo5.html`: encabezado «Funcionamiento» colocado a la izquierda, encima del conjunto de imagen `m2_configuracion_del_relee_2.png` y tabla de terminales. Se eliminó el caption anterior.
+- `assets/css/style.css`: regla específica para alinear el encabezado a la izquierda.
+- Validación estática y Code Review: PASS; imagen y cinco terminales conservados; HTML/CSS balanceados. QA visual en navegador pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-HEADING-009.md`.
+- Commits: HTML `4befcbd73ea534dce466e2e638796d8459aeae39`; CSS `6d9aa9d0a3a3b3c2edb1e06e572af6dc73814506`.
