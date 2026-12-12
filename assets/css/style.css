@@ -1543,6 +1543,10 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  grid-template-columns:minmax(120px,25%) minmax(0,1fr);
  align-items:center;
 }
+.m5-module .m5-relay-pin-heading{
+ margin:12px 0 0;
+ text-align:left;
+}
 .m5-module .m5-relay-basic-layout{
  grid-template-columns:minmax(0,1fr) minmax(170px,35.2%);
 }
