@@ -405,3 +405,12 @@
 - Validación estática y Code Review: PASS; imagen y cinco terminales conservados; HTML/CSS balanceados. QA visual en navegador pendiente.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-HEADING-009.md`.
 - Commits: HTML `4befcbd73ea534dce466e2e638796d8459aeae39`; CSS `6d9aa9d0a3a3b3c2edb1e06e572af6dc73814506`.
+
+
+## Continuidad — MAN-M5-SPECIAL-HEADING-010 (2026-12-12)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
+- En §5.2, «Configuración especial» quedó como encabezado independiente encima de las dos imágenes y del texto explicativo Mitsubishi L200 GL.
+- CSS actualizado para conservar margen y tamaño móvil del encabezado en su nueva ubicación.
+- Validación estática y Code Review: PASS; imágenes, subtítulo y párrafos conservados; HTML/CSS balanceados. QA visual en navegador pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-SPECIAL-HEADING-010.md`.
+- Commits: HTML `fbaf945b28dc76b5889bb5bae2fa228d9abd7782`; CSS `d174582fd48955abfd0dc6324dfdf1d08ea58569`.
