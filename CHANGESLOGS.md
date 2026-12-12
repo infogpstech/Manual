@@ -968,3 +968,12 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-RELAY-HEADING-009.md`. Respaldos comparados y retirados tras revisión.
 - Commits: HTML `4befcbd73ea534dce466e2e638796d8459aeae39`; CSS `6d9aa9d0a3a3b3c2edb1e06e572af6dc73814506`.
 - `main` permanece sin modificaciones.
+
+
+## 2026-12-12 — MAN-M5-SPECIAL-HEADING-010
+- `modulos/modulo5.html`: «Configuración especial» se ubicó antes del bloque que contiene las imágenes `m2_configuracion_del_relee_5.png`, `m2_configuracion_del_relee_4.png` y el texto explicativo de Mitsubishi L200 GL.
+- `assets/css/style.css`: se actualizaron los selectores de margen y tamaño móvil para la nueva ubicación del encabezado, conservando los valores de estilo.
+- Validación estática y Code Review: PASS — encabezado antes de imágenes y párrafos; imágenes en orden; contenido textual conservado; HTML y CSS balanceados. QA visual en navegador pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-SPECIAL-HEADING-010.md`.
+- Commits: HTML `fbaf945b28dc76b5889bb5bae2fa228d9abd7782`; CSS `d174582fd48955abfd0dc6324dfdf1d08ea58569`.
+- `main` permanece sin modificaciones.
