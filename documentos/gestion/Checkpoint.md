@@ -1,3 +1,14 @@
+## Continuidad — MAN-M5-REMACHADO-019 (2026-12-15)
+- En M5, apartado 5.5 «Uso de Terminales Remachables», se completó «Técnicas para remachar»: entrelazar y peinar uniformemente las hebras de dos conductores antes de introducirlas en el orificio del terminal; no cortar filamentos ni forzar la entrada.
+- Se incorporó la composición visual fuente de la página 53 (`documentos/fuentes/manual/manual053.png`), con tenazas, punto de prensado y secuencias para uno y dos conductores. Se reutiliza `.m5-source-page-figure`; no se modificó CSS ni JS.
+- Las 38 referencias de imágenes anteriores se conservan y se añade una nueva; M5 queda con 39 referencias. Se mantienen seis acordeones, HTML balanceado e IDs únicos.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHADO-019.md`. Changelog: registro MAN-M5-REMACHADO-019 en `CHANGESLOGS.md`.
+- Commit M5: `0e0612cde8e4d8ff3abf76375f21d14003e2fe03`.
+- Respaldo temporal comparado y eliminado tras Code Review estático.
+- QA visual en navegador pendiente. Rama `main` sin modificaciones.
+
+---
+
 ## Continuidad — MAN-M5-M7-REORG-018 (2026-12-15)
 - Repositorio: `infogpstech/Manual`.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
