@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>
-   Manual Técnico GPS - Señales y relés
+   Manual Técnico GPS - Proceso de Instalación
   </title>
   <link href="../assets/css/style.css" rel="stylesheet"/>
  </head>
@@ -22,7 +22,7 @@
       ← Volver al Índice Principal
      </a>
     </nav>
-    <h1>7. Señales y relés</h1>
+    <h1>7. Proceso de Instalación</h1>
    </header>
    <main>
     <button class="accordion" type="button">
@@ -49,6 +49,9 @@
       <p>
        Es fundamental localizar un conductor que suministre un voltaje constante de 12V directamente desde la batería o un punto de distribución principal. Se debe asegurar que este voltaje no desaparezca ni inmediatamente ni varios minutos después de apagar el vehículo (evitando líneas con retardo o temporizadas).
       </p>
+       <h4>Selección de la fuente de alimentación</h4>
+       <p>Antes de conectar el GPS y sus accesorios, identifique una fuente de alimentación estable y compatible con las especificaciones del equipo y del vehículo. No utilice conductores de sensores ni circuitos de sistemas críticos como fuente de alimentación.</p>
+       <p>Compruebe que el circuito seleccionado pueda soportar el consumo del GPS y de los accesorios conectados. Utilice las especificaciones del fabricante y el diagrama eléctrico del modelo para verificar su capacidad. Si no puede confirmar la capacidad o la función del circuito, detenga la conexión y consulte al responsable técnico. No deduzca la función de un conductor únicamente por su color o ubicación.</p>
        <p>
         La alimentación del GPS debe contar con la protección indicada por el fabricante. Seleccione el fusible de acuerdo con la especificación eléctrica del equipo y la capacidad del conductor utilizado; no adopte un amperaje fijo como regla universal ni sustituya el valor indicado por uno mayor sin validación técnica.
        </p>
@@ -281,6 +284,15 @@
      <div class="panel" id="m7-senales-push-start">
       <div class="text-block">
        <p>El método de apagado debe seleccionarse según la arquitectura eléctrica del vehículo y contar con documentación del fabricante y validación técnica específica. No existe un procedimiento universal aplicable a todas las marcas, modelos y años.</p>
+       <h3>Evaluación de viabilidad del corte remoto de motor</h3>
+       <p>No todos los vehículos admiten el corte remoto de motor o encendido. Antes de instalar esta función, revise la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible y el diagrama técnico del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
+       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
+       <ul>
+        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
+        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
+        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Detenga la evaluación y consulte al responsable técnico o al fabricante antes de intervenir.</li>
+       </ul>
+       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
        <h3>Localización documental de fusibles, relés y circuitos</h3>
        <p>Antes de buscar un conductor, confirme la marca, modelo, año, motorización y versión del vehículo. Consulte primero el manual del propietario para ubicar las cajas de fusibles y revisar sus leyendas; después, utilice el diagrama eléctrico o manual de servicio correspondiente para confirmar la función de cada fusible, relé, módulo y conector. La tapa de la fusilera puede mostrar solo una parte de la información.</p>
        <ul>
