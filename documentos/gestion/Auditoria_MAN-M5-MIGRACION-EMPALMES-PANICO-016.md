@@ -133,4 +133,6 @@ La fotografía aislada del empalme Wester Short que aparece al final de la pági
 - QA visual real en navegador (escritorio y móvil): pendiente; no se declara ejecutado.
 - Confirmación visual final de la fotografía aislada de página 47: pendiente de extracción/cotejo si se requiere como figura independiente.
 
-Estado: implementación y validación estática completadas. Los respaldos se mantienen hasta terminar Code Review y comparación final; después se retirarán conforme a la norma de limpieza.
+Estado: implementación y validación estática completadas. Los respaldos se compararon con los archivos finales y se eliminaron después del Code Review, conforme a la norma de limpieza.
+
+- Limpieza del repositorio: PASS — respaldos temporales retirados; no quedan archivos temporales de esta tarea.
