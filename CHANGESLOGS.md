@@ -1020,3 +1020,13 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-M7-REORG-018.md`.
 - Commits HTML: M5 `5380f0b45bf847ced97cfe8b5221e92c1db93ec7`; M7 `0a1278c4b6f31c6991907da2e27ed4475d788a99`.
 - `main` permanece sin modificaciones.
+
+
+## 2026-12-15 — MAN-M5-REMACHADO-019
+- `modulos/modulo5.html`: completada la explicación de «Técnicas para remachar» con la preparación de dos conductores mediante entrelazado y peinado uniforme de sus hebras antes de introducirlas en el orificio del terminal.
+- Incorporada la composición visual original de la página 53, que muestra las tenazas, el punto de prensado y las secuencias para remachar uno y dos conductores.
+- La imagen utiliza la clase responsiva existente `.m5-source-page-figure`; sin cambios en CSS ni JavaScript.
+- Las 38 referencias de imágenes previas se conservan y se añade una nueva (39 en M5). HTML balanceado, IDs únicos y seis acordeones conservados.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHADO-019.md`.
+- Commit M5: `0e0612cde8e4d8ff3abf76375f21d14003e2fe03`.
+- QA visual en navegador pendiente. `main` sin modificaciones.
