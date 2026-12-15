@@ -41,3 +41,14 @@
 - No eliminar ni sustituir contenido técnico ni recursos gráficos.
 - No modificar este documento normativo.
 - La prueba visual real en navegador solo se declarará si se ejecuta.
+
+## Verificación posterior y Code Review
+
+- Comparación del respaldo íntegro con el archivo productivo: PASS. El respaldo corresponde al contenido previo a la implementación y se retiró del repositorio después de la comparación.
+- HTML: PASS en las comprobaciones estáticas del bloque; título conservado, tres elementos `li` con conceptos en `strong`, una sola referencia a la imagen objetivo y figura antes de la lista dentro del mismo contenedor Grid.
+- Estructura: PASS en el balance de `div`, `figure` y listas respecto al estado previo.
+- CSS: PASS; llaves balanceadas, reglas limitadas a `.m5-terminal-female-*` dentro de `.m5-module`, breakpoint móvil definido y sin estilos en línea ni JavaScript.
+- Recursos: PASS; la imagen referenciada existe en `assets/images`.
+- Alcance del diff: PASS; únicamente `modulos/modulo5.html`, `assets/css/style.css`, este registro de auditoría y `CHANGESLOGS.md`. No se modificaron otros módulos ni la rama `main`.
+- Code Review: sin blocking issues ni non-blocking issues detectados en los cambios solicitados. La estructura semántica y el orden visual corresponden a la tarea.
+- QA visual real en navegador: pendiente; no se declara ejecutado.
