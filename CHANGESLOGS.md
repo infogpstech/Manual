@@ -3,7 +3,7 @@
 - La imagen `m2_uso_de_terminales_remachables_1.png` se coloca a la izquierda de la lista en una composición horizontal. «Técnicas para remachar» pasa a ser un subtítulo y sus dos párrafos se conservan íntegros.
 - `assets/css/style.css`: se añaden reglas específicas `.m5-terminal-female-*` con Grid responsivo, proporción de imagen conservada y ajuste de columnas para móvil. Sin estilos en línea ni JavaScript.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TERMINALES-HEMBRA-015.md`. Respaldo íntegro previo creado para comparación.
-- Validación estática, comparación con respaldo y Code Review: pendiente. QA visual real en navegador: pendiente.
+- Validación estática, comparación con respaldo y Code Review: PASS; sin incidencias bloqueantes ni no bloqueantes detectadas. El respaldo temporal se retiró tras la comparación. QA visual real en navegador: pendiente.
  
 ## 2026-12-11 — MAN-M5-REMOVE-MOTO-IMAGE-014
 - Archivo: `modulos/modulo5.html`, bloque de la figura de motocicleta (antes líneas 304–307).
