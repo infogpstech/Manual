@@ -1,3 +1,13 @@
+## 2026-12-15 — MAN-M5-MIGRACION-EMPALMES-PANICO-016
+- `modulos/modulo5.html`: añadidos los acordeones 5.3 «Empalmes» y 5.4 «Encintado» con el contenido fuente de Wester Short, derivaciones tipo T y técnicas de encintado. Los párrafos de derivación tipo T se trasladaron desde el bloque de terminales para evitar duplicación.
+- La secuencia se reorganizó como 5.5 «Uso de Terminales Remachables», 5.6 «Botón de pánico», 5.7 «Evaluación de viabilidad del bloqueo remoto» y 5.8 «Selección de la fuente de alimentación». Se preservaron los contenidos existentes de evaluación y alimentación.
+- Terminales: añadido el contenido de terminales compatibles, conexiones de cable blanco/café a pines 85/30 y la imagen correspondiente.
+- Botón de pánico: completados funcionamiento temporal, longitud de conductores, polaridad, conexión a entrada negativa, negativo constante y ubicaciones. Se conservaron figuras y aclaraciones existentes.
+- Imágenes: reutilizada la secuencia original Wester Short y las composiciones de página fuente 49–51 y 57 para conservar la disposición de sus imágenes; se mantuvieron las imágenes existentes de terminales y pulsadores. No se recrearon recursos.
+- `assets/css/style.css`: agregado un bloque CSS específico de M5 para figuras y páginas fuente; sin cambios de JavaScript ni estilos en línea.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-MIGRACION-EMPALMES-PANICO-016.md`.
+- Validación estática y Code Review: PASS. QA visual en navegador: pendiente. Se registra que la fotografía aislada de Wester Short de la página 47 no está localizada como recurso independiente; el resultado de la unión sí aparece en la secuencia gráfica Wester Short.
+
 ## 2026-12-15 — MAN-M5-TERMINALES-HEMBRA-015
 - `modulos/modulo5.html`: se conserva literalmente el título «Terminales hembra»; los tres conceptos descriptivos pasan a una lista no ordenada con cada nombre en negrita y su explicación conservada.
 - La imagen `m2_uso_de_terminales_remachables_1.png` se coloca a la izquierda de la lista en una composición horizontal. «Técnicas para remachar» pasa a ser un subtítulo y sus dos párrafos se conservan íntegros.
