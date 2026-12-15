@@ -38,5 +38,30 @@
 6. Comparar ambos archivos con los respaldos; validar estructura HTML, acordeones, títulos, presencia única de los contenidos, enlaces internos e imágenes.
 7. Ejecutar Code Review estático y actualizar auditoría, changelog y checkpoint. No modificar `main`.
 
-## Estado de auditoría
-Hallazgos y tareas delimitados. No se han modificado archivos productivos durante esta fase.
+## Implementación
+- `modulos/modulo5.html`: retirados íntegramente los acordeones 5.7 «Evaluación de viabilidad del corte remoto de motor» y 5.8 «Selección de la fuente de alimentación». El acordeón 5.6 «Botón de pánico» queda como último tema; su bloque se comparó con el respaldo y permanece idéntico.
+- `modulos/modulo7.html`: integrado «Selección de la fuente de alimentación» dentro de 7.2.1 «Alimentación positiva constante», conservando los criterios de estabilidad, compatibilidad, capacidad, diagrama, limitación de circuitos y protección por fusible.
+- `modulos/modulo7.html`: integrado «Evaluación de viabilidad del corte remoto de motor» dentro de 7.5 «Métodos de Apagado Remoto: Criterios y Restricciones», antes de la localización documental y el desarrollo de los métodos. Se conservaron todas las condiciones para vehículos eléctricos, arquitecturas electrónicas avanzadas y vehículos sin diagramas fiables.
+- Título de documento y encabezado principal de M7 actualizados a «Proceso de Instalación».
+- No se modificaron imágenes, referencias de imágenes, CSS, JavaScript, índice ni otros módulos. No se requirió modificar enlaces internos; la navegación lateral toma el título del encabezado del módulo.
+
+## Respaldos y commits
+- Respaldos exactos creados antes de modificar M5 y M7 en `documentos/gestion/respaldos/MAN-M5-M7-REORG-018/`; utilizados para comparación y eliminados después del Code Review.
+- Auditoría inicial: `ea4f7e1d92b1ab8f5c67954939afe9e73955ac82`.
+- Respaldo M5: `f6b732eaf6c0b268e14ecfe95fd3cd31ba5dee3e`; respaldo M7: `d27504fdcb729a77f43a16ac2923c8b208cb5c54`.
+- M5: `5380f0b45bf847ced97cfe8b5221e92c1db93ec7`.
+- M7: `0a1278c4b6f31c6991907da2e27ed4475d788a99`.
+- Eliminación de respaldos temporales: `ad980256e9df7affbec1095e5d8358466974c0dc` y `c34b2e6f33ab66d9d3a2bc6335bbc9985b6345b3`.
+
+## Verificación y Code Review
+- HTML: PASS — etiquetas balanceadas en M5 y M7; sin IDs duplicados.
+- Estructura: PASS — M5 conserva seis acordeones y el botón de pánico es el último; M7 conserva sus seis acordeones.
+- Conservación: PASS — bloque completo de botón de pánico idéntico al respaldo; 38 referencias de imágenes de M5 y 58 de M7 sin cambios en orden ni ruta.
+- Migración: PASS — ambos temas ausentes de M5 y presentes una sola vez en sus contextos de M7; contenido técnico, límites y advertencias verificados.
+- Navegación: PASS — título del documento y encabezado M7 actualizados; navegación global dinámica, sin referencias estáticas de nombre que requieran ajuste.
+- Code Review estático: PASS, sin bloqueos identificados.
+- QA visual real en navegador, escritorio y móvil: pendiente; no se declara ejecutado.
+- Rama `main`: sin modificaciones.
+
+## Estado
+Reestructuración implementada y registrada en la rama de trabajo. Respaldos temporales eliminados tras comparación y Code Review.
