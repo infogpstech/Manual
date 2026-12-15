@@ -1,3 +1,19 @@
+## Continuidad — MAN-M5-M7-REORG-018 (2026-12-15)
+- Repositorio: `infogpstech/Manual`.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
+- M5: retirados los acordeones 5.7 «Evaluación de viabilidad del corte remoto de motor» y 5.8 «Selección de la fuente de alimentación». «Botón de pánico» (5.6) queda como último tema; su contenido se conserva idéntico al respaldo.
+- M7: «Selección de la fuente de alimentación» integrada en 7.2.1 «Alimentación positiva constante». «Evaluación de viabilidad del corte remoto de motor» integrada en 7.5 «Métodos de Apagado Remoto: Criterios y Restricciones», antes de los criterios de localización y métodos.
+- Título de documento y encabezado principal de M7: «7. Proceso de Instalación».
+- Seis acordeones por módulo. Imágenes conservadas: 38 referencias en M5 y 58 en M7, sin cambios de ruta ni orden. Sin cambios en CSS, JS, índice ni otros módulos.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-M7-REORG-018.md`. Changelog: registro MAN-M5-M7-REORG-018 en `CHANGESLOGS.md`.
+- Respaldos exactos creados, comparados y eliminados después de Code Review.
+- Validación estática y Code Review: PASS — HTML balanceado, IDs únicos, temas trasladados una sola vez y contenido técnico conservado.
+- QA visual real en navegador, escritorio y móvil: pendiente.
+- Commits M5 `5380f0b45bf847ced97cfe8b5221e92c1db93ec7`; M7 `0a1278c4b6f31c6991907da2e27ed4475d788a99`.
+- main intacta.
+
+---
+
 ## Continuidad — MAN-M5-REVISION-REDACCION-017 (2026-12-15)
 - Repositorio: `infogpstech/Manual`.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` sin cambios.
