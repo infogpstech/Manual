@@ -994,3 +994,16 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-SPECIAL-HEADING-010.md`.
 - Commits: HTML `fbaf945b28dc76b5889bb5bae2fa228d9abd7782`; CSS `d174582fd48955abfd0dc6324dfdf1d08ea58569`.
 - `main` permanece sin modificaciones.
+
+
+## 2026-12-15 — MAN-M5-REVISION-REDACCION-017
+- `modulos/modulo5.html`: revisión editorial de §§5.1–5.8. Se simplificaron introducciones y oraciones extensas; se corrigieron concordancia, puntuación y repeticiones.
+- Terminología unificada: «relé», «interruptor de encendido», «panel de instrumentos», «caja de fusibles del habitáculo», «interruptor de paro», «corte de encendido» y «corte remoto de motor».
+- Se precisaron los criterios de conexión mediante Orden de Trabajo, diagrama del modelo, asignación de conductores, tipo de señal y función instalada. Se distinguió el contacto sin polaridad propia del pulsador de la señal negativa requerida por la entrada de pánico en la configuración descrita.
+- Se conservaron los valores de pines, asignaciones de cables, pasos técnicos, advertencias, ocho acordeones, IDs y 38 referencias de imágenes. No se modificaron CSS, JavaScript, recursos ni otros módulos.
+- Respaldo previo: `documentos/gestion/respaldos/MAN-M5-REVISION-REDACCION-017/modulo5.html.bak`; comparado y eliminado después de la revisión.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REVISION-REDACCION-017.md`.
+- Validación estática y Code Review: PASS — etiquetas y secuencia estructural sin cambios; IDs y referencias de imágenes idénticos; expresiones vagas y términos inconsistentes auditados ausentes.
+- QA visual en navegador: pendiente; no se declara ejecutado.
+- Commits HTML: `5c952470c85cad65580ec35e4477c2d307c0df3d`, `02fadb8a6d8c306c24c7038b17dbecb2048849cd`, `ba6f1a951ae23c605faeabde69a9d177da4df6b1`.
+- `main` permanece sin modificaciones.
