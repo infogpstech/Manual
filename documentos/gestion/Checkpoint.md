@@ -1,3 +1,20 @@
+## Continuidad — MAN-M5-MIGRACION-EMPALMES-PANICO-016 (2026-12-15)
+- Repositorio: `infogpstech/Manual`.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Fuente cotejada: `documentos/fuentes/manual/manual.html` y páginas visuales `manual047.png`–`manual057.png`; PDF y siete DOCX fuente se conservaron intactos.
+- M5: creados acordeones 5.3 Empalmes y 5.4 Encintado; contenido de empalmes tipo T trasladado desde terminales sin duplicación.
+- Secuencia actual: 5.1 Ensamble; 5.2 Configuración del relé; 5.3 Empalmes; 5.4 Encintado; 5.5 Terminales remachables; 5.6 Botón de pánico; 5.7 Evaluación de viabilidad; 5.8 Selección de alimentación.
+- Terminales: contenido de cables blanco/café a pines 85/30 e imagen de conexión añadidos. Botón de pánico: funcionamiento temporal, polaridad, instalación y ubicaciones completados; figuras existentes preservadas.
+- Imágenes de página 49–51 y 57 incorporadas para conservar la composición original; imágenes individuales existentes de terminales y pulsadores conservadas.
+- CSS: reglas específicas .m5-splice-*, .m5-source-page-figure y .m5-terminal-relay-figure en `assets/css/style.css`; sin cambios en JS.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-MIGRACION-EMPALMES-PANICO-016.md`. Changelog: `CHANGESLOGS.md`.
+- Validación estática y Code Review: PASS; 8 acordeones con panel adyacente, HTML balanceado, CSS balanceado, imágenes referenciadas existentes y sin duplicación del contenido tipo T.
+- Observación: fotografía aislada de Wester Short en página 47 no localizada como archivo independiente; la secuencia gráfica incorporada sí muestra la unión completa. Se deja anotado para cotejo final.
+- QA visual real en navegador (escritorio/móvil): pendiente.
+- Respaldos previos creados y comparados; se retirarán tras la revisión final. `main` intacta.
+
+---
+
 ## Continuidad — MAN-M5-RELAY-IMAGE-RESIZE-012 (2026-12-11)
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; rama protegida `main` intacta.
 - `assets/css/style.css`: las cuatro imágenes ProLink/GV58LAU reducidas exactamente un 10 % en los tres breakpoints. Altura común: escritorio `clamp(64.8px,20.7vw,225px)`; tablet `clamp(64.8px,13.5vw,144px)`; móvil `clamp(64.8px,20.7vw,144px)`. Se usa `width:auto; max-width:100%; object-fit:contain` para conservar proporción y altura común.
