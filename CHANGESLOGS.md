@@ -1007,3 +1007,16 @@
 - QA visual en navegador: pendiente; no se declara ejecutado.
 - Commits HTML: `5c952470c85cad65580ec35e4477c2d307c0df3d`, `02fadb8a6d8c306c24c7038b17dbecb2048849cd`, `ba6f1a951ae23c605faeabde69a9d177da4df6b1`.
 - `main` permanece sin modificaciones.
+
+
+## 2026-12-15 — MAN-M5-M7-REORG-018
+- `modulos/modulo5.html`: retirados los apartados 5.7 «Evaluación de viabilidad del corte remoto de motor» y 5.8 «Selección de la fuente de alimentación». «Botón de pánico» (5.6) queda como último tema del módulo.
+- `modulos/modulo7.html`: integrados los criterios de selección de la fuente de alimentación en 7.2.1 «Alimentación positiva constante» y la evaluación de viabilidad del corte remoto en 7.5 «Métodos de Apagado Remoto: Criterios y Restricciones».
+- `modulos/modulo7.html`: actualizado el título del documento y el encabezado principal a «7. Proceso de Instalación».
+- Se conservaron los textos técnicos, condiciones, advertencias, seis acordeones por módulo y todas las imágenes y sus rutas. CSS, JavaScript, índice y otros módulos sin cambios.
+- Respaldos exactos de M5 y M7 creados, comparados y eliminados tras Code Review.
+- Validación estática y Code Review: PASS — HTML balanceado, IDs únicos, contenido trasladado una sola vez, botón de pánico conservado idéntico al respaldo, 38 referencias de imágenes M5 y 58 de M7 sin cambios.
+- QA visual en navegador, escritorio y móvil: pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-M7-REORG-018.md`.
+- Commits HTML: M5 `5380f0b45bf847ced97cfe8b5221e92c1db93ec7`; M7 `0a1278c4b6f31c6991907da2e27ed4475d788a99`.
+- `main` permanece sin modificaciones.
