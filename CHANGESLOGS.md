@@ -1,3 +1,10 @@
+## 2026-12-15 — MAN-M5-TERMINALES-HEMBRA-015
+- `modulos/modulo5.html`: se conserva literalmente el título «Terminales hembra»; los tres conceptos descriptivos pasan a una lista no ordenada con cada nombre en negrita y su explicación conservada.
+- La imagen `m2_uso_de_terminales_remachables_1.png` se coloca a la izquierda de la lista en una composición horizontal. «Técnicas para remachar» pasa a ser un subtítulo y sus dos párrafos se conservan íntegros.
+- `assets/css/style.css`: se añaden reglas específicas `.m5-terminal-female-*` con Grid responsivo, proporción de imagen conservada y ajuste de columnas para móvil. Sin estilos en línea ni JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TERMINALES-HEMBRA-015.md`. Respaldo íntegro previo creado para comparación.
+- Validación estática, comparación con respaldo y Code Review: pendiente. QA visual real en navegador: pendiente.
+ 
 ## 2026-12-11 — MAN-M5-REMOVE-MOTO-IMAGE-014
 - Archivo: `modulos/modulo5.html`, bloque de la figura de motocicleta (antes líneas 304–307).
 - Se retiró del manual web la figura que mostraba `m2_empalmes_2.png`, a solicitud expresa del usuario.
