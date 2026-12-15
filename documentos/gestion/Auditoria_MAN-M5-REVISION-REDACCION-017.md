@@ -45,3 +45,30 @@
 
 ## Estado
 Auditoría inicial completada. No se han modificado archivos productivos.
+
+
+## Implementación y verificación
+
+- Se corrigió la redacción de los bloques introductorios, ensamble del arnés, distribución de cableado, selección de conductores, configuración del relé, caso Mitsubishi L200 GL 2025, motocicletas, empalmes, encintado, terminales remachables, botón de pánico, viabilidad del corte remoto y alimentación.
+- Se uniformaron «relé», «interruptor de encendido», «panel de instrumentos», «caja de fusibles del habitáculo», «interruptor de paro», «corte de encendido» y «corte remoto de motor».
+- Se sustituyeron expresiones generales por criterios verificables en la Orden de Trabajo, el diagrama del modelo, la asignación de conductores, el tipo de señal y la función instalada.
+- Se corrigió la explicación de polaridad del pulsador: se distingue la ausencia de polaridad propia del contacto de la señal negativa que requiere la entrada de pánico del GPS en la configuración descrita.
+- Se corrigieron concordancia, puntuación, repeticiones y secuencia de instrucciones. Las listas de tendido y fijación se expresan con instrucciones directas.
+- No se modificaron valores de pines, asignaciones de cables, conexiones, advertencias, imágenes, captions técnicos no afectados, IDs, estructura de acordeones ni rutas.
+- Se realizaron 86 sustituciones editoriales puntuales en el HTML, distribuidas en tres commits de implementación: `5c952470c85cad65580ec35e4477c2d307c0df3d`, `02fadb8a6d8c306c24c7038b17dbecb2048849cd` y `ba6f1a951ae23c605faeabde69a9d177da4df6b1`.
+
+## Comparación y Code Review estático
+
+- Respaldo íntegro previo: `documentos/gestion/respaldos/MAN-M5-REVISION-REDACCION-017/modulo5.html.bak`, blob original `616f41c90757a63b844e7c36cbaa85d0b4c54c5b`.
+- HTML: PASS — 735 etiquetas antes y después; el recuento y la secuencia de tipos de etiquetas se mantienen.
+- IDs: PASS — todos los IDs permanecen idénticos.
+- Imágenes: PASS — 38 referencias, mismas rutas y mismo orden que el respaldo.
+- Acordeones: PASS — se conservan los ocho apartados principales, en el mismo orden y con sus paneles.
+- Búsqueda editorial: PASS — no quedan en el texto visible los términos y expresiones auditados «relay», «relays», «Wester » (error ortográfico), «switch », «clúster», «fusilera», «cuando aplique», «cuando corresponda», «cuando sea necesario», «según corresponda», «contante», «corta corriente», «ignición», «procedimiento vigente» ni «protocolo asignado».
+- Alcance: PASS — solo se modificó el texto de `modulos/modulo5.html`, además de los registros de auditoría, changelog y checkpoint. No se modificaron CSS, JavaScript, imágenes, documentos fuente, otros módulos ni `main`.
+- Code Review estático: PASS — sin hallazgos bloqueantes identificados; se conservaron las conexiones y las condiciones técnicas existentes, sin introducir nuevos valores eléctricos.
+- QA visual real en navegador: pendiente; no se declara ejecutado.
+
+## Cierre
+
+La revisión editorial y la validación estática quedaron completadas. El respaldo se retiró después de compararlo con el archivo final y completar el Code Review, conforme a las normas del proyecto. La rama protegida `main` no fue modificada.
