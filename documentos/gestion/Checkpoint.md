@@ -11,7 +11,7 @@
 - Validación estática y Code Review: PASS; 8 acordeones con panel adyacente, HTML balanceado, CSS balanceado, imágenes referenciadas existentes y sin duplicación del contenido tipo T.
 - Observación: fotografía aislada de Wester Short en página 47 no localizada como archivo independiente; la secuencia gráfica incorporada sí muestra la unión completa. Se deja anotado para cotejo final.
 - QA visual real en navegador (escritorio/móvil): pendiente.
-- Respaldos previos creados y comparados; se retirarán tras la revisión final. `main` intacta.
+- Respaldos previos creados, comparados y eliminados tras el Code Review. `main` intacta.
 
 ---
 
