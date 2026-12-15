@@ -1827,3 +1827,53 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-relay-voltage-layout{grid-template-columns:minmax(0,1fr) minmax(100px,34%)}
  .m5-module .m5-special-heading{font-size:1.15rem}
 }
+
+
+/* MAN-M5-TERMINALES-HEMBRA-015 — imagen y lista en composición horizontal */
+.m5-module .m5-terminal-female-layout{
+ display:grid;
+ grid-template-columns:minmax(120px,34%) minmax(0,1fr);
+ align-items:center;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:12px 0 18px;
+}
+.m5-module .m5-terminal-female-figure{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+ text-align:center;
+}
+.m5-module .m5-terminal-female-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:250px;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m5-module .m5-terminal-female-list{
+ min-width:0;
+ margin:0;
+ padding-left:1.25rem;
+}
+.m5-module .m5-terminal-female-list li{
+ margin:0 0 10px;
+}
+.m5-module .m5-terminal-female-list li:last-child{margin-bottom:0}
+.m5-module .m5-terminal-female-layout+h4{margin-top:16px}
+@media(max-width:700px){
+ .m5-module .m5-terminal-female-layout{
+  grid-template-columns:minmax(92px,32%) minmax(0,1fr);
+  align-items:start;
+  gap:10px;
+ }
+ .m5-module .m5-terminal-female-figure{padding:4px}
+ .m5-module .m5-terminal-female-figure img{max-height:190px}
+ .m5-module .m5-terminal-female-list{padding-left:1.1rem}
+ .m5-module .m5-terminal-female-list li{margin-bottom:8px}
+}
