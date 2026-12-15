@@ -1,3 +1,19 @@
+## Continuidad — MAN-M5-REVISION-REDACCION-017 (2026-12-15)
+- Repositorio: `infogpstech/Manual`.
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` sin cambios.
+- Se revisó y corrigió la redacción de `modulos/modulo5.html`, §§5.1–5.8: ensamble, cableado, relé, configuración Mitsubishi L200 GL 2025, motocicletas, empalmes, encintado, terminales remachables, botón de pánico, viabilidad del corte remoto y alimentación.
+- Terminología unificada: relé, interruptor de encendido, panel de instrumentos, caja de fusibles del habitáculo, interruptor de paro, corte de encendido y corte remoto de motor.
+- Se concretaron referencias a Orden de Trabajo, diagrama del modelo, asignación de conductores y tipo de señal. La explicación del botón de pánico distingue el contacto sin polaridad propia de la señal negativa requerida por la entrada del GPS.
+- Conservados ocho acordeones, IDs, 38 referencias de imágenes, conexiones, valores de pines, advertencias y pasos técnicos. Sin cambios en CSS, JS, imágenes, fuentes ni otros módulos.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REVISION-REDACCION-017.md`; changelog: `CHANGESLOGS.md`.
+- Validación estática y Code Review: PASS — HTML balanceado y estructura, IDs e imágenes idénticos al respaldo; términos ambiguos e inconsistentes auditados ausentes.
+- QA visual real en navegador: pendiente.
+- Respaldo temporal comparado y eliminado conforme a normas.
+- Commits HTML: `5c952470c85cad65580ec35e4477c2d307c0df3d`, `02fadb8a6d8c306c24c7038b17dbecb2048849cd`, `ba6f1a951ae23c605faeabde69a9d177da4df6b1`.
+- `main` permanece intacta.
+
+---
+
 ## Continuidad — MAN-M5-MIGRACION-EMPALMES-PANICO-016 (2026-12-15)
 - Repositorio: `infogpstech/Manual`.
 - Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` sin cambios.
