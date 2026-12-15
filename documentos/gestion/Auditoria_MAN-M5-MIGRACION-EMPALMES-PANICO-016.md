@@ -97,3 +97,40 @@ Las páginas 47–57 se inspeccionaron visualmente mediante las imágenes de pá
 ## Estado de auditoría
 
 Auditoría de contenido, estructura y recursos completada. No se han modificado archivos productivos en esta fase.
+
+## Implementación
+
+- Se añadieron los acordeones 5.3 «Empalmes» y 5.4 «Encintado».
+- El contenido de empalmes tipo T que estaba dentro de terminales se trasladó a 5.3 y aparece una sola vez.
+- Se reorganizó la secuencia existente: 5.5 «Uso de Terminales Remachables», 5.6 «Botón de pánico», 5.7 «Evaluación de viabilidad del bloqueo remoto» y 5.8 «Selección de la fuente de alimentación».
+- En terminales se incorporó el apartado de terminales compatibles, las conexiones de cable blanco/café a los pines 85/30 y la imagen correspondiente que ya estaba disponible en los recursos.
+- El botón de pánico se completó con funcionamiento temporal, longitud de conductores, polaridad, conexión, negativo constante y ubicaciones recomendadas. Se conservaron las aclaraciones y las figuras ya existentes.
+- Las composiciones visuales de las páginas 49, 50, 51 y 57 se incorporaron como imágenes de página para conservar la distribución, alineación y escala relativas de las figuras originales. Se reutilizó la secuencia gráfica de Wester Short y se conservaron las imágenes individuales ya existentes de terminales y pulsadores.
+- CSS agregado al final de `assets/css/style.css`, limitado a `.m5-module`. No se añadieron estilos en línea ni JavaScript. Los scripts `main.js` y `navigation.js` permanecen sin cambios.
+
+## Verificación y Code Review
+
+- Orden de acordeones: PASS — 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7 y 5.8.
+- Cada botón acordeón tiene su panel inmediatamente después: PASS.
+- Balance de etiquetas `div`: PASS — 57 aperturas y 57 cierres; el respaldo tenía 49/49.
+- Balance de figuras: PASS — 30 etiquetas de apertura y 30 de cierre.
+- Listas ordenadas/no ordenadas: PASS — etiquetas balanceadas.
+- Referencias de imágenes: PASS — todas las rutas utilizadas existen en la rama.
+- Contenido de empalmes tipo T: PASS — trasladado y presente una sola vez.
+- Contenido de terminales y botón de pánico: PASS — textos fuente clave, cableado blanco/café, terminales, polaridad, función temporal y ubicaciones presentes.
+- IDs existentes de terminales, evaluación y alimentación: conservados.
+- CSS: PASS — llaves balanceadas y selectores limitados al módulo 5.
+- Scripts globales y demás módulos: sin cambios.
+- Comparación contra respaldos: PASS — cambios limitados al alcance auditado.
+- Code Review estático: PASS, sin errores bloqueantes detectados.
+
+### Observación de recurso fuente
+
+La fotografía aislada del empalme Wester Short que aparece al final de la página 47 no se localizó como archivo individual en `assets/images`. La secuencia completa y el resultado del empalme sí están representados en la imagen de pasos Wester Short incorporada. Se registra esta diferencia para cotejo visual final; no se inventó ni recreó la fotografía faltante. La carpeta fuente conserva las páginas originales.
+
+### Pendiente
+
+- QA visual real en navegador (escritorio y móvil): pendiente; no se declara ejecutado.
+- Confirmación visual final de la fotografía aislada de página 47: pendiente de extracción/cotejo si se requiere como figura independiente.
+
+Estado: implementación y validación estática completadas. Los respaldos se mantienen hasta terminar Code Review y comparación final; después se retirarán conforme a la norma de limpieza.
