@@ -2141,3 +2141,80 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-encintado-initial-copy{font-size:.88rem;line-height:1.45}
  .m5-module .m5-encintado-heading{font-size:1.15rem}
 }
+
+
+/* MAN-M5-REMACHES-LAYOUT-026 — distribución de figuras del apartado de terminales remachables */
+.m5-module .m5-terminal-female-figure .m5-terminal-female-primary{
+ display:block;
+ width:78%;
+ max-width:100%;
+ max-height:165px;
+ margin:0 auto 12px;
+ object-fit:contain;
+}
+.m5-module .m5-terminal-female-figure .m5-terminal-female-secondary{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:none;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m5-module .m5-rivet-crimp-figure,
+.m5-module .m5-rivet-full-figure{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:14px 0 18px;
+ text-align:center;
+}
+.m5-module .m5-rivet-crimp-figure img,
+.m5-module .m5-rivet-full-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m5-module .m5-rivet-terminal-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,42%);
+ align-items:start;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:12px 0;
+}
+.m5-module .m5-rivet-terminal-copy,
+.m5-module .m5-rivet-terminal-figure{min-width:0}
+.m5-module .m5-rivet-terminal-copy p:first-child{margin-top:0}
+.m5-module .m5-rivet-terminal-copy p:last-child{margin-bottom:0}
+.m5-module .m5-rivet-terminal-figure{
+ width:100%;
+ max-width:none;
+ margin:0;
+}
+.m5-module .m5-rivet-terminal-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0;
+ object-fit:contain;
+}
+@media(max-width:700px){
+ .m5-module .m5-terminal-female-figure .m5-terminal-female-primary{
+  width:82%;
+  max-height:135px;
+ }
+ .m5-module .m5-rivet-terminal-layout{
+  grid-template-columns:minmax(0,1fr) minmax(0,42%);
+  gap:10px;
+ }
+ .m5-module .m5-rivet-terminal-copy p{font-size:.88rem;line-height:1.45}
+ .m5-module .m5-rivet-crimp-figure,
+ .m5-module .m5-rivet-full-figure{margin:12px 0 16px}
+}

@@ -542,3 +542,13 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-SIZE-024.md`.
 - Validación estática: HTML idéntico al respaldo; CSS cambia únicamente el ancho de la figura objetivo (50 %) y su centrado; proporción de imagen conservada. QA visual en navegador pendiente.
 - Commit CSS final: `e12fdcf87efcff7c45ce81c7197214dc0b939e5c`; auditoría actualizada en `ba19ffde93bab69d4e653d758339371000c083bb`.
+
+
+## Continuidad — MAN-M5-REMACHES-LAYOUT-026 (2026-12-16)
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`; `main` permanece protegida y sin modificaciones.
+- §5.5 «Terminales hembra»: imagen `m2_uso_de_terminales_remachables_1.png` reducida y `m5_remaches_config1.png` incorporada debajo, dentro de la misma columna.
+- «Técnicas para remachar»: imagen de crimpadora después del primer párrafo; terminales a la derecha del segundo párrafo; técnica 1 a ancho completo debajo; técnica 2 a ancho completo debajo del párrafo de compatibilidad. Se conserva el párrafo final de conexión.
+- Se retiraron del HTML las referencias a `manual053.png` y `m2_uso_de_terminales_remachables_2.png`. El archivo fuente `manual053.png` se conserva en el repositorio.
+- CSS específico añadido al final de `assets/css/style.css`; sin cambios en JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-LAYOUT-026.md`. Respaldos exactos de HTML y CSS en `documentos/gestion/respaldos/MAN-M5-REMACHES-LAYOUT-026/`.
+- Pendiente: comparación contra respaldos, Code Review estático y QA visual real en navegador (escritorio y móvil).
