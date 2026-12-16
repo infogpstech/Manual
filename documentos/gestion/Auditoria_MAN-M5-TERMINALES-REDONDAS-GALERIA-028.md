@@ -20,3 +20,15 @@ Base protegida: `main` (no modificar).
 
 ## Límites
 No se modifica el texto existente, JavaScript, otros apartados ni la rama protegida `main`.
+
+
+## Implementación y Code Review estático
+- `modulos/modulo5.html`: añadida una galería después del último párrafo del apartado 5.5 y antes del acordeón 5.6. Las imágenes `m5_terminales_redondas3.jpg` y `m5_terminales_redondas4.jpg` aparecen una sola vez, en ese orden y dentro de la misma fila.
+- `assets/css/style.css`: bloque aislado `MAN-M5-TERMINALES-REDONDAS-GALERIA-028` con Grid de dos columnas iguales; conserva dos columnas en móvil y adapta separación y ancho de imágenes.
+- Texto anterior: PASS — comparación con respaldo confirma que el último párrafo permanece intacto.
+- Estructura: PASS — el contenido queda dentro del apartado 5.5 y antes del título/acordeón 5.6; HTML balanceado.
+- CSS: PASS — reglas anteriores conservadas como prefijo y llaves balanceadas. Sin cambios de JavaScript.
+- Recursos: PASS — ambas rutas de imagen existen en `assets/images/`.
+- Blocking issues: 0. QA visual real de navegador escritorio/móvil: pendiente; no se declara ejecutado.
+- Commits de implementación: HTML `7a4faf72de5281bc34ccb4c74bd08716bbd36aee`; CSS `8a5a97da011a1d85df4be773a1ea607904138d1b`.
+- Respaldos: creados antes de modificar, comparados con los archivos finales y eliminados tras el Code Review estático.
