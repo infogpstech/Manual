@@ -1973,3 +1973,20 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-western-short-copy p{font-size:.88rem;line-height:1.45}
  .m5-module .m5-western-short-figure figcaption{font-size:.72rem;line-height:1.3}
 }
+
+
+/* MAN-M5-WESTERN-SHORT-DETAIL-021 — imagen complementaria debajo del texto, sin mover la secuencia principal */
+.m5-module .m5-western-short-detail-figure{
+ width:100%;
+ max-width:100%;
+ margin:12px 0 0;
+ text-align:left;
+}
+.m5-module .m5-western-short-detail-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0;
+ object-fit:contain;
+}
