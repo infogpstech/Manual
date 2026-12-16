@@ -498,3 +498,13 @@
 - Auditoría y validación estática: PASS; QA visual de navegador pendiente.
 - Commits: respaldo `345397088bd7be8802ee479f329bad7f094c517f`; HTML `2aaf2c3133a7d858d288e1a25bea89e588dbaf00`; CSS `e3a608c4f5dd699d4d4aad7edbaa044c6f281ac4`.
 - Siguiente paso: continuar con el siguiente ajuste solicitado del módulo 5.
+
+
+## Continuidad — MAN-M5-TIPO-T-IMAGE-LAYOUT-022 (2026-12-16)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece fuera del alcance.
+- §5.3.2: título alineado a la izquierda; `m5_empalme_tipoT_1.png` a la izquierda y cuatro párrafos originales a la derecha, en columnas 50/50.
+- Se retiró la figura compuesta `manual049.png` del HTML y se eliminó `documentos/fuentes/manual/manual049.png` del árbol actual del repositorio. El historial Git no se reescribió.
+- CSS específico agregado al final de `assets/css/style.css`; estilos compartidos sin cambios.
+- Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-LAYOUT-022/modulo5.html.bak` y `style.css.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-LAYOUT-022.md`.
+- Validación estática y Code Review: pendiente de cierre; QA visual en navegador pendiente.
