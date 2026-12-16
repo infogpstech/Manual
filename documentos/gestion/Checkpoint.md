@@ -551,4 +551,4 @@
 - Se retiraron del HTML las referencias a `manual053.png` y `m2_uso_de_terminales_remachables_2.png`. El archivo fuente `manual053.png` se conserva en el repositorio.
 - CSS específico añadido al final de `assets/css/style.css`; sin cambios en JavaScript.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-LAYOUT-026.md`. Respaldos exactos de HTML y CSS en `documentos/gestion/respaldos/MAN-M5-REMACHES-LAYOUT-026/`.
-- Pendiente: comparación contra respaldos, Code Review estático y QA visual real en navegador (escritorio y móvil).
+- Comparación contra respaldos y Code Review estático: PASS; los cuatro párrafos se conservaron literalmente, HTML/CSS balanceados, IDs únicos, las cinco imágenes nuevas referenciadas una vez y sin referencias a las dos imágenes retiradas del apartado. CSS anterior intacto; sin JavaScript modificado. Respaldos comparados y eliminados conforme a la norma. QA visual real en navegador (escritorio y móvil) pendiente.

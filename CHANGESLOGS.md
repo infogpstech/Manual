@@ -1083,4 +1083,4 @@
 - Se retiraron del manual web la figura `manual053.png` y la figura `m2_uso_de_terminales_remachables_2.png`; el archivo fuente `manual053.png` se conserva en `documentos/fuentes/manual`.
 - `assets/css/style.css`: reglas específicas responsivas añadidas al final; sin cambios en reglas compartidas ni JavaScript.
 - Auditoría y respaldos: `documentos/gestion/Auditoria_MAN-M5-REMACHES-LAYOUT-026.md` y `documentos/gestion/respaldos/MAN-M5-REMACHES-LAYOUT-026/`.
-- QA visual en navegador pendiente; no se declara ejecutado. `main` permanece sin modificaciones.
+- Code Review estático: PASS; cuatro párrafos conservados literalmente, referencias y orden verificados, CSS previo intacto y sin issues bloqueantes. QA visual en navegador (escritorio/móvil) pendiente; no se declara ejecutado. Respaldos comparados y eliminados. `main` permanece sin modificaciones.
