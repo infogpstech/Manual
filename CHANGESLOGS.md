@@ -1049,3 +1049,11 @@
 - Respaldo y validación registrados en `documentos/gestion/Auditoria_MAN-M5-WESTERN-SHORT-LAYOUT-020.md`.
 - Validación estática y Code Review: PASS. QA visual de navegador: pendiente.
 - Commits: respaldo `345397088bd7be8802ee479f329bad7f094c517f`; HTML `2aaf2c3133a7d858d288e1a25bea89e588dbaf00`; CSS `e3a608c4f5dd699d4d4aad7edbaa044c6f281ac4`.
+
+
+## 2026-12-16 — MAN-M5-TIPO-T-IMAGE-LAYOUT-022
+- `modulos/modulo5.html`, §5.3.2: sustituida la figura compuesta `manual049.png` por `m5_empalme_tipoT_1.png`; imagen a la izquierda y los cuatro párrafos conservados a la derecha, en columnas 50/50. El título queda alineado a la izquierda encima de la composición.
+- `assets/css/style.css`: añadidas reglas específicas `.m5-type-t-*`; no se modifican estilos globales ni otras secciones.
+- Eliminado del árbol actual `documentos/fuentes/manual/manual049.png` por solicitud expresa. No se reescribe el historial Git.
+- Respaldos previos de HTML y CSS en `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-LAYOUT-022/`; auditoría en `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-LAYOUT-022.md`.
+- QA visual real en navegador: pendiente.
