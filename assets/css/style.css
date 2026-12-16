@@ -2035,7 +2035,7 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 /* MAN-M5-TIPO-T-PARAGRAPH-ORDER-023 — figuras complementarias y secuencia de derivaciones */
 .m5-module .m5-type-t-detail-figure{
  box-sizing:border-box;
- width:100%;
+ width:50%;
  max-width:100%;
  min-width:0;
  margin:12px 0 0;
