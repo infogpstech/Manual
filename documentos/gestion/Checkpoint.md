@@ -474,3 +474,16 @@
 - Validación estática y Code Review: PASS; imágenes, subtítulo y párrafos conservados; HTML/CSS balanceados. QA visual en navegador pendiente.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-SPECIAL-HEADING-010.md`.
 - Commits: HTML `fbaf945b28dc76b5889bb5bae2fa228d9abd7782`; CSS `d174582fd48955abfd0dc6324dfdf1d08ea58569`.
+
+
+## Continuidad — MAN-M5-WESTERN-SHORT-LAYOUT-020 (2026-12-16)
+- Rama activa: `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificaciones.
+- En `modulos/modulo5.html`, §5.3.1 «Empalme Western Short»: título alineado a la izquierda encima del contenido; los dos párrafos a la izquierda y `m2_empalmes_3.png` a la derecha, en columnas iguales.
+- En `assets/css/style.css`: reglas aisladas para el apartado, sin alterar los estilos compartidos de otras figuras.
+- Se conservaron los dos párrafos, la imagen y todos sus atributos y caption.
+- Respaldo exacto: `documentos/gestion/respaldos/MAN-M5-WESTERN-SHORT-LAYOUT-020/modulo5.html.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-WESTERN-SHORT-LAYOUT-020.md`.
+- Validación estática y Code Review: PASS; comparación con respaldo limitada al bloque solicitado, HTML balanceado, CSS agregado sin modificar reglas previas.
+- QA visual en navegador: pendiente.
+- Commits: auditoría `738634369e138eae74fcad7a30e13bb9c58246a4`; respaldo `d67a1f917315204e3dfd406da29561ff4267f119`; HTML `c5978ac8a8bf9b619a0e33b313cf967e49701a27`; CSS `9292faf366a26bc2581ae12537c13f8e5e6a6cdc`.
+- Siguiente paso: continuar con la siguiente instrucción de presentación del módulo 5 y realizar QA visual en navegador cuando esté disponible.
