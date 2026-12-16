@@ -19,3 +19,14 @@
 - Validación prevista: textos de los cuatro párrafos idénticos; figura 1 conserva su ubicación relativa; imágenes 2, derivación y derivación_pánico en sus posiciones; cada composición en columnas 50/50; HTML/CSS balanceados; CSS previo idéntico al respaldo.
 - QA visual real en navegador: pendiente.
 - Respaldo previo obligatorio: HTML y CSS completos, guardados antes de modificar.
+
+
+## Implementación y cierre de validación estática
+- Respaldos completos previos: `modulos/modulo5.html` blob `4f57d24fabc14ebfdc76ccd19ea68a2c01786da1`; `assets/css/style.css` blob `f2054b15489b02d031f3b8226ed22dd4bac7dcd8`.
+- HTML actualizado: la primera imagen permanece al inicio de la composición izquierda; los párrafos 1 y 2 permanecen en la columna derecha y se conserva literalmente su contenido. La imagen 2 se añadió después del párrafo 2 en esa misma columna.
+- El párrafo 3 se conserva a la izquierda y la figura `m5_empalme_tipoT_derivacion.png` a la derecha. El párrafo 4 se conserva a la izquierda y `m5_empalme_tipoT_derivacion_panico.png` a la derecha.
+- Validación estática: PASS — cuatro párrafos idénticos al respaldo; orden de elementos verificado `imagen 1 → párrafo 1 → párrafo 2 → imagen 2 → párrafo 3 → imagen derivación → párrafo 4 → imagen pánico`; cada recurso aparece una vez y existe en el árbol del repositorio; HTML balanceado.
+- CSS: PASS — reglas nuevas agregadas únicamente al final; comparación confirma que el contenido CSS anterior es idéntico al respaldo; llaves balanceadas. Las tres composiciones de texto/imagen mantienen columnas 50/50, también en el breakpoint móvil.
+- Code Review estático: PASS — cambios limitados a §5.3.2 y documentación de la tarea; sin cambios globales ni alteración del texto.
+- QA visual real en navegador: pendiente; no se declara ejecutado.
+- Commits: auditoría inicial `e9cbd406ef804f885b6fe9e7e597928ff6f242d4`; respaldos HTML/CSS `e52d893e13f2336f4c43be2041578c408a1ebb78` / `5600be4cf77f1c8cf85cf19ec47aa54e12ed61d3`; HTML `18b71b6fe46fdebf9c2e07761530191c41b14661`; CSS `2de9ae76344adba49dc7681655de977c97e415cd`; changelog `fe1a1a9b27bc01a798677e3d5344ab9fc1782afa`.
