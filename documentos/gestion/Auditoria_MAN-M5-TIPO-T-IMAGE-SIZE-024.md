@@ -20,3 +20,11 @@ Reducir al 50 % el tamaño visual de `m5_empalme_tipoT_2.png` en §5.3.2, conser
 - Las reglas internas de la imagen conservan `width:100%`, `max-width:100%` y `height:auto`.
 - No se modificaron otras reglas CSS.
 - QA visual en navegador: pendiente.
+
+## Registro de commits y resultado
+- Respaldo HTML: `0030eaf5499f3f3bf722730a3f82ea571c278f56`.
+- Respaldo CSS: `6f015e0be9db58e0067e98eb93da35375bb6d066`.
+- CSS (ancho 50 % y centrado): `e12fdcf87efcff7c45ce81c7197214dc0b939e5c`.
+- Auditoría: `218f164a0069c25b5db21d36f8857e7ce062a4e5`.
+- Checkpoint: `997c43ed6e34b20597875ad48bfb5c2e84d46c55` (actualización previa a este registro).
+- Verificación final: HTML idéntico al respaldo; CSS idéntico al respaldo salvo la regla objetivo; la imagen conserva proporción y queda centrada. HEAD de rama: `e12fdcf87efcff7c45ce81c7197214dc0b939e5c`. HEAD de `main`: `cc2891420a52ec2418c6bebdba11a972cd7735f4`.
