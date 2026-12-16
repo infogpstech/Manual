@@ -1057,3 +1057,12 @@
 - Eliminado del árbol actual `documentos/fuentes/manual/manual049.png` por solicitud expresa. No se reescribe el historial Git.
 - Respaldos previos de HTML y CSS en `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-LAYOUT-022/`; auditoría en `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-LAYOUT-022.md`.
 - QA visual real en navegador: pendiente.
+
+
+## 2026-12-16 — MAN-M5-TIPO-T-PARAGRAPH-ORDER-023
+- `modulos/modulo5.html`, §5.3.2: se mantienen en su posición la primera imagen y los dos primeros párrafos; `m5_empalme_tipoT_2.png` se agrega al final del segundo párrafo en la columna derecha.
+- El tercer párrafo queda a la izquierda de `m5_empalme_tipoT_derivacion.png`; el cuarto párrafo queda a la izquierda de `m5_empalme_tipoT_derivacion_panico.png`. Ambas composiciones son 50/50.
+- Los cuatro párrafos se conservan literalmente; se agregan únicamente las tres figuras y contenedores de maquetación requeridos.
+- `assets/css/style.css`: reglas específicas añadidas al final para las figuras complementarias y filas de continuación; CSS anterior intacto.
+- Respaldos HTML/CSS y auditoría en `documentos/gestion/respaldos/MAN-M5-TIPO-T-PARAGRAPH-ORDER-023/` y `documentos/gestion/Auditoria_MAN-M5-TIPO-T-PARAGRAPH-ORDER-023.md`.
+- QA visual real en navegador: pendiente.
