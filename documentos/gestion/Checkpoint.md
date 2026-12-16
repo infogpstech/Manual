@@ -1,3 +1,14 @@
+## Continuidad — MAN-M5-REMACHES-REDONDAS-027 (2026-12-16)
+- Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
+- M5 §5.5: `m5_remaches_tecnica_remachado3.png` a la derecha del último párrafo anterior a «Importancia de las terminales en conexiones especiales»; retirada del HTML web la imagen `m2_uso_de_terminales_remachables_3.png`.
+- Se conserva la posición del encabezado. `m5_terminales_redondas1.png` queda debajo del título, a la izquierda del primer párrafo; `m5_terminales_redondas2.png` queda a la derecha del segundo párrafo. Columnas de imagen al 38 % máximo en escritorio y móvil.
+- Texto de los párrafos conservado. Archivos modificados: `modulos/modulo5.html`, `assets/css/style.css`, `CHANGESLOGS.md`, auditoría y checkpoint. Sin cambios de JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-REDONDAS-027.md`. Respaldos creados, comparados y eliminados después del Code Review estático.
+- Validación estática y Code Review: PASS — referencias, orden, clases, párrafos, estructura HTML y CSS verificados. QA visual real en navegador escritorio/móvil pendiente.
+- Commits HTML `37e326747c8dff5c38429d554095961636d6002d`; CSS `56885b0e2ae51828f12c35958a5ab531a6f2d14a`.
+
+---
+
 ## Continuidad — MAN-M5-ENCINTADO-LAYOUT-025 (2026-12-16)
 - Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`. Rama protegida `main` sin modificaciones.
 - M5 §5.4 «Encintado»: la lista de recomendaciones se presenta junto a `assets/images/m5_encintado1.png` a la derecha, en columna del 40 %. Se conservó el orden y texto de la lista.
