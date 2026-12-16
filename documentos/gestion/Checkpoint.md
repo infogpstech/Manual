@@ -1,3 +1,16 @@
+## Continuidad — MAN-M5-ENCINTADO-LAYOUT-025 (2026-12-16)
+- Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`. Rama protegida `main` sin modificaciones.
+- M5 §5.4 «Encintado»: la lista de recomendaciones se presenta junto a `assets/images/m5_encintado1.png` a la derecha, en columna del 40 %. Se conservó el orden y texto de la lista.
+- §5.4.1: `m5_encintado_tecnica_1.png` queda a la izquierda del bloque «Fijación inicial de la cinta»; `m5_encintado_tecnica_2.png` debajo del párrafo «Corte preciso de la cinta» y `m5_encintado_tecnica_3.png` debajo de «Encintado de empalmes», ambas a ancho completo.
+- Se retiraron del HTML web las figuras y captions de `manual050.png` y `manual051.png`; los archivos de fuente permanecen en `documentos/fuentes/manual/`.
+- Archivos modificados: `modulos/modulo5.html`, `assets/css/style.css`, `CHANGESLOGS.md`. Sin cambios de JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-ENCINTADO-LAYOUT-025.md`. Respaldos: `documentos/gestion/respaldos/MAN-M5-ENCINTADO-LAYOUT-025/`.
+- Validación de navegador pendiente. Realizar QA visual de escritorio/móvil antes de declarar el diseño aprobado.
+- Commits de implementación: HTML `a045ce0ba01b374087b5b94a101bc24cb6d949dd`; CSS `bbc842fd6fee665ffee88101a4aed29b29af487e`; auditoría `8472ac23f58b59becb605fe236e6a9ea2ee5dc5f`; changelog `5d36a559c7ace9e0a0e1667e55e40051bfd14711`.
+- Pendiente: revisión estática final, Code Review, limpieza de respaldos temporales según norma y QA visual en navegador.
+ 
+---
+
 ## Continuidad — MAN-M5-REMACHADO-019 (2026-12-15)
 - En M5, apartado 5.5 «Uso de Terminales Remachables», se completó «Técnicas para remachar»: entrelazar y peinar uniformemente las hebras de dos conductores antes de introducirlas en el orificio del terminal; no cortar filamentos ni forzar la entrada.
 - Se incorporó la composición visual fuente de la página 53 (`documentos/fuentes/manual/manual053.png`), con tenazas, punto de prensado y secuencias para uno y dos conductores. Se reutiliza `.m5-source-page-figure`; no se modificó CSS ni JS.
