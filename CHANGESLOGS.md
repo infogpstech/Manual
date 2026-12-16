@@ -1,3 +1,10 @@
+## 2026-12-16 — MAN-M5-TERMINALES-REDONDAS-GALERIA-028
+- `modulos/modulo5.html`: añadidas `m5_terminales_redondas3.jpg` y `m5_terminales_redondas4.jpg` después del último párrafo del apartado 5.5 «Uso de Terminales Remachables», en una galería horizontal de dos columnas.
+- `assets/css/style.css`: agregado bloque específico y responsivo para mantener las dos imágenes lado a lado en escritorio y móvil, con ancho adaptativo.
+- Texto existente preservado. Sin cambios de JavaScript ni de otros apartados.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TERMINALES-REDONDAS-GALERIA-028.md`. Respaldos temporales comparados y eliminados.
+- Validación estática y Code Review: PASS — orden, referencias, estructura HTML y CSS verificados. QA visual en navegador pendiente. Rama `main` intacta.
+
 ## 2026-12-16 — MAN-M5-ENCINTADO-LAYOUT-025
 - `modulos/modulo5.html`: reorganizada la sección 5.4 «Encintado» con las cuatro imágenes individuales alojadas en `assets/images`.
 - La lista de recomendaciones comparte una composición horizontal con `m5_encintado1.png` a la derecha (40 %). Se conserva la lista ordenada y su contenido.
