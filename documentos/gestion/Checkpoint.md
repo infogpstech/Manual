@@ -508,3 +508,14 @@
 - Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-LAYOUT-022/modulo5.html.bak` y `style.css.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-LAYOUT-022.md`.
 - Validación estática y Code Review: PASS — cuatro párrafos idénticos, imagen nueva única, imagen compuesta y referencias retiradas, HTML/CSS balanceados, CSS solo agregado y sin cambios globales. QA visual en navegador pendiente.
+
+
+## Continuidad — MAN-M5-TIPO-T-PARAGRAPH-ORDER-023 (2026-12-16)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece sin cambios.
+- §5.3.2: se conservan la primera imagen y los párrafos 1 y 2 en su ubicación; imagen 2 al final del párrafo 2 en columna derecha.
+- Párrafo 3 a la izquierda e imagen `m5_empalme_tipoT_derivacion.png` a la derecha, 50/50.
+- Párrafo 4 a la izquierda e imagen `m5_empalme_tipoT_derivacion_panico.png` a la derecha, 50/50.
+- Los cuatro párrafos se mantienen literalmente. Reglas CSS específicas agregadas; sin cambios globales.
+- Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-PARAGRAPH-ORDER-023/modulo5.html.bak` y `style.css.bak`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-PARAGRAPH-ORDER-023.md`.
+- Validación estática y Code Review: pendientes de cierre; QA visual en navegador pendiente.
