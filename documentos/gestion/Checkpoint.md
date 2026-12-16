@@ -518,4 +518,4 @@
 - Los cuatro párrafos se mantienen literalmente. Reglas CSS específicas agregadas; sin cambios globales.
 - Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-PARAGRAPH-ORDER-023/modulo5.html.bak` y `style.css.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-PARAGRAPH-ORDER-023.md`.
-- Validación estática y Code Review: pendientes de cierre; QA visual en navegador pendiente.
+- Validación estática y Code Review: PASS — cuatro párrafos idénticos, las cuatro imágenes en orden y una sola vez, HTML balanceado, CSS solo agregado y llaves balanceadas. QA visual en navegador pendiente.
