@@ -507,4 +507,4 @@
 - CSS específico agregado al final de `assets/css/style.css`; estilos compartidos sin cambios.
 - Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-LAYOUT-022/modulo5.html.bak` y `style.css.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-LAYOUT-022.md`.
-- Validación estática y Code Review: pendiente de cierre; QA visual en navegador pendiente.
+- Validación estática y Code Review: PASS — cuatro párrafos idénticos, imagen nueva única, imagen compuesta y referencias retiradas, HTML/CSS balanceados, CSS solo agregado y sin cambios globales. QA visual en navegador pendiente.
