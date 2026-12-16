@@ -9,7 +9,7 @@
 - Se verificó la sección 5.4 y las rutas de las imágenes de página fuente `manual050.png` y `manual051.png`.
 - Se confirmó que los cuatro recursos individuales existen en `assets/images`: `m5_encintado1.png`, `m5_encintado_tecnica_1.png`, `m5_encintado_tecnica_2.png` y `m5_encintado_tecnica_3.png`.
 - Se inspeccionaron visualmente los cuatro recursos nuevos y ambas composiciones de fuente.
-- Se crearon respaldos exactos de HTML y CSS antes de editar.
+- Se crearon respaldos exactos de HTML y CSS antes de editar; se compararon durante Code Review estático y se eliminaron después de la revisión, conforme a la limpieza de temporales.
 
 ## Cambios aplicados
 - El párrafo introductorio permanece en su posición y la lista existente se conserva como lista ordenada, sin alterar su texto.
@@ -27,7 +27,7 @@
 - No quedan referencias HTML a `manual050.png` ni `manual051.png` dentro de §5.4.
 - Se conservaron literalmente los cuatro párrafos técnicos y los tres elementos de la lista.
 - El encabezado 5.4.1 conserva su texto y precede al bloque de técnica inicial.
-- Se verificará el balance de HTML/CSS y el diff final en la revisión posterior al commit.
+- PASS: balance de etiquetas HTML (profundidad final 0, sin cierres negativos), balance de llaves CSS (0), referencias nuevas únicas (una por imagen), ausencia de las composiciones antiguas en §5.4 y conservación de los párrafos.
 
 ## QA
 - Inspección visual de los seis archivos fuente/nuevos: realizada.
