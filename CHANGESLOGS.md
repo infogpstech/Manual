@@ -1040,3 +1040,12 @@
 - Validación estática y Code Review: PASS — HTML balanceado, contenido y recurso preservados, cambio HTML limitado al apartado, CSS añadido de forma aislada y columnas 50/50.
 - QA visual en navegador: pendiente. `main` permanece sin modificaciones.
 - Commits: auditoría inicial `738634369e138eae74fcad7a30e13bb9c58246a4`; respaldo `d67a1f917315204e3dfd406da29561ff4267f119`; HTML `c5978ac8a8bf9b619a0e33b313cf967e49701a27`; CSS `9292faf366a26bc2581ae12537c13f8e5e6a6cdc`.
+
+
+## 2026-12-16 — MAN-M5-WESTERN-SHORT-DETAIL-021
+- Se agregó `assets/images/m5_empalme_wester_short1.jpg` debajo de los párrafos de §5.3.1, dentro de la columna izquierda.
+- `m2_empalmes_3.png` permanece intacta en la columna derecha.
+- CSS específico para la imagen complementaria, sin cambios a reglas compartidas.
+- Respaldo y validación registrados en `documentos/gestion/Auditoria_MAN-M5-WESTERN-SHORT-LAYOUT-020.md`.
+- Validación estática y Code Review: PASS. QA visual de navegador: pendiente.
+- Commits: respaldo `345397088bd7be8802ee479f329bad7f094c517f`; HTML `2aaf2c3133a7d858d288e1a25bea89e588dbaf00`; CSS `e3a608c4f5dd699d4d4aad7edbaa044c6f281ac4`.
