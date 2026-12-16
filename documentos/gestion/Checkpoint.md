@@ -519,3 +519,12 @@
 - Respaldos: `documentos/gestion/respaldos/MAN-M5-TIPO-T-PARAGRAPH-ORDER-023/modulo5.html.bak` y `style.css.bak`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-PARAGRAPH-ORDER-023.md`.
 - Validación estática y Code Review: PASS — cuatro párrafos idénticos, las cuatro imágenes en orden y una sola vez, HTML balanceado, CSS solo agregado y llaves balanceadas. QA visual en navegador pendiente.
+
+
+## Continuidad — MAN-M5-TIPO-T-IMAGE-SIZE-024 (2026-12-16)
+- Rama: `redesign/manual-ux-2026-11-30`; `main` permanece sin modificaciones.
+- En §5.3.2, la imagen `m5_empalme_tipoT_2.png` se redujo al 50 % del ancho visual anterior y quedó centrada dentro de su columna.
+- El HTML, textos, orden, atributos de imagen y demás estilos permanecen sin cambios.
+- Respaldo previo de HTML y CSS: `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-SIZE-024/`.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-SIZE-024.md`.
+- Validación estática: cambio limitado a una regla CSS; QA visual en navegador pendiente.
