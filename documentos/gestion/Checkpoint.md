@@ -527,4 +527,5 @@
 - El HTML, textos, orden, atributos de imagen y demás estilos permanecen sin cambios.
 - Respaldo previo de HTML y CSS: `documentos/gestion/respaldos/MAN-M5-TIPO-T-IMAGE-SIZE-024/`.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-TIPO-T-IMAGE-SIZE-024.md`.
-- Validación estática: cambio limitado a una regla CSS; QA visual en navegador pendiente.
+- Validación estática: HTML idéntico al respaldo; CSS cambia únicamente el ancho de la figura objetivo (50 %) y su centrado; proporción de imagen conservada. QA visual en navegador pendiente.
+- Commit CSS final: `e12fdcf87efcff7c45ce81c7197214dc0b939e5c`; auditoría actualizada en `ba19ffde93bab69d4e653d758339371000c083bb`.
