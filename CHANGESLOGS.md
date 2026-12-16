@@ -1030,3 +1030,13 @@
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHADO-019.md`.
 - Commit M5: `0e0612cde8e4d8ff3abf76375f21d14003e2fe03`.
 - QA visual en navegador pendiente. `main` sin modificaciones.
+
+
+## 2026-12-16 — MAN-M5-WESTERN-SHORT-LAYOUT-020
+- `modulos/modulo5.html`: §5.3.1 conserva el título alineado a la izquierda encima de la composición; los dos párrafos quedan en la columna izquierda y `m2_empalmes_3.png` en la derecha.
+- `assets/css/style.css`: reglas específicas para distribuir texto e imagen en dos columnas iguales y ampliar la figura al ancho completo de su columna, sin modificar los estilos globales de empalmes.
+- Se conservaron íntegramente los dos párrafos, la ruta de imagen, atributos alternativos y de carga, y el caption.
+- Respaldo: `documentos/gestion/respaldos/MAN-M5-WESTERN-SHORT-LAYOUT-020/modulo5.html.bak`; auditoría: `documentos/gestion/Auditoria_MAN-M5-WESTERN-SHORT-LAYOUT-020.md`.
+- Validación estática y Code Review: PASS — HTML balanceado, contenido y recurso preservados, cambio HTML limitado al apartado, CSS añadido de forma aislada y columnas 50/50.
+- QA visual en navegador: pendiente. `main` permanece sin modificaciones.
+- Commits: auditoría inicial `738634369e138eae74fcad7a30e13bb9c58246a4`; respaldo `d67a1f917315204e3dfd406da29561ff4267f119`; HTML `c5978ac8a8bf9b619a0e33b313cf967e49701a27`; CSS `9292faf366a26bc2581ae12537c13f8e5e6a6cdc`.
