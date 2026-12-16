@@ -1084,3 +1084,12 @@
 - `assets/css/style.css`: reglas específicas responsivas añadidas al final; sin cambios en reglas compartidas ni JavaScript.
 - Auditoría y respaldos: `documentos/gestion/Auditoria_MAN-M5-REMACHES-LAYOUT-026.md` y `documentos/gestion/respaldos/MAN-M5-REMACHES-LAYOUT-026/`.
 - Code Review estático: PASS; cuatro párrafos conservados literalmente, referencias y orden verificados, CSS previo intacto y sin issues bloqueantes. QA visual en navegador (escritorio/móvil) pendiente; no se declara ejecutado. Respaldos comparados y eliminados. `main` permanece sin modificaciones.
+
+
+
+## 2026-12-16 — MAN-M5-REMACHES-REDONDAS-027
+- `modulos/modulo5.html`: la imagen `m5_remaches_tecnica_remachado3.png` se ubica a la derecha del último párrafo antes de «Importancia de las terminales en conexiones especiales»; se retira la figura `m2_uso_de_terminales_remachables_3.png`.
+- Bajo el título, `m5_terminales_redondas1.png` queda a la izquierda del primer párrafo y `m5_terminales_redondas2.png` a la derecha del segundo párrafo. El título conserva su posición y el texto se mantiene sin cambios.
+- `assets/css/style.css`: bloque responsivo aislado; las columnas de imagen se limitan al 38 % en escritorio y móvil.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-REDONDAS-027.md`. Respaldos creados, comparados y eliminados tras revisión estática.
+- Validación estática y Code Review: PASS — orden, referencias únicas, párrafos preservados, HTML balanceado y CSS anterior intacto. QA visual de navegador pendiente.
