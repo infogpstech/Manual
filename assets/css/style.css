@@ -2262,3 +2262,35 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-rivet-final-layout p,
  .m5-module .m5-terminal-round-layout p{font-size:.88rem;line-height:1.45}
 }
+
+
+
+/* MAN-M5-TERMINALES-REDONDAS-GALERIA-028 — galería final de remaches */
+.m5-module .m5-terminal-round-gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ align-items:start;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:16px 0 18px;
+}
+.m5-module .m5-terminal-round-gallery-figure{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+ text-align:center;
+}
+.m5-module .m5-terminal-round-gallery-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0 auto;
+ object-fit:contain;
+}
+@media(max-width:700px){
+ .m5-module .m5-terminal-round-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+}
