@@ -1,3 +1,13 @@
+## Continuidad — MAN-M5-TERMINALES-REDONDAS-GALERIA-028 (2026-12-16)
+- Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificaciones.
+- En M5 §5.5, añadidas `m5_terminales_redondas3.jpg` y `m5_terminales_redondas4.jpg` después del último párrafo y antes del cierre del apartado / acordeón 5.6. Ambas se muestran lado a lado en una galería de dos columnas también en móvil.
+- Archivos de código: `modulos/modulo5.html`, `assets/css/style.css`. Texto existente preservado; sin cambios de JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-TERMINALES-REDONDAS-GALERIA-028.md`. Respaldos creados, comparados y eliminados tras Code Review estático.
+- Validación estática: PASS — recursos existentes, referencias únicas, orden correcto, HTML balanceado y CSS previo conservado. QA visual real en navegador pendiente.
+- Commits: HTML `7a4faf72de5281bc34ccb4c74bd08716bbd36aee`; CSS `8a5a97da011a1d85df4be773a1ea607904138d1b`.
+
+---
+
 ## Continuidad — MAN-M5-REMACHES-REDONDAS-027 (2026-12-16)
 - Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; rama protegida `main` sin modificaciones.
 - M5 §5.5: `m5_remaches_tecnica_remachado3.png` a la derecha del último párrafo anterior a «Importancia de las terminales en conexiones especiales»; retirada del HTML web la imagen `m2_uso_de_terminales_remachables_3.png`.
