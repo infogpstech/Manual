@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Manual Técnico GPS - Arnés y conexiones
+  </title>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="manual-layout m5-module">
+   <button class="manual-nav-toggle" id="manual-nav-toggle" type="button" aria-controls="manual-sidebar" aria-expanded="false">☰ Contenido</button>
+   <aside class="manual-sidebar" id="manual-sidebar" aria-label="Tabla de contenido global">
+    <h2>Contenido del manual</h2>
+    <nav id="manual-toc" aria-label="Temas por módulo"></nav>
+   </aside>
+   <div class="container">
+   <header id="inicio-modulo">
+    <nav>
+     <a href="../index.html">
+      ← Volver al Índice Principal
+     </a>
+    </nav>
+    <h1>5. Arnés y conexiones</h1>
+   </header>
+   <main>
+    <button class="accordion" type="button">5.1. Ensamble del Arnés Eléctrico</button>
+<div class="panel" id="m5-ensamble-arnes">
+     <div class="text-block">
+      <p>
+       El arnés eléctrico conecta el dispositivo GPS con los circuitos y accesorios del vehículo. Un ensamble correcto permite alimentar el equipo, integrar las funciones instaladas y proteger las conexiones contra cortocircuitos y fallas eléctricas.
+      </p>
+      <h2>5.1.1. Ensamble del arnés</h2>
+      <p>
+       Antes de ensamblar el arnés, identifique el modelo del GPS y las funciones solicitadas en la Orden de Trabajo, como el corte de motor o encendido y la apertura de seguros. Determine también los accesorios que se instalarán: micrófono, altavoz, antenas, botón de pánico u otros indicados para el servicio.
+      </p>
+      <ol>
+       <li>
+        <strong>
+         Planificación:
+        </strong>
+        Determine la ubicación final del GPS para calcular las longitudes de cable necesarias.
+       </li>
+       <li>
+        <strong>
+         Agrupación por Función:
+        </strong>
+        Organice los cables en grupos (Alimentación, Señales de Entrada, Salidas de Control).
+       </li>
+       <li>
+        <strong>
+         Preparación de Terminales:
+        </strong>
+        Utilice terminales remachables para las conexiones al relé y puntos de tierra.
+       </li>
+       <li>
+        <strong>
+         Protección:
+        </strong>
+        Aplique encintado profesional (estilo automotriz) para proteger los empalmes y dar rigidez estructural al mazo de cables.
+       </li>
+      </ol>
+      <div class="m5-figure-grid m5-figure-grid--two m5-harness-connection-pair">
+       <figure class="img-container">
+        <img src="../assets/images/m5_arnes_conexiones_gv3xx_1.png" alt="Diagrama de conexiones del arnés para dispositivos GPS de la serie GV3XX." loading="lazy" decoding="async"/>
+       </figure>
+       <figure class="img-container">
+        <img src="../assets/images/m5_arnes_conexiones_gv58lau_1.png" alt="Diagrama de conexiones del arnés para el dispositivo GPS GV58LAU." loading="lazy" decoding="async"/>
+       </figure>
+      </div>
+            <div class="text-block" id="m4-gv300-connections">
+      <h2>5.1.2. Unidades GV300</h2>
+      <p>
+       Para los modelos GV300W y GV310LAU, utilice como referencia la siguiente distribución de conexiones. Confirme las asignaciones en el diagrama del modelo instalado:
+      </p>
+      <ul>
+       <li>
+        <strong>
+         Pin 11 (Rojo) y Pin 6 (Negro):
+        </strong>
+        Línea principal de energía.
+       </li>
+       <li>
+        <strong>
+         Pin 14 (Azul):
+        </strong>
+        Conexión al Pin 86 del relé de bloqueo.
+       </li>
+       <li>
+        <strong>
+         Pin 3 (Blanco):
+        </strong>
+        Conexión a la señal de encendido del vehículo.
+       </li>
+             <li>
+        <strong>
+         Señal de apertura (amarillo, según el esquema de referencia):
+        </strong>
+        Conexión al circuito de apertura de los seguros de las puertas, cuando la variante y el sistema de cierre del vehículo admitan esta función.
+       </li>
+      </ul>
+       <figure class="img-container m4-assembly-source-diagram" data-image-layout="static">
+        <img src="../assets/images/m2_arnes_gv300_conexiones_fuente.png" alt="Diagrama del arnés GV300 que identifica alimentación positiva, tierra, encendido, bloqueo, apertura de seguros y botón de pánico." loading="lazy" decoding="async"/>
+        <figcaption>Referencia de conexiones y funciones del arnés GV300. Confirme siempre el diagrama correspondiente al modelo instalado.</figcaption>
+       </figure>
+      <p>El esquema de referencia del arnés GV300 también muestra una salida amarilla para la apertura de seguros. La disponibilidad de esta función, el pin asignado y el tipo de señal dependen de la variante del dispositivo y del circuito del vehículo. Antes de conectar, confirme estos datos en el diagrama correspondiente y compruebe la polaridad; no identifique un conductor solo por su color. Para identificar y comprobar el circuito de cierre centralizado, consulte el apartado 7.2.2 del módulo 7.</p>
+      </div>
+      <div class="warning-box" id="m4-distribution-warning">
+       <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+       <div><strong>Importante:</strong> Al planificar la distribución del sistema, evite concentrar la unidad GPS, los puntos de alimentación, las conexiones, el relé y el botón de pánico en una sola zona o detrás de un mismo panel. Ubique cada componente de manera discreta y protegida, sin exponerlo a manipulación accidental, pero conserve el acceso previsto para diagnóstico y mantenimiento. Distribuya su ubicación según el diseño del vehículo.</div>
+      </div>
+<div class="text-block" id="m4-extension-arnes">
+      <h3>5.1.3. Extensión del arnés</h3>
+      <p>Calcule la longitud del arnés según la ubicación de los puntos de conexión y la ruta hasta el lugar de instalación del GPS. Considere todo el recorrido y deje la longitud necesaria para tender los conductores sin tensión, dobleces forzados ni conexiones expuestas.</p>
+      <p>Los puntos de conexión pueden ubicarse en distintas zonas, de acuerdo con el diseño y la arquitectura eléctrica del vehículo:</p>
+      <ol>
+       <li><strong>Interruptor de encendido (llavín) o botón de encendido:</strong> en estos puntos es posible realizar el corte de encendido para el apagado remoto. En vehículos con sistema Push Start, también puede encontrarse la señal de encendido, siempre que el sistema electrónico del vehículo lo permita.</li>
+       <li><strong>Detrás del panel de instrumentos:</strong> el arnés principal puede pasar por esta zona. Consulte el diagrama del modelo para identificar los conductores de encendido, alimentación, tierra y el circuito autorizado para el corte remoto.</li>
+       <li><strong>Caja de fusibles del habitáculo:</strong> generalmente ubicada en el lado del conductor, concentra diversos circuitos eléctricos del vehículo. En este punto es común encontrar alimentación protegida, cables para el bloqueo remoto (corte de corriente) y, en algunos modelos, las señales para la apertura de seguros.</li>
+       <li><strong>Posapié o estribos:</strong> en muchos vehículos, especialmente en el estribo izquierdo, pasa el cableado de alimentación de la bomba de combustible, lo que permite realizar el corte para la inmovilización remota. Además, en esta zona pueden encontrarse líneas de alimentación y, debido a la proximidad con el cableado de la puerta del conductor, señales para la apertura de los seguros.</li>
+      </ol>
+      <figure class="img-container m5-wide-figure m2-extension-harness-figure" data-image-layout="static">
+       <img src="../assets/images/m4_puntos_conexion_arnes.jpg" alt="Ubicaciones de referencia para identificar conexiones: interruptor o botón de encendido, detrás del panel de instrumentos, caja de fusibles del habitáculo y zona de los pies del conductor." loading="lazy" decoding="async"/>
+       <figcaption>Puntos del vehículo donde pueden localizarse conexiones para las funciones del GPS.</figcaption>
+      </figure>
+      <p>Al ensamblar el arnés, se deben considerar los puntos de conexión previamente definidos, la longitud adicional de los conductores y la ubicación del botón de pánico, las conexiones para la apertura de seguros, el punto de corte de motor y los puntos de alimentación. Esta planificación permite que el arnés tenga la longitud adecuada y facilite una instalación ordenada y segura.</p>
+     </div>
+
+      <h2>5.1.4. Distribución, tendido y protección del cableado</h2>
+      <p>
+       Instale y proteja el cableado siguiendo, en lo posible, una ruta similar a la del arnés original. Durante el tendido:
+      </p>
+      <ul>
+       <li>Siga, en lo posible, el recorrido del arnés original del vehículo.</li>
+       <li>Sujete los cables con fajillas o sujetadores adecuados para evitar vibraciones, roces y movimientos durante la conducción.</li>
+       <li>Mantenga el cableado alejado de fuentes de calor, piezas móviles y bordes metálicos.</li>
+       <li>Evite que los cables queden aplastados por paneles u otros componentes.</li>
+       <li>Utilice protección adicional si los cables pueden rozar superficies cortantes.</li>
+       <li>Deje holgura suficiente para evitar tensión sobre los conectores y terminales.</li>
+       <li>Mantenga el cableado ordenado y conserve la apariencia original del vehículo.</li>
+      </ul>
+      <figure class="img-container m5-wide-figure m7-source-figure" data-image-layout="static">
+       <img src="../assets/images/m4_ruta_cableado_puerta_estribo.jpg" alt="Ejemplo de tendido del cableado por la zona de puerta y estribo, integrado con el recorrido del arnés del vehículo." loading="lazy" decoding="async">
+       <figcaption>Ejemplo de recorrido y aseguramiento del arnés en la zona de puerta y estribo.</figcaption>
+      </figure>
+      
+            <h3>5.1.5. Selección de cables y terminales</h3>
+      <p>Seleccione el calibre de cada conductor según la corriente que transportará y las especificaciones del GPS y del vehículo. Utilice conductores con aislamiento adecuado. No sustituya un cable por otro de menor capacidad si el circuito requiere mayor corriente.</p>
+<p>El cable calibre 16 de color café se utiliza para las conexiones del relé y el circuito de corte remoto, mientras que el calibre 22 se emplea para extender el arnés del dispositivo GPS. Estas referencias no reemplazan la selección según la corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</p>
+<figure class="img-container m5-wide-figure" data-image-layout="static">
+       <img src="../assets/images/m4_calibres_cableado_referencia.png" alt="Cable conductor café calibre 16 y conductores calibre 22 para la extensión del arnés del dispositivo GPS." loading="lazy" decoding="async"/><figcaption>Cable café calibre 16 para conexiones del relé y circuito de corte remoto; calibre 22 para extensiones del arnés. Confirme siempre la capacidad de corriente, longitud, aislamiento y especificaciones del dispositivo y del vehículo.</figcaption></figure>
+<figure class="img-container m5-wide-figure" data-image-layout="static">
+       <img src="../assets/images/m4_empalmes_escalonados.png" alt="Ejemplo de empalmes escalonados en varios conductores antes de agrupar y aislar el arnés." loading="lazy" decoding="async"/><figcaption>Ejemplo de uniones escalonadas para evitar concentrar todos los empalmes en un mismo punto del arnés.</figcaption></figure>
+       <div class="warning-box" id="m4-gauge-warning">
+        <img class="warning-icon" src="../assets/images/warning_icon.png" alt=""/>
+        <div><strong>Importante:</strong> El cable calibre 22 no debe utilizarse para reemplazar el calibre 16 en el circuito de corte de corriente, ya que no cumple con la capacidad requerida para esta función. Asimismo, debe respetarse el código de colores del arnés del dispositivo GPS para evitar errores de conexión.</div>
+       </div>
+      
+<h2>5.1.6. Ubicación y fijación de la unidad GPS</h2>
+      <p>
+       Fije la unidad GPS en un lugar discreto y accesible para las tareas de diagnóstico y mantenimiento. Seleccione el punto de instalación con estos criterios:
+      </p>
+      <ul>
+       <li>Evite lugares expuestos al agua, la humedad, el calor excesivo o los golpes.</li>
+       <li>Compruebe que la unidad no interfiera con otros componentes del vehículo.</li>
+       <li>Verifique que los conectores queden completamente insertados y asegurados.</li>
+       <li>Evite doblar o forzar los cables conectados al dispositivo.</li>
+      </ul>
+      
+         </div>
+        </div>
+<button class="accordion" type="button">5.2. Configuración del relé</button>
+     <div class="panel" id="m5-relay-config">
+
+      <div class="m5-relay-intro-layout">
+        <div class="m5-relay-intro-copy">
+         <p>Un relé automotriz de cinco pines es un interruptor electromecánico que permite abrir o cerrar un circuito mediante una señal eléctrica. En una instalación GPS puede utilizarse para interrumpir un circuito de encendido o la alimentación de la bomba de combustible, siempre que el diagrama del vehículo y la configuración del equipo confirmen esa conexión.</p>
+        </div>
+        <figure class="img-container m5-relay-intro-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_1.png" alt="Relé automotriz Bosch con numeración y diagrama de sus terminales impreso en la carcasa." loading="lazy" decoding="async"/>
+        </figure>
+       </div>
+
+       <h2>Funcionamiento del relé de 5 pines</h2>
+       <p>El relé contiene una bobina que, al recibir alimentación, genera un campo magnético y desplaza un contacto interno. Ese movimiento cambia la continuidad entre los terminales de contacto.</p>
+       <h3 class="m5-relay-pin-heading">Funcionamiento</h3>
+       <div class="m5-relay-pin-layout">
+        <figure class="img-container m5-relay-pin-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_2.png" alt="Vista inferior de un relé con las terminales 30, 85, 86, 87 y 87a identificadas." loading="lazy" decoding="async"/>
+        </figure>
+        <div class="m5-relay-pin-table-wrap">
+         <table class="m5-relay-pin-table">
+          
+          <thead>
+           <tr><th scope="col">Pin</th><th scope="col">Función</th><th scope="col">Funcionamiento</th></tr>
+          </thead>
+          <tbody>
+           <tr><th scope="row">85</th><td>Extremo de la bobina.</td><td>En el esquema general de esta sección, se conecta a una señal positiva de 12 V para alimentar la bobina.</td></tr>
+           <tr><th scope="row">86</th><td>Extremo de la bobina.</td><td>En el esquema general, se conecta a la salida de bloqueo del GPS, configurada para enviar un pulso negativo. Al activar el bloqueo desde la plataforma, la bobina se energiza.</td></tr>
+           <tr><th scope="row">30</th><td>Común.</td><td>Es el terminal común del circuito de contacto. En el esquema mostrado, se conecta al extremo de la línea de encendido que recibe alimentación desde el interruptor de encendido.</td></tr>
+           <tr><th scope="row">87a</th><td>Normalmente cerrado (NC).</td><td>Con el relé desactivado, el pin 30 está conectado internamente al 87a. En el esquema mostrado, el pin 87a se conecta al conductor que continúa hacia el circuito de encendido. Al activarse el relé, el contacto 30–87a se abre y se interrumpe ese circuito.</td></tr>
+           <tr><th scope="row">87</th><td>Normalmente abierto (NO).</td><td>Es el contacto normalmente abierto. Puede utilizarse para alimentar un componente auxiliar cuando el relé se activa, siempre que el diagrama de conexión contemple esa función.</td></tr>
+          </tbody>
+         </table>
+        </div>
+       </div>
+       
+
+            
+
+     <div class="text-block">
+      <h2>Configuración básica para corte de encendido</h2>
+      <p>Este esquema se utiliza únicamente cuando el circuito de encendido o de alimentación de la bomba de combustible del vehículo coincide con la conexión representada. Antes de intervenir, identifique el circuito y compruebe el tipo de señal mediante el diagrama correspondiente al modelo y año. No aplique esta configuración como una conexión universal. La Mitsubishi L200 GL 2025 con encendido de llave, descrita más adelante, utiliza una disposición diferente.</p>
+      <div class="m5-relay-basic-layout">
+        <div class="m5-relay-basic-copy">
+         <ol>
+       <li><strong>Pin 30:</strong> se conecta a la línea de alimentación de encendido del vehículo o de la bomba de combustible. Es la entrada de corriente al relé.</li>
+       <li><strong>Pin 87a:</strong> se conecta al circuito de encendido del vehículo, por ejemplo, a la línea que lleva la corriente al encendido. Con el relé desactivado, la corriente fluye de 30 a 87a y el vehículo puede arrancar normalmente.</li>
+       <li><strong>Pin 87:</strong> permanece desconectado en la configuración de corte representada. No se utiliza para interrumpir el circuito.</li>
+       <li><strong>Pin 85:</strong> en el esquema general se conecta mediante un puente al pin 30 para alimentar la bobina. El cable blanco de señal de encendido se conecta a este terminal únicamente en la configuración del arnés que así lo indique.</li>
+       <li><strong>Pin 86:</strong> recibe la salida negativa de bloqueo del GPS. En los modelos de referencia, esta salida corresponde al cable azul del GV300 y al cable verde del GV58LAU. Confirme la asignación en el diagrama del modelo instalado.</li>
+      </ol>
+        </div>
+        <figure class="img-container m5-relay-basic-figure">
+         <img src="../assets/images/m2_configuracion_del_relee_3.png" alt="Diagrama de la configuración general del relé para corte de encendido, con terminales 30, 85, 86, 87 y 87a." loading="lazy" decoding="async"/>
+        </figure>
+       </div>
+      <div class="text-block">
+       <div class="warning-box m5-relay-warning">
+      <img class="warning-icon warning-icon--m7" src="../assets/images/warning_icon1.png" alt=""/>
+      <div>
+       <p><strong>Advertencia técnica:</strong> Este esquema de relé de cinco pines es ilustrativo y no debe aplicarse como conexión universal. Antes de intervenir, confirmar el diagrama del fabricante y la validación técnica para la marca, modelo y año. No intervenir circuitos de frenos, dirección, airbags, sistemas de seguridad o alto voltaje. Si no se identifica con certeza el circuito o existe riesgo para un sistema crítico, detener el trabajo y escalar al responsable técnico.</p>
+       </div>
+      </div>
+      <h3>Funcionamiento de la configuración general</h3>
+      <ol>
+       <li><strong>Relé desactivado:</strong> el pin 30 mantiene continuidad eléctrica con el pin 87a. La corriente llega a la línea de encendido y el sistema opera con normalidad.</li>
+       <li><strong>Relé activado:</strong> el contacto cambia de 30–87a a 30–87, interrumpiendo la continuidad hacia 87a y realizando el corte del circuito intervenido.</li>
+      </ol>
+             <h2>Selección del relé según el voltaje</h2>
+      <div class="m5-relay-voltage-layout">
+        <div class="m5-relay-voltage-copy"><p>Identifique el voltaje del circuito antes de seleccionar el relé. Muchos vehículos ligeros utilizan sistemas de 12 V y algunos vehículos pesados utilizan 24 V; no determine la tensión solo por el tipo de vehículo. Seleccione un relé cuya tensión nominal coincida con la alimentación de la bobina. Compruebe el dato en la carcasa y en el diagrama del componente antes de conectarlo.</p></div>
+        <figure class="img-container m5-relay-voltage-figure"><img src="../assets/images/m7_reles_prolink_12v_24v.png" alt="Dos relés ProLink con diagramas y valores nominales impresos en sus carcasas." loading="lazy" decoding="async"/><figcaption>Relés ProLink con marcados distintos, incluidos valores de 24 VDC y capacidades de contacto. Verifique el voltaje nominal y el diagrama del relé específico.</figcaption></figure>
+       </div>
+
+             <div class="m5-gv58-intro-layout">
+        <div class="m5-gv58-intro-copy">
+         <p><strong>Conjunto de relé y arnés GV58LAU:</strong> las siguientes imágenes muestran primero el conjunto general y después dos vistas de detalle. No sustituyen el diagrama oficial ni deben extrapolarse a otras variantes; confirme modelo, revisión y terminales antes de intervenir.</p>
+        </div>
+        <figure class="img-container m5-gv58-main-figure">
+         <img src="../assets/images/m7_rele_gv58lau_conjunto_fuente.png" alt="Vista general del dispositivo GPS, el arnés y el relé del conjunto GV58LAU." loading="lazy" decoding="async"/>
+         <figcaption>Vista general del conjunto de dispositivo GPS, arnés y relé GV58LAU.</figcaption>
+        </figure>
+       </div>
+       <div class="m5-gv58-detail-grid" role="group" aria-label="Vistas lateral e inferior del relé y arnés GV58LAU">
+        <figure class="img-container m5-gv58-detail-figure">
+         <img src="../assets/images/m7_rele_gv58lau_vista_lateral_fuente.png" alt="Vista lateral del relé conectado al arnés GV58LAU, con el lado del pin 86 visible." loading="lazy" decoding="async"/>
+         <figcaption>Vista lateral del relé y el arnés GV58LAU. Confirme la numeración en el diagrama del relé específico.</figcaption>
+        </figure>
+        <figure class="img-container m5-gv58-detail-figure">
+         <img src="../assets/images/m7_rele_gv58lau_vista_inferior_fuente.png" alt="Vista inferior de un relé de cinco pines conectado al arnés GV58LAU." loading="lazy" decoding="async"/>
+         <figcaption>Vista inferior del relé de cinco pines conectado al arnés GV58LAU.</figcaption>
+        </figure>
+       </div>
+       <h2 class="m5-special-heading">Configuración especial</h2>
+       <div class="m5-special-layout">
+        <div class="m5-special-images" role="group" aria-label="Diagrama y ejemplo físico de la configuración especial Mitsubishi L200 GL">
+         <figure class="img-container m5-special-figure">
+          <img src="../assets/images/m2_configuracion_del_relee_5.png" alt="Diagrama de la configuración especial del relé para Mitsubishi L200 GL 2025 con encendido de llave." loading="lazy" decoding="async"/>
+         </figure>
+         <figure class="img-container m5-special-figure">
+          <img src="../assets/images/m2_configuracion_del_relee_4.png" alt="Ejemplo físico de un relé y su cableado correspondiente a la configuración especial documentada para Mitsubishi L200 2025." loading="lazy" decoding="async"/>
+         </figure>
+        </div>
+        <div class="m5-special-copy">
+         <h3>Mitsubishi L200 GL</h3>
+         <p>En la Mitsubishi L200 GL 2025 con encendido de llave, la señal identificada en el interruptor de encendido es negativa. Por esta característica, la configuración representada no utiliza el puente entre los pines 30 y 86. Este esquema corresponde a ese caso específico y no debe aplicarse a otras versiones, años o modelos de L200 sin comprobar su diagrama.</p>
+         <p>En esta configuración, los pines 85 y 30 no comparten un puente. La bobina recibe alimentación independiente mediante un positivo constante, de acuerdo con el diagrama representado. La conexión de los pines 30 y 87a también cambia respecto del esquema general. Identifique por separado el conductor que llega desde el interruptor de encendido y el que continúa hacia el circuito intervenido; márquelos antes de conectarlos para evitar invertirlos. Si necesita descubrir el conductor, retire solo una pequeña parte del aislamiento y marque un único cable, preferentemente el conectado al pin 30.</p>
+        </div>
+       </div>
+       <p><strong>Importante:</strong> esta ilustración representa el caso específico de la Mitsubishi L200 GL 2025 con encendido de llave. Antes de aplicarlo, confirme que el vehículo corresponde a esa versión y que el cableado coincide con el diagrama correspondiente. No extrapole esta disposición a otra variante sin verificar su diagrama.</p>
+       <p>En cualquier configuración, no active un corte que pueda detener el motor mientras el vehículo está en movimiento. La instalación y las pruebas deben realizarse con el vehículo inmovilizado y siguiendo las condiciones de seguridad del fabricante.</p>
+      
+     <h3>Motocicletas con sistema de paro por señal negativa</h3>
+      <div class="m5-moto-intro-layout">
+       <figure class="img-container m5-moto-kill-figure">
+        <img src="../assets/images/moto_kill_switch_referencia.webp" alt="Mando derecho del manillar de una motocicleta con el interruptor de paro (Kill Switch) identificado." loading="lazy" decoding="async"/>
+        <figcaption>Interruptor de paro (Kill Switch) en el mando derecho de la motocicleta.</figcaption>
+       </figure>
+       <div class="m5-moto-copy">
+        <p><strong>Configuración con relé para motocicletas.</strong> En las motocicletas cuyo sistema de paro se activa mediante una señal negativa, el circuito puede recibir esa señal en el interruptor de paro o en la bobina de encendido, según el diseño del modelo. Se recomienda utilizar un relé para aislar la salida del GPS del circuito de paro y evitar interferencias que puedan provocar apagados inesperados. El diagrama muestra una configuración de referencia para un sistema de paro activado por señal negativa.</p>
+       </div>
+      </div>
+      <div class="m5-moto-function-layout">
+       <div class="m5-moto-copy">
+        <p><strong>Funcionamiento:</strong> En esta configuración no se utiliza el pin 87a. El relé envía un pulso negativo al sistema de paro de la motocicleta; por eso, no es necesario cortar los conductores originales del circuito.</p>
+        <p>La señal negativa de referencia se toma del borne negativo de la batería de la motocicleta, como se muestra en el diagrama.</p>
+       </div>
+       <figure class="img-container m5-moto-empalmes-figure">
+        <img src="../assets/images/m2_empalmes_1.png" alt="Diagrama de relé para motocicleta que muestra las conexiones al interruptor de paro y los terminales 30, 85, 86 y 87a." loading="lazy" decoding="async"/>
+        <figcaption>Diagrama de relé para motocicleta con las conexiones al interruptor de paro y los terminales 30, 85, 86 y 87a.</figcaption>
+       </figure>
+      </div>
+      <div class="back-to-top">
+       <a href="#inicio-modulo">↑ Volver al inicio del módulo</a>
+      </div>
+     </div>
+      </div>
+     </div>
+        <button class="accordion" type="button">5.3. Empalmes</button>
+    <div class="panel" id="m5-empalmes">
+     <div class="text-block">
+      <p>Después de revisar el funcionamiento y las configuraciones del relé, se presentan los tipos de empalme utilizados en las instalaciones GPS.</p>
+      <h3 class="m5-western-short-heading">5.3.1. Empalme Western Short</h3>
+      <div class="m5-western-short-layout">
+       <div class="m5-western-short-copy">
+        <p>El empalme Western Short es una unión de conductores utilizada en instalaciones eléctricas de baja tensión. Es una variante más corta del empalme Western Union y permite unir dos conductores mediante el enrollado de sus extremos.</p>
+        <p>Utilice este empalme para extender los conductores del arnés GPS y conectar el pulsador de pánico. Realice la unión de forma firme y compruebe que los conductores no se desprendan antes de aislarla. La secuencia de la figura muestra cómo realizarlo.</p>
+        <figure class="img-container m5-splice-figure m5-western-short-detail-figure">
+         <img src="../assets/images/m5_empalme_wester_short1.jpg" alt="Detalle ilustrado del empalme Western Short." loading="lazy" decoding="async"/>
+        </figure>
+       </div>
+       <figure class="img-container m5-splice-figure m5-western-short-figure">
+        <img src="../assets/images/m2_empalmes_3.png" alt="Secuencia ilustrada de los pasos para realizar un empalme Western Short y su acabado final." loading="lazy" decoding="async"/>
+        <figcaption>Secuencia del empalme Western Short.</figcaption>
+       </figure>
+      </div>
+      <h3>5.3.2. Empalmes tipo T para derivaciones</h3>
+      <p>El empalme tipo T permite derivar un conductor sin cortar el cable principal. Puede utilizarse para tomar alimentación de una línea de 12 V constantes o conectar una señal de control por pulso negativo, por ejemplo, en circuitos de cierre centralizado o sistemas de encendido por botón. Antes de realizar la derivación, confirme la función y la polaridad del circuito.</p>
+      <p>Cuando el conductor derivado tiene menor calibre que el conductor principal, remache la unión de modo que el conductor principal sujete firmemente al derivado. Compruebe que ambos queden retenidos y que no haya filamentos sueltos.</p>
+      <p>Cuando el conductor principal y el derivado tienen el mismo calibre pequeño, retire el aislamiento de una terminal tipo unión. Utilice el probador de línea para abrir la terminal lo suficiente y colocar ambos conductores. Remache la unión y compruebe que ninguno se desprenda. No fuerce los cables ni corte sus filamentos para introducirlos.</p>
+      <div class="m5-splice-gallery">
+       <figure class="m5-splice-figure">
+        <img src="../documentos/fuentes/manual/manual049.png" alt="Composición visual de la derivación tipo T, con la secuencia de unión y ejemplos de conexión en el vehículo." loading="lazy" decoding="async"/>
+        <figcaption>Secuencia de la derivación tipo T y ejemplos de conexión.</figcaption>
+       </figure>
+      </div>
+      <p>En algunas instalaciones GPS, el conductor derivado continúa en la misma dirección que el conductor principal, por lo que la unión no queda visualmente en forma de «T». Aísle el empalme y cubra también los conductores a ambos lados de la unión con cinta aislante. Compruebe que no queden partes conductoras expuestas.</p>
+     </div>
+    </div>
+    <button class="accordion" type="button">5.4. Encintado</button>
+    <div class="panel" id="m5-encintado">
+     <div class="text-block">
+      <p>El encintado protege las conexiones y mantiene organizado el arnés del GPS. Siga estas recomendaciones:</p>
+      <ol>
+       <li><strong>Cubrir empalmes y conexiones:</strong> Envuelva cada unión con cinta aislante y compruebe que no queden conductores expuestos. Esto ayuda a proteger la conexión contra la humedad, el polvo y el roce.</li>
+       <li><strong>Unir los conductores del arnés:</strong> Después de aislar los empalmes, envuelva el conjunto de cables para mantenerlos agrupados y evitar que se desplacen.</li>
+       <li><strong>Fijar los extremos:</strong> Termine con una vuelta adicional de cinta en cada extremo para reducir el riesgo de que se despegue.</li>
+      </ol>
+      <h3>5.4.1. Técnicas de encintado</h3>
+      <h4>Fijación inicial de la cinta</h4>
+      <p>Fije el inicio de la cinta con el pulgar para evitar que se desplace. Mantenga una tensión uniforme durante la primera vuelta y evite tocar la superficie adhesiva para conservar su adherencia.</p>
+      <h4>Corte preciso de la cinta</h4>
+      <p>Evite cortar o rasgar la cinta de forma que queden extremos flojos. Para terminar la envoltura, presione la última vuelta contra el arnés y separe la cinta con un movimiento firme y controlado. Compruebe que el extremo quede adherido y no se desenrolle.</p>
+      <h4>Encintado de empalmes</h4>
+      <p>Corte un tramo de cinta suficiente para cubrir por completo el empalme y el aislamiento de los conductores contiguos. Fije el extremo inicial, envuelva la unión con tensión uniforme y compruebe que no queden filamentos expuestos. Aplique el mismo criterio a las uniones remachadas para evitar contactos accidentales y cortocircuitos.</p>
+      <figure class="img-container m5-source-page-figure">
+       <img src="../documentos/fuentes/manual/manual050.png" alt="Composición de ejemplos de empalmes encintados y protección del arnés en el vehículo." loading="lazy" decoding="async"/>
+       <figcaption>Ejemplos de protección y encintado del arnés.</figcaption>
+      </figure>
+      <figure class="img-container m5-source-page-figure">
+       <img src="../documentos/fuentes/manual/manual051.png" alt="Secuencia visual de fijación, envoltura y acabado del encintado de cables." loading="lazy" decoding="async"/>
+       <figcaption>Secuencia de técnicas para encintar el arnés.</figcaption>
+      </figure>
+     </div>
+    </div>
+    <button class="accordion" type="button">
+     5.5. Uso de Terminales Remachables
+    </button>
+    <div class="panel" id="m2_uso_de_terminales_remachables">
+     <div class="text-block">
+      <p>Los terminales remachables permiten fijar conductores y realizar conexiones eléctricas firmes. Seleccione el terminal según el tipo de conexión, el calibre y la cantidad de conductores.</p>
+      <h3>Terminales hembra</h3>
+      <div class="m5-terminal-female-layout">
+       <figure class="img-container m5-terminal-female-figure" data-image-layout="static">
+        <img src="../assets/images/m2_uso_de_terminales_remachables_1.png" alt="Terminales eléctricos hembra aislados de color azul." loading="lazy" decoding="async"/>
+       </figure>
+       <ul class="m5-terminal-female-list">
+        <li><strong>Aseguran conexiones:</strong> Los terminales remachables ofrecen una sujeción firme que evita que los cables se suelten, incluso en condiciones de vibración o movimiento. Esto es esencial en conexiones críticas, como aquellas utilizadas en relés de corte de encendido.</li>
+        <li><strong>Personalización de configuraciones:</strong> Permiten adaptar configuraciones de un relé según los requisitos específicos de la instalación, facilitando la organización y disposición de los cables en el sistema eléctrico.</li>
+        <li><strong>Proceso de remachado:</strong> Asegúrese de utilizar una remachadora de buena calidad y el terminal adecuado para el calibre del cable. Un remachado adecuado asegura un contacto confiable y minimiza el riesgo de fallas.</li>
+       </ul>
+      </div>
+      <h4>Técnicas para remachar</h4>
+      <p>Para obtener un remache firme, coloque el diente de la tenaza en el lado del terminal indicado para el prensado, opuesto a la abertura o fisura del remache. Aplique presión uniforme para sujetar los conductores sin cortarlos.</p>
+      <p>Cuando remache dos conductores en un mismo terminal, entrelace sus hebras y péinelas uniformemente para que ambos cables se deslicen dentro del orificio del remache y queden sujetos de manera firme. No corte filamentos ni fuerce su entrada. Utilice un terminal compatible con la cantidad y el calibre de los conductores; si no caben sin forzarlos, seleccione otro terminal aprobado.</p>
+      <figure class="img-container m5-source-page-figure">
+       <img src="../documentos/fuentes/manual/manual053.png" alt="Composición original de las técnicas de remachado: tenazas y su punto de prensado, terminales y secuencias de preparación y unión de uno y dos conductores." loading="lazy" decoding="async"/>
+       <figcaption>Secuencia visual para preparar los conductores y remachar terminales con la tenaza adecuada.</figcaption>
+      </figure>
+      <p><strong>Utilizar terminales compatibles:</strong> Escoger terminales de crimpado o remachables apropiados para las conexiones, asegurando una unión firme y confiable.</p>
+      <p>Una el cable blanco con el cable café y remache ambos conductores en una terminal hembra para conectarla al pin 85 del relé. Remache el otro extremo del cable café en una segunda terminal hembra para realizar el puente hacia el pin 30. No corte filamentos del cable café para introducir los dos conductores en el mismo terminal; deben entrar completos y quedar firmemente sujetos.</p>
+      <figure class="img-container m5-terminal-relay-figure">
+       <img src="../assets/images/m2_uso_de_terminales_remachables_2.png" alt="Conexiones de conductores a un bloque de terminales para la configuración del relé." loading="lazy" decoding="async"/>
+      </figure>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_3.png" alt="Terminal eléctrica de unión aislada con recubrimiento azul."/>
+     </div>
+     <div class="text-block">
+     Es importante recordar que la aplicación de la cinta aislante debe de ser la apropiada cuando se realice esta técnica.
+     El uso de terminales es crucial para asegurar conexiones firmes y seguras, especialmente en puntos de conexión que no son cables. En el caso de instalaciones en el chasis o directamente en los bornes de las baterías, las terminales ofrecen un contacto sólido que minimiza la resistencia eléctrica y asegura la estabilidad de la conexión.
+      <h3>Importancia de las terminales en conexiones especiales</h3>
+      <p>
+     Al conectar cables al chasis, las terminales de anillo o de horquilla son ideales para asegurar un buen contacto. Estas terminales permiten fijar el cable al metal con tornillos, asegurando una conexión firme y sin riesgo de aflojamiento por vibración.
+     Es importante asegurarse de que el tornillo esté en contacto directo con el metal del chasis para lograr una conexión a tierra efectiva. Si el punto de conexión del chasis está pintado o cubierto con algún recubrimiento, la superficie puede perder conductividad y provocar fallas en la conexión. Utilice únicamente un punto de tierra identificado y aprobado para el vehículo. La superficie de contacto debe estar limpia y ser conductora, sin pintura, óxido, grasa ni recubrimientos aislantes. Si el punto está cubierto, presenta corrosión o no puede confirmarse su idoneidad, no improvise ni perfore otra zona: consulte la documentación del vehículo o al responsable técnico.</p>
+      <p>La terminal y el conductor deben quedar firmemente sujetos, sin tensión mecánica ni posibilidad de aflojarse por vibración. Compruebe que el terminal no se mueva y que no queden filamentos expuestos ni contacto accidental con otros conductores o partes metálicas.</p>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_4.png" alt="Detalle de un conector de empalme prensado que une dos conductores del arnés debajo del tablero."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_5.png" alt="Terminal de conexión instalada en un conductor dentro de un arnés eléctrico del vehículo."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_6.png" alt="Terminal de anillo fijada con un tornillo a un punto metálico del chasis del vehículo."/>
+     </div>
+     <div class="img-container">
+      <img src="../assets/images/m2_uso_de_terminales_remachables_7.png" alt="Vista superior de la batería del vehículo, con los bornes positivo y negativo conectados y el arnés de cables junto a ella."/>
+     </div>
+     <div class="text-block">
+      Para conexiones directas a los bornes de la batería, las terminales aseguran una conexión estable y evitan el deslizamiento o el aflojamiento, lo cual es fundamental en sistemas de GPS y otros dispositivos que requieren alimentación continua y confiable.
+     Recomendaciones: Es importante utilizar método donde no se requiera desconectar la terminal de la batería o una terminal del chasis, para en casos que no contemos con la terminal adecuada, podemos utilizar una terminal redonda donde cortemos una porción lo suficientemente aplica para que el tornillo de la terminal pueda pasar, asegurándonos siempre que la terminal no pierda contacto con el chasis o la batería. También seleccione el tipo de terminal adecuado (anillo, horquilla, etc.) según el tipo de conexión. Asegure que las terminales estén correctamente crimadas para evitar desconexiones accidentales, y que el remachado no haya cortado el cable. Usar terminales correctamente ayuda a garantizar una instalación segura, estable y de calidad en sistemas eléctricos automotrices, estas prácticas optimizan la funcionalidad y seguridad de las instalaciones eléctricas en vehículos, asegurando que las conexiones permanezcan firmes y confiables.
+     </div>
+     </div>
+    <button class="accordion" type="button">5.6. Botón de pánico</button>
+    <div class="panel" id="m5-boton-panico">
+<div class="text-block">
+      <h3>5.6. Botón de pánico</h3>
+      <p>En la configuración descrita, el pulsador de pánico envía una señal negativa al GPS mientras permanece presionado. Al soltarlo, la señal termina.</p>
+      <h4>Características principales</h4>
+      <p><strong>Función temporal:</strong> La señal se envía solo durante el tiempo de presión, lo que permite alertas momentáneas o señales intermitentes.</p>
+      <p>Antes de cortar o ajustar los conductores del pulsador, defina el lugar de instalación y mida el recorrido hasta los puntos de conexión. Deje la longitud necesaria para realizar los empalmes sin tensión.</p>
+      <h4>Polaridad</h4>
+      <p>En un pulsador de contacto simple, los dos terminales no tienen polaridad propia: cualquiera puede funcionar como entrada o salida del contacto. Sin embargo, la entrada del GPS debe recibir el tipo de señal indicado en el diagrama del dispositivo.</p>
+      <p>En la configuración descrita, el pulsador envía un pulso negativo a la entrada de alerta del GPS. Compruebe en el diagrama del equipo que esa entrada esté diseñada para activarse con señal negativa.</p>
+      <h4>5.6.1. Instalación</h4>
+      <p>Conecte un terminal del pulsador al conductor del GPS destinado a la entrada de alerta de pánico. Conecte el otro terminal a un negativo constante. Antes de realizar los empalmes, confirme en el diagrama del GPS que la entrada de pánico se active mediante pulso negativo.</p>
+      <p>Si el pulsador identifica sus conductores por color, confirme la asignación en el diagrama del fabricante antes de conectarlos. En la configuración representada, el conductor negro se conecta al negativo constante y puede compartir el punto de tierra del GPS, siempre que el diagrama de ambos equipos lo confirme. No determine la función de un cable únicamente por su color.</p>
+      <p><strong>Importante:</strong> el botón debe quedar oculto, pero accesible para el conductor. Seleccione un punto práctico que permita al conductor accionarlo durante una emergencia y que no quede a simple vista.</p>
+     </div>
+<div class="m2-peripheral-gallery" role="group" aria-label="Figuras del botón de pánico">
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_2.png" alt="Botón de pánico redondo con cable de conexión de dos conductores." loading="lazy" decoding="async"/><figcaption>Pulsador de pánico redondo.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_1.png" alt="Botón de pánico cableado con pulsador rojo y conductores verdes." loading="lazy" decoding="async"/><figcaption>Pulsador de pánico rectangular con sus conductores.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_3.png" alt="Empalme entre conductores del botón de pánico, cubierto con cinta aislante." loading="lazy" decoding="async"/><figcaption>Empalme y aislamiento del cableado del pulsador.</figcaption></figure>
+  <figure class="m2-peripheral-figure"><img src="../assets/images/m2_boton_de_panico_4.png" alt="Pulsador de pánico instalado de forma discreta en un panel interior del vehículo." loading="lazy" decoding="async"/><figcaption>Ejemplo de ubicación del pulsador instalado en el vehículo.</figcaption></figure>
+</div>
+     <div class="text-block">
+      <ol>
+       <li><strong>Debajo del volante:</strong> en la parte inferior del tablero, en un punto oculto a la vista y accesible para el conductor.</li>
+       <li><strong>Detrás de una tapa o panel desmontable:</strong> seleccione una cubierta que permita acceder al pulsador sin dejarlo visible desde el exterior.</li>
+       <li><strong>En la base del asiento:</strong> ubíquelo en un punto lateral que permanezca oculto y al alcance del conductor.</li>
+       <li><strong>Dentro de la consola central o el apoyabrazos:</strong> utilice un compartimento que permita accionar el pulsador con facilidad y que lo mantenga oculto a simple vista.</li>
+      </ol>
+      </div>
+<figure class="img-container m4-panic-location-figure">
+       <img src="../assets/images/m2_boton_de_panico_5.png" alt="Botón de pánico oculto en una abertura lateral del tablero del vehículo." loading="lazy" decoding="async"/>
+       <figcaption>Ejemplo de ubicación discreta del botón de pánico.</figcaption>
+      </figure>
+      <figure class="img-container m5-source-page-figure">
+       <img src="../documentos/fuentes/manual/manual057.png" alt="Composición de ejemplos de ubicación e instalación discreta del botón de pánico en el interior del vehículo." loading="lazy" decoding="async"/>
+       <figcaption>Ejemplos de ubicación e instalación del botón de pánico.</figcaption>
+      </figure>
+
+      </div>
+     <div class="back-to-top">
+      <a href="#inicio-modulo">
+       ↑ Volver al inicio del módulo
+      </a>
+     </div>
+    </main>
+   <footer>
+    <p>
+     © 2025 Manual de Capacitación Técnica GPS
+    </p>
+   </footer>
+  </div>
+  </div>
+  <script src="../assets/js/main.js">
+  </script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/image-layout.js"></script>
+ </body>
+</html>
