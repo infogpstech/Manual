@@ -2079,3 +2079,65 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-type-t-followup-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 16px}
  .m5-module .m5-type-t-followup-copy p{font-size:.88rem;line-height:1.45}
 }
+
+
+
+/* MAN-M5-ENCINTADO-LAYOUT-025 — distribución de imágenes individuales en §5.4 */
+.m5-module .m5-encintado-recommendations{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,40%);
+ align-items:start;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:12px 0 20px;
+}
+.m5-module .m5-encintado-recommendations ol{min-width:0;margin:0}
+.m5-module .m5-encintado-recommendations-figure,
+.m5-module .m5-encintado-technique-figure,
+.m5-module .m5-encintado-full-figure{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+ text-align:center;
+}
+.m5-module .m5-encintado-recommendations-figure img,
+.m5-module .m5-encintado-technique-figure img,
+.m5-module .m5-encintado-full-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m5-module .m5-encintado-heading{
+ margin:16px 0 10px;
+ text-align:left;
+}
+.m5-module .m5-encintado-initial-layout{
+ display:grid;
+ grid-template-columns:minmax(0,40%) minmax(0,1fr);
+ align-items:start;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:0 0 18px;
+}
+.m5-module .m5-encintado-initial-copy{min-width:0}
+.m5-module .m5-encintado-initial-copy h4{margin-top:0}
+.m5-module .m5-encintado-initial-copy p{margin-bottom:0}
+.m5-module .m5-encintado-full-figure{margin:12px 0 20px}
+@media(max-width:700px){
+ .m5-module .m5-encintado-recommendations,
+ .m5-module .m5-encintado-initial-layout{
+  gap:10px;
+ }
+ .m5-module .m5-encintado-recommendations{grid-template-columns:minmax(0,1fr) minmax(0,40%)}
+ .m5-module .m5-encintado-initial-layout{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
+ .m5-module .m5-encintado-recommendations ol,
+ .m5-module .m5-encintado-initial-copy{font-size:.88rem;line-height:1.45}
+ .m5-module .m5-encintado-heading{font-size:1.15rem}
+}
