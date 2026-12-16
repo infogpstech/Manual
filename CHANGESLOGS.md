@@ -1,3 +1,12 @@
+## 2026-12-16 — MAN-M5-ENCINTADO-LAYOUT-025
+- `modulos/modulo5.html`: reorganizada la sección 5.4 «Encintado» con las cuatro imágenes individuales alojadas en `assets/images`.
+- La lista de recomendaciones comparte una composición horizontal con `m5_encintado1.png` a la derecha (40 %). Se conserva la lista ordenada y su contenido.
+- En 5.4.1, `m5_encintado_tecnica_1.png` se coloca a la izquierda del bloque «Fijación inicial de la cinta»; `m5_encintado_tecnica_2.png` queda debajo del párrafo «Corte preciso de la cinta» y `m5_encintado_tecnica_3.png` debajo del párrafo «Encintado de empalmes», ambas a ancho completo.
+- Se retiraron del HTML web las composiciones `manual050.png` y `manual051.png`, incluidos sus pies. Los archivos de fuente permanecen intactos.
+- `assets/css/style.css`: añadidas reglas específicas y responsivas para las composiciones de §5.4. Sin cambios de JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M5-ENCINTADO-LAYOUT-025.md`. Respaldos previos: `documentos/gestion/respaldos/MAN-M5-ENCINTADO-LAYOUT-025/`.
+- QA de navegador pendiente; no se afirma validación visual renderizada. Rama `main` intacta.
+
 ## 2026-12-15 — MAN-M5-MIGRACION-EMPALMES-PANICO-016
 - `modulos/modulo5.html`: añadidos los acordeones 5.3 «Empalmes» y 5.4 «Encintado» con el contenido fuente de Wester Short, derivaciones tipo T y técnicas de encintado. Los párrafos de derivación tipo T se trasladaron desde el bloque de terminales para evitar duplicación.
 - La secuencia se reorganizó como 5.5 «Uso de Terminales Remachables», 5.6 «Botón de pánico», 5.7 «Evaluación de viabilidad del bloqueo remoto» y 5.8 «Selección de la fuente de alimentación». Se preservaron los contenidos existentes de evaluación y alimentación.
