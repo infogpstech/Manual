@@ -2218,3 +2218,47 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  .m5-module .m5-rivet-crimp-figure,
  .m5-module .m5-rivet-full-figure{margin:12px 0 16px}
 }
+
+
+/* MAN-M5-REMACHES-REDONDAS-027 — distribución de figuras de terminales redondas */
+.m5-module .m5-rivet-final-layout,
+.m5-module .m5-terminal-round-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,38%);
+ align-items:start;
+ gap:16px;
+ width:100%;
+ min-width:0;
+ margin:14px 0 18px;
+}
+.m5-module .m5-rivet-final-layout p,
+.m5-module .m5-terminal-round-layout p{min-width:0;margin:0}
+.m5-module .m5-rivet-final-figure,
+.m5-module .m5-terminal-round-figure{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+ text-align:center;
+}
+.m5-module .m5-rivet-final-figure img,
+.m5-module .m5-terminal-round-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ margin:0 auto;
+ object-fit:contain;
+}
+.m5-module .m5-terminal-round-first{grid-template-columns:minmax(0,38%) minmax(0,1fr)}
+.m5-module .m5-terminal-round-second{grid-template-columns:minmax(0,1fr) minmax(0,38%)}
+@media(max-width:700px){
+ .m5-module .m5-rivet-final-layout,
+ .m5-module .m5-terminal-round-layout{gap:10px;margin:12px 0 16px}
+ .m5-module .m5-rivet-final-layout{grid-template-columns:minmax(0,1fr) minmax(0,38%)}
+ .m5-module .m5-terminal-round-first{grid-template-columns:minmax(0,38%) minmax(0,1fr)}
+ .m5-module .m5-terminal-round-second{grid-template-columns:minmax(0,1fr) minmax(0,38%)}
+ .m5-module .m5-rivet-final-layout p,
+ .m5-module .m5-terminal-round-layout p{font-size:.88rem;line-height:1.45}
+}
