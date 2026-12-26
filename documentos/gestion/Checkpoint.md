@@ -594,3 +594,13 @@
 - Estrategia visual: cotejar páginas y objetos fuente, reutilizar imágenes idénticas existentes y extraer solo recursos faltantes a `assets/images`. No insertar páginas completas del PDF como sustituto de figuras.
 - Limitaciones: PDF binario aún no procesado en esta sesión; se debe probar acceso base64/materialización antes de afirmar extracción. Sin navegador real, QA visual de escritorio/móvil queda pendiente.
 - Próxima acción: implementar el cierre del proceso de instalación en M7, conservando la estructura de acordeones y el comportamiento responsivo.
+
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (actualización 2026-12-26)
+- Plan: `documentos/gestion/Plan_MIGRACION_PDF_WEB_002.md`; auditoría: `documentos/gestion/Auditoria_MAN-PDF-WEB-MIGRATION-002.md`.
+- Rama: `redesign/manual-ux-2026-11-30`; no modificar `main`. M1–M5 permanecen cerrados.
+- M7 §7.7 implementado: requisitos de instalación, pruebas manuales, puesta en marcha, registro/evidencia Tracklink y ControlCar, pruebas con Central de Monitoreo, protección del arnés y checklist final. La reinstalación remite a M6 §6.6.
+- Validación estática M7: 7 acordeones, IDs únicos, HTML balanceado y enlace a M6 presente. Sin CSS/JS ni imágenes nuevas; las páginas 91–103 del HTML fuente solo muestran fondos de página completa, no figuras individuales.
+- PDF recuperado por GitHub en base64 (SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`), pero el conector no permite transferir su respuesta al entorno local de extracción en esta sesión.
+- Pendiente: cotejar M7 §§7.1–7.6 contra págs. 56–93; cotejar M8 contra 109–115; cotejar M9 contra 104–108; QA visual navegador escritorio/móvil.
+- Último commit de implementación M7: `3dc86aa272c00f655b8c88ae4222965856a80576`. Reanudar desde el plan, sin repetir M7 §7.7.
