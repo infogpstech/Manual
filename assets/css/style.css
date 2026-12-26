@@ -2498,3 +2498,42 @@ img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
  .m7-cable-functions-image img{width:100%;max-width:100%;max-height:none}
  .m7-cable-functions-list{padding-left:1.3rem}
 }
+
+/* MAN-M7-IDENTIFY-CABLE-LAYOUT-001 — imagen junto a la explicación para identificar cables */
+.m7-identify-cable-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,40%);
+ align-items:start;
+ gap:18px;
+ width:100%;
+ min-width:0;
+ margin:12px 0 18px;
+}
+.m7-identify-cable-copy{min-width:0}
+.m7-identify-cable-copy>:first-child{margin-top:0}
+.m7-identify-cable-copy>:last-child{margin-bottom:0}
+.m7-identify-cable-image{
+ box-sizing:border-box;
+ width:100%;
+ max-width:100%;
+ min-width:0;
+ margin:0;
+}
+.m7-identify-cable-image img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+ max-height:none;
+ margin:0 auto;
+ object-fit:contain;
+}
+@media(max-width:700px){
+ .m7-identify-cable-layout{
+  grid-template-columns:minmax(0,1fr);
+  gap:12px;
+  margin:12px 0 16px;
+ }
+ .m7-identify-cable-image{grid-row:1}
+ .m7-identify-cable-image img{width:100%;max-width:100%;max-height:none}
+}
