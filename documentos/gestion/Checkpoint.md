@@ -612,3 +612,13 @@
 - Validación estática anterior: siete acordeones, IDs únicos, etiquetas balanceadas y enlace de reinstalación a M6 §6.6. Repetir validación final después de cualquier cambio adicional.
 - Siguiente trabajo: cotejar M7 §§7.1–7.6 contra PDF págs. 56–93; luego M8 contra págs. 109–115 y M9 contra págs. 104–108. No duplicar temas ya integrados.
 - QA visual real en escritorio/móvil sigue pendiente. El PDF es recuperable por GitHub base64, pero no se pudo transferir al entorno local de extracción en esta sesión.
+
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (revisión de estructura visual 2026-12-26)
+- Se confirmó la rama de trabajo redesign/manual-ux-2026-11-30. M1–M5 permanecen fuera de alcance y no se modificaron.
+- Se revisaron los patrones de composición de M1–M5: imágenes a ancho completo, imágenes junto al texto, columnas, parejas y galerías. El diseño de M7 en adelante debe elegir el patrón según el contenido de cada figura.
+- En escritorio, las imágenes pueden acompañar al párrafo en columnas; en móvil deben apilarse cuando sea necesario y ocupar el ancho completo cuando la legibilidad lo requiera. No deformar, recortar información ni crear desplazamiento horizontal de página.
+- Cotejo preliminar PDF págs. 56–93: pág. 56 corresponde al botón de pánico de M5; págs. 57–90 cubren los temas de instalación y periféricos de M7; págs. 91–93 forman parte del cierre ya integrado en §7.7. No se añadieron duplicaciones ni imágenes nuevas.
+- Archivos de gestión actualizados: plan y auditoría MAN-PDF-WEB-MIGRATION-002. Commits de esta actualización se consignan en el changelog.
+- Pendiente: concluir cotejo detallado M7 §§7.1–7.6; cotejar M8 págs. 109–115 y M9 págs. 104–108; QA visual real en escritorio y móvil.
+- Próximo punto: continuar el cotejo detallado de M7, modificando solo omisiones demostrables y aplicando la composición responsiva por figura.
