@@ -622,7 +622,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* Visor de imágenes y recuperación de carga. */
 document.addEventListener("DOMContentLoaded", () => {
-  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button, [role='button']") && !img.matches(".portal-toc-icon");
+  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button") && !img.parentElement?.closest("[role='button']") && !img.matches(".portal-toc-icon");
   const retry = img => {
     if (img.dataset.manualRetried || !img.getAttribute("src")) return;
     img.dataset.manualRetried = "1";
