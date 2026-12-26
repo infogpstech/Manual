@@ -604,3 +604,11 @@
 - PDF recuperado por GitHub en base64 (SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`), pero el conector no permite transferir su respuesta al entorno local de extracción en esta sesión.
 - Pendiente: cotejar M7 §§7.1–7.6 contra págs. 56–93; cotejar M8 contra 109–115; cotejar M9 contra 104–108; QA visual navegador escritorio/móvil.
 - Último commit de implementación M7: `3dc86aa272c00f655b8c88ae4222965856a80576`. Reanudar desde el plan, sin repetir M7 §7.7.
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (estado más reciente 2026-12-26)
+- Plan: `documentos/gestion/Plan_MIGRACION_PDF_WEB_002.md`; auditoría: `documentos/gestion/Auditoria_MAN-PDF-WEB-MIGRATION-002.md`.
+- Rama de trabajo `redesign/manual-ux-2026-11-30`; M1–M5 cerrados y no modificar; `main` protegida.
+- M7 §7.7 implementado y con checklist final ampliado para comprobar encendido e indicadores del GPS. Commit de M7: `af9dddc3b3534e0b53edf368330c1d2f49646a09`.
+- Validación estática anterior: siete acordeones, IDs únicos, etiquetas balanceadas y enlace de reinstalación a M6 §6.6. Repetir validación final después de cualquier cambio adicional.
+- Siguiente trabajo: cotejar M7 §§7.1–7.6 contra PDF págs. 56–93; luego M8 contra págs. 109–115 y M9 contra págs. 104–108. No duplicar temas ya integrados.
+- QA visual real en escritorio/móvil sigue pendiente. El PDF es recuperable por GitHub base64, pero no se pudo transferir al entorno local de extracción en esta sesión.
