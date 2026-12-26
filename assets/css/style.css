@@ -2294,3 +2294,13 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 @media(max-width:700px){
  .m5-module .m5-terminal-round-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 16px}
 }
+
+/* Módulo 5: botón de pánico */
+.m5-module .m5-panic-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,45%);align-items:center;gap:16px;margin:12px 0 18px}
+.m5-module .m5-panic-copy{min-width:0}
+.m5-module .m5-panic-copy p{margin:0}
+.m5-module .m5-panic-figure{margin:0;min-width:0;width:100%}
+.m5-module .m5-panic-figure img{display:block;width:100%;height:auto;max-width:100%}
+.m5-module #m5-boton-panico > .text-block > .m5-panic-figure{margin:12px 0 18px;max-width:50%}
+.m5-module #m5-boton-panico li .m5-panic-layout{align-items:start}
+@media(max-width:700px){.m5-module .m5-panic-layout{grid-template-columns:minmax(0,1fr);gap:10px}.m5-module #m5-boton-panico > .text-block > .m5-panic-figure{max-width:100%}}
