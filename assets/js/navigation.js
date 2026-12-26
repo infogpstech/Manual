@@ -640,7 +640,7 @@ document.addEventListener("DOMContentLoaded", () => {
     dialog.showModal();
     close.focus();
   };
-  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button, [role='button']") && !img.matches(".manual-logo, .portal-toc-icon");
+  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button, [role='button']") && !img.matches(".portal-toc-icon");
   document.querySelectorAll("img").forEach(img => {
     if (!eligible(img)) return;
     img.classList.add("manual-zoomable");
