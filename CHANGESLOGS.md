@@ -1,3 +1,11 @@
+## 2026-12-26 — MAN-M6-DESMONTAJE-001
+- `modulos/modulo6.html`: reorganizado en preparación del área, herramientas, identificación de puntos de acceso/fijación, desmontaje, precauciones, reinstalación y limpieza.
+- Cotejadas las páginas 38–39 de `documentos/fuentes/Manual Borrador.pdf`. Las secuencias compuestas se sustituyeron en el HTML por seis recortes SVG individuales obtenidos de los objetos de imagen originales del PDF. Los compuestos permanecen en el repositorio, sin referencias desde M6.
+- El contenido de desinstalación/reactivación se consolidó en las secciones 9.4 y 9.5 existentes de `modulos/modulo9.html`; se integraron los detalles operativos que faltaban.
+- `assets/css/style.css`: añadido diseño responsivo para las fotografías individuales. Sin cambios de JavaScript.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M6-DESMONTAJE-001.md`. Respaldos exactos generados antes del cambio.
+- Validación estática y comparación de alcance realizadas; QA visual real en navegador pendiente. Rama `main` sin modificaciones.
+
 ## 2026-12-16 — MAN-M5-TERMINALES-REDONDAS-GALERIA-028
 - `modulos/modulo5.html`: añadidas `m5_terminales_redondas3.jpg` y `m5_terminales_redondas4.jpg` después del último párrafo del apartado 5.5 «Uso de Terminales Remachables», en una galería horizontal de dos columnas.
 - `assets/css/style.css`: agregado bloque específico y responsivo para mantener las dos imágenes lado a lado en escritorio y móvil, con ancho adaptativo.
