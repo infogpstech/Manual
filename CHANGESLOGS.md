@@ -1139,3 +1139,10 @@
 - Se cotejó M8 con PDF págs. 109–115. Los temas de diagnóstico están cubiertos; el análisis de batería/consumo es material complementario y se conserva.
 - Validación estática M7: etiquetas balanceadas, IDs únicos y 58 referencias de imagen. QA visual real en navegador pendiente.
 - Commits: M7 HTML fc973e0f268940bea65840181a7c0c03e04b34de; CSS abd8e4f0d491655890163d5017f58d9d3deed74c.
+
+
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 · Cotejo M9
+- M9 §9.4 cotejado con PDF págs. 104–107; se confirma cobertura de desinstalación, localización, restauración de circuitos, pruebas, registro, evidencia, notificación y cierre.
+- M9 §9.5 cotejado con PDF pág. 108; se confirma cobertura de reactivación, evaluación de unidad, reprogramación/reemplazo y verificación.
+- Se conservan los controles de seguridad y privacidad incorporados en la versión web. No se identificaron imágenes individuales faltantes; no se agregaron figuras.
+- QA visual real en navegador escritorio/móvil pendiente. Siguiente fase: QA integral M6–M9 y revisión de enlaces/recursos.
