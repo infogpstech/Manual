@@ -1130,3 +1130,12 @@
 - Se registró el cotejo preliminar de PDF págs. 56–93: pág. 56 corresponde al botón de pánico de M5; el contenido restante se distribuye entre M7 §§7.1–7.7 sin duplicar el cierre ya integrado.
 - No se modificaron M1–M5 ni se agregaron imágenes. QA visual real de escritorio/móvil continúa pendiente.
 - Documentación: Plan_MIGRACION_PDF_WEB_002.md, Auditoria_MAN-PDF-WEB-MIGRATION-002.md y Checkpoint.md.
+
+
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 · Cotejo M7/M8 y composición §7.2.3
+- Se cotejó M7 §§7.1–7.6 con PDF págs. 56–93. Las páginas 56 y 77 corresponden a botón de pánico y terminales de unión/remachado ya tratados en M5; no se duplican. El cierre de págs. 91–93 ya está en M7 §7.7.
+- En M7 §7.2.3 se compuso el listado de señales del interruptor junto a su fotografía: columnas en escritorio y apilado con imagen a ancho completo del contenido en móvil.
+- Se añadió CSS responsivo específico al final de assets/css/style.css; no se modificó JavaScript ni los módulos 1–5.
+- Se cotejó M8 con PDF págs. 109–115. Los temas de diagnóstico están cubiertos; el análisis de batería/consumo es material complementario y se conserva.
+- Validación estática M7: etiquetas balanceadas, IDs únicos y 58 referencias de imagen. QA visual real en navegador pendiente.
+- Commits: M7 HTML fc973e0f268940bea65840181a7c0c03e04b34de; CSS abd8e4f0d491655890163d5017f58d9d3deed74c.
