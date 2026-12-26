@@ -1156,3 +1156,15 @@
 - QA estático M7: 58 referencias de imagen (53 únicas), todas existentes; IDs únicos; etiquetas balanceadas; anclas y enlaces a M5/M6 verificados.
 - No se modificó M7 ni M1–M5; no se agregaron imágenes sustitutas ni capturas de página completa. Extracción de objetos incrustados del PDF no materializada localmente; QA visual de navegador pendiente.
 - Siguiente tarea: QA estático integral M6–M9 y QA visual real cuando haya navegador verificable.
+
+
+## QA estático integral M6–M9 — 2026-12-26
+- Rama verificada en HEAD `880fe191c1fdc80524cebc3ae7f12f9add060701`; rama de trabajo no protegida. `main` no modificada.
+- Archivos comprobados: M6 `b5b26bb8f67502b70504c70cd171b9383808d2f2`; M7 `8cedee97bd975af3033c454f04ae9ee4992a4f15`; M8 `d5fe433915ab3f87a21f2aa948a0988ea512ad90`; M9 `c64b063888a7d65d25036e7d330b4d8add205f95`.
+- Recursos: M6 10, M7 58, M8 3 y M9 3 referencias de imagen; no se detectaron rutas locales de imagen inexistentes. Las rutas locales de CSS, JavaScript, enlaces y archivos referenciados también resuelven en el árbol del repositorio.
+- Estructura: IDs únicos en los cuatro módulos; etiquetas comprobadas balanceadas; no se detectaron anclas internas ni destinos entre M6–M9 rotos.
+- CSS: `assets/css/style.css` (`66500faadcebfd6fb2fdbcd63c5f538a610a29fd`) con llaves balanceadas y reglas responsivas de `.m7-side-layout`; escritorio en columnas con figura en columna del 40 %, móvil en una columna con imagen al ancho del contenido.
+- Interacción de imágenes: `assets/js/image-layout.js` (`8da2a5cb2f5a4664ca2bec7c25de2947d61c4bc4`) procesa figuras directas de `.text-block/.panel`; la figura de M7 §7.2.3 está dentro de un contenedor propio y no entra en el procesamiento automático, por lo que no se detecta colisión con su CSS de composición.
+- Resultado: QA estático sin errores bloqueantes detectados. No equivale a validación visual ni prueba funcional en navegador.
+- QA visual real escritorio/móvil sigue pendiente; no se dispone de navegador verificable en esta ejecución.
+- Siguiente paso: cuando haya navegador, revisar render y legibilidad de M6–M9 en escritorio y móvil; después cerrar la fase visual. No repetir el cotejo textual M7/M8/M9 ya documentado salvo que aparezca un hallazgo concreto.
