@@ -1122,3 +1122,11 @@
 - `assets/css/style.css`: bloque responsivo aislado; las columnas de imagen se limitan al 38 % en escritorio y móvil.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-REDONDAS-027.md`. Respaldos creados, comparados y eliminados tras revisión estática.
 - Validación estática y Code Review: PASS — orden, referencias únicas, párrafos preservados, HTML balanceado y CSS anterior intacto. QA visual de navegador pendiente.
+
+
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 · Criterio visual responsivo
+- Se revisaron patrones de composición de imágenes de M1–M5 para mantener continuidad visual en los módulos siguientes.
+- El plan ahora distingue figuras a ancho completo, figuras junto al texto, parejas/secuencias y comportamiento móvil adaptable. Las figuras pueden ocupar el ancho completo en móvil cuando la legibilidad lo requiera.
+- Se registró el cotejo preliminar de PDF págs. 56–93: pág. 56 corresponde al botón de pánico de M5; el contenido restante se distribuye entre M7 §§7.1–7.7 sin duplicar el cierre ya integrado.
+- No se modificaron M1–M5 ni se agregaron imágenes. QA visual real de escritorio/móvil continúa pendiente.
+- Documentación: Plan_MIGRACION_PDF_WEB_002.md, Auditoria_MAN-PDF-WEB-MIGRATION-002.md y Checkpoint.md.
