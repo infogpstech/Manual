@@ -35,3 +35,12 @@ No se creó rama de respaldo ni se modificó `main`.
 - QA visual en navegador real pendiente. Los recortes se cotejaron con los objetos fuente del PDF; falta verificar el render final de los SVG en navegador.
 
 Resultado de revisión estática: sin incidencias bloqueantes conocidas en alcance, referencias, estructura HTML y CSS. No se declara aprobado el QA visual de navegador hasta comprobar el render real.
+
+## Verificación complementaria de continuidad — 2026-12-26
+- Rama de trabajo revisada: `redesign/manual-ux-2026-11-30`. La rama `main` no se modificó.
+- El PDF fuente existe en `documentos/Manual Borrador.pdf` y `documentos/fuentes/Manual Borrador.pdf`; ambos paths comparten el blob SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def` y tamaño 13,957,866 bytes.
+- Los seis SVG nuevos existen en `assets/images` y contienen una raíz SVG con imagen raster incrustada. Las diez referencias de imagen de M6 son únicas y todos los recursos están presentes en el árbol.
+- M6 no referencia las composiciones `_13.png` ni `_16.png` y ya no contiene secciones de desinstalación/reactivación. Las referencias antiguas `_11.png` a `_16.png` no se utilizan en M1–M5.
+- **Pendiente de cierre:** QA visual en navegador real, en escritorio y móvil, para verificar carga y encuadre de los seis SVG, proporción de figuras, tres columnas en escritorio/una en móvil y visualización completa de los acordeones. No se declara aprobado sin esa comprobación.
+- La implementación y las comprobaciones estáticas quedan completadas; el cierre definitivo depende únicamente del QA visual indicado.
+- Respaldo exacto previo de esta auditoría: blob `332127e8002c34d0d39701971346632e65c28526`; no se agregó al árbol de trabajo.
