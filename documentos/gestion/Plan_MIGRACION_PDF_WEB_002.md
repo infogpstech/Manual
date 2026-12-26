@@ -122,3 +122,13 @@ La composición de los módulos nuevos debe seguir los patrones ya utilizados en
 - Validación estática M7 posterior al cambio: HTML balanceado; IDs únicos; 58 referencias de imagen; nueva composición y reglas CSS responsivas presentes.
 - QA visual real de navegador escritorio/móvil: pendiente.
 - Siguiente fase: cotejar M9 §§9.4–9.5 contra PDF págs. 104–108; después revisar el resto de M9 si el plan de correspondencia lo requiere y continuar con QA visual.
+
+
+## 9. Cotejo M9 — desinstalación y reactivación (2026-12-26)
+
+- M9 §9.4 «Desinstalación del dispositivo GPS» cotejado con PDF págs. 104–107. Se confirma cobertura de localización del equipo, consulta de Orden de Trabajo y fotografías, identificación de accesorios, restauración de circuitos, consulta a personal técnico, pruebas posteriores, registro, evidencia, notificación y cierre.
+- M9 §9.5 «Reactivación del servicio GPS» cotejado con PDF pág. 108. Se confirma cobertura de elegibilidad del servicio, evaluación de la unidad, diferencia entre modelos vigentes y descontinuados, reprogramación/reemplazo, pruebas y actualización documental.
+- El manual web incorpora controles adicionales de seguridad y privacidad, como no publicar IMEI/SIM ni fotografías identificables y detener la intervención cuando no se pueda restaurar un circuito con certeza. Se conservan.
+- No se identificaron imágenes individuales faltantes en estas páginas de la conversión; no añadir capturas completas ni figuras inventadas.
+- No se requieren cambios de contenido para esta correspondencia en la revisión actual.
+- Siguiente fase: revisar visualmente M7–M9 en escritorio y móvil cuando haya navegador verificable; luego cerrar auditoría de migración y comprobar enlaces, recursos y consistencia general.
