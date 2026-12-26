@@ -2442,3 +2442,35 @@ img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
 .warning-box > div{display:contents}
 .warning-box p{margin:0}
 .warning-box p + p{margin-top:.5em}
+
+
+/* MAN-M5-UNION-ANCHO-016 — contenido de terminales de unión a todo el ancho disponible */
+.m5-module .m5-union-section{
+ display:block;
+ width:100%;
+ max-width:none;
+ min-width:0;
+ margin:12px 0 22px;
+}
+.m5-module .m5-union-section>p{width:100%;max-width:none;margin:12px 0}
+.m5-module .m5-union-section>ol{
+ width:100%;max-width:none;
+ margin:12px 0 16px;
+ padding-left:1.5rem;
+}
+.m5-module .m5-union-section>ol>li{width:100%;max-width:none;padding-left:2px;margin:0 0 18px}
+.m5-module .m5-union-section .m5-union-figure{
+ display:block;
+ width:100%;
+ max-width:none;
+ margin:12px 0 16px;
+}
+.m5-module .m5-union-section .m5-union-figure img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ max-height:none;
+ height:auto;
+ margin:0;
+ object-fit:contain;
+}
