@@ -2319,3 +2319,29 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
  }
  .m5-module .m5-terminal-female-figure .m5-terminal-female-primary {max-height:none}
 }
+
+/* Los pies de figura ocupan su propia fila, sin altura fija. */
+.m5-module :is(.m5-relay-voltage-figure,.m5-gv58-main-figure,.m5-gv58-detail-figure) {
+ height:auto; grid-template-rows:auto auto; align-content:start; row-gap:8px;
+}
+.m5-module :is(.m5-relay-voltage-figure,.m5-gv58-main-figure,.m5-gv58-detail-figure) figcaption {
+ position:static; height:auto; min-height:0; margin:0; overflow:visible;
+}
+@media(max-width:700px) {
+ .m5-module .m5-western-short-layout > .m5-western-short-copy,
+ .m5-module .m5-type-t-layout > .m5-type-t-copy {display:contents}
+ .m5-module .m5-western-short-copy > p:first-child,
+ .m5-module .m5-type-t-copy > p:first-child {order:1}
+ .m5-module .m5-western-short-detail-figure,
+ .m5-module .m5-type-t-detail-figure {order:2; width:100%; max-width:none; margin:0}
+ .m5-module .m5-western-short-copy > p:nth-child(2),
+ .m5-module .m5-type-t-copy > p:nth-child(2) {order:3}
+ .m5-module .m5-western-short-layout > .m5-western-short-figure,
+ .m5-module .m5-type-t-layout > .m5-type-t-figure {order:4}
+ .m5-module .m5-western-short-detail-figure img,
+ .m5-module .m5-type-t-detail-figure img {display:block;width:100%;height:auto;max-height:none}
+ .m5-module .m5-terminal-female-layout > .m5-terminal-female-figure {display:contents}
+ .m5-module .m5-terminal-female-primary {order:1;width:100%;height:auto;max-height:none}
+ .m5-module .m5-terminal-female-layout > .m5-terminal-female-list {order:2}
+ .m5-module .m5-terminal-female-secondary {order:3;width:100%;height:auto;max-height:none}
+}
