@@ -1,0 +1,98 @@
+# Plan de continuidad — Integración del PDF al manual web
+
+- ID: MAN-PDF-WEB-MIGRATION-002
+- Fecha de inicio: 2026-12-26
+- Repositorio: `infogpstech/Manual`
+- Rama de trabajo: `redesign/manual-ux-2026-11-30`
+- Rama protegida: `main` — no modificar.
+- Fuente principal: `documentos/fuentes/Manual Borrador.pdf`
+- Fuente de consulta y extracción visual: `documentos/fuentes/manual/manual.html` y `manual001.png`–`manual115.png`.
+- Alcance: continuar la migración desde el contenido ya integrado. Los módulos 1–5 están cerrados y quedan fuera de alcance.
+
+## 1. Objetivo y reglas de continuidad
+
+Migrar el contenido del PDF al manual web como una secuencia de trabajo de campo: preparación, instalación, comprobación, documentación y cierre. Cada instrucción debe aparecer una sola vez en el lugar didáctico correcto. No se trasladan páginas completas como imágenes ni se duplican temas que ya estén desarrollados.
+
+Conservar la información técnica del original. Se permite reorganizar, sintetizar repeticiones y corregir redacción, pero no inventar equipos, requisitos, procedimientos ni resultados. Aplicar las normas editoriales vigentes del usuario: criterios verificables, vocabulario consistente, Orden de Trabajo, Central de Monitoreo, lugar de instalación y canales explícitos (WhatsApp, Telegram o llamada telefónica).
+
+## 2. Estado de la migración y mapa de páginas
+
+| Fuente PDF | Estado web | Acción |
+|---|---|---|
+| Págs. 1–37 | Módulos 1–5 | Cerrados. No modificar. |
+| Págs. 38–39 | Módulo 6, desmontaje de paneles | Integradas en M6. No duplicar. |
+| Págs. 40–55 | Módulo 5, arnés, relés, empalmes, encintado y terminales | Integradas. No modificar M1–M5. |
+| Págs. 56–90 | Módulo 5 (botón de pánico) y M7 (identificación de conductores, métodos de bloqueo, señales y periféricos) | Ya existe contenido web. Cotejar contra el PDF y registrar únicamente omisiones concretas; no reescribir por estilo sin hallazgo. |
+| Págs. 91–93 | Requisitos y normas para instalación | Pendiente de consolidación en M7, junto a los criterios de verificación final. |
+| Págs. 94–98 | Pruebas manuales, puesta en marcha, Orden de Trabajo, evidencias y pruebas con Central de Monitoreo | Pendiente de integración en M7 como continuación del proceso de instalación. |
+| Pág. 99 | Recorrido, protección y aseguramiento del arnés/unidad | Pendiente de cotejo con M7. Integrar únicamente los criterios no cubiertos. |
+| Pág. 100 | Reinstalación de paneles y componentes | M6 §6.6 ya cubre reinstalación y limpieza. Comparar y trasladar solo requisitos únicos; en M7 enlazar a M6, sin duplicar el procedimiento. |
+| Págs. 101–103 | Checklist, requisitos de instalación en norma, pruebas, documentación y presentación | Pendiente de integrar en el cierre de M7, evitando repetir listas que ya estén cubiertas. |
+| Págs. 104–108 | Desinstalación y reactivación | M9 §§9.4–9.5 ya integradas. Cotejar contra la fuente para localizar detalles omitidos. |
+| Págs. 109–115 | Revisión por falla y diagnóstico externo | M8 ya contiene diagnóstico. Cotejar por contenido y registrar diferencias antes de modificar. |
+
+Los módulos 10–12 son material complementario existente (casos por marca y documentación Dashcam). No se renumeran ni se alteran para forzar una correspondencia con capítulos del PDF que no sean su fuente.
+
+## 3. Orden de implementación
+
+### Fase A — Cotejo de contenido ya migrado
+1. Comparar M7 con las páginas 56–93; registrar qué contenido ya está cubierto y qué omisiones concretas existen.
+2. Comparar M8 con las páginas 109–115.
+3. Comparar M9 §§9.4–9.5 con las páginas 104–108.
+4. No modificar M1–M5. No duplicar el procedimiento de desmontaje/reinstalación ya incorporado en M6.
+
+### Fase B — Cierre del proceso de instalación en M7
+1. Integrar las normas de instalación de las páginas 91–93.
+2. Incorporar las pruebas manuales y la puesta en marcha de las páginas 94–95.
+3. Incorporar el registro en la Orden de Trabajo y la evidencia fotográfica de las páginas 96–97, diferenciando Tracklink y ControlCar conforme a la fuente.
+4. Incorporar las pruebas con la Central de Monitoreo de las páginas 97–98. La verificación de ubicación debe comparar la posición física del vehículo con el reporte de la plataforma.
+5. Incorporar los criterios de recorrido y protección de la página 99 que no estén ya cubiertos.
+6. Enlazar con M6 §6.6 para la reinstalación de paneles; no copiar su lista completa.
+7. Incorporar checklist y criterios de aceptación de las páginas 101–103, consolidando repeticiones.
+8. Mantener el orden de escritorio y móvil mediante el CSS responsivo ya usado por el manual. Las figuras deben seguir el patrón de los módulos 1–5: texto y figura colocados junto al paso al que pertenecen en escritorio; apilado legible en móvil, sin scroll horizontal ni imágenes deformadas.
+
+### Fase C — Validación y cierre
+1. Verificar todas las referencias de imágenes y archivos.
+2. Comprobar estructura HTML, IDs, orden de acordeones, enlaces internos y balance de etiquetas.
+3. Comprobar reglas CSS nuevas y breakpoints móvil/escritorio.
+4. Cotejar el texto final con las páginas originales y confirmar que no se perdió información.
+5. Registrar QA estático y dejar QA visual real como pendiente si no existe navegador de prueba.
+6. Actualizar auditoría, changelog y checkpoint con commit y SHA exactos.
+
+## 4. Estrategia de imágenes
+
+- Consultar la página visual de la fuente y los objetos/recursos originales del PDF. Comparar cada imagen con `assets/images` antes de extraer.
+- Reutilizar un recurso existente solo si corresponde exactamente a la misma imagen y función.
+- Si falta, extraer el objeto original del PDF, recortarlo sin alterar su contenido y renombrarlo según módulo, tema y secuencia. Guardar el archivo final en `assets/images`.
+- No utilizar una página completa del PDF como sustituto de sus fotografías o diagramas individuales. Las páginas `manualNNN.png` son referencia visual, no recursos finales por defecto.
+- No generar imágenes sintéticas para sustituir evidencia técnica del PDF.
+- Registrar página, objeto fuente, nombre nuevo, dimensiones, posición de escritorio y comportamiento móvil.
+- Si el binario del PDF no puede procesarse, no simular la extracción: usar la conversión HTML solo como fuente de consulta, probar el acceso binario por GitHub en base64 y el procesamiento local de un archivo materializado. Si esos caminos no están disponibles, registrar los objetos/páginas pendientes y continuar con el contenido textual y los recursos ya existentes.
+
+## 5. Diferencias entre escritorio y móvil
+
+- Escritorio: mantener el flujo de lectura con imágenes al lado del párrafo o paso correspondiente, parejas o secuencias en columnas cuando el original lo justifique y figuras centradas cuando necesiten mayor detalle.
+- Móvil: apilar los bloques que no puedan leerse en dos columnas; conservar proporciones; impedir recortes, deformaciones y desbordamiento horizontal. Las galerías pequeñas pueden conservar dos columnas únicamente si texto y figuras siguen siendo legibles.
+- Aplicar clases CSS específicas y reutilizables. No insertar estilos inline ni JavaScript en HTML para resolver composición.
+- No cambiar la composición de M1–M5 para adaptar los módulos siguientes.
+
+## 6. Limitaciones técnicas: protocolo de recuperación
+
+1. **PDF binario no disponible en el entorno:** consultar primero `manual.html` y sus páginas PNG; intentar descarga base64 del path exacto del PDF; si se obtiene el binario, materializarlo en el entorno y procesarlo localmente. Nunca afirmar que se extrajo un objeto si solo se consultó una captura de página.
+2. **No hay navegador real:** realizar validación estática y registrar explícitamente QA visual pendiente. No declarar aprobado el render ni inventar capturas.
+3. **No hay Apps Script, hoja de pruebas o servicios externos:** probar estructura, enlaces, rutas, CSS, JavaScript local y lógica independiente; documentar por separado las pruebas que requieren infraestructura externa.
+4. **La fuente no permite verificar una instrucción:** conservar el texto original sin ampliar su alcance, marcar el punto para cotejo y no inventar una regla.
+5. **Conector GitHub falla o no permite una operación:** buscar la herramienta exacta en `ALL_TOOLS`, volver a leer el archivo y su SHA, realizar operaciones secuenciales por archivo y verificar el resultado con una nueva lectura. No asumir que una escritura fallida se aplicó.
+6. **Conflicto de SHA o cambio concurrente:** volver a leer rama y archivo, comparar cambios recientes y reconciliar antes de reintentar. No usar sobrescritura forzada para resolver un conflicto.
+7. **Imágenes inaccesibles o extracción incompleta:** no usar imágenes ajenas ni recreaciones. Registrar nombres y objetos pendientes y continuar con las secciones textuales que sí puedan verificarse.
+8. **Tiempo o sesión insuficiente:** actualizar este plan y `Checkpoint.md` con fase actual, último archivo/tema completado, archivo siguiente, SHAs de archivos/commits, pruebas ejecutadas, pendientes y limitación concreta. El siguiente turno debe reanudar desde ese punto, no repetir el trabajo.
+
+## 7. Estado al iniciar este plan
+
+- M1–M5: cerrados y protegidos contra cambios.
+- M6: contenido de páginas 38–39 integrado; QA visual del módulo pendiente.
+- M7: contiene el proceso de instalación y los temas de páginas 56–90; falta incorporar/cotejar el bloque de cierre de páginas 91–103.
+- M8: contiene diagnóstico y descarga de batería; corresponde cotejarlo con páginas 109–115.
+- M9: contiene desinstalación y reactivación; corresponde cotejarlo con páginas 104–108.
+- Siguiente implementación: M7, bloque de requisitos, pruebas, documentación y cierre de instalación (PDF págs. 91–103).
+- Último estado de rama conocido antes de este plan: commit `63a51fdbdce028c5fa5440f43d857a3c33127939`. Confirmar HEAD al reanudar.
