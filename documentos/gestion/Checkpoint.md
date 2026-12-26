@@ -688,3 +688,10 @@
 - QA estático posterior: M6–M9 sin rutas locales faltantes, imágenes inexistentes, IDs duplicados, etiquetas desbalanceadas ni anclas internas rotas. Los tres destinos nuevos (M5 §5.3, M6 §§6.4–6.5) están presentes. CSS balanceado; el contenedor específico de M7 no entra en el selector automático de `image-layout.js`.
 - M1–M5 no se modificaron; solo se añadieron enlaces desde M7. No se modificó `main`.
 - QA visual real en navegador sigue pendiente.
+
+
+## Regla editorial: iconos y autoridad del texto (2026-12-26)
+- Los iconos son imágenes pequeñas reutilizadas en el manual, no figuras independientes. Respetar su uso histórico y su ubicación en el texto; no añadir pies, explicaciones de su función ni comentarios visibles al lector.
+- Triángulo amarillo: nota importante. Triángulo rojo: advertencia. Mantenerlos junto al texto correspondiente.
+- Check Engine y EPC representan visualmente los testigos mencionados; Lock y Unlock, los botones de cierre y apertura de seguros. Insertarlos en línea, sin superar la altura de la fila de texto.
+- Conservar el texto del borrador como autoridad editorial. Corregir únicamente errores, contradicciones o fallas de lógica; no añadir autorreferencias al PDF, frases genéricas sobre normas externas, diagramas o recomendaciones del fabricante. Las referencias internas se reservan para normas o apartados ya desarrollados en el manual. No añadir explicaciones a los iconos.
