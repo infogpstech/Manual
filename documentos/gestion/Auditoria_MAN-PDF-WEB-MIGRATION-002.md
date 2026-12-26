@@ -53,3 +53,21 @@ Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, docu
 - No se modificaron M1–M5 ni se alteraron imágenes en esta revisión. No se agregaron figuras nuevas: el cotejo visual de las páginas fuente sigue dependiendo de la conversión de página completa y no acredita objetos originales independientes.
 - QA visual en navegador escritorio/móvil: pendiente.
 - Siguiente tarea: terminar el cotejo de detalle de M7 §§7.1–7.6, registrar omisiones verificables; después cotejar M8 (109–115) y M9 (104–108). Aplicar el criterio visual anterior solo donde la composición actual no represente bien la relación entre figura y texto.
+
+
+## Cotejo complementario — M7 §§7.1–7.6 y M8 (2026-12-26)
+
+### M7
+- Se revisó el tramo PDF 56–93 frente a los apartados actuales.
+- PDF pág. 56: continuación del botón de pánico, ya cubierto en M5; no duplicar.
+- PDF pág. 77: terminales de unión y remachado, ya cubiertas en M5; no duplicar.
+- Las páginas restantes del tramo se corresponden temáticamente con identificación de señales, métodos de apagado, motocicletas y periféricos de M7. El bloque de requisitos y cierre 91–93 está incorporado en §7.7.
+- Se ajustó la composición de §7.2.3 para presentar el texto de identificación de señales junto a la fotografía del conjunto del interruptor. En móvil se apila y la imagen puede ocupar el ancho completo.
+- Validación estática: etiquetas balanceadas, IDs únicos y reglas CSS específicas presentes. No se modificaron M1–M5.
+
+### M8
+- Se cotejó el contenido de M8 con PDF págs. 109–115. Están presentes el diagnóstico inicial, fallas de ubicación y comunicación, revisión de instalación y bloqueo, señal de ignición, botón de pánico, periféricos, causas externas y conclusión.
+- M8 incorpora además material ampliado de diagnóstico de batería y consumo; se conserva como contenido complementario sin forzar su correspondencia con las páginas 109–115.
+- No se identificaron figuras individuales nuevas que deban extraerse del PDF a partir de la conversión de consulta. No se insertaron capturas de página completa.
+- QA visual real en navegador: pendiente.
+- Próximo cotejo: M9 §§9.4–9.5 frente a PDF págs. 104–108.
