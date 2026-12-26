@@ -1,3 +1,8 @@
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002
+- Añadidos plan persistente de migración PDF→web y auditoría inicial para continuar desde M6 sin modificar M1–M5.
+- Mapa de páginas: M7 requiere cotejo e integración del bloque de requisitos y cierre (PDF 91–103); M8 y M9 ya contienen diagnóstico (109–115) y desinstalación/reactivación (104–108), pendientes de cotejo de omisiones.
+- Registrados criterios de imágenes, diferencias escritorio/móvil, validación y protocolo para limitaciones técnicas y continuidad entre sesiones.
+- La siguiente implementación es el cierre del proceso de instalación en M7. Sin cambios en M1–M5 ni en `main`.
 ## 2026-12-26 — MAN-M6-DESMONTAJE-001
 - `modulos/modulo6.html`: reorganizado en preparación del área, herramientas, identificación de puntos de acceso/fijación, desmontaje, precauciones, reinstalación y limpieza.
 - Cotejadas las páginas 38–39 de `documentos/fuentes/Manual Borrador.pdf`. Las secuencias compuestas se sustituyeron en el HTML por seis recortes SVG individuales obtenidos de los objetos de imagen originales del PDF. Los compuestos permanecen en el repositorio, sin referencias desde M6.
