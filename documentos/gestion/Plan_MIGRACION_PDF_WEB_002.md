@@ -111,3 +111,14 @@ La composición de los módulos nuevos debe seguir los patrones ya utilizados en
 - Pendiente: cotejo de M7 §§7.1–7.6 con págs. 56–93, cotejo de M8 con págs. 109–115 y M9 con págs. 104–108; QA visual de navegador.
 - Siguiente acción: cotejar M7 §§7.1–7.6 y validar cobertura de páginas 56–93; después revisar M8 y M9.
 - Último estado de rama conocido antes de este plan: commit `63a51fdbdce028c5fa5440f43d857a3c33127939`. Confirmar HEAD al reanudar.
+
+
+## 8. Avance de cotejo — M7 y M8 (2026-12-26)
+
+- M7 §§7.1–7.6 cotejados preliminarmente contra PDF págs. 56–93. La página 56 continúa el botón de pánico, ya tratado en M5; la página 77 desarrolla terminales de unión/remachado, cubiertas en M5. No duplicar esos procedimientos. El resto del bloque se corresponde con identificación de conductores, métodos de apagado, motocicletas y periféricos desarrollados en M7; el cierre de págs. 91–93 permanece en §7.7.
+- Se aplicó una primera composición imagen-texto en M7 §7.2.3: el listado de señales del interruptor de encendido acompaña la fotografía de acceso al conjunto. Escritorio: columnas texto/figura; móvil: apilado con figura al 100 % del ancho del contenido.
+- M8 cotejado contra PDF págs. 109–115. Los apartados de diagnóstico del dispositivo, fallas de instalación, causas externas y criterios de cierre están presentes. M8 amplía el contenido con un bloque de análisis de consumo de batería; no se elimina ni se fuerza una correspondencia artificial con el PDF.
+- No se incorporaron imágenes de página completa ni se declararon extracciones nuevas. M8 contiene solo iconos de advertencia como recursos gráficos en su contenido actual; las páginas fuente consultadas no permiten acreditar figuras individuales adicionales para M8.
+- Validación estática M7 posterior al cambio: HTML balanceado; IDs únicos; 58 referencias de imagen; nueva composición y reglas CSS responsivas presentes.
+- QA visual real de navegador escritorio/móvil: pendiente.
+- Siguiente fase: cotejar M9 §§9.4–9.5 contra PDF págs. 104–108; después revisar el resto de M9 si el plan de correspondencia lo requiere y continuar con QA visual.
