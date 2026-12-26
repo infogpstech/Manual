@@ -2432,3 +2432,6 @@ img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
  .m7-side-layout > .m7-source-figure{width:100%;max-width:100%}
  .m7-side-layout > .m7-source-figure img{width:100%;max-width:100%;max-height:none}
 }
+
+/* Regla editorial: los iconos son imágenes pequeñas reutilizadas, no figuras. Triángulo amarillo: nota importante; rojo: advertencia. Check Engine, EPC, Lock y Unlock acompañan la mención en línea, sin pie ni explicación añadida. */
+.m7-inline-indicator,.remote-control-icon{display:inline-block;height:1em;width:auto;max-height:1em;max-width:1.5em;object-fit:contain;vertical-align:-.1em;margin:0 .12em;border-radius:0}
