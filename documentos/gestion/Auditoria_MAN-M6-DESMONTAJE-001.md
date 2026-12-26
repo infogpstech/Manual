@@ -22,7 +22,13 @@
 - Changelog y checkpoint actualizados.
 
 ## Respaldos y verificación
-Se generaron blobs de respaldo exactos de los cinco archivos existentes modificados: M6, M9, CSS, changelog y checkpoint. Sus SHA coinciden con los originales. No se creó rama de respaldo ni se modificó `main`.
+Se generaron blobs de respaldo exactos de los cinco archivos existentes modificados. Los SHA de respaldo coinciden con los blobs originales:
+- `modulos/modulo6.html`: `044c67fd1ddae629994b54047ba2a32c814222f8`.
+- `modulos/modulo9.html`: `51e7cb7d50b00f9190b1f1c328993dd870948016`.
+- `assets/css/style.css`: `cfe118aaa907a1a1bde17b46d3c1d8df0e648fcc`.
+- `CHANGESLOGS.md`: `252048b7a92d88bcc3da81164835e09e412b641f`.
+- `documentos/gestion/Checkpoint.md`: `bc144c59e0a6ac331ca58b7bc7a8a2ac75db8d68`.
+No se creó rama de respaldo ni se modificó `main`.
 - Seis referencias nuevas únicas; M6 no referencia los compuestos 13/16 ni conserva secciones duplicadas de desinstalación/reactivación.
 - M9 conserva 9.4 y 9.5 con detalles adicionales integrados.
 - CSS con llaves balanceadas; sin JavaScript nuevo.
