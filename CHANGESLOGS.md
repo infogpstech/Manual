@@ -1,3 +1,9 @@
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 (implementación inicial)
+- `modulos/modulo7.html`: añadido 7.7 «Verificación, pruebas y cierre de la instalación» con requisitos en norma, pruebas manuales, puesta en marcha, Orden de Trabajo, evidencias diferenciadas Tracklink/ControlCar, coordinación con Central de Monitoreo, protección del arnés y checklist de aceptación.
+- Se enlaza la reinstalación a M6 §6.6 para evitar duplicar el procedimiento. La prueba de inmovilización se limita al vehículo detenido; la ubicación física se compara con el reporte de plataforma.
+- Sin cambios en CSS, JavaScript, M1–M5 ni recursos de imagen. Las páginas 91–103 del HTML fuente solo contienen imágenes de página completa, no figuras individuales para insertar.
+- QA estático: siete acordeones, IDs únicos, HTML balanceado y enlace interno presente. QA visual en navegador pendiente.
+- PDF recuperado por GitHub en base64; el contenido no pudo transferirse al entorno local de extracción de imágenes en esta sesión. Limitación documentada en el plan y auditoría.
 ## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002
 - Añadidos plan persistente de migración PDF→web y auditoría inicial para continuar desde M6 sin modificar M1–M5.
 - Mapa de páginas: M7 requiere cotejo e integración del bloque de requisitos y cierre (PDF 91–103); M8 y M9 ya contienen diagnóstico (109–115) y desinstalación/reactivación (104–108), pendientes de cotejo de omisiones.
