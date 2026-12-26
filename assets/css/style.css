@@ -2304,3 +2304,18 @@ h2.m6-subheading{font-size:1.15rem;margin:1.25rem 0 .4rem}
 .m5-module #m5-boton-panico > .text-block > .m5-panic-figure{margin:12px 0 18px;max-width:50%}
 .m5-module #m5-boton-panico li .m5-panic-layout{align-items:start}
 @media(max-width:700px){.m5-module .m5-panic-layout{grid-template-columns:minmax(0,1fr);gap:10px}.m5-module #m5-boton-panico > .text-block > .m5-panic-figure{max-width:100%}}
+
+/* Módulo 5: texto e ilustraciones en móvil */
+@media (max-width: 700px) {
+ .m5-module :is(.m5-relay-intro-layout,.m5-relay-pin-layout,.m5-relay-basic-layout,.m5-relay-voltage-layout,.m5-gv58-intro-layout,.m5-special-layout,.m5-moto-intro-layout,.m5-moto-function-layout,.m5-western-short-layout,.m5-type-t-layout,.m5-type-t-followup-layout,.m5-encintado-recommendations,.m5-encintado-initial-layout,.m5-terminal-female-layout,.m5-rivet-terminal-layout,.m5-rivet-final-layout,.m5-terminal-round-layout,.m5-panic-layout) {
+  display:flex; flex-direction:column; align-items:stretch; gap:12px;
+ }
+ .m5-module :is(.m5-relay-intro-layout,.m5-relay-pin-layout,.m5-relay-basic-layout,.m5-relay-voltage-layout,.m5-gv58-intro-layout,.m5-special-layout,.m5-moto-intro-layout,.m5-moto-function-layout,.m5-western-short-layout,.m5-type-t-layout,.m5-type-t-followup-layout,.m5-encintado-recommendations,.m5-encintado-initial-layout,.m5-terminal-female-layout,.m5-rivet-terminal-layout,.m5-rivet-final-layout,.m5-terminal-round-layout,.m5-panic-layout) > :is(figure,.m5-special-images) {
+  order: 2; width:100%; max-width:none; height:auto; margin:0; min-width:0;
+ }
+ .m5-module :is(.m5-relay-intro-layout,.m5-relay-pin-layout,.m5-relay-basic-layout,.m5-relay-voltage-layout,.m5-gv58-intro-layout,.m5-special-layout,.m5-moto-intro-layout,.m5-moto-function-layout,.m5-western-short-layout,.m5-type-t-layout,.m5-type-t-followup-layout,.m5-encintado-recommendations,.m5-encintado-initial-layout,.m5-terminal-female-layout,.m5-rivet-terminal-layout,.m5-rivet-final-layout,.m5-terminal-round-layout,.m5-panic-layout) > :not(figure):not(.m5-special-images) {order:1; min-width:0}
+ .m5-module :is(.m5-relay-intro-figure,.m5-relay-pin-figure,.m5-relay-basic-figure,.m5-relay-voltage-figure,.m5-gv58-main-figure,.m5-moto-kill-figure,.m5-moto-empalmes-figure,.m5-western-short-detail-figure,.m5-western-short-figure,.m5-type-t-figure,.m5-encintado-recommendations-figure,.m5-terminal-female-figure,.m5-rivet-terminal-figure,.m5-rivet-final-figure,.m5-terminal-round-figure,.m5-panic-figure) img {
+  width:100%; max-width:100%; height:auto; max-height:none; object-fit:contain;
+ }
+ .m5-module .m5-terminal-female-figure .m5-terminal-female-primary {max-height:none}
+}
