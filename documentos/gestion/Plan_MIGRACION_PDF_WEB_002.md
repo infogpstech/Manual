@@ -132,3 +132,48 @@ La composición de los módulos nuevos debe seguir los patrones ya utilizados en
 - No se identificaron imágenes individuales faltantes en estas páginas de la conversión; no añadir capturas completas ni figuras inventadas.
 - No se requieren cambios de contenido para esta correspondencia en la revisión actual.
 - Siguiente fase: revisar visualmente M7–M9 en escritorio y móvil cuando haya navegador verificable; luego cerrar auditoría de migración y comprobar enlaces, recursos y consistencia general.
+
+
+## 10. Cotejo detallado final — M7 §§7.1–7.6 vs. PDF págs. 56–93 (2026-12-26)
+
+### Resultado
+- Se completó el cotejo de las páginas 56–93 utilizando el texto por página de `documentos/fuentes/manual/manual.html` y la estructura vigente de `modulos/modulo7.html`. No se identificó una omisión sustantiva que requiera añadir contenido nuevo a M7 §§7.1–7.6.
+- Las páginas 56 y 77 no se trasladan a M7: la pág. 56 continúa el botón de pánico, integrado en M5; la pág. 77 trata terminales de unión/remachado, cubiertas en M5.
+- Las páginas 91–93 contienen requisitos y criterios de cierre que ya están consolidados en M7 §7.7.
+
+### Correspondencia comprobada
+| Páginas PDF | Contenido de origen | Ubicación web / decisión |
+|---|---|---|
+| 56 | Continuación de botón de pánico | M5; no duplicar. |
+| 57–60 | Identificación de positivo, ACC, IGN y START; corte de ignición y extremos | M7 §§7.2.3, 7.3, 7.4 y 7.5. La configuración del relé se consulta en M5 §5.1.7 desde M7 §7.1. |
+| 61–76 | Smart Key/Push Start, bomba de combustible, ignición, BCM, bloqueo de arranque, motocicletas, restricciones y ejemplos | M7 §7.5. La relación específica de modelos con restricción de bloqueo está en M9 §9.3 para evitar duplicación. |
+| 77 | Terminales tipo unión y remachado | M5; no duplicar. |
+| 78–79 | Alimentación positiva constante y selección de punto de alimentación | M7 §7.2.1. Se conserva el criterio eléctrico sin convertir 10 A o superior en valor universal: el fusible debe corresponder a la ficha del GPS y a la capacidad del conductor. |
+| 80–83 | Señal de ignición independiente y apertura de seguros en dos estados | M7 §§7.2.2 y 7.2.3. |
+| 84–90 | Antena, micrófono, parlante, buzzer, sensor de temperatura y sensor de nivel de combustible | M7 §7.6; se verificó que los periféricos y sus condiciones de compatibilidad están presentes. |
+| 91–93 | Requisitos de instalación, accesorios, relés, vehículos no convencionales y pruebas finales | M7 §7.7; ya integrado. |
+
+### Diferencias deliberadas por seguridad y precisión
+- El borrador propone identificar algunas señales mediante cortes de prueba con el motor en marcha. M7 exige diagrama del vehículo y métodos no invasivos; prohíbe cortes exploratorios, puentes o pruebas que puedan detener el motor o alterar sistemas de seguridad.
+- El borrador propone forzar pestillos o desconectar sensores de puertas para simular el cierre. M7 indica utilizar únicamente el modo de servicio o procedimiento del fabricante y detener la prueba si no está disponible.
+- El borrador indica esperas fijas de reposo y un fusible de 10 A o superior. M7 no universaliza tiempos ni amperajes: requiere seguir el procedimiento OEM y seleccionar la protección conforme a la ficha del equipo y la capacidad del conductor.
+- Los modelos restringidos de págs. 75–76 se conservan en M9 §9.3; no se omiten ni se repiten en M7.
+- Estas diferencias se consideran decisiones de seguridad/ubicación temática, no omisiones. No se añade un procedimiento inseguro para reproducir literalmente el borrador.
+
+### Validación estática de M7
+- SHA HTML: `8cedee97bd975af3033c454f04ae9ee4992a4f15`.
+- 58 referencias de imagen (53 rutas únicas); todas las rutas locales existen en `assets/images`.
+- IDs sin duplicados; etiquetas HTML comprobadas sin desbalance; anclas internas válidas.
+- Enlaces de M7 a M5 §5.1.7 y M6 §6.6: archivos y destinos presentes.
+- No se modificó M7 en este cotejo porque no se encontró una omisión real. No se modificaron M1–M5 ni `main`.
+
+### Imágenes y limitación técnica
+- Las figuras ya referenciadas por M7 se verificaron contra el árbol del repositorio. No se agregaron capturas de páginas completas ni imágenes sustitutas.
+- El PDF original está disponible mediante GitHub en base64 (SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`), pero el conector no transfiere ese binario al entorno local de extracción en esta sesión. Por tanto, no se declara una extracción nueva de objetos incrustados; la revisión visual de figuras individuales del PDF permanece limitada a la conversión de consulta y a los recursos existentes.
+- QA visual real en navegador, escritorio y móvil: pendiente.
+
+### Estado y siguiente paso
+- Fase de cotejo detallado M7 §§7.1–7.6: completada, sin omisiones que requieran cambio de código.
+- M8 págs. 109–115 y M9 §§9.4–9.5 págs. 104–108: ya cotejados en los registros anteriores; no repetir.
+- Siguiente tarea: QA estático integral de M6–M9 (rutas, enlaces, IDs, estructura y CSS responsivo) y QA visual real cuando exista navegador verificable. Mantener pendientes las limitaciones de extracción de imágenes originales y render visual.
+- HEAD confirmado al inicio de esta revisión: `3eb183124f3371e358f14f562abe001c727aa516`. Registrar los nuevos commits de gestión al finalizar esta actualización.
