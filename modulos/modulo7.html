@@ -25,8 +25,19 @@
     <h1>7. Proceso de Instalación</h1>
    </header>
    <main>
-<section class="module-topic" id="tema-7-1">
-<button class="accordion" type="button">7.1 Funciones de los cables del switch de encendido</button>
+<section class="module-topic" id="tema-7-2">
+<button class="accordion" type="button">7.2 Encontrar el cable que apaga el vehículo</button>
+<div class="panel"><div class="text-block">
+<h4>7. Identificación de los cables que se usarán en la instalación</h4>
+<p>Existen varias maneras de apagar un vehículo. En los modelos que utilizan un sistema tradicional de encendido con llave, una de ellas consiste en retirar la llave de la posición de ignición. Esto permite identificar el sistema y localizar el conductor que controla el apagado del vehículo y evita que vuelva a encenderse.</p>
+<p>En los vehículos con encendido mediante llave, uno de los puntos donde puede localizarse este conductor es el switch de encendido. Para acceder a sus cables, normalmente es necesario retirar cuidadosamente los plásticos que cubren la columna de dirección.</p>
+<p><strong>Cómo identificar cada cable:</strong></p>
+<p>Como se explicó en la sección de revisión del vehículo, es importante reconocer las funciones de los conductores del sistema de encendido y cómo se conectan al switch o interruptor. Los cables que llegan al switch suelen ser de diferentes colores, lo que ayuda a distinguirlos; sin embargo, el color por sí solo no confirma su función.</p>
+<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_interruptor_ignicion_conectores.png" alt="Conductores de diferentes colores conectados al switch de encendido." loading="lazy" decoding="async"/></figure>
+</div></div>
+</section>
+<section class="module-topic" id="tema-7-2">
+<button class="accordion" type="button">7.2 Funciones de los cables del switch de encendido</button>
 <div class="panel"><div class="text-block">
 <p>1. Positivo permanente (+12 V)</p>
 <h4>Propósito: Suministra alimentación constante desde la batería al sistema de encendido. Cómo identificarlo: Conecte la pinza del probador de línea o del multímetro al chasis. Con la llave retirada y el vehículo apagado, verifique los cables del switch de encendido. El conductor correcto mantendrá una lectura de +12 V de forma permanente. Este conductor puede utilizarse para alimentar el dispositivo GPS, ya que proporciona una fuente de +12 V constante, incluso cuando el vehículo se encuentra apagado.</h4>
@@ -44,8 +55,8 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-2">
-<button class="accordion" type="button">7.2 Realizar el corte de apagado</button>
+<section class="module-topic" id="tema-7-3">
+<button class="accordion" type="button">7.3 Realizar el corte de apagado</button>
 <div class="panel"><div class="text-block">
 <p>6.3 Realizar el corte de apagado Una vez identificado el cable de ignición, se puede proceder con el corte. Este debe realizarse a una distancia mínima de</p>
 <p>20 cm del conector más cercano para facilitar la instalación y reducir el riesgo de daños en el arnés original. Si el punto de corte no es accesible, se debe seguir el recorrido del arnés hasta localizar el mismo conductor en otra sección del vehículo. Algunos puntos comunes son la parte posterior de la fusilera de cabina, detrás del clúster de instrumentos (odómetro), detrás del radio o del módulo de control del aire acondicionado.</p>
@@ -55,8 +66,8 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-3">
-<button class="accordion" type="button">7.3 Identificación de los extremos del cable de ignición</button>
+<section class="module-topic" id="tema-7-4">
+<button class="accordion" type="button">7.4 Identificación de los extremos del cable de ignición</button>
 <div class="panel"><div class="text-block">
 <p>Inmediatamente después de realizar el corte, separe los extremos del conductor y aíslelos para evitar el contacto con partes metálicas u otros circuitos. A continuación, utilice un multímetro o un probador de línea para identificar cada extremo. En esta imagen se muestra que el corte se realizó a una distancia considerable del switch de encendido, los extremos del cable fueron separados y aislados Extremo que viene del switch de encendido (+) Se conecta al</p>
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p61_corte-conductor.jpg" alt="Conductor de ignición cortado con sus extremos separados." loading="lazy" decoding="async"/></figure>
@@ -70,15 +81,15 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4">
-<button class="accordion" type="button">7.4 Identificar el corte en vehículos con sistema Smart Key (Push Botton)</button>
+<section class="module-topic" id="tema-7-5">
+<button class="accordion" type="button">7.5 Identificar el corte en vehículos con sistema Smart Key (Push Botton)</button>
 <div class="panel"><div class="text-block">
 <p>Muchos vehículos modernos incorporan sistemas Smart Key (Push Start) , los cuales reemplazan el cilindro de llave tradicional por un sistema de llave de presencia y un botón de encendido. En estos vehículos, el sistema electrónico detecta la llave y permite el arranque y la operación del motor sin necesidad de insertar una llave física. Esta configuración modifica la forma en que se distribuyen las señales de encendido, por lo que no siempre es posible realizar el corte remoto sobre una línea de ignición convencional. En esta sección se describen los métodos más utilizados para identificar un circuito adecuado y las alternativas disponibles para implementar el apagado remoto de acuerdo con las características del sistema eléctrico de cada vehículo.</p>
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4-1">
-<button class="accordion" type="button">7.4.1 Señal directa al botón de encendido</button>
+<section class="module-topic" id="tema-7-5-1">
+<button class="accordion" type="button">7.5.1 Señal directa al botón de encendido</button>
 <div class="panel"><div class="text-block">
 <p>Este método representa una alternativa práctica para muchos vehículos con sistema Smart Key (Push Start), ya que permite conectar directamente la salida de apagado del dispositivo GPS (cable azul en los modelos GV310LAU y cable verde en los modelos GV58LAU), sin necesidad de utilizar un relay. El principal reto consiste en acceder al conector del botón de encendido e identificar, mediante un probador de línea, el conductor que recibe la señal de apagado. En la mayoría de los vehículos, esta función se activa al aplicar una señal negativa sobre un cable específico del conector. Sin embargo, el acceso al botón puede requerir el desmontaje de uno o varios paneles plásticos, dependiendo del diseño del vehículo. Aunque la mayoría de los sistemas funcionan con una señal negativa, existen diferentes configuraciones. Algunos botones disponen de varios conductores con señal negativa, mientras que otros requieren una señal positiva para ejecutar el apagado. En las siguientes secciones se describen estos casos y el procedimiento de conexión correspondiente para cada uno.</p>
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p62_detalle-conector-boton.jpg" alt="Detalle del conector del botón de encendido." loading="lazy" decoding="async"/></figure>
@@ -104,8 +115,8 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4-2">
-<button class="accordion" type="button">7.4.2 Apagado por Corte a Bomba de combustible</button>
+<section class="module-topic" id="tema-7-5-2">
+<button class="accordion" type="button">7.5.2 Apagado por Corte a Bomba de combustible</button>
 <div class="panel"><div class="text-block">
 <p>Este método consiste en interrumpir la alimentación positiva del circuito de la bomba de combustible para inmovilizar el vehículo. Aunque su funcionamiento es sencillo, la identificación del conductor adecuado puede ser más compleja que en otros métodos. Además, no es aplicable a la mayoría de los motores</p>
 <p>turbodiésel , Vehículos con sistema de gas LPG y, en algunos vehículos, puede provocar la activación del testigo de avería del motor. En ciertos modelos, el conductor identificado no alimenta directamente la bomba de combustible, sino el</p>
@@ -153,8 +164,8 @@
 <div class="video-embed-block"><h4>Video: bomba de combustible — método tradicional</h4><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/gukqmK_ywoU?list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=6" title="Video: bomba de combustible — método tradicional" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=gukqmK_ywoU" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p></div>
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4-3">
-<button class="accordion" type="button">7.4.3 Apagado Por Corte de Ignición</button>
+<section class="module-topic" id="tema-7-5-3">
+<button class="accordion" type="button">7.5.3 Apagado Por Corte de Ignición</button>
 <div class="panel"><div class="text-block">
 <p>El corte de ignición permite apagar el motor de forma inmediata e impedir un nuevo arranque. Cuando se realiza sobre el circuito correcto, es un método confiable que, por lo general, no genera códigos de falla ni activa luces de errores en el tablero. La parte más importante de este procedimiento es identificar el conductor adecuado donde se realizará el corte. En esta sección se describen los criterios y recomendaciones para seleccionar el punto de intervención más conveniente y seguro. Al igual que en el procedimiento de la bomba de combustible, el primer paso es consultar el diagrama de la caja de fusibles para identificar los</p>
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p67_circuito-ignicion.jpg" alt="Circuito de ignición y relé asociado." loading="lazy" decoding="async"/></figure>
@@ -189,8 +200,8 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4-4">
-<button class="accordion" type="button">7.4.4 Bloqueo de arranque</button>
+<section class="module-topic" id="tema-7-5-4">
+<button class="accordion" type="button">7.5.4 Bloqueo de arranque</button>
 <div class="panel"><div class="text-block">
 <p>Este método no apaga el vehículo mientras está en marcha, pero impide un nuevo arranque una vez que el motor ha sido apagado . Se recomienda en vehículos que no utilizan un sistema tradicional de apagado mediante el switch de encendido, como algunos autobuses, camiones pesados y camiones antiguos que utilizan motores diesel cummins En estos vehículos, el apagado puede realizarse mediante un cable mecánico conectado al cilindro de encendido. El procedimiento consiste en identificar, en el cilindro de encendido, una de las siguientes líneas:</p>
 <p>• Alimentación positiva del switch de encendido.</p>
@@ -206,8 +217,8 @@
 
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-4-5">
-<button class="accordion" type="button">7.4.5 Apagado Remoto en Motocicletas</button>
+<section class="module-topic" id="tema-7-5-5">
+<button class="accordion" type="button">7.5.5 Apagado Remoto en Motocicletas</button>
 <div class="panel"><div class="text-block">
 <h4>I. Corte a ignición</h4>
 <p>Corte de ignición en motocicletas El corte de ignición en motocicletas sigue un procedimiento similar al utilizado en automóviles. Primero, consulte el diagrama de la caja de fusibles para identificar el</p>
@@ -268,8 +279,8 @@
 </div></div>
 
 </section>
-<section class="module-topic" id="tema-7-4-6">
-<button class="accordion" type="button">7.4.6 Vehículos No Aptos para el Sistema de Bloqueo</button>
+<section class="module-topic" id="tema-7-5-6">
+<button class="accordion" type="button">7.5.6 Vehículos No Aptos para el Sistema de Bloqueo</button>
 <div class="panel"><div class="text-block">
 <p>6.5.6 Vehículos No Aptos para el Sistema de Bloqueo No todos los vehículos son aptos para la instalación de un sistema de apagado o bloqueo remoto. En determinados modelos, intervenir un circuito sin conocer con precisión su funcionamiento puede generar fallas eléctricas, códigos de error, pérdida de comunicación entre módulos o incluso problemas que requieran diagnóstico y programación por parte de la agencia o del fabricante. Por esta razón, antes de aplicar cualquier método de bloqueo, el técnico debe evaluar la arquitectura eléctrica y electrónica del vehículo, el sistema de encendido, el tipo de alimentación disponible, el método de inmovilización que se pretende utilizar y la información técnica disponible para ese modelo específico. La ausencia de un método de bloqueo comprobado debe considerarse una razón suficiente para</p>
 <p>no improvisar una conexión . Si el único método conocido puede afectar sistemas críticos o generar una condición que no pueda corregirse mediante una reconexión normal, el vehículo no deberá ser intervenido.</p>
@@ -300,8 +311,8 @@
 </div></div>
 </section>
 <p>El uso de terminales tipo unión se explica en el módulo 5, en el apartado <a href="../modulos/modulo5.html#tema-terminales-union">Uso de terminales tipo unión</a>.</p>
-<section class="module-topic" id="tema-7-5">
-<button class="accordion" type="button">7.5 Cable de alimentación</button>
+<section class="module-topic" id="tema-7-6">
+<button class="accordion" type="button">7.6 Cable de alimentación</button>
 <div class="panel"><div class="text-block">
 <p>De acuerdo con lo explicado en la Sección 7.1 (Funciones de los cables del switch de encendido) , la alimentación positiva del dispositivo GPS debe obtenerse de una línea de Voltaje constante , que permanezca activa independientemente del estado de la ignición.</p>
 <p>El punto de alimentación seleccionado debe cumplir con los siguientes requisitos:</p>
@@ -325,8 +336,8 @@
 </div></div>
 
 </section>
-<section class="module-topic" id="tema-7-6">
-<button class="accordion" type="button">7.6 Señal de ignición</button>
+<section class="module-topic" id="tema-7-7">
+<button class="accordion" type="button">7.7 Señal de ignición</button>
 <div class="panel"><div class="text-block">
 <p>En algunas configuraciones de apagado remoto, la señal de ignición utilizada por el GPS no puede tomarse directamente del mismo circuito intervenido. Esto puede ocurrir, por ejemplo, cuando se realizan cortes sobre</p>
 <p>positivo constante, señal negativa, ahogador, botón de apagado o bloqueo de arranque . En estos casos, se debe identificar una línea de ignición independiente que permita al GPS reconocer cuándo el vehículo se encuentra encendido. Esta línea únicamente proporciona la referencia de estado al dispositivo; no forma parte del circuito de apagado, no debe utilizarse como línea de corte y nunca debe interrumpirse .</p>
@@ -344,8 +355,8 @@
 <div class="video-embed-block"><h4>Video: identificación de líneas y Sleep Mode</h4><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/qtF-RcteLsk" title="Video: identificación de líneas y Sleep Mode" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=qtF-RcteLsk" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p></div>
 </div></div>
 </section>
-<section class="module-topic" id="tema-7-7">
-<button class="accordion" type="button">7.7 Apertura de seguros de puerta</button>
+<section class="module-topic" id="tema-7-8">
+<button class="accordion" type="button">7.8 Apertura de seguros de puerta</button>
 <div class="panel"><div class="text-block">
 <p>La función de apertura permite al GPS desbloquear los seguros eléctricos del vehículo mediante una señal negativa momentánea . En la mayoría de los vehículos con Central Lock , la orden de desbloqueo se activa mediante este tipo de señal. Esta función solo puede instalarse en vehículos que cuenten con</p>
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_sleep_mode_unlocks.png" alt="Indicadores de bloqueo y desbloqueo de los seguros eléctricos." loading="lazy" decoding="async"/></figure>
@@ -354,7 +365,7 @@
 <h4>Preparación para las pruebas</h4>
 <p>Si es necesario mantener abierta la puerta del conductor durante la identificación del circuito, evite que el vehículo la detecte como abierta:</p>
 <p>• Sensor tradicional en el marco: retire el tornillo que fija el sensor. En los modelos de un solo conductor, este normalmente utiliza el chasis como tierra, por lo que al retirar el tornillo se interrumpe la conexión. Si el sensor tiene dos o más conductores, desconecte su conector.</p>
-<p>• Sensor integrado en el mecanismo de cierre: siga el procedimiento descrito en la sección 7.5 para simular que la puerta permanece cerrada.</p>
+<p>• Sensor integrado en el mecanismo de cierre: siga el procedimiento descrito en la sección 7.6 para simular que la puerta permanece cerrada.</p>
 <h4>Procedimiento para identificar la línea</h4>
 <p>Con el vehículo apagado y las puertas cerradas, identifique el arnés que sale de la puerta del conductor. Abra el encapsulado y separe primero los conductores de mayor calibre, ya que las líneas de apertura suelen utilizar cables delgados, generalmente</p>
 <p>calibre 20 o menor . Conecte firmemente el caimán del probador de línea a una parte metálica del chasis y compruebe los conductores uno por uno. Utilice una herramienta de apoyo para sujetar el cable mientras realiza la prueba y vaya apartando los conductores descartados. El conductor correcto será aquel que, al aplicar la señal de prueba, provoque el</p>
