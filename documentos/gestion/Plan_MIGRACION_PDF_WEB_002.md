@@ -94,5 +94,8 @@ Los módulos 10–12 son material complementario existente (casos por marca y do
 - M7: contiene el proceso de instalación y los temas de páginas 56–90; falta incorporar/cotejar el bloque de cierre de páginas 91–103.
 - M8: contiene diagnóstico y descarga de batería; corresponde cotejarlo con páginas 109–115.
 - M9: contiene desinstalación y reactivación; corresponde cotejarlo con páginas 104–108.
-- Siguiente implementación: M7, bloque de requisitos, pruebas, documentación y cierre de instalación (PDF págs. 91–103).
+- M7 §7.7 «Verificación, pruebas y cierre de la instalación» implementado con los requisitos y procedimientos de PDF págs. 91–99 y 101–103; la reinstalación remite a M6 §6.6 para evitar duplicación.
+- QA estático de M7 §7.7: 7 acordeones; IDs únicos; etiquetas balanceadas; enlace interno a M6 válido en estructura. Sin imágenes nuevas porque las páginas 91–103 de la conversión solo contienen capturas de página completa, no figuras independientes que deban insertarse.
+- Pendiente: cotejo de M7 §§7.1–7.6 con págs. 56–93, cotejo de M8 con págs. 109–115 y M9 con págs. 104–108; QA visual de navegador.
+- Siguiente acción: cotejar M7 §§7.1–7.6 y validar cobertura de páginas 56–93; después revisar M8 y M9.
 - Último estado de rama conocido antes de este plan: commit `63a51fdbdce028c5fa5440f43d857a3c33127939`. Confirmar HEAD al reanudar.
