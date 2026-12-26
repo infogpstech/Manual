@@ -2480,3 +2480,21 @@ img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
 .m7-full-source-figure{box-sizing:border-box;display:block;width:100%;max-width:100%;min-width:0;margin:14px 0 20px;text-align:center}
 .m7-full-source-figure img{display:block;width:100%;max-width:100%;height:auto;max-height:none;margin:0 auto;object-fit:contain}
 @media(max-width:700px){.m7-full-source-figure{width:100%;max-width:100%;margin:12px 0 16px}.m7-full-source-figure img{width:100%;max-width:100%;max-height:none}}
+
+
+/* MAN-M7-CABLE-FUNCTIONS-001 — lista e imagen del switch de encendido */
+.m7-cable-functions{display:flow-root;width:100%;min-width:0}
+.m7-cable-functions-image{float:right;box-sizing:border-box;width:38%;max-width:380px;margin:0 0 14px 20px}
+.m7-cable-functions-image img{width:100%;height:auto;max-height:none;object-fit:contain}
+.m7-cable-functions-list{margin:0;padding-left:1.35rem}
+.m7-cable-functions-list>li{margin:0 0 13px;padding-left:.2rem;line-height:1.6}
+.m7-cable-functions-list>li::marker{color:var(--text-secondary)}
+.m7-cable-functions-list ul{margin:8px 0 0;padding-left:1.25rem}
+.m7-cable-functions-list ul li{margin:0 0 7px}
+.m7-cable-function-clear{clear:both;padding-top:2px}
+.m7-cable-functions-warning{clear:both;margin:16px 0 0;padding:12px 14px;border-left:3px solid var(--border);background:var(--surface-soft);line-height:1.55}
+@media(max-width:700px){
+ .m7-cable-functions-image{float:none;width:100%;max-width:100%;margin:0 auto 14px}
+ .m7-cable-functions-image img{width:100%;max-width:100%;max-height:none}
+ .m7-cable-functions-list{padding-left:1.3rem}
+}
