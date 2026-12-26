@@ -2370,3 +2370,12 @@ img.manual-zoomable:focus-visible { outline: 3px solid var(--primary, #2878cc); 
  border-radius:50%; background:#222; color:white; font-size:26px; line-height:1; cursor:pointer;
 }
 .manual-lightbox-close:focus-visible { outline:2px solid white; outline-offset:2px; }
+
+/* Visor táctil */
+.manual-viewer[hidden]{display:none!important}
+.manual-viewer:not([hidden]){position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(0,0,0,.94);padding:48px 12px 16px;box-sizing:border-box;cursor:zoom-out}
+.manual-viewer img{display:block!important;width:auto!important;height:auto!important;max-width:100%!important;max-height:75vh!important;max-height:75dvh!important;object-fit:contain;margin:0!important}
+.manual-viewer p{color:white;text-align:center;margin:0;max-width:90%;font-size:1rem}
+.manual-viewer-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border:1px solid white;border-radius:50%;background:#222;color:white;font-size:30px;cursor:pointer}
+body.manual-viewer-open{overflow:hidden}
+img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
