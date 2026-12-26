@@ -633,12 +633,17 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.append(overlay);
     const picture = overlay.querySelector("img");
     const close = overlay.querySelector("button");
-    let previous = null, pushed = false;
+    let previous = null, pushed = false, position = null, restoration = null;
     function hide() {
       overlay.hidden = true;
       picture.removeAttribute("src");
       document.body.classList.remove("manual-viewer-open");
       previous?.focus({preventScroll:true});
+      if (position) {
+        const {x,y} = position;
+        const restore = () => window.scrollTo({left:x,top:y,behavior:'instant'});
+        restore(); requestAnimationFrame(() => { restore(); requestAnimationFrame(restore); });
+      }
     }
     function dismiss() {
       if (overlay.hidden) return;
@@ -646,10 +651,16 @@ document.addEventListener("DOMContentLoaded", () => {
       if (pushed && history.state?.manualViewer) {
         pushed = false;
         history.back();
+      } else {
+        if (restoration) history.scrollRestoration = restoration;
+        position = null; restoration = null;
       }
     }
     function open(img) {
       previous = img;
+      position = {x:window.scrollX,y:window.scrollY};
+      restoration = history.scrollRestoration;
+      history.scrollRestoration = 'manual';
       picture.src = img.dataset.full || img.currentSrc || img.src;
       picture.alt = img.alt || "Imagen del manual";
       overlay.querySelector("p").textContent = img.closest("figure")?.querySelector("figcaption")?.textContent.trim() || img.alt || "";
@@ -690,10 +701,15 @@ document.addEventListener("DOMContentLoaded", () => {
         event.preventDefault(); open(event.target);
       }
     });
-    window.addEventListener("popstate", () => {
+    window.addEventListener("popstate", event => {
+      if (!position) return;
+      event.stopImmediatePropagation();
       if (!overlay.hidden) hide();
       pushed = false;
-    });
+      const saved = restoration;
+      position = null; restoration = null;
+      requestAnimationFrame(() => { if (saved) history.scrollRestoration = saved; });
+    }, true);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
