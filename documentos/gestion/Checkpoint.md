@@ -1,3 +1,14 @@
+## Continuidad — MAN-M6-DESMONTAJE-001 (2026-12-26)
+- Repositorio `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` no modificada.
+- M6 reorganizado conforme a las páginas 38–39 de la fuente: preparación, herramientas, identificación de puntos de acceso/fijación, desmontaje, precauciones, reinstalación y limpieza.
+- Las dos secuencias compuestas se separaron en seis recursos SVG individuales a partir de los objetos 385 y 387 del PDF. Los compuestos originales permanecen en el repositorio, pero ya no se muestran en M6.
+- Desinstalación/reactivación consolidadas en M9 §§9.4–9.5; se integraron los detalles únicos del contenido anterior de M6.
+- Archivos: M6, M9, CSS, seis SVG en `assets/images`, changelog y auditoría.
+- Validación estática de referencias, estructura y alcance; QA visual real en navegador escritorio/móvil pendiente.
+- Auditoría: `documentos/gestion/Auditoria_MAN-M6-DESMONTAJE-001.md`.
+
+---
+
 ## Continuidad — MAN-M5-TERMINALES-REDONDAS-GALERIA-028 (2026-12-16)
 - Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` protegida y sin modificaciones.
 - En M5 §5.5, añadidas `m5_terminales_redondas3.jpg` y `m5_terminales_redondas4.jpg` después del último párrafo y antes del cierre del apartado / acordeón 5.6. Ambas se muestran lado a lado en una galería de dos columnas también en móvil.
