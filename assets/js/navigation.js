@@ -620,78 +620,81 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-/* Visor de imágenes y recuperación de carga. */
-document.addEventListener("DOMContentLoaded", () => {
-  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button") && !img.parentElement?.closest("[role='button']") && !img.matches(".portal-toc-icon");
-  const retry = img => {
-    if (img.dataset.manualRetried || !img.getAttribute("src")) return;
-    img.dataset.manualRetried = "1";
-    const url = new URL(img.currentSrc || img.src, location.href);
-    if (url.origin !== location.origin) return;
-    url.searchParams.set("_retry", Date.now().toString());
-    if (img.hasAttribute("srcset")) img.removeAttribute("srcset");
-    img.src = url.href;
-  };
-  document.querySelectorAll("img").forEach(img => {
-    if (!eligible(img)) return;
-    img.classList.add("manual-zoomable");
-    img.tabIndex = 0;
-    img.setAttribute("role", "button");
-    img.setAttribute("aria-label", "Ampliar imagen: " + (img.alt || "imagen del manual"));
-    img.addEventListener("error", () => retry(img));
-    if (img.complete && img.naturalWidth === 0) retry(img);
-  });
-  if (typeof HTMLDialogElement === "undefined") return;
-  const dialog = document.createElement("dialog");
-  dialog.className = "manual-lightbox";
-  dialog.setAttribute("aria-label", "Visor de imagen");
-  dialog.innerHTML = '<div class="manual-lightbox-inner"><button type="button" class="manual-lightbox-close" aria-label="Cerrar visor">×</button><img alt=""><p class="manual-lightbox-caption"></p></div>';
-  document.body.append(dialog);
-  const image = dialog.querySelector("img");
-  const caption = dialog.querySelector("p");
-  const close = dialog.querySelector("button");
-  let previous, owned = false;
-  const open = source => {
-    if (dialog.open) return;
-    previous = source;
-    image.src = source.dataset.full || source.currentSrc || source.src;
-    image.alt = source.alt || "Imagen del manual";
-    caption.textContent = source.closest("figure")?.querySelector("figcaption")?.textContent.trim() || source.alt || "";
-    try {
-      history.pushState({manualLightbox:true}, "", location.href);
-      owned = true;
-    } catch (_) { owned = false; }
-    dialog.showModal();
-    close.focus();
-  };
-  const dismiss = () => {
-    if (!dialog.open) return;
-    dialog.close();
-    if (owned && history.state?.manualLightbox) {
-      owned = false;
-      history.back();
+/* Visor independiente del índice y de los paneles. */
+(() => {
+  function init() {
+    const overlay = document.createElement("div");
+    overlay.className = "manual-viewer";
+    overlay.hidden = true;
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", "Visor de imagen");
+    overlay.innerHTML = '<button type="button" class="manual-viewer-close" aria-label="Cerrar imagen">×</button><img alt=""><p></p>';
+    document.body.append(overlay);
+    const picture = overlay.querySelector("img");
+    const close = overlay.querySelector("button");
+    let previous = null, pushed = false;
+    function hide() {
+      overlay.hidden = true;
+      picture.removeAttribute("src");
+      document.body.classList.remove("manual-viewer-open");
+      previous?.focus({preventScroll:true});
     }
-  };
-  window.addEventListener("popstate", () => {
-    if (dialog.open) dialog.close();
-    owned = false;
-  });
-  document.addEventListener("click", event => {
-    if (dialog.open) {
-      if (dialog.contains(event.target)) dismiss();
-      return;
+    function dismiss() {
+      if (overlay.hidden) return;
+      hide();
+      if (pushed && history.state?.manualViewer) {
+        pushed = false;
+        history.back();
+      }
     }
-    if (eligible(event.target)) open(event.target);
-  });
-  document.addEventListener("keydown", event => {
-    if ((event.key === "Enter" || event.key === " ") && eligible(event.target)) {
-      event.preventDefault(); open(event.target);
+    function open(img) {
+      previous = img;
+      picture.src = img.dataset.full || img.currentSrc || img.src;
+      picture.alt = img.alt || "Imagen del manual";
+      overlay.querySelector("p").textContent = img.closest("figure")?.querySelector("figcaption")?.textContent.trim() || img.alt || "";
+      try { history.pushState({...history.state, manualViewer:true}, "", location.href); pushed = true; }
+      catch (_) { pushed = false; }
+      overlay.hidden = false;
+      document.body.classList.add("manual-viewer-open");
+      close.focus();
     }
-  });
-  close.addEventListener("click", dismiss);
-  dialog.addEventListener("cancel", event => { event.preventDefault(); dismiss(); });
-  dialog.addEventListener("close", () => {
-    image.removeAttribute("src");
-    previous?.focus({preventScroll:true});
-  });
-});
+    const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-viewer, a, button") && !img.matches(".portal-toc-icon");
+    document.querySelectorAll("img").forEach(img => {
+      if (!eligible(img)) return;
+      img.classList.add("manual-zoomable");
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", "Ampliar imagen: " + (img.alt || "manual"));
+      const retry = () => {
+        if (img.dataset.manualRetried || !img.getAttribute("src")) return;
+        img.dataset.manualRetried = "1";
+        const url = new URL(img.src, location.href);
+        if (url.origin !== location.origin) return;
+        url.searchParams.set("_retry", Date.now().toString());
+        img.src = url.href;
+      };
+      img.addEventListener("error", retry);
+      if (img.complete && !img.naturalWidth) retry();
+    });
+    document.addEventListener("click", event => {
+      if (!overlay.hidden) {
+        if (overlay.contains(event.target)) dismiss();
+        return;
+      }
+      if (eligible(event.target)) { event.preventDefault(); open(event.target); }
+    });
+    document.addEventListener("keydown", event => {
+      if (!overlay.hidden && event.key === "Escape") { event.preventDefault(); dismiss(); }
+      else if (overlay.hidden && eligible(event.target) && (event.key === "Enter" || event.key === " ")) {
+        event.preventDefault(); open(event.target);
+      }
+    });
+    window.addEventListener("popstate", () => {
+      if (!overlay.hidden) hide();
+      pushed = false;
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
