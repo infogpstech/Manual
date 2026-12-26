@@ -40,3 +40,16 @@ Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, docu
 - Siguiente revisión: cotejar M7 §§7.1–7.6 con PDF págs. 56–93; después cotejar M8 págs. 109–115 y M9 págs. 104–108.
 
 - Ajuste de checklist posterior a la primera validación: se añadió la comprobación de encendido e indicadores de estado del GPS según la ficha técnica del modelo. Commit M7: `af9dddc3b3534e0b53edf368330c1d2f49646a09`.
+
+
+## Revisión de cotejo y criterio visual — M7 §§7.1–7.6 (2026-12-26)
+
+- Se revisó la conversión de consulta del PDF en el tramo de páginas 56–93 y la estructura actual de M7.
+- La página 56 contiene la continuación del botón de pánico, tema que pertenece al bloque de arnés/periféricos de M5; no debe duplicarse en M7.
+- Las páginas 57–90 desarrollan identificación de conductores, métodos de apagado/bloqueo y periféricos. M7 ya contiene los bloques temáticos correspondientes; las páginas 91–93 pasan al bloque de requisitos y cierre integrado en §7.7.
+- La revisión de contenido no justifica trasladar páginas completas ni duplicar instrucciones. Los puntos que requieran validación técnica puntual se conservarán para una comparación más detallada durante el cierre de la fase.
+- Se inspeccionaron patrones de imágenes existentes en M1–M5: figuras a ancho completo, figuras junto a párrafos, composiciones 50/50, parejas y galerías. M7 utiliza principalmente figuras independientes; antes de cambiar cada una debe valorarse si su contenido requiere ancho completo, acompañamiento del texto o una secuencia.
+- Se establece como criterio de implementación que en escritorio las imágenes puedan compartir espacio con el texto cuando la lectura lo permita y que en móvil se apilen y puedan ocupar todo el ancho disponible. Las parejas solo conservarán dos columnas si mantienen legibilidad.
+- No se modificaron M1–M5 ni se alteraron imágenes en esta revisión. No se agregaron figuras nuevas: el cotejo visual de las páginas fuente sigue dependiendo de la conversión de página completa y no acredita objetos originales independientes.
+- QA visual en navegador escritorio/móvil: pendiente.
+- Siguiente tarea: terminar el cotejo de detalle de M7 §§7.1–7.6, registrar omisiones verificables; después cotejar M8 (109–115) y M9 (104–108). Aplicar el criterio visual anterior solo donde la composición actual no represente bien la relación entre figura y texto.
