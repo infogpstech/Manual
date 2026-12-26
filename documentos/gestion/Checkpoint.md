@@ -584,3 +584,13 @@
 - CSS específico añadido al final de `assets/css/style.css`; sin cambios en JavaScript.
 - Auditoría: `documentos/gestion/Auditoria_MAN-M5-REMACHES-LAYOUT-026.md`. Respaldos exactos de HTML y CSS en `documentos/gestion/respaldos/MAN-M5-REMACHES-LAYOUT-026/`.
 - Comparación contra respaldos y Code Review estático: PASS; los cuatro párrafos se conservaron literalmente, HTML/CSS balanceados, IDs únicos, las cinco imágenes nuevas referenciadas una vez y sin referencias a las dos imágenes retiradas del apartado. CSS anterior intacto; sin JavaScript modificado. Respaldos comparados y eliminados conforme a la norma. QA visual real en navegador (escritorio y móvil) pendiente.
+
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (2026-12-26)
+- Repositorio: `infogpstech/Manual`; rama de trabajo `redesign/manual-ux-2026-11-30`; `main` protegida, no modificar.
+- Plan persistente: `documentos/gestion/Plan_MIGRACION_PDF_WEB_002.md`. Auditoría inicial: `documentos/gestion/Auditoria_MAN-PDF-WEB-MIGRATION-002.md`.
+- M1–M5 quedan cerrados y fuera de alcance. M6 ya integra páginas 38–39. M7 contiene páginas 56–90; siguiente trabajo: integrar/cotejar páginas 91–103 (normas, pruebas, puesta en marcha, documentación, Central de Monitoreo y cierre). M8 ya contiene diagnóstico de páginas 109–115; M9 ya contiene desinstalación/reactivación de páginas 104–108; ambos requieren cotejo de omisiones.
+- M6 §6.6 se utilizará para referenciar reinstalación de paneles, sin duplicar el procedimiento en M7. M10–M12 se conservan como material complementario.
+- Estrategia visual: cotejar páginas y objetos fuente, reutilizar imágenes idénticas existentes y extraer solo recursos faltantes a `assets/images`. No insertar páginas completas del PDF como sustituto de figuras.
+- Limitaciones: PDF binario aún no procesado en esta sesión; se debe probar acceso base64/materialización antes de afirmar extracción. Sin navegador real, QA visual de escritorio/móvil queda pendiente.
+- Próxima acción: implementar el cierre del proceso de instalación en M7, conservando la estructura de acordeones y el comportamiento responsivo.
