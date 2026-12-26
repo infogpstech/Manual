@@ -25,563 +25,604 @@
     <h1>7. Proceso de Instalación</h1>
    </header>
    <main>
-    <button class="accordion" type="button">
-     7.1. Configuración y conexión de relés
-    </button>
-    <div class="panel" id="m2_configuracion_del_relee">
-     <div class="text-block">
-      <p>La selección del relé, la identificación de sus terminales, la configuración de corte de ignición, el caso especial de Mitsubishi L200 GL 2025 y la configuración de apagado por pulso negativo en motocicletas se desarrollan en el <a href="modulo5.html#m5-relay-config">apartado 5.1.7 del módulo 5: Configuración y conexión de relés</a>.</p>
-      <p>Antes de intervenir un circuito, consulte el diagrama eléctrico del vehículo y el marcado del relé específico. No aplique una configuración general como conexión universal ni active una función de inmovilización con el vehículo en movimiento.</p>
-     </div>
-    </div>
-    <button class="accordion" type="button">
-     7.2. Identificación Avanzada de Conductores y Señales
-    </button>
-    <div class="panel" id="m2_identificacion_de_los_cables">
-     <div class="text-block">
-      <h2>
-       Conductores y señales
-      </h2>
-      <p>
-       La correcta identificación de las líneas eléctricas y de señal es un paso crítico para garantizar una instalación segura, funcional y profesional. El técnico debe utilizar siempre equipo de medición adecuado (multímetro digital o probador de línea automotriz) y seguir estrictamente los protocolos para prevenir fallos en los sistemas electrónicos del vehículo.
-      </p>
-      <h3>7.2.1. Alimentación positiva constante</h3>
-      <p>
-       Es fundamental localizar un conductor que suministre un voltaje constante de 12V directamente desde la batería o un punto de distribución principal. Se debe asegurar que este voltaje no desaparezca ni inmediatamente ni varios minutos después de apagar el vehículo (evitando líneas con retardo o temporizadas).
-      </p>
-       <h4>Selección de la fuente de alimentación</h4>
-       <p>Antes de conectar el GPS y sus accesorios, identifique una fuente de alimentación estable y compatible con las especificaciones del equipo y del vehículo. No utilice conductores de sensores ni circuitos de sistemas críticos como fuente de alimentación.</p>
-       <p>Compruebe que el circuito seleccionado pueda soportar el consumo del GPS y de los accesorios conectados. Utilice las especificaciones del fabricante y el diagrama eléctrico del modelo para verificar su capacidad. Si no puede confirmar la capacidad o la función del circuito, detenga la conexión y consulte al responsable técnico. No deduzca la función de un conductor únicamente por su color o ubicación.</p>
-       <p>
-        La alimentación del GPS debe contar con la protección indicada por el fabricante. Seleccione el fusible de acuerdo con la especificación eléctrica del equipo y la capacidad del conductor utilizado; no adopte un amperaje fijo como regla universal ni sustituya el valor indicado por uno mayor sin validación técnica.
-       </p>
-       <p>Para comprobar la alimentación positiva constante, con el vehículo apagado y la llave retirada o el control de presencia alejado según el procedimiento del fabricante, configure el multímetro digital en voltaje de corriente continua (V DC). Mida entre el conductor y un punto de masa verificado; confirme que la tensión permanezca estable y repita la medición después del tiempo de reposo indicado para el vehículo.</p>
-       <p>Una vez confirmada la línea, realice la derivación mediante el empalme tipo T descrito en el <a href="modulo5.html#m5-empalmes">apartado 5.3, Empalmes, del módulo 5</a>. Compruebe la firmeza y el aislamiento de la unión antes de continuar.</p>
-      <h4>
-       Procedimiento recomendado para vehículos con sistema de cierre centralizado (Central Lock):
-      </h4>
-      <ol>
-       <li>
-        Apague el vehículo y retire la llave o aleje el control de proximidad, según corresponda al modelo.
-       </li>
-       <li>
-        Mantenga cerradas las puertas y el maletero cuando la prueba pueda realizarse en esa condición.
-       </li>
-       <li>
-        Si necesita mantener una puerta abierta para acceder al cableado, no retire ni desconecte sensores ni fuerce el pestillo con herramientas para simular el cierre. Utilice únicamente el modo de servicio o procedimiento de diagnóstico indicado por el fabricante. Si no dispone de ese procedimiento, no intente forzar el modo de reposo y consulte al responsable técnico.
-       </li>
-       <li>
-        Accione el cierre remoto <img class="remote-control-icon" src="../assets/images/m7_sleep_mode_locks.png" alt="Icono del botón de cierre de seguros"  loading="lazy" decoding="async"/> solo si el procedimiento del fabricante lo requiere y después de confirmar que no hay personas dentro del vehículo y que el técnico conserva una salida segura.
-       </li>
-       <li>
-        Espere el tiempo de reposo indicado por el fabricante. No utilice un intervalo fijo como regla universal.
-       </li>
-      </ol>
-      <p>
-       Una vez transcurrido el tiempo indicado, verifique el estado de reposo mediante el procedimiento especificado para el vehículo. El comportamiento de los módulos varía según el modelo y la configuración; no asuma que solo permanecen activas las líneas de alimentación constante.
-      </p>
-      <div class="video-embed-block">
-       <p><strong>Recurso audiovisual:</strong> demostración de identificación de líneas y estado de reposo. Aplicar siempre el procedimiento validado para el vehículo.</p>
-       <h4>Video: identificación de líneas y Sleep Mode</h4>
-       <div class="video-embed">
-        <iframe src="https://www.youtube-nocookie.com/embed/qtF-RcteLsk" title="Video: identificación de líneas y Sleep Mode" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-       </div>
-       <p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=qtF-RcteLsk" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-      </div>
-      <p>
-       <strong>
-        Recomendación de búsqueda:
-       </strong>
-       Inicie la inspección en los cables de mayor calibre del mazo principal. Antes de intervenir, verifique que el conductor
-       <strong>
-        NO
-       </strong>
-       corresponda a ninguno de los siguientes tipos:
-      </p>
-      <ul>
-       <li>
-        Cable coaxial.
-       </li>
-       <li>
-        Cable entrelazado de comunicación (Twisted pair).
-       </li>
-       <li>
-        Fibra óptica.
-       </li>
-       <li>
-        Líneas de red CAN (CAN Bus) o sistemas de comunicación multiplexada.
-       </li>
-      </ul>
-      <h3>7.2.2. Apertura de seguros</h3>
-      <p>
-       Muchos vehículos modernos incorporan sistemas de Central Lock avanzados donde la señal de apertura de seguros puede variar sustancialmente dependiendo de si el vehículo se encuentra encendido o apagado.
-      </p>
-      <p>
-       La función de apertura solo es aplicable cuando el vehículo dispone de seguros eléctricos de fábrica o de un sistema de cierre/alarma instalado posteriormente con una salida dedicada y documentada de desbloqueo. Según la arquitectura, la señal puede ser negativa, positiva, resistiva o estar gestionada por un módulo electrónico/multiplexado; no asuma una polaridad universal.
-      </p>
-      <p>
-       Para identificar correctamente el cable de apertura funcional con el vehículo apagado, debe realizarse el mismo procedimiento de simulación de cierre y espera (Sleep Mode) utilizado para localizar la alimentación constante.
-      </p>
-      <p>
-       El diagrama de servicio puede situar el circuito en el módulo de cierre o BCM y en conectores asociados al arnés de puerta, la fusilera interior o la zona multimedia. Son ubicaciones orientativas, no puntos universales. Confirme conector y terminal en el esquema OEM antes de acceder al arnés; no identifique la función por color, calibre o proximidad.
-      </p>
-      <h4>
-       Procedimiento de verificación de doble estado:
-      </h4>
-      <p>
-       Una vez que haya identificado el cable funcional con el vehículo apagado, realice la siguiente validación:
-      </p>
-      <ol>
-       <li>
-        Encender el vehículo.
-       </li>
-       <li>
-        Cerrar nuevamente todas las puertas.
-       </li>
-       <li>
-        Verificar si el mismo cable identificado continúa realizando la función de apertura de seguros con el vehículo encendido.
-       </li>
-      </ol>
-      <p>
-       Si el cable deja de funcionar cuando el vehículo está encendido, será necesario repetir el procedimiento de búsqueda con el vehículo en marcha para identificar la segunda línea de apertura necesaria para este estado.
-      </p>
-      <h4>
-       Consideraciones importantes sobre la conexión:
-      </h4>
-      <p>
-       Si hay una alarma postventa, utilice solo su salida UNLOCK dedicada y documentada, si existe, y confirme que la interfaz del GPS es compatible. No conecte a cables de sirena, alimentación o datos por compartir ubicación física.
-      </p>
-      <ul>
-       <li>
-        <strong>
-         No se recomienda unir ambos cables directamente
-        </strong>
-        a la misma salida de apertura del dispositivo GPS.
-       </li>
-       <li>
-        Aunque en algunos vehículos esta unión directa puede parecer funcionar, en otros puede provocar fallos críticos en el módulo de cierre centralizado o impedir el funcionamiento correcto de los seguros.
-       </li>
-       <li>
-        En caso de ser estrictamente necesario elegir, se recomienda utilizar únicamente el cable que permita la apertura de seguros con el vehículo apagado.
-       </li>
-       <li>
-        Si se requiere compatibilidad total en ambos estados (encendido y apagado), deberá utilizarse un
-        <strong>
-         relé (relay) configurado como conmutador
-        </strong>
-        , permitiendo enviar la señal de apertura al cable correspondiente según el estado de la ignición del vehículo.
-       </li>
-      </ul>
-      <p>
-       <strong>
-        Nota técnica adicional:
-       </strong>
-       Durante las pruebas de apertura con el vehículo encendido, es posible que la alarma del vehículo se active mientras el vehículo permanece apagado. En esos casos, únicamente será necesario presionar dos veces el botón de apertura de seguros del control remoto <img class="remote-control-icon" src="../assets/images/m7_sleep_mode_unlocks.png" alt="Icono del botón de apertura de seguros"  loading="lazy" decoding="async"/> para desactivar nuevamente la alarma.
-      </p>
-      <h3>7.2.3. Señales del interruptor de encendido</h3>
-      <div class="m7-side-layout m7-ignition-signals-layout">
-       <div class="m7-side-layout-copy">
-        <p>
-        Para la correcta conexión de las funciones de ignición y bloqueo de motor, identifique los siguientes cables en el interruptor principal:
-        </p>
-        <p>Para acceder al conector, puede ser necesario retirar las cubiertas de la columna de dirección. Siga el <a href="modulo6.html#m6-procedimiento-desmontaje">procedimiento de desmontaje del módulo 6, apartado 6.4</a>, y las <a href="modulo6.html#m6-recomendaciones-precauciones">precauciones del apartado 6.5</a>. Identifique y libere los puntos de fijación; no fuerce las cubiertas ni sus sujetadores.</p>
-        <ul>
-        <li>
-        <strong>
-        Positivo de Entrada (12V+):
-        </strong>
-        Presenta voltaje constante incluso sin la llave insertada. Se identifica conectando el probador a tierra y tocando los cables con el vehículo apagado.
-        </li>
-        <li>
-        <strong>
-        Accesorio (ACC):
-        </strong>
-        Se activa cuando la llave gira a la primera posición. Alimenta sistemas no críticos como el radio y el ventilador.
-        </li>
-        <li>
-        <strong>
-        Ignición (IGN):
-        </strong>
-        Se activa en la posición ON. Es el cable responsable de mantener el vehículo encendido. Para validarlo, verifique que la señal sea constante y
-        <strong>
-        no parpadee ni se interrumpa
-        </strong>
-        cuando se gira la llave a la posición de arranque (START). Si parpadea, es una señal de accesorios o falsa ignición.
-        </li>
-        <li>
-        <strong>
-        Arranque (START):
-        </strong>
-        Proporciona un pulso de 12V únicamente mientras se mantiene la llave en la posición de arranque para accionar el motor.
-        </li>
-        </ul>
-       </div>
-       <figure class="img-container m7-source-figure">
-       <img src="../assets/images/m7_interruptor_ignicion_conectores.png" alt="Vista del conjunto del interruptor de encendido y sus conectores en un vehículo." loading="lazy" decoding="async">
-       <figcaption>Referencia visual de acceso al conjunto del interruptor de encendido. La fotografía no identifica por sí sola las señales 12V+, ACC, IGN ni START; confirme cada conductor con el diagrama y un método de medición no invasivo autorizado para el vehículo.</figcaption>
-       </figure>
-      </div>
-      <p>
-       <strong>
-        Verificación de la señal de ignición:
-       </strong>
-       No realice cortes de prueba para identificar el conductor. Confirme su función mediante el diagrama eléctrico y la documentación del fabricante correspondientes a la marca, modelo, año y configuración exactos, utilizando únicamente métodos de medición no invasivos autorizados. Si no puede identificar la señal con certeza, detenga la intervención y escale al responsable técnico.
-      </p>
-       <p>
-        La entrada IGN del GPS debe obtenerse de una señal independiente del tramo o circuito que se interrumpe para ejecutar el bloqueo. La activación del bloqueo no debe suprimir la señal de ignición que el GPS necesita para su funcionamiento y registro de estado. No tome esta referencia del lado del circuito que queda interrumpido ni realice puentes para compensarla; confirme la arquitectura en el diagrama del vehículo y en la documentación del equipo.
-       </p> 
-       <p>
-        Las señales de ignición pueden localizarse en distintos puntos del arnés principal, por ejemplo, detrás del tablero de instrumentos, en el área del posapié del conductor, detrás de la fusilera interna o en arneses de la zona de infoentretenimiento. Estas ubicaciones son referencias orientativas y pueden variar según la marca, modelo, año y configuración; confirme siempre la señal y el punto de conexión en el diagrama eléctrico correspondiente.
-       </p>
-     </div>
-    </div>
-    <section class="text-block">
-     <h2>
-      Identificación de señales
-     </h2>
-     <button class="accordion" type="button">
-      7.3. Identificación de Ignición (IGN)
-     </button>
-     <div class="panel" id="m7-identificacion-ignicion">
-      <div class="text-block">
-       <p>
-        La ignición es el cable que mantiene el motor funcionando. Debe tener 12V en posición ON y
-        <strong>
-         mantenerlos
-        </strong>
-        durante el arranque (START).
-       </p>
-       <ol>
-        <li>
-         Coloque el multímetro en DC Volts.
-        </li>
-        <li>
-         Mida únicamente en un punto de prueba autorizado, mediante un método no invasivo que no perfore el aislamiento ni dañe el conductor.
-        </li>
-        <li>
-         Gire la llave a ON: Debe marcar ~12V.
-        </li>
-        <li>
-         Gire la llave a START: El voltaje NO debe caer a 0V. Si cae, es un cable de Accesorios (ACC).
-        </li>
-       </ol>
-      </div>
-     </div>
-     <button class="accordion" type="button">
-      7.4. Identificación de Arranque (START)
-     </button>
-     <div class="panel" id="m7-identificacion-arranque">
-      <div class="text-block">
-       <p>
-        Es el cable que activa la marcha. Solo tiene voltaje mientras se gira la llave a la posición de encendido.
-       </p>
-       <ul>
-        <li>
-         Solo presenta 12V en la posición final de la llave.
-        </li>
-        <li>
-         Vuelve a 0V inmediatamente al soltar la llave.
-        </li>
-       </ul>
-      </div>
-     </div>
-     <button class="accordion" type="button">
-      7.5. Métodos de Apagado Remoto: Criterios y Restricciones
-     </button>
-     <div class="panel" id="m7-senales-push-start">
-      <div class="text-block">
-       <p>El método de apagado debe seleccionarse según la arquitectura eléctrica del vehículo y contar con documentación del fabricante y validación técnica específica. No existe un procedimiento universal aplicable a todas las marcas, modelos y años.</p>
-       <h3>Evaluación de viabilidad del corte remoto de motor</h3>
-       <p>No todos los vehículos admiten el corte remoto de motor o encendido. Antes de instalar esta función, revise la arquitectura eléctrica y electrónica, el sistema de encendido, la alimentación disponible y el diagrama técnico del modelo. Una conexión no comprobada puede provocar fallas, códigos de error o pérdida de comunicación entre módulos.</p>
-       <p><strong>Si no existe un método de inmovilización documentado y comprobado, no improvise ni intervenga el circuito.</strong> Detenga la función de bloqueo cuando pueda afectar sistemas críticos o cuando una conexión incorrecta pueda exigir diagnóstico, programación o reparación especializada.</p>
-       <ul>
-        <li><strong>Vehículos completamente eléctricos:</strong> no implemente bloqueo remoto en sistemas de accesorios que superen 36 V. Nunca intervenga circuitos de alta tensión ni sistemas relacionados con la propulsión eléctrica. Si existe un circuito auxiliar compatible de 12 a 36 V y la instalación puede realizarse sin afectar sistemas críticos, evalúe únicamente el servicio de ubicación, sin bloqueo.</li>
-        <li><strong>Vehículos de arquitectura electrónica avanzada o alta integración:</strong> si no existe un procedimiento de bloqueo validado para el modelo, limite el servicio a ubicación GPS. Utilice únicamente una alimentación autorizada, compatible y protegida; no intervenga líneas de encendido, autorización de arranque o inmovilización.</li>
-        <li><strong>Vehículos sin diagramas o antecedentes técnicos fiables:</strong> no realice cortes ni derivaciones para inmovilización. Detenga la evaluación y consulte al responsable técnico o al fabricante antes de intervenir.</li>
-       </ul>
-       <p><strong>Importante:</strong> la viabilidad de instalar el GPS y la viabilidad de activar el bloqueo remoto son decisiones independientes. Un vehículo puede admitir el servicio de ubicación y no ser apto para la función de bloqueo.</p>
-       <h3>Localización documental de fusibles, relés y circuitos</h3>
-       <p>Antes de buscar un conductor, confirme la marca, modelo, año, motorización y versión del vehículo. Consulte primero el manual del propietario para ubicar las cajas de fusibles y revisar sus leyendas; después, utilice el diagrama eléctrico o manual de servicio correspondiente para confirmar la función de cada fusible, relé, módulo y conector. La tapa de la fusilera puede mostrar solo una parte de la información.</p>
-       <ul>
-        <li><strong>Bomba de combustible:</strong> en la leyenda pueden aparecer nombres como Fuel Pump Fuse, Fuel Pump, FUEL PMP o equivalentes. El relé puede identificarse como Fuel Pump Relay, R Fuel Pump o una designación propia del fabricante. No confunda el fusible con el relé ni suponga que todos los vehículos tienen un relé independiente; algunos utilizan módulos electrónicos de control de la bomba.</li>
-        <li><strong>Selección del punto de control de la bomba:</strong> si el diagrama confirma un relé independiente, evalúe el circuito de mando de su bobina antes que la línea de potencia de la bomba. No asuma que existe un relé separado ni que los terminales o la polaridad son estándar; algunos vehículos utilizan módulos integrados. Cualquier intervención requiere procedimiento OEM y autorización.</li>
-        <li><strong>Relé de ignición:</strong> busque designaciones como IGN, IG1, IG2, Ignition Relay o Main Relay. La nomenclatura y la función exacta cambian según el fabricante; confirme en el diagrama qué circuito controla y si se trata de un relé de ignición, alimentación principal o accesorios.</li>
-        <li><strong>BCM:</strong> el módulo de control de carrocería puede gestionar señales de ignición, cierre centralizado y otras funciones. El diagrama debe identificar el conector, la función del terminal y el tipo de señal. No deduzca un punto de intervención por la ubicación del módulo ni por el color del conductor.</li>
-        <li><strong>Apertura de seguros:</strong> consulte el esquema de cierre centralizado para localizar las señales de bloqueo y desbloqueo y determinar si son positivas, negativas, multiplexadas o controladas por el BCM. Mantenga la comprobación de doble estado descrita en el apartado 7.2.2; no una directamente conductores o salidas sin una interfaz aprobada.</li>
-       </ul>
-       <p>Los ejemplos de leyendas y diagramas son referencias de lectura, no asignaciones universales. Una misma denominación puede proteger circuitos diferentes entre modelos y años. Si la documentación no permite identificar inequívocamente el componente, detenga la intervención y solicite el diagrama técnico correcto o apoyo especializado.</p>
-       <h4>Cómo localizar la caja de fusibles y leer su leyenda</h4>
-       <p>Los vehículos pueden disponer de una caja de fusibles en el habitáculo, otra en el compartimiento del motor o varias unidades distribuidas. La ubicación exacta se consulta en el manual del propietario, en el apartado de fusibles y relés. Antes de retirar una tapa, confirme que corresponde a la caja indicada en el diagrama y observe si el fabricante identifica una caja adicional o un módulo de distribución.</p>
-       <ol>
-        <li>Identifique el vehículo por marca, modelo, año, motorización y versión; no utilice diagramas de otro año o configuración como sustituto.</li>
-        <li>Consulte el índice del manual para localizar el apartado «Fusibles y relés» y ubique el esquema de cada caja.</li>
-        <li>Compare la numeración o referencia de la posición en el dibujo con las marcas físicas de la caja. La orientación del dibujo puede cambiar según se muestre desde arriba, desde abajo o desde el lado de los conectores.</li>
-        <li>Lea la descripción y la capacidad indicada por el fabricante. La capacidad del fusible no identifica por sí sola el circuito ni confirma que sea un punto de intervención.</li>
-        <li>Si la tapa y el manual presentan leyendas distintas, falta una referencia o la caja no coincide con el dibujo, detenga la identificación hasta obtener el diagrama de servicio correcto.</li>
-       </ol>
-       <h4>Formatos físicos comunes de fusibles</h4>
-       <p>En los vehículos pueden encontrarse distintos formatos físicos de fusibles, entre ellos:</p>
-       <ul>
-        <li><strong>Micro2</strong></li>
-        <li><strong>Micro3</strong></li>
-        <li><strong>Mini de perfil bajo (Low Profile Mini)</strong></li>
-        <li><strong>Mini Blade (ATM)</strong></li>
-        <li><strong>ATO/ATC Blade</strong></li>
-        <li><strong>Maxi Blade</strong></li>
-        <li><strong>PAL</strong> (terminal hembra)</li>
-       </ul>
-       <p>La forma física permite reconocer el tipo, pero no confirma por sí sola la compatibilidad ni la capacidad. Antes de sustituir un fusible, confirme el formato, amperaje y especificación en el manual o diagrama del vehículo. No fuerce, adapte ni intercambie fusibles de formatos distintos aunque compartan amperaje.</p>
-       <h4>Comprobación de un fusible sospechoso</h4>
-       <ol>
-        <li>Confirme en el diagrama del vehículo la posición, el circuito y la especificación del fusible. No lo seleccione únicamente por su ubicación o color.</li>
-        <li>Antes de retirar o sustituir el fusible, apague el vehículo y siga las precauciones del fabricante. Revise el elemento fusible; si está abierto, roto o quemado, no lo reutilice. No desconecte la batería como paso general.</li>
-        <li>Si la inspección visual no es concluyente, utilice un probador de fusibles o multímetro adecuado siguiendo las instrucciones del instrumento y del fabricante del vehículo. Para medir continuidad, el circuito debe estar desenergizado conforme al procedimiento OEM; no realice pruebas de continuidad con el circuito energizado.</li>
-        <li>Si confirma que está dañado, sustitúyalo por otro del mismo formato y capacidad especificada por el fabricante. No utilice uno de mayor amperaje, no adapte un formato distinto ni puentee la posición.</li>
-        <li>Antes de volver a encender el vehículo, revise el cableado y las conexiones realizadas durante la instalación para descartar un cortocircuito. Si el fusible nuevo vuelve a fundirse, suspenda las pruebas y localice la causa antes de continuar.</li>
-       </ol>
-       <h4>Cómo distinguir fusible, relé y módulo de control</h4>
-       <p>El fusible protege un circuito frente a una sobrecorriente; el relé es un elemento de conmutación y el módulo electrónico puede controlar la alimentación mediante una etapa interna. Aunque las leyendas «Fuel Pump» o «IGN» orientan la búsqueda, no demuestran que exista un relé extraíble ni que el fusible alimente exclusivamente ese componente. Algunos diagramas agrupan varias cargas bajo una misma protección.</p>
-       <ul>
-        <li><strong>Fuel Pump / FUEL PMP:</strong> referencia asociada al sistema de alimentación de combustible. Confirme si el esquema la identifica como fusible, relé o salida controlada por módulo.</li>
-        <li><strong>IG1 / IG2 / IGN:</strong> referencias habituales de circuitos de ignición. Verifique si corresponden a ignición principal, alimentación de módulos o una rama secundaria.</li>
-        <li><strong>Main Relay:</strong> puede alimentar más de un sistema. No lo interprete automáticamente como un relé dedicado de ignición.</li>
-       </ul>
-       <p>En algunos manuales, la información aparece en tablas separadas para la caja interior y la del compartimiento del motor. Revise ambas antes de concluir que un fusible o relé no existe. Si la documentación muestra una caja de distribución electrónica o un módulo integrado, no intente extraer componentes ni buscar terminales por analogía con una fusilera convencional.</p>
-       <h4>Ejemplo de identificación: Ford Territory 2025</h4>
-       <p>Los siguientes diagramas y fotografías muestran cómo consultar la información de la caja de fusibles de un Ford Territory 2025. El ejemplo sirve únicamente para enseñar la lectura de una leyenda y la correspondencia entre referencia y circuito. No debe utilizarse para identificar fusibles, relés, terminales o conductores de otro vehículo, ni siquiera de otro año o versión del mismo modelo.</p>
-       <p>En una leyenda de fusibles puede aparecer la denominación «FUEL PUMP» para identificar el circuito de la bomba de combustible. El año y la versión del ejemplo Kia no están identificados, por lo que debe utilizarse únicamente para reconocer esa denominación. En el Ford Territory 2025, la tabla identifica RY02 como relé de encendido n.º 1 y el esquema identifica F29 (10 A) como fusible principal de encendido debajo del capó. La fotografía siguiente muestra la fusilera física de este ejemplo. Estas referencias corresponden exclusivamente al Ford Territory 2025 representado; confirme siempre la información en el manual de la unidad exacta.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/ford-territory-2025-rele-encendido-ry02.png" alt="Composición del Ford Territory 2025 con la tabla de relés RY02, la tabla de fusibles F29 de 10 A y el esquema de ubicación de la fusilera." loading="lazy" decoding="async"><figcaption>Ford Territory 2025: composición conjunta de la referencia RY02, el fusible F29 de 10 A y la ubicación de la fusilera. Corresponde únicamente a la versión representada.</figcaption></figure>
+<button class="accordion" type="button">6.2 Funciones de los cables del switch de encendido</button>
+<div class="panel" id="m7-pdf-1">
+<div class="text-block">
+<p>6.2 Funciones de los cables del switch de encendido</p>
+<p>1. Positivo permanente (+12 V)</p>
+<h4>Propósito: Suministra alimentación constante desde la batería al sistema de encendido. Cómo identificarlo: Conecte la pinza del probador de línea o del multímetro al chasis. Con la llave retirada y el vehículo apagado, verifique los cables del switch de encendido. El conductor correcto mantendrá una lectura de +12 V de forma permanente. Este conductor puede utilizarse para alimentar el dispositivo GPS, ya que proporciona una fuente de +12 V constante, incluso cuando el vehículo se encuentra apagado.</h4>
+<p>2. Accesorio (ACC)</p>
+<h4>Propósito:</h4>
+<p>Alimenta los accesorios del vehículo, como el radio y el ventilador, sin encender el motor.</p>
+<h4>Cómo identificarlo:</h4>
+<p>Gire la llave a la posición</p>
+<p>ACC</p>
+<p>y verifique los cables del switch de encendido. El</p>
+<p>conductor de accesorios mostrará</p>
+<p>+12 V</p>
+<p>únicamente en esta posición.</p>
+<p>3. Ignición (IGN)</p>
+<h4>Propósito:</h4>
+<p>Alimenta el sistema de encendido y los módulos electrónicos cuando la llave se encuentra</p>
+<p>en la posición</p>
+<p>ON</p>
+<p>.</p>
+<h4>Cómo identificarlo:</h4>
+<p>Coloque la llave en</p>
+<p>ON</p>
+<p>y verifique los cables del switch de encendido. El conductor</p>
+<p>de ignición presentará</p>
+<p>+12 V</p>
+<p>mientras permanezca en esta posición.</p>
+<p>Algunos vehículos disponen de más de una señal de ignición. Para identificar el conductor para usarlo en el bloqueo de motor:</p>
+<p class="pdf-source-list">•</p>
+<p>Verifique que la señal permanezca activa durante la posición</p>
+<p>START</p>
+<p>. Si desaparece o presenta</p>
+<p>interrupciones durante el arranque, no corresponde al circuito de ignición principal.</p>
+<p class="pdf-source-list">•</p>
+<p>Si existen varias señales con el mismo comportamiento, realice una prueba de corte. Con el vehículo encendido, interrumpa el conductor y compruebe si el motor se apaga, se habrá identificado el cable correcto.</p>
+<h4>Precaución:</h4>
+<p>Durante el corte separe los extremos del cable cortado para evitar pico de</p>
+<p>tensión, también evite que los extremos del conductor entren en contacto con el chasis u otras partes metálicas. Si el cable seleccionado no corresponde al circuito de ignición, retire la llave, vuelva a unir el conductor mediante un remache de unión y aíslelo antes de continuar.</p>
+<p>4. Arranque (START)</p>
+<h4>Propósito:</h4>
+<p>Envía la señal al motor de arranque únicamente mientras la llave permanece en la posición</p>
+<p>START</p>
+<p>, la llave retorna a la posición de</p>
+<p>on</p>
+<p>por si sola.</p>
+<p>correcto presentará</p>
+<p>+12 V</p>
+<p>únicamente durante el tiempo que la llave permanezca en esta posición. En</p>
+<p>la mayoría de los vehículos, este conductor suele ser de mayor calibre.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.3 Realizar el corte de apagado</button>
+<div class="panel" id="m7-pdf-2">
+<div class="text-block">
+<p>6.3 Realizar el corte de apagado</p>
+<p>Una vez identificado el cable de ignición, se puede proceder con el corte. Este debe realizarse a una distancia mínima de</p>
+<p>20 cm</p>
+<p>del conector más cercano para facilitar la instalación y reducir el riesgo de</p>
+<p>daños en el arnés original. Si el punto de corte no es accesible, se debe seguir el recorrido del arnés hasta localizar el mismo conductor en otra sección del vehículo. Algunos puntos comunes son la parte posterior de la fusilera de cabina, detrás del clúster de instrumentos (odómetro), detrás del radio o del módulo de control del aire acondicionado.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.4 Identificación de los extremos del cable de ignición</button>
+<div class="panel" id="m7-pdf-3">
+<div class="text-block">
+<p>6.4 Identificación de los extremos del cable de ignición</p>
+<p>Inmediatamente después de realizar el corte, separe los extremos del conductor y aíslelos para evitar el contacto con partes metálicas u otros circuitos. A continuación, utilice un multímetro o un probador de línea para identificar cada extremo.</p>
+<p>En esta imagen se muestra que el corte se realizó a una distancia considerable del switch de encendido, los extremos del cable fueron separados y aislados</p>
+<p>Extremo que viene del switch de encendido (+) Se conecta al</p>
+<p>pin 30</p>
+<p>del relay</p>
+<p>Extremo que va al encendido (-)</p>
+<p>Se conecta al</p>
+<p>pin 87a</p>
+<p>del relay</p>
+<p>del</p>
+<p>switch de encendido</p>
+<p>y debe conectarse al conductor proveniente del</p>
+<p>pin 30</p>
+<p>del relay. El</p>
+<p>extremo que no presente voltaje corresponde al lado del</p>
+<p>sistema de encendido</p>
+<p>y debe</p>
+<p>conectarse al conductor proveniente del</p>
+<p>pin 87a</p>
+<p>del relay,</p>
+<p>RETIRE LA LLAVE DEL SWITCH DE</p>
+<p>ENCENDIDO APAGANDO EL VEHÍCULO ANTES DE CONTINUAR.</p>
+<p>El corte de ignición no tiene que realizarse exclusivamente en el switch de encendido. Si se conoce el recorrido del conductor, la línea puede interceptarse en otro punto del vehículo que facilite la instalación. Por ejemplo, en la</p>
+<p>Ford Escape 2013-2019</p>
+<p>con llave, el cable de ignición puede localizarse</p>
+<p>desde el switch de encendido, detrás del módulo de control del clima o en la fusilera ubicada detrás de la guantera, ofreciendo varias opciones para realizar el mismo corte.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5 Identificar el corte en vehículos con sistema Smart Key (Push Botton)</button>
+<div class="panel" id="m7-pdf-4">
+<div class="text-block">
+<p>6.5 Identificar el corte en vehículos con sistema Smart Key (Push Botton)</p>
+<p>Muchos vehículos modernos incorporan sistemas</p>
+<p>Smart Key (Push Start)</p>
+<p>, los cuales reemplazan el</p>
+<p>cilindro de llave tradicional por un sistema de llave de presencia y un botón de encendido. En estos vehículos, el sistema electrónico detecta la llave y permite el arranque y la operación del motor sin necesidad de insertar una llave física. Esta configuración modifica la forma en que se distribuyen las señales de encendido, por lo que no siempre es posible realizar el corte remoto sobre una línea de ignición convencional. En esta sección se describen los métodos más utilizados para identificar un circuito adecuado y las alternativas disponibles para implementar el apagado remoto de acuerdo con las características del sistema eléctrico de cada vehículo.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5.1 Señal directa al botón de encendido</button>
+<div class="panel" id="m7-pdf-5">
+<div class="text-block">
+<p>6.5.1 Señal directa al botón de encendido</p>
+<p>Este método representa una alternativa práctica para muchos vehículos con sistema Smart Key (Push Start), ya que permite conectar directamente la salida de apagado del dispositivo GPS (cable azul en los modelos GV310LAU y cable verde en los modelos GV58LAU), sin necesidad de utilizar un relay. El principal reto consiste en acceder al conector del botón de encendido e identificar, mediante un probador de línea, el conductor que recibe la señal de apagado. En la mayoría de los vehículos, esta función se activa al aplicar una señal negativa sobre un cable específico del conector. Sin embargo, el acceso al botón puede requerir el desmontaje de uno o varios paneles plásticos, dependiendo del diseño del vehículo. Aunque la mayoría de los sistemas funcionan con una señal negativa, existen diferentes configuraciones. Algunos botones disponen de varios conductores con señal negativa, mientras que otros requieren una señal positiva para ejecutar el apagado. En las siguientes secciones se describen estos casos y el procedimiento de conexión correspondiente para cada uno.</p>
+<p>A. Señal Única</p>
+<p>Este es el comportamiento más común en vehículos asiáticos y en algunos modelos americanos. El botón de encendido dispone de un único conductor que recibe la señal de activación. Al conectar directamente la salida de apagado del GPS (el mismo conductor que normalmente se conecta al</p>
+<p>pin</p>
+<p>86 del relay</p>
+<p>) y emitir una</p>
+<p>señal negativa constante</p>
+<p>, el vehículo se apaga.</p>
+<p>Mientras el dispositivo GPS mantenga esa señal negativa, el sistema de encendido permanecerá bloqueado, impidiendo que el vehículo pueda volver a encenderse hasta que la señal de apagado sea desactivada.</p>
+<p>Cómo identificarlo</p>
+<p>Con el vehículo encendido, acceda al conector del botón de encendido. Conecte la pinza del probador de línea a un punto de masa del chasis y pruebe cada conductor aplicando una señal negativa de forma controlada. El conductor que provoque el apagado del vehículo será el cable que deberá utilizarse para la función de apagado remoto.</p>
+<p>B. Señal Doble</p>
+<p>En algunos modelos, el conector del botón de encendido dispone de más de un conductor para las</p>
+<p>funciones de encendido y apagado. En estos casos, si se comprueba que ambos conductores responden a una</p>
+<p>señal negativa</p>
+<p>, el cable de apagado del GPS deberá empalmarse a cada uno de ellos</p>
+<p>para garantizar el funcionamiento del apagado remoto. Esta condición se verifica probando individualmente cada conductor del conector del botón de encendido.</p>
+<p>Si solo se empalma uno de ellos, el vehículo podrá volver a encender utilizando el segundo conductor que continúa recibiendo la señal de encendido.</p>
+<p>C. Señal positiva</p>
+<p>En algunos vehículos, el conductor o los conductores del botón de encendido reciben una</p>
+<p>señal positiva</p>
+<p>para controlar las funciones de</p>
+<p>encendido y apagado. En estos casos, es necesario utilizar un</p>
+<p>relay</p>
+<p>como</p>
+<p>conmutador para convertir la salida negativa del GPS en una señal positiva compatible con el sistema del vehículo. El procedimiento consiste en identificar la línea positiva que alimenta el botón de encendido y utilizarla para generar, mediante el relay, la señal que se enviará al conductor o conductores de apagado. Un ejemplo de esta configuración se encuentra en los modelos</p>
+<p>ZNA Rich 6</p>
+<p>y</p>
+<p>Rich 7</p>
+<p>,</p>
+<p>donde el botón de encendido utiliza dos conductores con señal positiva.</p>
+<h4>Nota:</h4>
+<p>La línea positiva del botón de encendido debe utilizarse únicamente</p>
+<p>como señal de control para el relay. No debe emplearse como alimentación del dispositivo GPS ni de otros accesorios, ya que podría provocar un funcionamiento incorrecto, sobrecarga del circuito de encendido o daños en el sistema eléctrico del vehículo.</p>
+<p>Para esta configuración, la bobina del</p>
+<p>relay</p>
+<p>(</p>
+<p>pines 85 y 86</p>
+<p>) debe alimentarse de forma</p>
+<p>independiente al</p>
+<p>pin 30</p>
+<p>. El</p>
+<p>pin 30</p>
+<p>se conectará al</p>
+<p>conductor que suministra la señal positiva del botón de encendido, mientras que el</p>
+<p>pin 87</p>
+<p>(contacto normalmente abierto) se conectará al conductor o conductores que reciben la señal de apagado. Cuando el GPS active el relay, el contacto entre los pines</p>
+<p>30</p>
+<p>y</p>
+<p>87</p>
+<p>permitirá que la señal positiva</p>
+<p>llegue a la línea de apagado del botón de encendido, ejecutando la función de apagado remoto. Esta configuración la llamaremos</p>
+<p>Activador Positivo</p>
+<p>Es importante entender que este método no siempre funciona en todos los vehículos de encendido de push-botton, por eso se presentan algunas alternativas a demás de este método.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5.2 Apagado por Corte a Bomba de combustible</button>
+<div class="panel" id="m7-pdf-6">
+<div class="text-block">
+<p>6.5.2 Apagado por Corte a Bomba de combustible</p>
+<p>Este método consiste en interrumpir la alimentación positiva del circuito de la</p>
+<p>bomba de combustible</p>
+<p>para inmovilizar el vehículo. Aunque su funcionamiento es sencillo, la identificación del conductor adecuado puede ser más compleja que en otros métodos. Además, no es aplicable a la mayoría de los motores</p>
+<p>turbodiésel</p>
+<p>, Vehículos con</p>
+<p>sistema de gas LPG</p>
+<p>y, en algunos vehículos, puede provocar la</p>
+<p>activación del testigo de avería del motor. En ciertos modelos, el conductor identificado no alimenta directamente la bomba de combustible, sino el</p>
+<p>módulo de control</p>
+<p>que la acciona. Por ello, es importante identificar correctamente el circuito antes</p>
+<p>de realizar cualquier intervención.</p>
+<p>I. Cómo identificar la línea</p>
+<p>La forma más confiable de localizar el circuito de la bomba de combustible es mediante el diagrama de la caja de fusibles del vehículo. Esta información generalmente se encuentra en la tapa de la fusilera o en el manual del propietario, en la sección correspondiente a los fusibles. A partir de este diagrama es posible identificar el fusible y el circuito asociado, facilitando la localización del conductor donde podrá realizarse el corte.</p>
+<p>fusible de la bomba de</p>
+<p>combustible</p>
+<p>, que puede aparecer con denominaciones como</p>
+<p>Fuel Pump Fuse</p>
+<p>,</p>
+<p>Fuel Pump</p>
+<p>,</p>
+<p>FUEL PMP</p>
+<p>u otras variantes</p>
+<p>similares. También es posible identificar el</p>
+<p>relay de la bomba de</p>
+<p>combustible</p>
+<p>, el cual suele ser el punto más recomendable para</p>
+<p>implementar el apagado remoto, ya que permite interrumpir el funcionamiento de la bomba mediante el control de su bobina o de la señal que la alimenta, sin intervenir directamente sobre la línea de potencia. En el diagrama, este relay puede identificarse con nomenclaturas como</p>
+<p>R Fuel Pump</p>
+<p>,</p>
+<p>Fuel Pump Relay</p>
+<p>,</p>
+<p>Fuel Pmp Relay</p>
+<p>u otras</p>
+<p>designaciones equivalentes, dependiendo del fabricante del vehículo, al realizar el corte es normal que el vehículo se tarde de 30 segundos a 3 minutos a apagarse, según el modelo especifico de vehículo y las condiciones ambientales.</p>
+<p>II. Tipo de líneas de alimentación de bomba de combustible.</p>
+<p>Una vez identificado el</p>
+<p>relay de la bomba de combustible</p>
+<p>, la implementación del apagado remoto</p>
+<p>resulta más sencilla. El procedimiento consiste en localizar las líneas correspondientes al relay y seleccionar el conductor adecuado para realizar la intervención.</p>
+<h4>Nota:</h4>
+<p>Después de identificar el componente, inspeccione la</p>
+<p>parte posterior de la fusilera para localizar los conductores asociados. En algunos vehículos será necesario retirar los tornillos de fijación de la caja de fusibles para acceder a las conexiones. Algunas fusileras incorporan cubiertas o conectores que impiden el acceso directo a las terminales. En estos casos, la forma más confiable de identificar el conductor correspondiente es utilizando un</p>
+<p>multímetro en modo de</p>
+<p>continuidad</p>
+<p>. Retire el fusible o el relay de la bomba de</p>
+<p>combustible y verifique la continuidad entre sus terminales y el conector de la fusilera para identificar el pin correcto. Cuando la intervención se realiza sobre el</p>
+<p>fusible</p>
+<p>, se</p>
+<p>recomienda efectuar el corte en la</p>
+<p>línea de alimentación</p>
+<p>que</p>
+<p>llega al fusible, antes de este. Si el corte se realiza sobre el</p>
+<p>relay</p>
+<p>, se recomienda intervenir el conductor que entrega la</p>
+<p>señal cuando el relay es activado.</p>
+<p>color</p>
+<p>y el</p>
+<p>calibre</p>
+<p>del conductor que</p>
+<p>alimenta la bomba de combustible, es posible localizar ese mismo cable en el arnés que recorre los estribos del vehículo, ya sea del lado del conductor o del pasajero, según la ubicación de la fusilera y el recorrido del cableado. Con la línea correctamente identificada, el siguiente paso es determinar su comportamiento eléctrico. Para ello, utilice un</p>
+<p>multímetro</p>
+<p>o un</p>
+<p>probador de línea</p>
+<p>y verifique</p>
+<p>cómo varía la señal en las diferentes condiciones de funcionamiento del vehículo. Esta evaluación permitirá seleccionar el método de corte más adecuado para cada configuración.</p>
+<p>1. Bomba de combustible tradicional</p>
+<p>En los sistemas de bomba de combustible tradicionales, la línea de alimentación presenta el siguiente comportamiento:</p>
+<p class="pdf-source-list">•</p>
+<p>Con el</p>
+<p>motor en marcha</p>
+<p>, la línea mantiene un voltaje</p>
+<p>constante.</p>
+<p class="pdf-source-list">•</p>
+<p>Al apagar el motor, el voltaje desaparece inmediatamente.</p>
+<p class="pdf-source-list">•</p>
+<p>Al colocar la llave en la posición</p>
+<p>IGN</p>
+<p>o, en vehículos con</p>
+<p>Smart Key</p>
+<p>, al presionar dos veces el botón de encendido sin</p>
+<p>oprimir el freno o el embrague, la línea se activa durante unos segundos y luego se desenergiza automáticamente. Si este procedimiento se repite sin haber arrancado el motor, la línea no volverá a activarse hasta que el vehículo sea puesto nuevamente en marcha. Este comportamiento confirma que el conductor corresponde al circuito de la bomba de combustible y puede utilizarse para implementar el corte, siguiendo las</p>
+<p>recomendaciones descritas en la</p>
+<p>Sección 6.3</p>
+<p>.</p>
+<p>2. Bomba de combustible tipo ignición</p>
+<p>En esta configuración, la alimentación de la bomba de combustible presenta un comportamiento similar al de una línea de ignición. El conductor solo permanece energizado mientras el</p>
+<p>motor está en</p>
+<p>marcha</p>
+<p>. Durante el arranque, la señal puede presentar una ligera</p>
+<p>caída de voltaje, pero</p>
+<p>no debe interrumpirse ni parpadear</p>
+<p>.</p>
+<p>Para identificarla, con el motor encendido verifique que la línea presente voltaje constante. Al apagar el vehículo, el voltaje desaparecerá inmediatamente. Si coloca la llave en la posición</p>
+<p>IGN</p>
+<p>, o activa el modo de ignición en un sistema</p>
+<p>Smart Key</p>
+<p>sin</p>
+<p>arrancar el motor, la línea permanecerá sin voltaje y solo se energizará nuevamente cuando el motor arranque.</p>
+<p>Escanea este código QR para ver el video</p>
+<p>Escanea este código QR para ver el video</p>
+<p>3. Bomba de combustible con alimentación temporizada</p>
+<p>Esta configuración es común en vehículos europeos, especialmente de marcas como</p>
+<p>Audi,</p>
+<p>Volkswagen, Mercedes-Benz</p>
+<p>y</p>
+<p>BMW</p>
+<p>. En estos casos, la línea no alimenta directamente la bomba de</p>
+<p>combustible, sino un módulo que controla la bomba y otros sistemas del vehículo. Su comportamiento es el siguiente:</p>
+<p class="pdf-source-list">•</p>
+<p>Se energiza al desbloquear los seguros eléctricos del vehículo.</p>
+<p class="pdf-source-list">•</p>
+<p>Permanece activa durante varios minutos, aun con el motor apagado.</p>
+<p class="pdf-source-list">•</p>
+<p>Se reactiva cuando el motor entra en funcionamiento.</p>
+<p>Para identificar esta línea, siga el siguiente procedimiento:</p>
+<p>1.</p>
+<p>Con el vehículo recién apagado, verifique con un multímetro</p>
+<p>qué conductores mantienen voltaje y anótelos. 2.</p>
+<p>Cierre todas las puertas. Si necesita trabajar con una puerta</p>
+<p>abierta, accione manualmente el pestillo con un destornillador para simular que la puerta está cerrada. 3.</p>
+<p>Utilice el control remoto o la llave inteligente para bloquear</p>
+<p>los seguros del vehículo. 4.</p>
+<p>Espere entre</p>
+<p>2 y 3 minutos</p>
+<p>para que los módulos entren en</p>
+<p>reposo. 5.</p>
+<p>Verifique nuevamente los conductores e identifique cuál</p>
+<p>perdió el voltaje. 6.</p>
+<p>Desbloquee los seguros del vehículo con el botón y</p>
+<p>confirme cuál de esos conductores vuelve a energizarse. Ese será el circuito que deberá evaluarse para realizar el corte.</p>
+<h4>Nota Importante:</h4>
+<p>En algunos vehículos puede encenderse el testigo</p>
+<p>EPC</p>
+<p>al realizar el corte.</p>
+<p>Normalmente, este desaparece al restablecer la conexión del circuito. Si el testigo permanece encendido después de restaurar la conexión, consulte la sección</p>
+<p>Solución de Problemas Comunes</p>
+<p>de</p>
+<p>este manual.</p>
+<p>III. Consideraciones al realizar el corte por bomba de combustible</p>
+<p>Al interrumpir la alimentación de la bomba de combustible, el motor no se apaga de inmediato; según el vehículo, puede tardar entre</p>
+<p>30 segundos y 4 minutos</p>
+<p>. Durante este proceso, algunos modelos</p>
+<p>pueden mostrar advertencias como el</p>
+<p>testigo de falla de motor</p>
+<p>,</p>
+<p>EPC</p>
+<p>o mensajes relacionados</p>
+<p>con el sistema de potencia. En la mayoría de los casos, estas alertas desaparecen al restablecer la conexión y volver a arrancar el vehículo; en casos específicos, el código de falla puede quedar almacenado y requerir su eliminación.</p>
+<h4>¿Cuando se recomienda este método?</h4>
+<p>Se recomienda cuando no es posible acceder al circuito de ignición o cuando el vehículo utiliza un sistema de encendido que dificulta su intervención. Es un método adecuado para vehículos con motores</p>
+<p>gasolina</p>
+<p>y</p>
+<p>diésel convencionales</p>
+<p>, pero</p>
+<p>no se recomienda en motores turbodiésel, ni en</p>
+<p>vehículos con sistema de GAS LPG.</p>
+<p>Escanea este código QR para ver el video</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5.3 Apagado Por Corte de Ignición</button>
+<div class="panel" id="m7-pdf-7">
+<div class="text-block">
+<p>6.5.3 Apagado Por Corte de Ignición</p>
+<p>El corte de ignición permite apagar el motor de forma inmediata e impedir un nuevo arranque. Cuando se realiza sobre el circuito correcto, es un método confiable que, por lo general, no genera códigos de falla ni activa luces de errores en el tablero. La parte más importante de este procedimiento es identificar el conductor adecuado donde se realizará el corte. En esta sección se describen los criterios y recomendaciones para seleccionar el punto de intervención más conveniente y seguro. Al igual que en el procedimiento de la bomba de combustible, el primer paso es consultar el diagrama de la caja de fusibles para identificar los</p>
+<p>fusibles</p>
+<p>o</p>
+<p>relays</p>
+<p>del sistema de ignición. Estos componentes</p>
+<p>pueden aparecer con denominaciones como</p>
+<p>IG 1</p>
+<p>,</p>
+<p>IGN 1</p>
+<p>,</p>
+<p>Ignition Fuse</p>
+<p>,</p>
+<p>Ignition Relay</p>
+<p>, entre otras</p>
+<p>variantes. Generalmente, el fusible y el relay pertenecen al mismo circuito, por lo que su identificación sigue el mismo procedimiento descrito para la bomba de combustible.</p>
+<p>1.</p>
+<p>Localice las cajas de fusibles del vehículo, tanto la</p>
+<p>fusilera de cabina</p>
+<p>como la</p>
+<p>fusilera del</p>
+<p>compartimiento del motor</p>
+<p>.</p>
+<p>2.</p>
+<p>Consulte el diagrama de la tapa de la fusilera o el manual del propietario. Si esta información no está disponible, puede recurrir a fuentes técnicas confiables, como</p>
+<p>Starmycar.com</p>
+<p>u otros</p>
+<p>portales especializados en electrónica automotriz.</p>
+<p>3.</p>
+<p>Identifique el fusible o relay correspondiente al circuito de ignición y localice, en la parte posterior de la fusilera, el conductor asociado a dicho componente.</p>
+<p>Una vez identificado el conductor correcto, realice el corte siguiendo las recomendaciones y medidas de seguridad descritas en este manual. A continuación, un ejemplo de como interpretar la información de la caja de fusibles de un vehículo.</p>
+<p>Información obtenida del manual de usuario de vehículo Ford Territory 2025</p>
+<p>II. Relay vs Fusible</p>
+<p>Al intervenir un vehículo, el técnico debe determinar si es más conveniente trabajar sobre el</p>
+<p>relay</p>
+<p>o el</p>
+<p>fusible</p>
+<p>del</p>
+<p>circuito de ignición. Aunque ambos forman parte del mismo sistema, su comportamiento y las consecuencias de interrumpirlos pueden variar. En muchos vehículos, al cortar el circuito mediante el fusible de ignición, varios sistemas continúan funcionando, lo que dificulta determinar cuándo el vehículo está completamente apagado, especialmente en modelos modernos y silenciosos. Además, esta intervención puede generar testigos o códigos de falla. Por estas razones, cuando el circuito lo permita, se recomienda evaluar el</p>
+<p>relay de ignición</p>
+<p>como punto de</p>
+<p>intervención antes de optar por el fusible.</p>
+<p>III. Aspectos Importantes del Relay de Ignición.</p>
+<p>Cuando se trabaje con el</p>
+<p>relay de ignición</p>
+<p>, debe</p>
+<p>considerarse que este controla varios sistemas electrónicos del vehículo y puede manejar corrientes elevadas. Por ello, se recomienda realizar la intervención sobre la</p>
+<p>bobina del relay (pines 85 y 86)</p>
+<p>en</p>
+<p>lugar de cortar directamente el circuito de potencia (</p>
+<p>pin 30 o 87</p>
+<p>), ya que permite trabajar con una</p>
+<p>corriente menor. La bobina utiliza dos terminales: una recibe alimentación positiva y la otra negativa. En algunos vehículos, la alimentación positiva de la bobina no corresponde a una señal de ignición, sino a un</p>
+<p>positivo constante</p>
+<p>, que incluso puede provenir del mismo circuito conectado al</p>
+<p>pin 30</p>
+<p>del relay.</p>
+<p>Cuando se presente esta configuración, se recomienda intervenir el conductor negativo de la bobina</p>
+<p>(</p>
+<p>pin 86</p>
+<p>) y configurar el relay del GPS para</p>
+<p>realizar un</p>
+<p>corte por señal negativa</p>
+<p>. Antes de</p>
+<p>realizar cualquier conexión, debe verificarse con un multímetro el comportamiento de ambos terminales para confirmar su polaridad y evitar una conexión incorrecta. Sin embargo cuando la señal que entra al pin 85 para activar el relay del ignición del vehículo, se utilizara es con la configuracion de relay tradicional.</p>
+<p>Fusible de Ignición</p>
+<p>Relay de Ignición</p>
+<p>Configuración de relay recomendada</p>
+<p>Una vez Identificado el elemento a utilizar, sea fusible o relay, es necesario alcanzar los cables que estan detrás de la fusilera, para eso debemos de desmontar la fusilera para poder trabajar en los cables tras de ellos, se puede aplicar lo aprendido en la seccion 6.5.2</p>
+<p>Como podemos obervar en la imagen el corte se realizo al negativo que alimenta la bobina del relay IG1,</p>
+<p>IV. Corte de ignición al módulo de carrocería (BCM)</p>
+<p>En algunos vehículos es posible realizar el apagado remoto interviniendo el</p>
+<p>módulo de</p>
+<p>control de carrocería (BCM)</p>
+<p>, ya sea sobre su</p>
+<p>alimentación positiva o sobre la señal de ignición que este módulo controla. La identificación de estos conductores requiere consultar diagramas eléctricos específicos del modelo, los cuales no siempre están disponibles públicamente. Por ello, en muchos casos es necesario recurrir a fuentes técnicas especializadas o comunidades de técnicos automotrices donde se documentan puntos de corte previamente comprobados. Este método suele ser confiable cuando se identifica correctamente el circuito; sin embargo, en algunos vehículos puede generar testigos o códigos de falla. Si esto ocurre, consulte la sección</p>
+<p>Solución de problemas comunes</p>
+<p>para conocer las alternativas de diagnóstico y corrección.</p>
+<p>La mayoría de estos cortes son señales de ignición tradicionales, solo pocos modelos conocidos se trabaja con un corte al BCM de un cable positivo.</p>
+<p>Corte de ignición de BCM Toyota Tacoma</p>
+<p>Corte de ignición de BCM Buick Evision</p>
+<p>Territory Hibrido</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5.4 Bloqueo de arranque</button>
+<div class="panel" id="m7-pdf-8">
+<div class="text-block">
+<p>6.5.4 Bloqueo de arranque</p>
+<p>Este método no apaga el vehículo mientras está en marcha, pero</p>
+<p>impide un nuevo arranque una vez que</p>
+<p>el motor ha sido apagado</p>
+<p>. Se recomienda en</p>
+<p>vehículos que no utilizan un sistema tradicional de apagado mediante el switch de encendido, como algunos autobuses, camiones pesados y camiones antiguos que utilizan motores diesel cummins En estos vehículos, el apagado puede realizarse mediante un cable mecánico conectado al cilindro de encendido. El procedimiento consiste en identificar, en el cilindro de encendido, una de las siguientes líneas:</p>
+<p class="pdf-source-list">•</p>
+<p>Alimentación positiva del switch de encendido.</p>
+<p class="pdf-source-list">•</p>
+<p>Línea de START (arranque).</p>
+<p>Cualquiera de estas líneas puede utilizarse para impedir el arranque. La elección dependerá de la configuración eléctrica del vehículo.</p>
+<p>Configuración del relay</p>
+<p>Cuando el corte se realiza sobre la línea de START,</p>
+<p>se</p>
+<p>recomienda</p>
+<p>mantener</p>
+<p>independientes las alimentaciones de los pines</p>
+<p>85 y 86</p>
+<p>de la bobina del relay, sin realizar un</p>
+<p>puente entre 30 y 85. Cuando el corte se realiza sobre la alimentación positiva del switch de encendido, puede utilizarse un puente entre</p>
+<p>30 y 85</p>
+<p>,</p>
+<p>conectando al pin 30 la alimentación positiva que llega al switch de encendido y al</p>
+<p>87a</p>
+<p>el</p>
+<p>conductor que continúa hacia el cilindro de encendido.</p>
+<p>En esta configuración, también puede derivarse del conductor conectado al</p>
+<p>87a</p>
+<p>la alimentación</p>
+<p>positiva del GPS, siempre que el circuito y la capacidad de carga lo permitan.</p>
+<h4>Nota importante:</h4>
+<p>Si el corte se realiza sobre el positivo constante, extreme las precauciones, ya</p>
+<p>que se está interviniendo una línea permanentemente energizada. Se recomienda conectar primero el pin 87a al conductor que continúa hacia el cilindro del switch de encendido y, posteriormente, conectar el conductor de alimentación al pin 30. Esto reduce el riesgo de picos de voltajes durante la instalación.</p>
+<p>I. Corte a ignición</p>
+<p>Corte de ignición en motocicletas</p>
+<p>El corte de ignición en motocicletas sigue un procedimiento similar al utilizado en automóviles. Primero, consulte el diagrama de la caja de fusibles para identificar el</p>
+<p>fusible o relay de ignición</p>
+<p>.</p>
+<p>En motocicletas que cuentan con caja de fusibles, esta suele ubicarse</p>
+<p>debajo del asiento</p>
+<p>, especialmente en</p>
+<p>modelos de cilindrada media, aproximadamente entre</p>
+<p>200 cc y 300 cc</p>
+<p>.</p>
+<p>Una vez identificado el circuito, el corte puede realizarse siguiendo el mismo procedimiento y las mismas precauciones descritas para los vehículos, verificando previamente el comportamiento de la línea antes de intervenirla.</p>
+<p>Sin embargo, no todas las motocicletas cuentan con un fusible dedicado a la ignición. En estos casos, puede utilizarse el</p>
+<p>botón de apagado (Kill Switch)</p>
+<p>para identificar la línea que controla el apagado del</p>
+<p>motor, especialmente en motocicletas de baja y media cilindrada sin caja de fusibles.</p>
+<p>1.</p>
+<p>Identifique el mando derecho del manubrio</p>
+<p>Verifique que cuente con un botón de apagado (Kill</p>
+<p>Switch).</p>
+<p>2.</p>
+<p>Acceda al cableado del botón</p>
+<p>Desarme cuidadosamente el mando</p>
+<p>para acceder a los conductores que llegan al botón de apagado.</p>
+<p>3.</p>
+<p>Identifique los conductores</p>
+<p>Con el probador de línea, compruebe</p>
+<p>cada conductor mientras la llave se encuentra en posición</p>
+<p>ON</p>
+<p>:</p>
+<p>a.</p>
+<p>Cable de entrada al botón:</p>
+<p>proviene del switch de encendido y</p>
+<p>mantiene el voltaje cuando se acciona el Kill Switch.</p>
+<p>b.</p>
+<p>Cable de salida del botón:</p>
+<p>pierde la señal cuando se activa el Kill</p>
+<p>Switch. Este es el conductor que debe localizarse en el arnés principal de la motocicleta. Generalmente continúa hacia el</p>
+<p>CDI o la ECU</p>
+<p>, por</p>
+<p>lo que puede interceptarse en un punto accesible del arnés.</p>
+<p>En la imagen se observa cómo el cable identificado como salida del botón de apagado fue localizado en el arnés principal de la motocicleta, durante su recorrido hacia la computadora. Esto permitió realizar el corte en una zona más accesible y segura para trabajar.</p>
+<p>Debe tenerse en cuenta que pueden existir varios cables con el mismo color e incluso con un comportamiento similar. Por ello, además de comprobar su función, es importante verificar el</p>
+<p>calibre y el recorrido del conductor</p>
+<p>para evitar</p>
+<p>cortes innecesarios.</p>
+<h4>Consideraciones</h4>
+<p class="pdf-source-list">•</p>
+<p>No todas las motocicletas cuentan con un botón de apagado en el manubrio, por lo que este método no siempre será aplicable.</p>
+<p class="pdf-source-list">•</p>
+<p>También puede utilizarse en motocicletas de</p>
+<p>alta cilindrada</p>
+<p>;</p>
+<p>sin embargo, el principal desafío suele ser el acceso al cableado debido a la cantidad de componentes que deben desmontarse.</p>
+<p class="pdf-source-list">•</p>
+<p>Según el modelo, puede ser necesario retirar el</p>
+<p>tanque de</p>
+<p>combustible, paneles laterales y los asientos del conductor y pasajero</p>
+<p>para acceder al arnés.</p>
+<p class="pdf-source-list">•</p>
+<p>Cuando sea posible, se recomienda priorizar la identificación del</p>
+<p>fusible o relay de ignición en la caja de fusibles</p>
+<p>, antes de</p>
+<p>recurrir al método del botón de apagado.</p>
+<p>Otros métodos de apagado</p>
+<p>Cuando los métodos anteriores no sean aplicables, pueden utilizarse otras alternativas en motocicletas con sistemas eléctricos más básicos. A continuación, se describen estos métodos y los criterios para identificar correctamente el circuito de apagado.</p>
+<h4>Nota importante:</h4>
+<p>Es importante tener en cuenta mucho cuidado al desarmar los plásticos de la moto,</p>
+<p>evitar romper seguros, perder tornillería y demás medidas de seguridad al momento de trabajar en motocicletas</p>
+<p>Escanea este código QR para ver el video</p>
+<p>Además de los métodos de apagado remoto descritos anteriormente, existen otras configuraciones menos comunes, como el</p>
+<p>corte por señal de ahogador (shock)</p>
+<p>. Este método puede</p>
+<p>encontrarse principalmente en motocicletas de configuración sencilla y, en algunos modelos, es posible identificarlo directamente en el</p>
+<p>CDI</p>
+<p>, donde pueden encontrarse tanto la señal</p>
+<p>de ignición como la señal de apagado. El</p>
+<p>corte por ignición</p>
+<p>funciona de manera similar al utilizado en</p>
+<p>vehículos con llave: se identifica la señal que controla el encendido y se interviene siguiendo el procedimiento correspondiente. Cuando el CDI no dispone de una señal de ignición identificable, puede buscarse la</p>
+<p>señal de apagado</p>
+<p>. Para ello, mantenga la</p>
+<p>motocicleta encendida y en ralentí. Utilizando un probador de línea, verifique cuidadosamente los terminales del CDI hasta identificar el conductor cuya activación provoque el apagado del motor. Una vez identificado, confirme su comportamiento antes de realizar cualquier intervención.</p>
+<p>Este tipo de apagado funciona aplicando una señal negativa al conductor que controla la detención del motor. Sin embargo,</p>
+<p>no se</p>
+<p>recomienda conectar directamente la salida de apagado del GPS a este circuito</p>
+<p>, ya que una</p>
+<p>activación accidental o una interferencia podría provocar que la motocicleta se apague durante la marcha, poniendo en riesgo al conductor. Para reducir este riesgo, se recomienda utilizar un</p>
+<p>relay como activador</p>
+<p>, de modo que la salida del</p>
+<p>GPS controle el relay y este genere la señal de apagado correspondiente. Consulte la imagen para ver la configuración recomendada.</p>
+<p>Como señal de origen para este apagado, se recomienda utilizar directamente el</p>
+<p>borne negativo de la</p>
+<p>batería de la motocicleta</p>
+<p>, ya que proporciona una referencia negativa estable y sin resistencia</p>
+<p>significativa.</p>
+<p>II. Corte a bomba de combustible</p>
+<p>En motocicletas con sistema</p>
+<p>EFI</p>
+<p>, especialmente en modelos de alta cilindrada, también es posible</p>
+<p>realizar el apagado mediante el corte de la bomba de combustible. El procedimiento es similar al utilizado en vehículos, identificando primero la línea de alimentación de la bomba. Este método se recomienda como alternativa cuando no es posible identificar el circuito de ignición o cuando el diagrama de fusibles de la motocicleta no incluye un fusible o relay específico de ignición.</p>
+<p>Señal al ahogador Italika DM150</p>
+<p>Cable del borne negativo de la batería</p>
+<p>Cable del CDI que recibe la señal de apagado</p>
+<p>tradicional utilizada para el corte de ignición</p>
+<p>. Se debe utilizar</p>
+<p>una conexión a tierra confiable y una alimentación positiva constante adecuada para la operación del relay. Para realizar la intervención, se recomienda cortar la</p>
+<p>línea de</p>
+<p>alimentación que llega al fusible</p>
+<p>, en lugar de la línea que sale</p>
+<p>de este. De esta manera, se reduce el riesgo de afectar otros circuitos eléctricos de la motocicleta.</p>
+<p>III. Corte a la alimentación de la bobina de alta</p>
+<p>Este método se utiliza principalmente en motocicletas de</p>
+<p>muy baja cilindrada</p>
+<p>y consiste en interrumpir la señal</p>
+<p>que el</p>
+<p>CDI</p>
+<p>envía a la bobina de alta para generar la</p>
+<p>chispa en la bujía. Debe realizarse con especial precaución, ya que algunas motocicletas utilizan</p>
+<p>corriente alterna (AC)</p>
+<p>en este</p>
+<p>circuito en lugar de corriente directa (DC). Además, la señal no es constante, sino que varía en frecuencia según las revoluciones del motor. Para este tipo de intervención se recomienda utilizar una configuración de relay con la alimentación de la bobina (</p>
+<p>pines 85 y 86</p>
+<p>) independiente del circuito</p>
+<p>intervenido. El corte puede realizarse en cualquier punto accesible del conductor que conecta el CDI con la bobina, desde su conector hasta la propia bobina.</p>
+<p>En la imagen se observa el punto donde se realizó el corte, interceptando la línea de alimentación de la bobina, indicada con la línea naranja intermitente.</p>
+<p>Configuración de Relay Recomendada.</p>
+<p>Cable que va a la bobina de alta</p>
+<p>Cable que va al CDI</p>
+<h4>Nota importante:</h4>
+<p>Las motocicletas de dos tiempos</p>
+<p>para motocross no cuentan, por lo general, con un sistema eléctrico de corriente directa compatible con este tipo de instalación. Por ello,</p>
+<p>no se</p>
+<p>recomienda instalar el GPS en estos modelos</p>
+<p>. En</p>
+<p>estos casos, el cliente deberá contratar el servicio de</p>
+<p>GPS Móvil</p>
+<p>.</p>
+<p>Configuración de relay recomendado.</p>
+</div>
+</div>
+<button class="accordion" type="button">6.5.5 Apagado Remoto en Motocicletas</button>
+<div class="panel" id="m7-pdf-9">
+<div class="text-block">
 
-       <figure class="img-container m7-source-figure"><img src="../assets/images/ford-territory-2025-fusilera-fisica.png" alt="Fotografía física de la caja de fusibles y relés del Ford Territory 2025, con señalamiento original." loading="lazy" decoding="async"><figcaption>Ford Territory 2025: vista física de la caja de fusibles y relés. Corresponde a la unidad y configuración representadas.</figcaption></figure>
-<div class="procedure-steps m7-lookup-walkthrough">
-        <h5>Cómo leer este ejemplo</h5>
-        <ol>
-         <li>Revise el encabezado de la tabla y confirme que corresponde al Ford Territory 2025 y a la caja indicada; no mezcle la tabla de relés con la de fusibles.</li>
-         <li>En la tabla de relés, busque la referencia RY02 y lea su función: relé de encendido n.º 1.</li>
-         <li>En el esquema de fusibles, busque F29 y compruebe el valor indicado de 10 A y su descripción como fusible principal de encendido.</li>
-         <li>Consulte el manual del vehículo para identificar físicamente la caja bajo el capó y confirmar que la leyenda coincide con la unidad. Si hay diferencias de año, versión o motorización, no use este ejemplo.</li>
-        </ol>
-       </div>
-
-       <h4>Validación antes de intervenir</h4>
-       <ol>
-        <li>Compare la leyenda de la caja de fusibles con el diagrama eléctrico del vehículo exacto y confirme la ubicación del componente.</li>
-        <li>Verifique la función mediante métodos de medición no invasivos y herramientas adecuadas al tipo de circuito, siguiendo el procedimiento del fabricante.</li>
-        <li>En señales de bomba, considere que algunos sistemas activan la alimentación durante unos segundos, otros solo con el motor en marcha y otros mantienen módulos temporizados. Registre el comportamiento en los estados previstos por el fabricante; no aplique un patrón universal.</li>
-        <li>En circuitos de BCM o ECU, utilice instrumentos de alta impedancia y procedimientos de diagnóstico aprobados. No utilice lámparas de prueba de alto consumo ni aplique tensión a líneas de datos o comunicación.</li>
-        <li>No realice cortes exploratorios, puentes ni pruebas que puedan detener el motor o alterar sistemas de seguridad. Cualquier intervención posterior requiere autorización, compatibilidad documentada y procedimiento específico.</li>
-       </ol>
-       <h3>Señal en sistemas Push Start</h3>
-       <p>Las señales del botón pueden ser de bajo voltaje o digitales y su comportamiento varía según el vehículo. Puede existir un conductor de mando o varios, y la señal puede ser positiva o negativa. No pruebe la función aplicando tensión ni conecte directamente la salida GPS: consulte el diagrama OEM y utilice únicamente la interfaz validada para el modelo. No asuma polaridad ni función por el color del cable.</p>
-       <p>En muchos vehículos con sistema Smart Key (Push Start), el apagado remoto puede gestionarse desde el circuito del botón de encendido. Como ejemplos de identificación del equipo, la documentación de los modelos GPS GV310LAU y GV58LAU señala, respectivamente, el cable azul y el cable verde como conductores de salida de bloqueo. Confirme siempre el modelo del equipo y su esquema de conexión: estos colores no son intercambiables ni identifican por sí solos el conductor correspondiente del vehículo. El acceso al conector del botón puede requerir desmontar uno o varios paneles interiores, según el diseño del vehículo; aplique las técnicas de desmontaje y protección descritas en el módulo 5.</p>
-       <h4>Configuraciones de señal del botón</h4>
-       <p><strong>Señal única:</strong> algunos botones utilizan un solo conductor de mando, que puede responder a una señal negativa. Esta configuración aparece en distintos vehículos asiáticos y americanos, pero no debe asumirse por marca o procedencia. Identifique la función mediante el diagrama y el método de comprobación aprobado. La salida GPS solo podrá conectarse directamente cuando la polaridad, el nivel eléctrico y la compatibilidad estén confirmados.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_push_start_signal_unica.jpg" alt="Ejemplo de identificación de la señal única en el conector del botón Push Start." loading="lazy" decoding="async"><figcaption>Señal única: ejemplo visual del conductor asociado al botón de encendido.</figcaption></figure>
-       <p><strong>Señal doble:</strong> ciertos conectores incorporan dos conductores relacionados con las funciones de encendido y apagado. Si el esquema y las mediciones confirman que ambos responden a la misma señal negativa, el diseño puede requerir que la interfaz actúe sobre los dos. Si solo se considera uno, el segundo podría conservar la función de encendido. No una conductores hasta confirmar que pertenecen al mismo circuito y que la conexión está autorizada.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_push_start_signal_doble.jpeg" alt="Ejemplo de conector Push Start con dos conductores relacionados con las señales de encendido y apagado." loading="lazy" decoding="async"><figcaption>Señal doble: referencia visual del conector y sus conductores.</figcaption></figure>
-       <p><strong>Señal positiva:</strong> en algunos vehículos el botón utiliza una señal positiva para controlar el encendido o el apagado. En esos casos puede requerirse un relé de interfaz que adapte la salida negativa del GPS a la lógica positiva del vehículo. El procedimiento describe como ejemplo los modelos ZNA Rich 6 y Rich 7, cuyos botones utilizan dos conductores de señal positiva; esta referencia no debe extrapolarse a otros años o versiones.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_push_start_signal_positiva.jpeg" alt="Ejemplo de identificación de una señal positiva en el circuito del botón Push Start." loading="lazy" decoding="async"><figcaption>Señal positiva: ejemplo de identificación del conductor de mando.</figcaption></figure>
-       <p>En el ejemplo de activación positiva, la línea del botón se utiliza únicamente como señal de control del relé y no como alimentación del GPS ni de accesorios. La bobina debe alimentarse según el diagrama del relé y mantenerse independiente del contacto de potencia cuando así lo exija el esquema. El contacto de salida se conecta únicamente al conductor o conductores confirmados para la función de apagado. Verifique el diagrama impreso del relé, la polaridad y la capacidad de los circuitos antes de aplicar esta configuración.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Diagrama original de relé de interfaz para activar la señal positiva del botón Push Start." loading="lazy" decoding="async"><figcaption>Diagrama de referencia de la configuración de relé para activación positiva.</figcaption></figure>
-       <p>La señal directa no funciona en todos los vehículos Push Start. Si el botón utiliza comunicación digital, señales de bajo voltaje o una arquitectura integrada en módulos, no intervenga sus conductores como si fueran entradas convencionales. Detenga el procedimiento y utilice una interfaz aprobada para el modelo.</p>
-       <p><strong>Seguridad durante la identificación:</strong> realice las comprobaciones con el vehículo inmovilizado en un área de trabajo controlada, transmisión en posición segura y freno de estacionamiento aplicado. Nunca provoque el apagado del motor durante la circulación ni mantenga una señal de bloqueo activa mientras el vehículo pueda desplazarse.</p>
-       <figure class="img-container m7-source-figure">
-        <img src="../assets/images/m3_boton_start_stop.webp" alt="Botón de encendido Start/Stop instalado en el tablero de un vehículo." loading="lazy" decoding="async"/>
-        <figcaption>Referencia visual del botón Start/Stop. La imagen permite ubicar el mando, pero no identifica por sí sola sus conductores ni la polaridad de la señal.</figcaption>
-       </figure>
-       <h3>Estrategias de Inmovilización</h3>
-       <ul>
-        <li><strong>Corte de Ignición:</strong> Inmediato. Puede generar DTC.</li>
-        <li><strong>Corte de Bomba:</strong> Gradual y más limpio electrónicamente.</li>
-        <li><strong>Corte de Motor de Arranque:</strong> Impide un nuevo arranque después de apagar el motor; no detiene el vehículo mientras está en marcha.</li>
-       </ul>
-       <h3>Corte a la bomba de combustible</h3>
-       <p>Este método no es aplicable a muchos motores turbodiésel ni a vehículos con sistema LPG y, en algunos modelos, puede activar testigos de avería. Solo debe considerarse cuando el diagrama del fabricante y la autorización técnica confirmen su compatibilidad; no se recomienda como alternativa genérica.</p>
-       <h4>Cómo localizar el fusible o relé de la bomba</h4>
-       <p>Comience por el diagrama de la caja de fusibles del vehículo, disponible en la tapa de la fusilera o en el manual del propietario. Revise tanto la caja del habitáculo como la del compartimiento del motor, según la distribución indicada para el modelo. La protección puede aparecer como <strong>Fuel Pump Fuse</strong>, <strong>Fuel Pump</strong>, <strong>Fuel PMP</strong> o una denominación equivalente.</p>
-       
-       
-       <p>Distinga la protección tipo fusible del relé que controla la bomba. Este último puede aparecer como <strong>Fuel Pump Relay</strong>, <strong>R Fuel Pump</strong> o una referencia similar. En algunos vehículos, el circuito identificado alimenta un módulo de control de la bomba y no directamente el motor eléctrico; por ello, la etiqueta por sí sola no confirma qué conductor o componente se debe intervenir.</p>
-       <h5>Ejemplo Volvo</h5>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_volvo_fusilera_leyenda.png" alt="Caja de fusibles y relés Volvo junto a la leyenda de componentes y referencias señaladas." loading="lazy" decoding="async"><figcaption>Volvo: leyenda de fusibles y vista de la caja de relés. Confirme la correspondencia con la documentación de la unidad atendida.</figcaption></figure>
-<figure class="img-container m7-source-figure m7-volvo-distribution"><img src="../assets/images/m7_volvo_distribucion_fusibles_reles.png" alt="Tabla de distribución de fusibles y relés Volvo con referencias y ubicación de componentes." loading="lazy" decoding="async"><figcaption>Distribución de fusibles y relés Volvo: consulte la referencia y la posición de cada componente antes de identificar el circuito.</figcaption></figure>
-       <h5>Ejemplo Kia</h5>
-       En la imagen siguiente se muestra una leyenda Kia sin año ni versión identificados; se utiliza únicamente para reconocer la denominación «FUEL PUMP», no para seleccionar un fusible ni identificar un circuito en otro vehículo. <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bomba_fusible_diagrama.png" alt="Ejemplo de leyenda de fusibles Kia con la denominación FUEL PUMP; año y versión no identificados." loading="lazy" decoding="async"><figcaption>Ejemplo Kia sin año/versión identificados: permite reconocer «FUEL PUMP», pero no debe usarse como asignación para otro vehículo.</figcaption></figure>
-
-
-
-       <ol>
-        <li>Confirme marca, modelo, año, motorización y versión del vehículo antes de consultar el diagrama.</li>
-        <li>Ubique en el esquema la caja y la referencia exacta del fusible o relé; contraste la numeración con la leyenda física de la tapa.</li>
-        <li>Consulte el diagrama de cableado OEM para comprender qué módulo o carga protege el componente y dónde se encuentra su conector asociado.</li>
-        <li>Si se requiere inspeccionar la parte posterior de la fusilera, siga el procedimiento de servicio para acceder a ella; no fuerce cubiertas, conectores ni fijaciones.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bomba_fusible_parte_posterior.jpeg" alt="Vista de la parte posterior de una fusilera y sus conexiones eléctricas." loading="lazy" decoding="async"><figcaption>Acceso a la parte posterior de la fusilera para localizar las conexiones asociadas.</figcaption></figure>
-        </li><li>El recorrido del arnés puede dirigirse por el estribo del conductor o del pasajero, según el diseño del vehículo. Utilice el plano de cableado y el recorrido físico como referencias; no asuma un lado ni una ruta universal.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bomba_cableado_baic_x55.jpg" alt="Ejemplo de recorrido del arnés asociado al circuito de bomba en un BAIC X55." loading="lazy" decoding="async"><figcaption>Ejemplo de recorrido del arnés en el caso BAIC X55; no representa una ruta universal.</figcaption></figure>
-        </li><li>Una comprobación de continuidad solo puede considerarse cuando el circuito está desenergizado, el componente de protección se ha retirado conforme al procedimiento OEM y el diagrama permite identificar el punto. Nunca mida continuidad en un circuito energizado ni use pruebas exploratorias sobre conductores desconocidos.</li>
-       </ol>
-       <p>Si no dispone del diagrama exacto, si la leyenda no coincide con la numeración o si la caja utiliza un módulo electrónico intermedio, detenga la identificación y solicite documentación técnica. No seleccione el conductor por color o calibre ni continúe con una intervención basada únicamente en una prueba de tensión.</p>
-       <p>La interrupción de la alimentación de la bomba no apaga el motor de forma inmediata. En la consideración general del corte, el motor puede continuar funcionando entre 30 segundos y 4 minutos, según el vehículo. En el caso descrito para el corte mediante el relé de la bomba, el tiempo habitual indicado es de 30 segundos a 3 minutos; ambos intervalos son orientativos y dependen del modelo y las condiciones de funcionamiento. Algunos modelos pueden mostrar el testigo de avería del motor, EPC <img class="m7-inline-indicator" src="../assets/images/EPC_CHECK.png" alt="Indicador EPC" loading="lazy" decoding="async"> o mensajes del sistema de potencia. Al restablecer la conexión y volver a arrancar, estas alertas suelen desaparecer, aunque algunos códigos pueden quedar almacenados y requerir lectura o eliminación mediante el procedimiento de diagnóstico autorizado. El intervalo es orientativo, no una garantía; nunca active el corte mientras el vehículo esté en movimiento.</p>
-       <h4>Comportamientos de alimentación de la bomba</h4>
-       <p>Se pueden encontrar tres comportamientos que ayudan a interpretar el diagrama y la medición, pero no sustituyen la documentación OEM ni constituyen un patrón universal:</p>
-       <ul>
-        <li><strong>Bomba tradicional:</strong> con el motor en marcha, la línea mantiene un voltaje constante y, al apagarlo, puede perder la alimentación inmediatamente. Al colocar la llave en IGN o activar ese modo en un sistema Smart Key sin pisar el freno ni el embrague, algunos vehículos energizan la línea durante unos segundos y después la desactivan. Si se repite la selección de IGN sin arrancar el motor, la línea puede no volver a activarse hasta que el vehículo se ponga nuevamente en marcha. Confirme este comportamiento con el diagrama y la especificación del modelo.
-       <div class="video-embed-block">
-         <h4>Video: bomba de combustible — método tradicional</h4>
-         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/gukqmK_ywoU?list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=6" title="Video: bomba de combustible — método tradicional" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-         </div>
-         <p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=gukqmK_ywoU&amp;list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=6" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-        </div>
-        </li><li><strong>Alimentación tipo ignición:</strong> la línea permanece energizada mientras el motor está en marcha y pierde el voltaje al apagarlo. Durante el arranque puede presentar una ligera caída de tensión, pero no debería interrumpirse ni parpadear. Al seleccionar IGN sin arrancar el motor, puede permanecer sin voltaje y energizarse nuevamente solo cuando el motor arranque. Confirme siempre el comportamiento con el diagrama y la especificación del vehículo.
-       <div class="video-embed-block">
-         <h4>Video: bomba de combustible — método tipo ignición</h4>
-         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/Cn7qpCiL9WU" title="Video: bomba de combustible — método tipo ignición" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-         </div>
-         <p>Si el reproductor no carga, <a href="https://youtu.be/Cn7qpCiL9WU?si=B57HKXcJMvaLt-jK" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-        </div>
-        </li><li><strong>Alimentación temporizada:</strong> ciertos módulos mantienen activa la alimentación durante un periodo después de apagar o bloquear el vehículo y pueden reactivarla al desbloquearlo. No se debe interpretar esa permanencia como una línea de ignición convencional ni aplicar tiempos fijos a todos los modelos.
-       <div class="video-embed-block">
-         <h4>Video: alimentación temporizada de la bomba</h4>
-         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/qtF-RcteLsk?list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=2" title="Video: alimentación temporizada de la bomba" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-         </div>
-         <p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=qtF-RcteLsk&amp;list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=2" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-        </div>
-       </li></ul>
-       <p>Para comprobar una alimentación temporizada, registre primero qué conductores mantienen voltaje después de apagar el vehículo. Con las puertas cerradas y el sistema bloqueado, espere entre 2 y 3 minutos para permitir que los módulos entren en reposo y vuelva a medir.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bloqueo_seguros_iconos.png" alt="Conjunto original de iconos que representa distintos estados de cierre y apertura de los seguros." loading="lazy" decoding="async"><figcaption>Iconografía de cierre y apertura de seguros utilizada en el procedimiento.</figcaption></figure>
-       <p> Si necesita trabajar con una puerta abierta, el procedimiento original contempla accionar manualmente el pestillo con un destornillador para simular el cierre; no fuerce el mecanismo y restablezca el pestillo a su posición normal antes de cerrar la puerta. Después, desbloquee el vehículo y compruebe qué conductor recupera la alimentación.</p>
-       <p> Este tiempo corresponde al procedimiento de comprobación descrito y no debe extrapolarse como temporización universal.</p>
-       <p>Si las lecturas no coinciden con el comportamiento documentado, si varios circuitos comparten la protección o si la alimentación depende de un módulo electrónico, no se debe inferir el conductor por color ni continuar con una prueba exploratoria. Registre la discrepancia y solicite el diagrama de servicio y la validación técnica correspondientes.</p>
-       <!-- Iconos en línea: Check Engine y EPC acompañan la mención del testigo; Lock y Unlock acompañan la mención de los botones. No son figuras ni llevan pie. -->
-       <p>En algunos vehículos, el indicador EPC puede aparecer junto al testigo de avería del motor <img class="m7-inline-indicator" src="../assets/images/m7_testigo_motor.webp" alt="Check Engine" loading="lazy" decoding="async">: <img class="m7-inline-indicator" src="../assets/images/EPC_CHECK.png" alt="Indicador EPC" loading="lazy" decoding="async">.</p>
-       <h3>Corte de ignición</h3>
-       <p>El circuito de ignición puede alimentar o controlar varios sistemas electrónicos. Una intervención no validada puede generar fallas o afectar funciones del vehículo. No seleccionar conductores ni puntos de corte sin diagrama específico y aprobación técnica.</p>
-       <p>Cuando la intervención se realiza mediante el fusible de ignición, algunos vehículos pueden mantener activos otros sistemas después de detener el motor. Esto puede dificultar confirmar cuándo el vehículo está completamente apagado, especialmente en modelos modernos y silenciosos; también pueden aparecer testigos o códigos de falla. No confunda la detención del motor con la desenergización total del vehículo. Consulte el diagrama específico y siga el procedimiento autorizado antes de intervenir.</p>
-       <p>Cuando el esquema identifique un relé dedicado, valore el circuito de mando de la bobina solo si el procedimiento OEM lo permite. Un fusible puede alimentar varios módulos y un relé puede controlar varias funciones; no elija el punto por la leyenda únicamente ni asuma numeración 85/86, polaridad o carga.</p>
-
-       <h4>Ubicación del conductor y del punto de corte</h4>
-       <p>Una vez identificado el conductor de ignición, realice el corte a una distancia mínima de 20 cm del conector más cercano. Esta separación facilita la instalación y reduce el riesgo de dañar el arnés original.</p>
-       <p>Si el punto de corte no es accesible, siga el recorrido del arnés hasta localizar el mismo conductor en otra sección del vehículo. Entre las ubicaciones posibles se encuentran la parte posterior de la fusilera de cabina, detrás del clúster de instrumentos, detrás del radio o detrás del módulo de control del aire acondicionado.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_corte_ignicion_ubicacion_arnes_parte_iv.png" alt="Vista del arnés y la zona de conexiones detrás del tablero, junto a la fusilera del vehículo." loading="lazy" decoding="async"/><figcaption>Ejemplo de ubicación del punto de trabajo en el arnés detrás del tablero; la disposición cambia según el vehículo.</figcaption></figure>
-       <div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon1.png" alt="" loading="lazy" decoding="async"><div><p><strong>Precaución:</strong> Cuando el procedimiento autorizado requiera interrumpir un conductor, mantenga separados y aislados ambos extremos para evitar el contacto con el chasis u otros circuitos. Si se confirma que el conductor no corresponde a la función buscada, suspenda la intervención y restablezca la continuidad mediante un conector o terminal aprobado, siguiendo el procedimiento de servicio del vehículo.</p></div></div>
-       <p>Después de separar y aislar los extremos, identifique cada uno mediante el diagrama eléctrico OEM y un instrumento de medición compatible, siguiendo el procedimiento aprobado para el vehículo. No determine la función de cada extremo por su color o posición, ni aplique una asignación de terminales de relé que no corresponda al esquema exacto.</p>
-       <figure class="img-container m7-source-figure">
-        <img src="../assets/images/m7_identificacion_extremos_probador_linea_parte_iv.png" alt="Ejemplo visual de un probador de línea aplicado a un conductor del arnés para realizar una comprobación." loading="lazy" decoding="async">
-        <figcaption>Referencia visual de comprobación con probador de línea. La imagen no identifica por sí sola la función ni el extremo del conductor; utilice el diagrama OEM y un instrumento compatible con el circuito y el procedimiento autorizado.</figcaption>
-       </figure>
-       <h5>Ejemplo documentado: Ford Escape 2013–2019 con llave</h5>
-       <p>En este modelo, el conductor de ignición puede localizarse desde el switch de encendido, detrás del módulo de control del clima o en la fusilera ubicada detrás de la guantera. Estas ubicaciones corresponden al ejemplo representado y no deben extrapolarse a otras versiones o años.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_ford_escape_2013_2019_ubicaciones_ignicion.png" alt="Diagrama de un Ford Escape 2013–2019 con tres ubicaciones señaladas para localizar el arnés de ignición." loading="lazy" decoding="async"/><figcaption>Ford Escape 2013–2019 con llave: referencia de las ubicaciones del switch, módulo de control del clima y fusilera detrás de la guantera.</figcaption></figure>
-
-       <h4>Cómo reconocer el fusible o relé de ignición</h4>
-       <p>En la leyenda pueden aparecer referencias como IG1, IG2, IGN1, Ignition Fuse o Ignition Relay. Consulte tanto la fusilera del habitáculo como la del compartimiento del motor, porque la distribución puede separar las protecciones y los relés. Compare la referencia del esquema con la numeración física y confirme en el diagrama qué circuito alimenta; una etiqueta «IGN» por sí sola no demuestra que sea la línea adecuada para una intervención.</p>
-       <p>En el ejemplo del Ford Territory 2025: la tabla identifica RY02 como relé de encendido n.º 1 y el esquema de la caja bajo el capó identifica F29 de 10 A como fusible principal de encendido. Estos datos no deben trasladarse a otro año, versión, motorización ni fabricante. Si la numeración o la descripción no coincide con el manual de la unidad, detenga la identificación y obtenga la documentación correcta.</p>
-       
-       <p><strong>Relé frente a fusible:</strong> el procedimiento propone evaluar el relé cuando el circuito y el procedimiento del fabricante lo permitan, ya que el fusible puede proteger varias cargas y su interrupción no necesariamente detiene todos los sistemas. Esta comparación es orientativa: no autoriza a intervenir la bobina, sus terminales ni el circuito de potencia sin confirmar el esquema, la polaridad, la función y la aprobación técnica del modelo.</p>
-       
-
-<h4>Consideraciones sobre la bobina del relé de ignición</h4>
-       <p>El relé de ignición puede controlar varios sistemas electrónicos y manejar una corriente importante en sus contactos de potencia. Cuando el diagrama y el procedimiento del fabricante lo permitan, se puede evaluar el circuito de mando de la bobina como alternativa a interrumpir directamente el circuito de potencia, ya que normalmente trabaja con una corriente menor. Esta elección depende de la arquitectura y no debe aplicarse como regla universal.</p>
-       <p>La bobina utiliza dos terminales, identificados habitualmente como 85 y 86. En algunas configuraciones, uno recibe alimentación positiva y el otro es controlado por una señal negativa; en otras, la alimentación positiva puede ser constante y no corresponder a una señal de ignición. Por ello, compruebe el comportamiento de ambos terminales con el instrumento adecuado y contraste los resultados con el diagrama del vehículo antes de seleccionar el punto de intervención.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_ignicion_bobina_diagrama.png" alt="Diagrama original de relé de ignición que ilustra la alimentación de la bobina y el circuito de mando." loading="lazy" decoding="async"><figcaption>Diagrama de referencia del circuito de mando de la bobina del relé de ignición.</figcaption></figure>
-       <p>Cuando el esquema y las mediciones confirmen que la bobina recibe una señal positiva de mando en el terminal correspondiente, puede evaluarse la configuración convencional del relé de interfaz. Si el mando se realiza por negativo, la interfaz debe ser compatible con esa lógica. No asuma que 85 o 86 tienen una polaridad fija en todos los relés o vehículos; revise el diagrama impreso del componente y la documentación del fabricante.</p>
-       
-       <h5>Ejemplo documentado: Ford Territory híbrido</h5>
-       <p>Cuando el punto de intervención se encuentra detrás de la fusilera, el acceso puede requerir desmontarla siguiendo el procedimiento de servicio del vehículo, sin forzar conectores ni fijaciones. En el ejemplo Ford Territory híbrido, la intervención ilustrada se realizó sobre el conductor negativo que alimenta la bobina del relé IG1. Esta referencia corresponde únicamente al caso representado: confirme modelo, año, versión, motorización, diagrama y polaridad antes de considerar cualquier intervención.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_ford_territory_hibrido_bobina_corte.png" alt="Ejemplo de intervención sobre el conductor negativo de la bobina del relé IG1 en un Ford Territory híbrido." loading="lazy" decoding="async"><figcaption>Ford Territory híbrido: ejemplo documentado de intervención sobre el negativo de la bobina IG1; no extrapolar a otras variantes.</figcaption></figure>
-       <h4>Señales gestionadas por BCM</h4>
-       <p>En algunos modelos la ignición o el cierre centralizado se gestionan mediante el BCM. No confunda una señal de control específica con la alimentación general del módulo: interrumpir su alimentación puede afectar múltiples funciones de carrocería y generar fallas. No se recomienda cortar la alimentación del BCM como método genérico. Solo se podrá evaluar una señal de control concreta si el diagrama OEM del modelo exacto la identifica, la intervención está autorizada y se utiliza una interfaz compatible. En la mayoría de los casos, el apagado se realiza sobre una señal de ignición convencional; solo en algunos modelos se contempla una intervención sobre una alimentación positiva del BCM. Esta última opción requiere identificar exactamente el circuito y no debe confundirse con la alimentación general del módulo. Como referencias de casos particulares se incluyen Toyota Tacoma y Buick Envision con intervención en BCM, así como Ford Territory híbrido con intervención en el terminal negativo de la bobina del relé de ignición. Estos ejemplos no representan asignaciones universales: confirme año, versión, motorización y diagrama antes de considerar cualquier procedimiento. Nunca aplique tensión ni use lámpara de prueba en CAN/LIN u otras líneas de comunicación.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bcm_toyota_tacoma.jpg" alt="Ejemplo visual de intervención en BCM de una Toyota Tacoma, según el caso documentado." loading="lazy" decoding="async"><figcaption>Toyota Tacoma: ejemplo de caso BCM. No constituye una asignación universal.</figcaption></figure>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bcm_buick_envision.jpg" alt="Ejemplo visual de intervención en BCM de un Buick Envision, según el caso documentado." loading="lazy" decoding="async"><figcaption>Buick Envision: ejemplo de caso BCM. Verifique la variante y el diagrama OEM.</figcaption></figure>
-       <h3>Bloqueo de arranque</h3>
-       <p>Este método impide un nuevo arranque después de que el motor se ha apagado; no detiene el vehículo mientras está en marcha. Solo debe evaluarse en modelos donde exista un procedimiento aprobado y nunca debe utilizarse para detener un vehículo en movimiento.</p>
-       <p>Este tipo de solución puede encontrarse en algunos autobuses, camiones pesados y vehículos diésel antiguos, incluidos ciertos modelos con motores Cummins, cuyo apagado se realiza mediante un cable mecánico vinculado al sistema de encendido. Esta referencia no autoriza a intervenir dicho cable sin un procedimiento específico y comprobado para el modelo.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bloqueo_arranque_cable_mecanico.png" alt="Ejemplo de cable mecánico relacionado con el apagado en un sistema de encendido." loading="lazy" decoding="async"><figcaption>Referencia visual del cable mecánico en un caso de bloqueo de arranque; no extrapolar.</figcaption></figure>
-       <p>Es importante diferenciar dos posibles referencias del sistema: la alimentación positiva del switch de encendido y la señal de START. No son equivalentes y su función cambia según la arquitectura del vehículo. La elección entre ellas debe basarse en el diagrama OEM y en un procedimiento aprobado para el modelo exacto; esta descripción no constituye una asignación de terminales ni una instrucción de conexión.</p>
-       <h4>Configuraciones de relé descritas para el bloqueo de arranque</h4>
-       <p>Cuando el punto de intervención confirmado es la línea de START, la configuración descrita mantiene independientes las alimentaciones de la bobina del relé (85 y 86), sin realizar un puente entre 30 y 85. Esta disposición solo corresponde al esquema específico que la contempla; confirme la función de cada terminal y el diagrama del relé antes de utilizarla.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_bloqueo_arranque_rele_start.png" alt="Diagrama original de relé para el caso de bloqueo de arranque mediante señal START." loading="lazy" decoding="async"><figcaption>Configuración ilustrada para el caso de START; confirmar siempre el diagrama del vehículo y del relé.</figcaption></figure>
-       <p>Cuando el punto confirmado es la alimentación positiva del switch de encendido, el esquema descrito contempla un puente entre 30 y 85, con el positivo que llega al switch en el punto 30 y el conductor que continúa hacia el cilindro de encendido en 87a. En esa misma configuración puede evaluarse derivar la alimentación positiva del GPS desde el conductor conectado a 87a, únicamente si el circuito y su capacidad de carga lo permiten.</p>
-       <p><strong>Precaución:</strong> si se interviene un positivo constante, la línea permanece energizada. El procedimiento descrito indica conectar primero el conductor de 87a hacia el cilindro del switch y después la alimentación al terminal 30, para reducir el riesgo de picos de tensión durante la instalación. Aplique esta secuencia solo cuando coincida con el diagrama exacto del vehículo y del relé; no la extrapole a otros circuitos ni a otras variantes.</p>
-       <!-- Triángulo rojo: advertencia. Triángulo amarillo: nota importante. -->
-       <h3>Motocicletas</h3>
-       <p>Los sistemas pueden utilizar circuitos de ignición, botón de apagado (Kill Switch), señal de ahogador (Shock) o gestión electrónica EFI. La arquitectura cambia entre modelos; no aplicar conexiones genéricas. Consultar el diagrama exacto y validar el método antes de intervenir.</p>
-       <div class="warning-box"><img class="warning-icon" src="../assets/images/m7_advertencia_circuito.png" alt="" loading="lazy" decoding="async"><div><p><strong>Advertencia:</strong> La configuración eléctrica de las motocicletas varía entre modelos.</p></div></div>
-       <h4>Localización de fusibles y relés</h4>
-       <p>Cuando la motocicleta dispone de caja de fusibles, su ubicación debe confirmarse en el manual del modelo. En algunas unidades puede encontrarse debajo del asiento, pero no es una ubicación universal. Esta disposición puede encontrarse en ciertas motocicletas de cilindrada media (aproximadamente 200–300 cc); debe verificarse siempre en la documentación correspondiente. No todas las motocicletas cuentan con un fusible o relé dedicado a la ignición.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_ignicion_fusilera.png" alt="Ejemplo de caja de fusibles y circuito de ignición de una motocicleta." loading="lazy" decoding="async"><figcaption>Ejemplo de ubicación y distribución de fusibles en una motocicleta; confirme el modelo.</figcaption></figure>
-       <ul>
-        <li><strong>Botón de apagado (Kill Switch):</strong> cuando no existe un fusible dedicado a la ignición, el mando del manillar puede formar parte del circuito de apagado. El conjunto del mando derecho y sus conductores de entrada/salida se ilustran como referencia, pero la función debe confirmarse mediante el diagrama del modelo. No se deben probar conductores aplicando señales que puedan apagar el motor ni identificar conexiones por color.
-         <ol>
-          <li>Localice el mando derecho del manillar y confirme que dispone de un interruptor de apagado.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_kill_switch_mando.png" alt="Vista del mando derecho de una motocicleta con el interruptor Kill Switch." loading="lazy" decoding="async"><figcaption>Mando derecho y Kill Switch del ejemplo documentado.</figcaption></figure>
-          </li><li>Consulte el procedimiento de servicio para acceder al cableado del mando sin dañar pestañas, conectores ni el arnés.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_kill_switch_cables.png" alt="Identificación de los conductores de entrada y salida del botón Kill Switch." loading="lazy" decoding="async"><figcaption>Conductores de entrada y salida del botón en el ejemplo documentado.</figcaption></figure>
-          </li><li>Con la llave en ON y el motor apagado, mida los conductores con un instrumento adecuado y de alta impedancia, siguiendo el esquema. No perfore el aislamiento ni aplique tensión a los cables.</li>
-          <li>En la configuración descrita, el conductor de entrada procede del switch de encendido y conserva su alimentación al accionar el Kill Switch; el conductor de salida pierde la señal cuando el botón se activa.</li>
-          <li>Localice el conductor de salida en el arnés principal y confirme su recorrido hacia el CDI o la ECU mediante el diagrama. Verifique también el calibre y el trayecto: pueden existir cables del mismo color con funciones distintas.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_kill_switch_arnes.png" alt="Ejemplo de localización del conductor de salida del Kill Switch en una Yamaha WR155." loading="lazy" decoding="async"><figcaption>Ejemplo de localización del conductor de salida del botón de apagado en Yamaha WR155; verifique función y calibre en la versión atendida.</figcaption></figure>
-          </li><li>Confirme el comportamiento antes de cualquier intervención. Si la señal no coincide con el diagrama o requiere una prueba que pueda detener el motor, suspenda el procedimiento y solicite el método específico del fabricante.</li>
-         </ol>
-        <div class="video-embed-block">
-         <h4>Video: ejemplo Yamaha WR155 — método de apagado</h4>
-         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/IfSSr1jprfs" title="Video: ejemplo Yamaha WR155 — método de apagado" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-         </div>
-         <p>Si el reproductor no carga, <a href="https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-        </div>
-        </li>
-        <li><strong>Señal de ahogador (Shock):</strong> en algunas motocicletas de configuración sencilla, la señal de apagado puede estar relacionada con el circuito que llega al CDI. Su ubicación y comportamiento varían; no se debe identificar por color ni intervenir sin el diagrama correspondiente.
-         <p>Cuando el CDI no dispone de una señal de ignición identificable, el procedimiento descrito contempla localizar la señal de apagado y comprobar su función con el método específico del fabricante. Algunas configuraciones utilizan una señal negativa para detener el motor. Esta comprobación puede apagar la motocicleta; por ello, no debe realizarse en circulación ni mediante pruebas exploratorias sobre terminales desconocidos. Solo se permite en un entorno de taller controlado, con la motocicleta inmovilizada y el procedimiento de diagnóstico aprobado para ese modelo.</p>
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_moto_cdi_senal_apagado.jpg" alt="Ejemplo de identificación de la señal de apagado en el CDI, con el conductor del caso señalado." loading="lazy" decoding="async"><figcaption>Ejemplo de señal al ahogador (Shock) en Italika DM150; el cable y el conector corresponden únicamente al caso representado.</figcaption></figure>
-         <p>No conecte directamente la salida de apagado del GPS a esta señal: una activación accidental o una interferencia podría detener el motor durante la marcha. Utilice un relé de interfaz cuando el diseño lo requiera, de forma que la salida GPS controle la interfaz y esta genere la señal compatible. La configuración del relé debe corresponder al diagrama exacto del CDI y del dispositivo GPS.</p>
-         <p>En algunas motocicletas, el circuito entre el CDI y la bobina de alta puede transportar una señal de corriente alterna (AC) en forma de pulsos, cuya frecuencia varía con las revoluciones del motor. No lo trate como una alimentación DC constante ni utilice un relé o una interfaz genéricos: confirme el tipo de señal y la compatibilidad de la interfaz mediante la documentación de servicio del modelo exacto.</p>
-       <figure class="img-container m7-source-figure">
-        <img src="../assets/images/m7_moto_rele_sin_corte.png" alt="Diagrama de relé para la señal de ignición y apagado del GPS; la configuración ilustrada indica que no es necesario cortar el cable señalado." loading="lazy" decoding="async">
-        <figcaption>Ejemplo de conexión de relé para la configuración ilustrada. El diagrama indica que no es necesario cortar el cable señalado; confirme las conexiones con el esquema de la motocicleta atendida.</figcaption>
-       </figure>
-
-       <figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Diagrama original de relé de interfaz utilizado como referencia de señal de apagado." loading="lazy" decoding="async"><figcaption>Diagrama de relé de interfaz asociado al método de apagado descrito; confirme la lógica del circuito.</figcaption></figure>
-         <figure class="img-container m7-source-figure">
-          <img src="../assets/images/moto_rele_pulso_negativo.webp" alt="Diagrama de relé de interfaz para generar una señal negativa de apagado en una motocicleta." loading="lazy" decoding="async"/>
-          <figcaption>Ejemplo de relé de interfaz para una señal negativa de apagado. La asignación de terminales depende del esquema de la motocicleta y del relé utilizado.</figcaption>
-         </figure>
-         <p>En esta configuración específica de pulso negativo, el terminal 87a no se utiliza y no es necesario cortar el conductor original del sistema de apagado. La salida del GPS debe accionar el relé de interfaz para aislar ambos circuitos y reducir el riesgo de corrientes de retorno que puedan provocar apagados intempestivos. La referencia negativa debe tomarse de un punto de masa confiable; el esquema de esta configuración recomienda el borne negativo de la batería. Confirme la polaridad, la función de cada terminal y la compatibilidad del relé con el diagrama exacto de la motocicleta y del dispositivo GPS.</p>
-        </li>
-        
-
-<li><strong>Sistema EFI:</strong> en determinadas motocicletas de mayor cilindrada puede existir una alternativa de apagado mediante la alimentación de la bomba de combustible, especialmente cuando el diagrama no muestra un circuito dedicado de ignición aplicable. Solo debe considerarse si el esquema específico y la autorización técnica confirman su compatibilidad; el comportamiento puede variar entre modelos. Como ejemplo estrictamente documental, el procedimiento muestra la fusilera de una Honda Africa Twin 2022 con la referencia «FUEL PUMP» de 10 A. Ese valor corresponde únicamente al ejemplo identificado y no debe trasladarse a otras motocicletas.
-       <figure class="img-container m7-source-figure"><img src="../assets/images/honda-africa-twin-2022-fusible-bomba-combustible.webp" alt="Caja de fusibles Honda Africa Twin 2022 con FUEL PUMP de 10 A señalado." loading="lazy" decoding="async"><figcaption>Honda Africa Twin 2022: la fusilera identifica FUEL PUMP de 10 A; referencia exclusiva de este modelo y año.</figcaption></figure><p>Para interpretar esta referencia, localice en el diagrama OEM de la Honda Africa Twin 2022 la leyenda FUEL PUMP, confirme la posición correspondiente en la caja y coteje el valor de 10 A con la tapa o el manual. La imagen permite reconocer la etiqueta; no sustituye el diagrama de la versión exacta ni autoriza a retirar, puentear o modificar el circuito.</p>
-</li>
-        <li><strong>Relé de interfaz:</strong> cuando la salida del GPS no sea compatible directamente con la señal de apagado, debe utilizarse una interfaz mediante relé correctamente dimensionado y configurado. Consulte los criterios de selección y conexión del módulo 4.</li>
-       </ul>
-       <h4>Italika Z125 — corte a la bobina de alta</h4>
-<p>Este método se utiliza principalmente en motocicletas de muy baja cilindrada y consiste en interrumpir la señal que el CDI envía a la bobina de alta para generar la chispa en la bujía. Debe realizarse con especial precaución: algunas motocicletas utilizan corriente alterna (AC) en este circuito, y la señal no es constante, sino que varía en frecuencia según las revoluciones del motor. Para esta intervención, la alimentación de la bobina del relé (pines 85 y 86) debe ser independiente del circuito intervenido. El corte puede realizarse en cualquier punto accesible del conductor que conecta el CDI con la bobina, desde su conector hasta la propia bobina.</p>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_italika_z125_bobina_alta.png" alt="Composición Italika Z125 con la ubicación de la bobina de alta, el conductor CDI–bobina y el punto de corte señalado." loading="lazy" decoding="async"><figcaption>Italika Z125: ubicación de la bobina de alta y detalle del conductor que la conecta con el CDI; la línea naranja discontinua señala el punto de intervención.</figcaption></figure>
-<figure class="img-container m7-source-figure"><img src="../assets/images/m7_rele_ignicion_bobina_diagrama.png" alt="Diagrama de la configuración de relé recomendada para el corte de la bobina de alta." loading="lazy" decoding="async"><figcaption>Configuración de relé recomendada. Confirme la alimentación de la bobina (85 y 86), la polaridad y la función de cada terminal en el esquema de la motocicleta.</figcaption></figure>
-<div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon.png" alt="" loading="lazy" decoding="async"/><div><p><strong>Nota importante:</strong> las motocicletas de dos tiempos para motocross no cuentan, por lo general, con un sistema eléctrico de corriente directa compatible con este tipo de instalación. No se recomienda instalar el GPS en estos modelos; en esos casos, el cliente debe contratar el servicio de GPS Móvil.</p></div></div>
-       <p>En motocicletas de alta cilindrada, el acceso al arnés puede requerir retirar el tanque de combustible, paneles laterales y los asientos del conductor y pasajero. Siempre que sea posible, priorice la identificación del fusible o relé de ignición antes de recurrir al circuito del Kill Switch. No todas las motocicletas disponen de este botón y el método no es aplicable a todos los modelos.</p>
-       <div class="video-embed-block">
-         <h4>Video: métodos de apagado en motocicletas</h4>
-         <div class="video-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/IfSSr1jprfs" title="Video: métodos de apagado en motocicletas" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-         </div>
-         <p>Si el reproductor no carga, <a href="https://youtu.be/IfSSr1jprfs?si=5DtpX2IAdShgsib6" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p>
-        </div>
-       <p>El acceso puede requerir retirar el asiento, paneles laterales o el tanque, según el diseño de la motocicleta. Antes de desmontar, consulte el procedimiento de servicio, proteja las superficies y conserve clips y tornillería; no fuerce las cubiertas ni altere el arnés original. En sistemas EFI, no suponga que la caja de fusibles contiene una protección independiente para la bomba.</p>
-       <h3>Condiciones para detener la intervención</h3>
-       <ul>
-        <li>No realizar el corte si no existe un diagrama eléctrico fiable y correspondiente al modelo.</li>
-        <li>Detener el trabajo si no se puede identificar inequívocamente la función del circuito o si puede afectar sistemas de seguridad.</li>
-        <li>Si no existe un método autorizado o hay dudas técnicas, no intervenir y escalar al responsable técnico.</li>
-       </ul>
-       <p>Para vehículos especiales o configuraciones no convencionales, consultar la evaluación de factibilidad del Módulo 9 antes de decidir cualquier método.</p>
-      </div>
-     </div>
-    </section>
+</div>
+</div>
    </main>
    <footer>
     <p>
