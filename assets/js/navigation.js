@@ -619,3 +619,47 @@ document.addEventListener("DOMContentLoaded", () => {
     searchStatus.textContent = "La búsqueda no está disponible porque no se pudo cargar el índice.";
   });
 });
+
+/* Visor de imágenes del manual: la imagen original se solicita al abrir. */
+document.addEventListener("DOMContentLoaded", () => {
+  if (typeof HTMLDialogElement === "undefined") return;
+  const dialog = document.createElement("dialog");
+  dialog.className = "manual-lightbox";
+  dialog.setAttribute("aria-label", "Visor de imagen");
+  dialog.innerHTML = '<div class="manual-lightbox-inner"><button type="button" class="manual-lightbox-close" aria-label="Cerrar visor">×</button><img alt=""><p class="manual-lightbox-caption"></p></div>';
+  document.body.append(dialog);
+  const image = dialog.querySelector("img");
+  const caption = dialog.querySelector("p");
+  const close = dialog.querySelector("button");
+  let previous;
+  const open = source => {
+    previous = source;
+    image.src = source.currentSrc || source.src;
+    image.alt = source.alt || "Imagen del manual";
+    caption.textContent = source.closest("figure")?.querySelector("figcaption")?.textContent.trim() || source.alt || "";
+    dialog.showModal();
+    close.focus();
+  };
+  const eligible = img => img instanceof HTMLImageElement && !img.closest(".manual-lightbox, a, button, [role='button']") && !img.matches(".manual-logo, .portal-toc-icon");
+  document.querySelectorAll("img").forEach(img => {
+    if (!eligible(img)) return;
+    img.classList.add("manual-zoomable");
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", "Ampliar imagen: " + (img.alt || "imagen del manual"));
+  });
+  document.addEventListener("click", event => {
+    if (event.target instanceof HTMLImageElement && eligible(event.target)) open(event.target);
+    if (event.target === dialog) dialog.close();
+  });
+  document.addEventListener("keydown", event => {
+    if ((event.key === "Enter" || event.key === " ") && eligible(event.target)) {
+      event.preventDefault(); open(event.target);
+    }
+  });
+  close.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("close", () => {
+    image.removeAttribute("src");
+    previous?.focus({preventScroll:true});
+  });
+});
