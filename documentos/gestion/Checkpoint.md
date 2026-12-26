@@ -632,3 +632,12 @@
 - M8 cotejado contra PDF págs. 109–115: contenidos de diagnóstico, fallas de instalación, causas externas y cierre presentes. El apartado de análisis de batería/consumo amplía la fuente y se conserva.
 - No se añadieron imágenes nuevas ni capturas de página. QA visual de navegador sigue pendiente.
 - Siguiente tarea: cotejar M9 §§9.4–9.5 contra PDF págs. 104–108 y registrar/implementar solo diferencias demostrables.
+
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (cotejo M9, 2026-12-26)
+- M9 §9.4 cotejado con PDF págs. 104–107: localización, identificación, retiro, restauración, pruebas, registro, evidencia, notificación y cierre cubiertos.
+- M9 §9.5 cotejado con PDF pág. 108: reactivación, evaluación de unidad vigente/descontinuada, reprogramación/reemplazo y verificación cubiertos.
+- Se mantienen los controles adicionales de seguridad y privacidad del manual web. No se detectaron figuras individuales faltantes ni se añadieron imágenes.
+- M7 §7.2.3 tiene nueva composición texto/imagen responsiva. M8 cotejado con PDF págs. 109–115. M1–M5 sin cambios.
+- QA visual real de escritorio/móvil sigue pendiente; no se declara aprobado sin navegador verificable.
+- Próximo paso: QA integral de M6–M9, revisión de enlaces y recursos, y cierre de auditoría de migración.
