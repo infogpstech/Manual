@@ -641,3 +641,26 @@
 - M7 §7.2.3 tiene nueva composición texto/imagen responsiva. M8 cotejado con PDF págs. 109–115. M1–M5 sin cambios.
 - QA visual real de escritorio/móvil sigue pendiente; no se declara aprobado sin navegador verificable.
 - Próximo paso: QA integral de M6–M9, revisión de enlaces y recursos, y cierre de auditoría de migración.
+
+
+## Checkpoint — cierre de cotejo detallado M7 §§7.1–7.6 (2026-12-26)
+
+- **Repositorio:** `infogpstech/Manual`
+- **Rama:** `redesign/manual-ux-2026-11-30`
+- **HEAD confirmado al iniciar:** `3eb183124f3371e358f14f562abe001c727aa516` (commit `docs: log M9 PDF comparison`). Rama `main` observada en `cc2891420a52ec2418c6bebdba11a972cd7735f4`; no modificada.
+- **M1–M5:** fuera de alcance; no modificados.
+- **M7:** cotejo detallado de págs. 56–93 terminado. No se encontraron omisiones sustantivas que justifiquen modificar código.
+  - Pág. 56: botón de pánico en M5.
+  - Págs. 57–60: identificación de señales y corte en M7 §§7.2.3, 7.3–7.5; relés remiten a M5 §5.1.7.
+  - Págs. 61–76: métodos de apagado/bloqueo y motocicletas en M7 §7.5; lista de modelos restringidos en M9 §9.3.
+  - Pág. 77: terminales/remachado en M5.
+  - Págs. 78–83: alimentación, IGN independiente y apertura en M7 §§7.2.1–7.2.3.
+  - Págs. 84–90: periféricos en M7 §7.6.
+  - Págs. 91–93: requisitos y pruebas en M7 §7.7.
+- **Diferencias intencionales:** no se reproducen cortes exploratorios con motor en marcha; no se fuerza el reposo desconectando sensores o pestillos; no se universalizan tiempos de espera ni fusibles de 10 A o más. Se conserva el criterio OEM, la medición no invasiva y la protección conforme a la unidad/conductor.
+- **M7 HTML SHA:** `8cedee97bd975af3033c454f04ae9ee4992a4f15`. 58 referencias de imagen (53 únicas), todas resuelven en el repositorio; IDs únicos, etiquetas balanceadas y enlaces a M5/M6 verificados.
+- **M8:** cotejo previo con PDF págs. 109–115 registrado.
+- **M9:** cotejo previo de §§9.4–9.5 con PDF págs. 104–108 registrado.
+- **Imágenes:** no se añadieron capturas ni sustitutos. El PDF está disponible en base64 (SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`), pero no se pudo materializar localmente para extraer objetos incrustados.
+- **QA visual:** escritorio/móvil pendiente; no declarar render aprobado.
+- **Siguiente tarea exacta:** ejecutar QA estático integral de M6–M9 (rutas, enlaces locales, IDs, etiquetas y reglas CSS responsivas). Después, realizar QA visual real cuando exista navegador verificable. No repetir los cotejos M7/M8/M9 ya registrados.
