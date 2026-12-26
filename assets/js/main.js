@@ -126,6 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Keep the original fragment if it is not valid URI encoding.
     }
     activeAccordion = accordionForTarget(document.getElementById(id));
+    if (activeAccordion) setAccordionOpen(activeAccordion, true);
     scrollIntentAt = Number.NEGATIVE_INFINITY;
   };
 
