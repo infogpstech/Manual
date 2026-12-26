@@ -71,3 +71,14 @@ Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, docu
 - No se identificaron figuras individuales nuevas que deban extraerse del PDF a partir de la conversión de consulta. No se insertaron capturas de página completa.
 - QA visual real en navegador: pendiente.
 - Próximo cotejo: M9 §§9.4–9.5 frente a PDF págs. 104–108.
+
+
+## Cotejo M9 — PDF págs. 104–108 (2026-12-26)
+
+- M9 §9.4, desinstalación, cubre los temas de las páginas 104–107: localizar GPS y accesorios, consultar registros y evidencia anterior, identificar conexiones, retirar accesorios, restaurar circuitos, solicitar apoyo, verificar funcionamiento, documentar la Orden de Trabajo, resguardar fotografías, notificar a Monitoreo y cerrar el trabajo.
+- M9 §9.5, reactivación, cubre la página 108: confirmar servicio, localizar y evaluar unidad, distinguir unidad descontinuada/vigente, priorizar REC, autorizar reprogramación o reemplazo, verificar funciones y actualizar documentación.
+- La versión web añade controles de seguridad y privacidad compatibles con el proceso: no publicar IMEI/SIM ni fotografías identificables y no intervenir circuitos que no puedan identificarse/restaurarse con certeza.
+- No se detectaron figuras independientes faltantes en la conversión HTML de estas páginas. No se agregaron imágenes.
+- Resultado: cobertura textual confirmada; sin cambios de M9 requeridos por este cotejo.
+- QA visual navegador de escritorio y móvil: pendiente.
+- Próximo paso: QA integral M6–M9 y cierre de la fase de migración con verificación de rutas, recursos y presentación responsiva.
