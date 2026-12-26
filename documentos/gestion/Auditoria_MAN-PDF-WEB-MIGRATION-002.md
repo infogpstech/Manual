@@ -82,3 +82,43 @@ Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, docu
 - Resultado: cobertura textual confirmada; sin cambios de M9 requeridos por este cotejo.
 - QA visual navegador de escritorio y móvil: pendiente.
 - Próximo paso: QA integral M6–M9 y cierre de la fase de migración con verificación de rutas, recursos y presentación responsiva.
+
+
+## Auditoría complementaria — cotejo final M7 §§7.1–7.6 (PDF págs. 56–93)
+
+**Fecha:** 2026-12-26  
+**Rama:** `redesign/manual-ux-2026-11-30`  
+**HEAD de entrada:** `3eb183124f3371e358f14f562abe001c727aa516`  
+**Archivo revisado:** `modulos/modulo7.html` (blob `8cedee97bd975af3033c454f04ae9ee4992a4f15`).
+
+### Hallazgo global
+No se detectan omisiones sustantivas que requieran modificar M7 §§7.1–7.6. La cobertura está distribuida entre M5, M7, M9 y el cierre M7 §7.7 según la estructura temática del manual. No se modifica el código por ausencia de un hallazgo ejecutable.
+
+### Matriz de hallazgos y destino
+1. **PDF pág. 56 — botón de pánico:** corresponde a M5. Duplicarlo en M7 sería una repetición. Sin cambio.
+2. **PDF págs. 57–60 — identificación de señales y corte tradicional:** positivo, ACC, IGN y START se desarrollan en M7 §§7.2.3, 7.3 y 7.4; los criterios de apagado están en §7.5. M7 §7.1 remite a M5 §5.1.7 para configuración de relés. Sin omisión.
+3. **PDF págs. 61–76 — métodos de apagado, Push Start, bomba, BCM, bloqueo de arranque y motocicletas:** los métodos y sus condiciones están en M7 §7.5. Los modelos con restricción específica se mantienen en M9 §9.3, evitando duplicación. Sin cambio.
+4. **PDF pág. 77 — terminales de unión/remachado:** corresponde a M5. Sin duplicación.
+5. **PDF págs. 78–79 — alimentación positiva constante:** M7 §7.2.1 incluye selección de fuente, capacidad del circuito y protección. Diferencia: no reproduce el valor genérico «10 A o superior»; aplica la especificación del fabricante y la capacidad del conductor para no sobredimensionar la protección. Diferencia intencional.
+6. **PDF págs. 80–83 — señal IGN independiente y apertura de seguros:** M7 §§7.2.2–7.2.3 cubren la independencia de IGN y la verificación de apertura con el vehículo apagado/encendido. Diferencia: no recomienda desconectar sensores ni forzar mecánicamente pestillos para simular reposo; exige el procedimiento OEM. Diferencia intencional.
+7. **PDF págs. 84–90 — periféricos:** M7 §7.6 cubre antena GNSS, micrófono, parlante, buzzer, sensor de temperatura y sensor de nivel de combustible, con restricciones de compatibilidad y consulta de documentación. Sin omisión sustantiva.
+8. **PDF págs. 91–93 — normas y pruebas finales:** contenido integrado en M7 §7.7. Sin duplicación.
+
+### Diferencias de seguridad verificadas
+- El borrador propone cortes de prueba con el motor en marcha para identificar conductores. La versión web exige diagrama eléctrico y métodos de medición no invasivos y prohíbe cortes exploratorios y pruebas que puedan detener el motor.
+- El borrador propone simular el cierre de puertas mediante manipulación/desconexión de sensores o pestillos. La versión web remite al modo de servicio o procedimiento del fabricante.
+- Los tiempos de reposo no se fijan como regla universal; se aplica el tiempo indicado por el fabricante.
+- El fusible no se fija en 10 A o más como regla universal; se selecciona conforme a la unidad y al conductor.
+- La relación de modelos restringidos permanece en M9 §9.3.
+
+### QA estático y recursos
+- 58 referencias de imagen, 53 rutas locales únicas; todas existen en el árbol de `assets/images`.
+- IDs únicos; etiquetas comprobadas sin desbalance; anclas internas válidas.
+- Enlaces a M5 §5.1.7 y M6 §6.6: archivo y ancla verificados.
+- No se agregaron imágenes, capturas de página completa ni sustitutos. No se hizo modificación de código en esta pasada.
+- No se alteraron M1–M5 ni la rama `main`.
+
+### Limitaciones y pendientes
+- PDF original recuperado en base64, SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`; no se pudo materializar en el entorno local para extraer y revisar objetos de imagen incrustados. No se declara extracción nueva.
+- QA visual real de escritorio/móvil no ejecutado; pendiente de navegador verificable.
+- Próximo paso: QA estático integral M6–M9 y, cuando esté disponible, QA visual real. M8 y M9 ya cuentan con cotejos registrados; no repetir esos análisis salvo que QA encuentre un problema concreto.
