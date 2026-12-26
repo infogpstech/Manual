@@ -38,3 +38,5 @@ Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, docu
 - QA visual real de escritorio/móvil: pendiente. No se declara aprobado el render hasta probarlo en navegador.
 - Commits de M7: `f8daf2d5d5ce82ed1ce48c637a193b30b21aec36` (integración) y `3dc86aa272c00f655b8c88ae4222965856a80576` (enlace a M6).
 - Siguiente revisión: cotejar M7 §§7.1–7.6 con PDF págs. 56–93; después cotejar M8 págs. 109–115 y M9 págs. 104–108.
+
+- Ajuste de checklist posterior a la primera validación: se añadió la comprobación de encendido e indicadores de estado del GPS según la ficha técnica del modelo. Commit M7: `af9dddc3b3534e0b53edf368330c1d2f49646a09`.
