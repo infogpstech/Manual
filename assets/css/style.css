@@ -2379,3 +2379,10 @@ img.manual-zoomable:focus-visible { outline: 3px solid var(--primary, #2878cc); 
 .manual-viewer-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border:1px solid white;border-radius:50%;background:#222;color:white;font-size:30px;cursor:pointer}
 body.manual-viewer-open{overflow:hidden}
 img.manual-zoomable{cursor:zoom-in;touch-action:manipulation}
+
+/* MAN-M6-DESMONTAJE-001 — fotografías individuales extraídas de las secuencias fuente */
+.m6-photo-sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px;width:100%;margin:18px 0}
+.m6-photo-sequence figure{min-width:0;margin:0;text-align:center}
+.m6-photo-sequence img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;margin:0 auto}
+.m6-photo-sequence figcaption{margin:6px 0 0;font-size:.82rem;line-height:1.35;color:var(--muted)}
+@media(max-width:640px){.m6-photo-sequence{grid-template-columns:minmax(0,1fr);max-width:520px;margin:16px auto}}
