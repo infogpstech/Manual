@@ -25,3 +25,16 @@ No se dispone de navegador real en esta ejecución. El QA visual de escritorio y
 
 ## Siguiente paso
 Integrar en M7 el bloque de requisitos, pruebas manuales, puesta en marcha, documentación, coordinación con Central de Monitoreo, protección del arnés y checklist final, tomando PDF págs. 91–103. M6 §6.6 se utilizará como referencia para reinstalación, evitando duplicar ese contenido.
+
+
+## Implementación inicial — M7 §7.7 (2026-12-26)
+- Fuente cotejada: PDF págs. 91–103 mediante la conversión HTML `manual.html` y las páginas `manual091.png`–`manual103.png`.
+- Integrado en `modulos/modulo7.html` el acordeón 7.7 «Verificación, pruebas y cierre de la instalación», con subapartados para requisitos en norma, pruebas manuales, puesta en marcha, Orden de Trabajo y fotografías Tracklink/ControlCar, pruebas con Central de Monitoreo, protección del arnés y checklist/aceptación.
+- Se integraron los criterios de las páginas 91–93 y 94–99 y 101–103. La página 100 se resuelve mediante referencia a M6 §6.6, que ya contiene reinstalación y limpieza; no se duplica el procedimiento.
+- Prueba de bloqueo/inmovilización redactada con el vehículo detenido y en lugar seguro; se prohíbe ejecutarla en movimiento. La ubicación física se contrasta con la reportada en plataforma.
+- Páginas 91–103 de la conversión contienen únicamente la imagen de fondo de página completa por página; no se identificaron figuras independientes para insertar en este bloque. No se añadieron capturas de página como imágenes web.
+- PDF base64 accesible por GitHub: SHA `2fb4f9e24421a53108803d5e1a4c140c560a8def`, longitud devuelta 18,920,663 caracteres. No fue posible pasar ese contenido desde el conector al entorno local de extracción de imágenes en esta sesión.
+- QA estático M7: siete acordeones; IDs únicos; etiquetas HTML balanceadas; enlace de M7 a `modulo6.html#m6-reinstalacion-limpieza` presente. No se modificó CSS ni JavaScript.
+- QA visual real de escritorio/móvil: pendiente. No se declara aprobado el render hasta probarlo en navegador.
+- Commits de M7: `f8daf2d5d5ce82ed1ce48c637a193b30b21aec36` (integración) y `3dc86aa272c00f655b8c88ae4222965856a80576` (enlace a M6).
+- Siguiente revisión: cotejar M7 §§7.1–7.6 con PDF págs. 56–93; después cotejar M8 págs. 109–115 y M9 págs. 104–108.
