@@ -1168,3 +1168,15 @@
 - Resultado: QA estático sin errores bloqueantes detectados. No equivale a validación visual ni prueba funcional en navegador.
 - QA visual real escritorio/móvil sigue pendiente; no se dispone de navegador verificable en esta ejecución.
 - Siguiente paso: cuando haya navegador, revisar render y legibilidad de M6–M9 en escritorio y móvil; después cerrar la fase visual. No repetir el cotejo textual M7/M8/M9 ya documentado salvo que aparezca un hallazgo concreto.
+
+
+## Implementación de detalles faltantes — M7 (2026-12-26)
+- `modulos/modulo7.html` se actualizó para cerrar tres detalles operativos detectados durante el cotejo:
+  1. En §7.2.1 se añadió el método de comprobación de alimentación positiva constante con multímetro digital en V DC, referencia a masa verificada y repetición de la medición tras el tiempo de reposo especificado por el fabricante.
+  2. En §7.2.1 se añadió referencia a M5 §5.3 (Empalmes) para realizar la derivación tipo T sin duplicar el procedimiento.
+  3. En §7.2.3 se añadió la indicación de acceso al conector del interruptor de encendido con enlaces a M6 §6.4 (desmontaje) y §6.5 (precauciones), sin duplicar instrucciones de desmontaje.
+- SHA del archivo actualizado: `b51a6123c696a684d4ee1f79f57cf4dee7ca44f2`.
+- Respaldo temporal exclusivo de `modulo7.html`: commit `0afe6a2f3bf7a71ad8d2528e94c80412a1a8fd58`; comparación posterior confirmó que el respaldo coincidía exactamente con el archivo anterior y que el diff contenía solo los tres cambios previstos. Respaldo eliminado después de la comparación; commit de limpieza `017cc33740050709c4ffeb546626d8a398ab6031`.
+- QA estático posterior: M6–M9 sin rutas locales faltantes, imágenes inexistentes, IDs duplicados, etiquetas desbalanceadas ni anclas internas rotas. Los tres destinos nuevos (M5 §5.3, M6 §§6.4–6.5) están presentes. CSS balanceado; el contenedor específico de M7 no entra en el selector automático de `image-layout.js`.
+- M1–M5 no se modificaron; solo se añadieron enlaces desde M7. No se modificó `main`.
+- QA visual real en navegador sigue pendiente.
