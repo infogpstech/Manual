@@ -1,3 +1,6 @@
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 (ajuste de verificación)
+- M7 §7.7: checklist final ampliado con la comprobación del encendido e indicadores de estado del GPS según la ficha técnica del modelo.
+- Commit: `af9dddc3b3534e0b53edf368330c1d2f49646a09`.
 ## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 (implementación inicial)
 - `modulos/modulo7.html`: añadido 7.7 «Verificación, pruebas y cierre de la instalación» con requisitos en norma, pruebas manuales, puesta en marcha, Orden de Trabajo, evidencias diferenciadas Tracklink/ControlCar, coordinación con Central de Monitoreo, protección del arnés y checklist de aceptación.
 - Se enlaza la reinstalación a M6 §6.6 para evitar duplicar el procedimiento. La prueba de inmovilización se limita al vehículo detenido; la ubicación física se compara con el reporte de plataforma.
