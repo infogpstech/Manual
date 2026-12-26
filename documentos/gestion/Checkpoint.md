@@ -622,3 +622,13 @@
 - Archivos de gestión actualizados: plan y auditoría MAN-PDF-WEB-MIGRATION-002. Commits de esta actualización se consignan en el changelog.
 - Pendiente: concluir cotejo detallado M7 §§7.1–7.6; cotejar M8 págs. 109–115 y M9 págs. 104–108; QA visual real en escritorio y móvil.
 - Próximo punto: continuar el cotejo detallado de M7, modificando solo omisiones demostrables y aplicando la composición responsiva por figura.
+
+
+## Continuidad — MAN-PDF-WEB-MIGRATION-002 (avance M7/M8, 2026-12-26)
+- Rama: redesign/manual-ux-2026-11-30. Rama protegida sin modificaciones; M1–M5 sin modificaciones.
+- M7 §§7.1–7.6 cotejados preliminarmente contra PDF págs. 56–93. Pág. 56 (botón de pánico) y pág. 77 (terminales de unión/remachado) corresponden a contenidos ya cubiertos en M5; no duplicar. El cierre págs. 91–93 permanece en M7 §7.7.
+- M7 §7.2.3 ahora presenta el listado de señales junto a la fotografía del conjunto del interruptor en escritorio; en móvil el bloque se apila y la imagen ocupa el ancho del contenido.
+- M7 validación estática: HTML balanceado, IDs únicos y CSS responsivo presente. Commits de esta modificación: HTML fc973e0f268940bea65840181a7c0c03e04b34de; CSS abd8e4f0d491655890163d5017f58d9d3deed74c.
+- M8 cotejado contra PDF págs. 109–115: contenidos de diagnóstico, fallas de instalación, causas externas y cierre presentes. El apartado de análisis de batería/consumo amplía la fuente y se conserva.
+- No se añadieron imágenes nuevas ni capturas de página. QA visual de navegador sigue pendiente.
+- Siguiente tarea: cotejar M9 §§9.4–9.5 contra PDF págs. 104–108 y registrar/implementar solo diferencias demostrables.
