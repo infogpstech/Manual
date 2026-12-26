@@ -69,6 +69,18 @@ Los módulos 10–12 son material complementario existente (casos por marca y do
 - Registrar página, objeto fuente, nombre nuevo, dimensiones, posición de escritorio y comportamiento móvil.
 - Si el binario del PDF no puede procesarse, no simular la extracción: usar la conversión HTML solo como fuente de consulta, probar el acceso binario por GitHub en base64 y el procesamiento local de un archivo materializado. Si esos caminos no están disponibles, registrar los objetos/páginas pendientes y continuar con el contenido textual y los recursos ya existentes.
 
+## 5. Criterio de composición de imágenes según los módulos 1–5
+
+La composición de los módulos nuevos debe seguir los patrones ya utilizados en M1–M5, seleccionando el formato según la función de cada figura y no aplicando un único tamaño a todas:
+
+- **Ancho completo:** diagramas eléctricos, esquemas con texto pequeño, vistas generales, fotografías de ubicación o secuencias que necesiten detalle. Centrar la figura y permitir que utilice el ancho disponible del contenido.
+- **Imagen junto al texto:** fotografías o ilustraciones que expliquen un párrafo o paso concreto. En escritorio pueden flotar a la izquierda o derecha o integrarse en una composición de columnas, conservando el orden de lectura y sin separar la imagen de su explicación.
+- **Parejas y secuencias:** usar rejillas o filas de dos columnas cuando las imágenes sean comparables o formen una secuencia directa. Mantener el orden y las proporciones; no forzar dos columnas si los detalles dejan de ser legibles.
+- **Móvil:** apilar texto e imagen cuando la columna resulte estrecha. Las figuras podrán ocupar el 100 % del ancho disponible cuando lo necesiten; las parejas podrán pasar a una columna o conservar dos columnas solo si siguen siendo claras. No permitir scroll horizontal de la página, deformación, recorte de información ni texto comprimido.
+- **Jerarquía:** mantener cada figura inmediatamente después del texto que la introduce o junto al paso que ilustra. Los títulos permanecen encima de la composición correspondiente; las leyendas identifican el caso y sus límites.
+- **Implementación:** reutilizar patrones/clases existentes cuando encajen; crear clases específicas y reutilizables solo si hace falta. Mantener CSS en assets/css/style.css; no añadir estilos inline ni JavaScript en HTML.
+- **Control de calidad:** antes de mover o dimensionar una figura, revisar su contenido real, proporción, legibilidad y relación con el texto. No asumir que todas las imágenes de una sección deben tener la misma altura o ancho.
+
 ## 5. Diferencias entre escritorio y móvil
 
 - Escritorio: mantener el flujo de lectura con imágenes al lado del párrafo o paso correspondiente, parejas o secuencias en columnas cuando el original lo justifique y figuras centradas cuando necesiten mayor detalle.
