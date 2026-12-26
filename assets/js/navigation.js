@@ -583,7 +583,6 @@ document.addEventListener("DOMContentLoaded", () => {
         entry.list.appendChild(item);
       });
       if (number === currentModule && location.hash) {
-        navigateToHash(true);
         updateActiveLink();
       }
       return result;
