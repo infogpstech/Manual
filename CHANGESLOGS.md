@@ -1146,3 +1146,13 @@
 - M9 §9.5 cotejado con PDF pág. 108; se confirma cobertura de reactivación, evaluación de unidad, reprogramación/reemplazo y verificación.
 - Se conservan los controles de seguridad y privacidad incorporados en la versión web. No se identificaron imágenes individuales faltantes; no se agregaron figuras.
 - QA visual real en navegador escritorio/móvil pendiente. Siguiente fase: QA integral M6–M9 y revisión de enlaces/recursos.
+
+
+## 2026-12-26 — MAN-PDF-WEB-MIGRATION-002 · Cotejo detallado final M7 §§7.1–7.6
+- Se completó el cotejo de PDF págs. 56–93 con M7 §§7.1–7.6 y la estructura temática de M5/M9.
+- Pág. 56 (botón de pánico) y pág. 77 (terminales de unión/remachado) corresponden a M5; págs. 75–76 (modelos con restricción de bloqueo) se mantienen en M9 §9.3; págs. 91–93 están integradas en M7 §7.7.
+- El resto de las páginas del tramo tiene cobertura en M7: identificación de señales, métodos de apagado, motocicletas y periféricos. No se detectaron omisiones sustantivas que requieran cambios de código.
+- Se registran como diferencias deliberadas: medición no invasiva en lugar de cortes exploratorios con motor en marcha; procedimiento OEM en lugar de forzar pestillos/desconectar sensores; selección de tiempos y fusibles según especificación, no valores universales.
+- QA estático M7: 58 referencias de imagen (53 únicas), todas existentes; IDs únicos; etiquetas balanceadas; anclas y enlaces a M5/M6 verificados.
+- No se modificó M7 ni M1–M5; no se agregaron imágenes sustitutas ni capturas de página completa. Extracción de objetos incrustados del PDF no materializada localmente; QA visual de navegador pendiente.
+- Siguiente tarea: QA estático integral M6–M9 y QA visual real cuando haya navegador verificable.
