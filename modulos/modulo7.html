@@ -102,23 +102,49 @@ En la mayoría de los vehículos, esta función se activa al aplicar una señal 
 <h4>A. Señal Única</h4>
 <p>Este es el comportamiento más común en vehículos asiáticos y en algunos modelos americanos. El botón de encendido dispone de un único conductor que recibe la señal de activación. Al conectar directamente la salida de apagado del GPS (el mismo conductor que normalmente se conecta al</p>
 <p>pin 86 del relay ) y emitir una señal negativa constante , el vehículo se apaga. Mientras el dispositivo GPS mantenga esa señal negativa, el sistema de encendido permanecerá bloqueado, impidiendo que el vehículo pueda volver a encenderse hasta que la señal de apagado sea desactivada.</p>
-<p>Cómo identificarlo</p>
-<p>Con el vehículo encendido, acceda al conector del botón de encendido. Conecte la pinza del probador de línea a un punto de masa del chasis y pruebe cada conductor aplicando una señal negativa de forma controlada. El conductor que provoque el apagado del vehículo será el cable que deberá utilizarse para la función de apagado remoto.</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_push_start_signal_unica.jpg" alt="Conector de botón de encendido con señal única." loading="lazy" decoding="async"/></figure>
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<p><strong>Cómo identificarlo</strong></p>
+<p>
+Con el vehículo encendido, acceda al conector del botón de encendido. Conecte la pinza del probador de línea a un punto de masa del chasis y pruebe cada conductor aplicando una señal negativa de forma controlada. El conductor que provoque el apagado del vehículo será el cable que deberá utilizarse para la función de apagado remoto.
+</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_p61_corte-conductor.jpg" alt="Sistema de Push to start" loading="lazy" decoding="async"/></figure>
+</div>
 <h4>B. Señal Doble</h4>
 <p>En algunos modelos, el conector del botón de encendido dispone de más de un conductor para las funciones de encendido y apagado. En estos casos, si se comprueba que ambos conductores responden a una señal negativa , el cable de apagado del GPS deberá empalmarse a cada uno de ellos para garantizar el funcionamiento del apagado remoto. Esta condición se verifica probando individualmente cada conductor del conector del botón de encendido.</p>
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_push_start_signal_doble.jpeg" alt="Conector de botón de encendido con dos conductores de señal." loading="lazy" decoding="async"/></figure>
-<h4>Nota: En esta configuración es necesario conectar el cable de apagado del GPS a ambos conductores. Si solo se empalma uno de ellos, el vehículo podrá volver a encender utilizando el segundo conductor que continúa recibiendo la señal de encendido.</h4>
+<div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon.png" alt="" loading="lazy" decoding="async"/><div><strong>Importante:</strong><p><br>En esta configuración es necesario conectar el cable de apagado del GPS a ambos conductores. Si solo se empalma uno de ellos, el vehículo podrá volver a encender utilizando el segundo conductor que continúa recibiendo la señal de encendido.</p></div></div>
+
 <h4>C. Señal positiva</h4>
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
 <p>En algunos vehículos, el conductor o los conductores del botón de encendido reciben una señal positiva para controlar las funciones de encendido y apagado. En estos casos, es necesario utilizar un relay como conmutador para convertir la salida negativa del GPS en una señal positiva compatible con el sistema del vehículo. El procedimiento consiste en identificar la línea positiva que alimenta el botón de encendido y utilizarla para generar, mediante el relay, la señal que se enviará al conductor o conductores de apagado. Un ejemplo de esta configuración se encuentra en los modelos</p>
-<p>ZNA Rich 6 y Rich 7 , donde el botón de encendido utiliza dos conductores con señal positiva. Nota: La línea positiva del botón de encendido debe utilizarse únicamente como señal de control para el relay. No debe emplearse como alimentación del dispositivo GPS ni de otros accesorios, ya que podría provocar un funcionamiento incorrecto, sobrecarga del circuito de encendido o daños en el sistema eléctrico del vehículo.</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_push_start_signal_positiva.jpeg" alt="Configuración de botón de encendido con señal positiva." loading="lazy" decoding="async"/></figure>
-<p>Para esta configuración, la bobina del relay ( pines 85 y 86 ) debe alimentarse de forma independiente al pin 30 . El pin 30 se conectará al conductor que suministra la señal positiva del botón de encendido, mientras que el pin 87 (contacto normalmente abierto) se conectará al conductor o conductores que reciben la señal de apagado. Cuando el GPS active el relay, el contacto entre los pines</p>
-<p>30 y 87 permitirá que la señal positiva llegue a la línea de apagado del botón de encendido, ejecutando la función de apagado remoto. Esta configuración la llamaremos</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Conexión del relé para adaptar una señal negativa a una salida positiva." loading="lazy" decoding="async"/></figure>
-<p>Activador Positivo Es importante entender que este método no siempre funciona en todos los vehículos de encendido de push-botton, por eso se presentan algunas alternativas a demás de este método.
+<p>ZNA Rich 6 y Rich 7 , donde el botón de encendido utiliza dos conductores con señal positiva.</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_p62_detalle-conector-boton.jpg" alt="Sistema de Push to start" loading="lazy" decoding="async"/></figure>
+</div>
+</div>
+
+<div class="warning-box">
+   <img class="warning-icon" src="../assets/images/warning_icon.png" alt="" loading="lazy" decoding="async"/>
+<div>
+      <strong>Importante:</strong>
+      <p>
+         La línea positiva del botón de encendido debe utilizarse únicamente como señal de control para el relay. No debe emplearse como alimentación del dispositivo GPS ni de otros accesorios, ya que podría provocar un funcionamiento incorrecto, sobrecarga del circuito de encendido o daños en el sistema eléctrico del vehículo.
+      </p>
+</div>
+</div>
+
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<p>
+Para esta configuración, la bobina del relay ( pines 85 y 86 ) debe alimentarse de forma independiente al pin 30 . El pin 30 se conectará al conductor que suministra la señal positiva del botón de encendido, mientras que el pin 87 (contacto normalmente abierto) se conectará al conductor o conductores que reciben la señal de apagado. Cuando el GPS active el relay, el contacto entre los pines 30 y 87 permitirá que la señal positiva llegue a la línea de apagado del botón de encendido, ejecutando la función de apagado remoto. Esta configuración la llamaremos <strong>Activador Positivo</strong>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Sistema de Push to start" loading="lazy" decoding="async"/></figure>
+</div>
+ <div>
+   Es importante entender que este método no siempre funciona en todos los vehículos de encendido de push-botton, por eso se presentan algunas alternativas a demás de este método.
 </p>
-</div></div>
+</div>
+</div>
 </section>
 <section class="module-topic" id="tema-7-5-2">
 <button class="accordion" type="button">7.5.2 Apagado por Corte a Bomba de combustible</button>
