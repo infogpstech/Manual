@@ -81,12 +81,14 @@
 </section>
 <section class="module-topic" id="tema-7-5">
 <button class="accordion" type="button">7.5 Identificar el corte en vehículos con sistema Smart Key (Push Botton)</button>
-<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<div class="m7-identify-cable-layout">
+   <div class="m7-identify-cable-copy">
 <p>Muchos vehículos modernos incorporan sistemas Smart Key (Push Start) , los cuales reemplazan el cilindro de llave tradicional por un sistema de llave de presencia y un botón de encendido. En estos vehículos, el sistema electrónico detecta la llave y permite el arranque y la operación del motor sin necesidad de insertar una llave física.</p>
 </div>
 <figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m3_boton_start_stop.webp" alt="Sistema de Push to start" loading="lazy" decoding="async"/></figure>
 </div>
-<div><p>Esta configuración modifica la forma en que se distribuyen las señales de encendido, por lo que no siempre es posible realizar el corte remoto sobre una línea de ignición convencional. En esta sección se describen los métodos más utilizados para identificar un circuito adecuado y las alternativas disponibles para implementar el apagado remoto de acuerdo con las características del sistema eléctrico de cada vehículo.</p>
+<div>
+   <p>Esta configuración modifica la forma en que se distribuyen las señales de encendido, por lo que no siempre es posible realizar el corte remoto sobre una línea de ignición convencional. En esta sección se describen los métodos más utilizados para identificar un circuito adecuado y las alternativas disponibles para implementar el apagado remoto de acuerdo con las características del sistema eléctrico de cada vehículo.</p>
 </div>
 </section>
 <section class="module-topic" id="tema-7-5-1">
@@ -135,32 +137,51 @@ Con el vehículo encendido, acceda al conector del botón de encendido. Conecte 
 </div>
 
 
-<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<div class="m7-identify-cable-layout">
+   <div class="m7-identify-cable-copy">
 <p>
 Para esta configuración, la bobina del relay ( pines 85 y 86 ) debe alimentarse de forma independiente al pin 30 . El pin 30 se conectará al conductor que suministra la señal positiva del botón de encendido, mientras que el pin 87 (contacto normalmente abierto) se conectará al conductor o conductores que reciben la señal de apagado. Cuando el GPS active el relay, el contacto entre los pines 30 y 87 permitirá que la señal positiva llegue a la línea de apagado del botón de encendido, ejecutando la función de apagado remoto. Esta configuración la llamaremos <strong>Activador Positivo</strong>
 </div>
 <figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_rele_interfaz_senal_positiva.png" alt="Sistema de Push to start" loading="lazy" decoding="async"/></figure>
 </div>
- <div>
-   Es importante entender que este método no siempre funciona en todos los vehículos de encendido de push-botton, por eso se presentan algunas alternativas a demás de este método.
-</p>
+<div class="warning-box"><img class="warning-icon" src="../assets/images/warning_icon.png" alt="" loading="lazy" decoding="async"/>
+	<div>
+		<strong>
+			Importante:
+		</strong>
+		<p>
+		<br>Es importante entender que este método no siempre funciona en todos los vehículos de encendido de push-botton, por eso se presentan algunas alternativas a demás de este método.
+		</p>
+	</div>
 </div>
 </div>
 </section>
 <section class="module-topic" id="tema-7-5-2">
 <button class="accordion" type="button">7.5.2 Apagado por Corte a Bomba de combustible</button>
 <div class="panel"><div class="text-block">
-<p>Este método consiste en interrumpir la alimentación positiva del circuito de la bomba de combustible para inmovilizar el vehículo. Aunque su funcionamiento es sencillo, la identificación del conductor adecuado puede ser más compleja que en otros métodos. Además, no es aplicable a la mayoría de los motores</p>
-<p>turbodiésel , Vehículos con sistema de gas LPG y, en algunos vehículos, puede provocar la activación del testigo de avería del motor. En ciertos modelos, el conductor identificado no alimenta directamente la bomba de combustible, sino el</p>
-<p>módulo de control que la acciona. Por ello, es importante identificar correctamente el circuito antes de realizar cualquier intervención. I. Cómo identificar la línea</p>
-<p>La forma más confiable de localizar el circuito de la bomba de combustible es mediante el diagrama de la caja de fusibles del vehículo. Esta información generalmente se encuentra en la tapa de la fusilera o en el manual del propietario, en la sección correspondiente a los fusibles. A partir de este diagrama es posible identificar el fusible y el circuito asociado, facilitando la localización del conductor donde podrá realizarse el corte.</p>
+<p>Este método consiste en interrumpir la alimentación positiva del circuito de la bomba de combustible para inmovilizar el vehículo. Aunque su funcionamiento es sencillo, la identificación del conductor adecuado puede ser más compleja que en otros métodos.
+</p>
+<p> 
+   Además, no es aplicable a la mayoría de los motores turbodiésel, Vehículos con sistema de gas LPG y, en algunos vehículos, puede provocar la activación del testigo de avería del motor. 
+   </p>
+   <p>
+   En ciertos modelos, el circuito identificado no alimenta directamente la bomba de combustible, sino el módulo de control que la acciona. Por ello, es importante identificar correctamente el circuito antes de realizar cualquier intervención. I. Cómo identificar la línea</p>
+
+<p><strong>Cómo identificarlo</strong><br>
+    La forma más confiable de localizar el circuito de la bomba de combustible es mediante el diagrama de la caja de fusibles del vehículo. Esta información generalmente se encuentra en la tapa de la fusilera o en el manual del propietario, en la sección correspondiente a los fusibles. A partir de este diagrama es posible identificar el fusible y el circuito asociado, facilitando la localización del conductor donde podrá realizarse el corte.</p>
+</div>
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
 <figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p63_identificacion-fusible-bomba.jpg" alt="Identificación del fusible de la bomba de combustible." loading="lazy" decoding="async"/></figure>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_bomba_fusible_diagrama.png" alt="Diagrama de fusibles para identificar el circuito de la bomba de combustible." loading="lazy" decoding="async"/></figure>
-<p>El diagrama de la caja de fusibles permite identificar los componentes asociados al sistema de alimentación de combustible. El primero es el</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p63_tabla-fusibles.jpg" alt="Tabla de referencia de fusibles y circuitos de combustible." loading="lazy" decoding="async"/></figure>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_bomba_fusible_parte_posterior.jpeg" alt="Parte posterior de la fusilera y conductores asociados al circuito de combustible." loading="lazy" decoding="async"/></figure>
-<p>fusible de la bomba de combustible , que puede aparecer con denominaciones como Fuel Pump Fuse , Fuel Pump , FUEL PMP u otras variantes similares. También es posible identificar el relay de la bomba de combustible , el cual suele ser el punto más recomendable para implementar el apagado remoto, ya que permite interrumpir el funcionamiento de la bomba mediante el control de su bobina o de la señal que la alimenta, sin intervenir directamente sobre la línea de potencia. En el diagrama, este relay puede identificarse con nomenclaturas como</p>
-<p>R Fuel Pump , Fuel Pump Relay , Fuel Pmp Relay u otras designaciones equivalentes, dependiendo del fabricante del vehículo, al realizar el corte es normal que el vehículo se tarde de 30 segundos a 3 minutos a apagarse, según el modelo especifico de vehículo y las condiciones ambientales.</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_p63_tabla-fusibles.jpg" alt="diagrama de fusibles" loading="lazy" decoding="async"/></figure>
+</div>
+<div class="m7-identify-cable-layout">
+   <div class="m7-identify-cable-copy">
+<p>El diagrama de la caja de fusibles permite identificar los componentes asociados al sistema de alimentación de combustible. El primero es el fusible de la bomba de combustible , que puede aparecer con denominaciones como Fuel Pump Fuse , Fuel Pump , FUEL PMP u otras variantes similares. También es posible identificar el relay de la bomba de combustible , el cual suele ser el punto más recomendable para implementar el apagado remoto, ya que permite interrumpir el funcionamiento de la bomba mediante el control de su bobina o de la señal que la alimenta, sin intervenir directamente sobre la línea de potencia. En el diagrama, este relay puede identificarse con nomenclaturas como <strong>R Fuel Pump , Fuel Pump Relay , Fuel Pmp Relay</strong> u otras designaciones equivalentes, dependiendo del fabricante del vehículo, al realizar el corte es normal que el vehículo se tarde de 30 segundos a 3 minutos a apagarse, según el modelo especifico de vehículo y las condiciones ambientales.</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_p64_conexion-bomba-1.jpg" alt="diagrama de fusibles" loading="lazy" decoding="async"/></figure>
+</div>
+<div>
 <h4>II. Tipo de líneas de alimentación de bomba de combustible.</h4>
 <p>Una vez identificado el relay de la bomba de combustible , la implementación del apagado remoto resulta más sencilla. El procedimiento consiste en localizar las líneas correspondientes al relay y seleccionar el conductor adecuado para realizar la intervención.</p>
 <h4>Nota: Después de identificar el componente, inspeccione la parte posterior de la fusilera para localizar los conductores asociados. En algunos vehículos será necesario retirar los tornillos de fijación de la caja de fusibles para acceder a las conexiones. Algunas fusileras incorporan cubiertas o conectores que impiden el acceso directo a las terminales. En estos casos, la forma más confiable de identificar el conductor correspondiente es utilizando un</h4>
