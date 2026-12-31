@@ -194,19 +194,44 @@ Para esta configuración, la bobina del relay ( pines 85 y 86 ) debe alimentarse
 		</p>
 	</div>
 </div>
-<p>Algunas fusileras incorporan cubiertas o conectores que impiden el acceso directo a las terminales. En estos casos, la forma más confiable de identificar el conductor correspondiente es utilizando un</p>
-<p>multímetro en modo de continuidad . Retire el fusible o el relay de la bomba de combustible y verifique la continuidad entre sus terminales y el conector de la fusilera para identificar el pin correcto. Cuando la intervención se realiza sobre el</p>
-<p>fusible , se recomienda efectuar el corte en la línea de alimentación que llega al fusible, antes de este. Si el corte se realiza sobre el relay , se recomienda intervenir el conductor que entrega la señal cuando el relay es activado.</p>
-<p>Una vez identificado el color y el calibre del conductor que alimenta la bomba de combustible, es posible localizar ese mismo cable en el arnés que recorre los estribos del vehículo, ya sea del lado del conductor o del pasajero, según la ubicación de la fusilera y el recorrido del cableado. Con la línea correctamente identificada, el siguiente paso es determinar su comportamiento eléctrico. Para ello, utilice un</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p64_conexion-bomba-1.jpg" alt="Conexión de prueba en el circuito de la bomba de combustible." loading="lazy" decoding="async"/></figure>
-<p>multímetro o un probador de línea y verifique cómo varía la señal en las diferentes condiciones de funcionamiento del vehículo. Esta evaluación permitirá seleccionar el método de corte más adecuado para cada configuración.</p>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_p64_conexion-bomba-2.jpg" alt="Segunda vista de la conexión del circuito de la bomba de combustible." loading="lazy" decoding="async"/></figure>
-<figure class="m7-source-figure m7-full-source-figure"><img src="../assets/images/m7_bomba_cableado_baic_x55.jpg" alt="Cableado del circuito de la bomba de combustible en BAIC X55." loading="lazy" decoding="async"/></figure>
-<p>1. Bomba de combustible tradicional</p>
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<p>Algunas fusileras incorporan cubiertas o conectores que impiden el acceso directo a las terminales. En estos casos, la forma más confiable de identificar el conductor correspondiente es utilizando un multímetro en modo de continuidad . Retire el fusible o el relay de la bomba de combustible y verifique la continuidad entre sus terminales y el conector de la fusilera para identificar el pin correcto. Cuando la intervención se realiza sobre el fusible , se recomienda efectuar el corte en la línea de alimentación que llega al fusible, antes de este. Si el corte se realiza sobre el relay , se recomienda intervenir el conductor que entrega la señal cuando el relay es activado.</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_reverso_fusilera.jpg" alt="reverso de fusilera." loading="lazy" decoding="async"/></figure>
+</div>
+<div class="m7-identify-cable-layout"><div class="m7-identify-cable-copy">
+<p>Una vez identificado el color y el calibre del conductor que alimenta la bomba de combustible, es posible localizar ese mismo cable en el arnés que recorre los estribos del vehículo, ya sea del lado del conductor o del pasajero, según la ubicación de la fusilera y el recorrido del cableado.</p>
+</div>
+<figure class="m7-source-figure m7-identify-cable-image"><img src="../assets/images/m7_bomba_cableado_baic_x55.jpg" alt="Linea de alimentacion de bomba." loading="lazy" decoding="async"/></figure>
+</div>
+<p>Con la línea correctamente identificada, el siguiente paso es determinar su comportamiento eléctrico. Para ello, utilice un multímetro o un probador de línea y verifique cómo varía la señal en las diferentes condiciones de funcionamiento del vehículo. Esta evaluación permitirá seleccionar el método de corte más adecuado para cada configuración.</p>
+
+
+<h4>1. Bomba de combustible tradicional</h4>
 <p>En los sistemas de bomba de combustible tradicionales, la línea de alimentación presenta el siguiente comportamiento:</p>
-<p>• Con el motor en marcha , la línea mantiene un voltaje constante. • Al apagar el motor, el voltaje desaparece inmediatamente. • Al colocar la llave en la posición IGN o, en vehículos con Smart Key , al presionar dos veces el botón de encendido sin oprimir el freno o el embrague, la línea se activa durante unos segundos y luego se desenergiza automáticamente. Si este procedimiento se repite sin haber arrancado el motor, la línea no volverá a activarse hasta que el vehículo sea puesto nuevamente en marcha. Este comportamiento confirma que el conductor corresponde al circuito de la bomba de combustible y puede utilizarse para implementar el corte, siguiendo las</p>
-<p>recomendaciones descritas en la Sección 7.2 .</p>
-<p>2. Bomba de combustible tipo ignición</p>
+<ul>
+  <li><strong>Motor en marcha</strong>
+    <ul>
+      <li>La línea mantiene un voltaje constante.</li>
+    </ul>
+  </li>
+  <li><strong>Motor apagado</strong>
+    <ul>
+      <li>El voltaje desaparece inmediatamente.</li>
+    </ul>
+  </li>
+  <li><strong>Llave en posición IGN / Smart Key (motor sin arrancar)</strong>
+    <ul>
+      <li>Al girar la llave a IGN, o al presionar dos veces el botón de encendido sin oprimir el freno ni el embrague, la línea se activa durante unos segundos y luego se desenergiza automáticamente.</li>
+      <li>Si el procedimiento se repite sin arrancar el motor, la línea no vuelve a activarse hasta que el vehículo se ponga nuevamente en marcha.</li>
+    </ul>
+  </li>
+</ul>
+<p>Este comportamiento confirma que el conductor corresponde al circuito de la bomba de combustible y puede utilizarse para implementar el corte, siguiendo las recomendaciones descritas en la Sección 7.3.</p>
+
+<div class="video-embed-block"><h4>Video: bomba de combustible — método tradicional</h4><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/gukqmK_ywoU?list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=6" title="Video: bomba de combustible — método tradicional" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=gukqmK_ywoU" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p></div>
+
+<h4>2. Bomba de combustible tipo ignición</h4>
 <p>En esta configuración, la alimentación de la bomba de combustible presenta un comportamiento similar al de una línea de ignición. El conductor solo permanece energizado mientras el</p>
 <p>motor está en marcha . Durante el arranque, la señal puede presentar una ligera caída de voltaje, pero no debe interrumpirse ni parpadear . Para identificarla, con el motor encendido verifique que la línea presente voltaje constante. Al apagar el vehículo, el voltaje desaparecerá inmediatamente. Si coloca la llave en la posición</p>
 <p>IGN , o activa el modo de ignición en un sistema Smart Key sin arrancar el motor, la línea permanecerá sin voltaje y solo se energizará nuevamente cuando el motor arranque. Corte de bomba de combustible BAIC x55</p>
@@ -224,7 +249,7 @@ Para esta configuración, la bobina del relay ( pines 85 y 86 ) debe alimentarse
 <h4>¿Cuando se recomienda este método?</h4>
 <p>Se recomienda cuando no es posible acceder al circuito de ignición o cuando el vehículo utiliza un sistema de encendido que dificulta su intervención. Es un método adecuado para vehículos con motores</p>
 <p>gasolina y diésel convencionales , pero no se recomienda en motores turbodiésel, ni en vehículos con sistema de GAS LPG.</p>
-<div class="video-embed-block"><h4>Video: bomba de combustible — método tradicional</h4><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/gukqmK_ywoU?list=PL_WdHAZ-tPPBbJ4qfnJ1VIa6ctnNPfBoc&amp;index=6" title="Video: bomba de combustible — método tradicional" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p>Si el reproductor no carga, <a href="https://www.youtube.com/watch?v=gukqmK_ywoU" target="_blank" rel="noopener noreferrer">abrir el video en YouTube</a>.</p></div>
+
 </div></div>
 </section>
 <section class="module-topic" id="tema-7-5-3">
